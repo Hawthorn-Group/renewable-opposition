@@ -283,7 +283,12 @@ DESCRIPTIONS = {
                                      "any county the project touches. A fact about the county, not a link "
                                      "between the records.",
     "act_id": "Stable id of one vote.",
-    "record_kind": "project or restriction: which published table the vote's record is in.",
+    "record_id": "The published record (contested_projects.id or restrictions.id) the vote is quoted from.",
+    "record_kind": "contested_project or restriction: which published table the vote's record is in.",
+    "kind": "What kind of act the row records (body_vote).",
+    "unanimous": "1 when the vote was unanimous.",
+    "split": "1 when at least one member voted against.",
+    "record_date": "The record's own date, which act_date falls back to when the sentence names no day.",
     "body": "The local body named in the sentence.",
     "body_class": "county_government, municipal, advisory (planning or zoning commission) or other.",
     "votes_for": "Votes in favor of the motion; empty for a unanimous vote with no tally.",

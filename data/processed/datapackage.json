@@ -1636,12 +1636,13 @@
           },
           {
             "name": "record_id",
-            "type": "string"
+            "type": "string",
+            "description": "The published record (contested_projects.id or restrictions.id) the vote is quoted from."
           },
           {
             "name": "record_kind",
             "type": "string",
-            "description": "project or restriction: which published table the vote's record is in."
+            "description": "contested_project or restriction: which published table the vote's record is in."
           },
           {
             "name": "state",
@@ -1660,7 +1661,8 @@
           },
           {
             "name": "kind",
-            "type": "string"
+            "type": "string",
+            "description": "What kind of act the row records (body_vote)."
           },
           {
             "name": "body",
@@ -1684,11 +1686,13 @@
           },
           {
             "name": "unanimous",
-            "type": "integer"
+            "type": "integer",
+            "description": "1 when the vote was unanimous."
           },
           {
             "name": "split",
-            "type": "integer"
+            "type": "integer",
+            "description": "1 when at least one member voted against."
           },
           {
             "name": "direction",
@@ -1712,7 +1716,8 @@
           },
           {
             "name": "record_date",
-            "type": "string"
+            "type": "string",
+            "description": "The record's own date, which act_date falls back to when the sentence names no day."
           },
           {
             "name": "sentence",
