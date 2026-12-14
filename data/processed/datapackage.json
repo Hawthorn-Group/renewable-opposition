@@ -1618,6 +1618,136 @@
           "license": "see each evidence URL"
         }
       ]
+    },
+    {
+      "name": "local-body-votes",
+      "path": "local_body_votes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Votes by local bodies (county boards, councils, planning commissions) on solar, wind and storage, quoted from a published record's text, one row per vote (scripts/local_body_votes.py, docs/local_body_votes.md). A county with no row may still have voted.",
+      "rows": 214,
+      "schema": {
+        "fields": [
+          {
+            "name": "act_id",
+            "type": "string",
+            "description": "Stable id of one vote."
+          },
+          {
+            "name": "record_id",
+            "type": "string"
+          },
+          {
+            "name": "record_kind",
+            "type": "string",
+            "description": "project or restriction: which published table the vote's record is in."
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "Two-letter state code."
+          },
+          {
+            "name": "county_fips",
+            "type": "integer",
+            "description": "The one county a county-level record covers; the county the map paints."
+          },
+          {
+            "name": "technology",
+            "type": "string",
+            "description": "solar, wind, battery_storage, transmission, hydro or geothermal; one per row (restrictions, siting standards) or a semicolon list (projects, policies)."
+          },
+          {
+            "name": "kind",
+            "type": "string"
+          },
+          {
+            "name": "body",
+            "type": "string",
+            "description": "The local body named in the sentence."
+          },
+          {
+            "name": "body_class",
+            "type": "string",
+            "description": "county_government, municipal, advisory (planning or zoning commission) or other."
+          },
+          {
+            "name": "votes_for",
+            "type": "integer",
+            "description": "Votes in favor of the motion; empty for a unanimous vote with no tally."
+          },
+          {
+            "name": "votes_against",
+            "type": "integer",
+            "description": "Votes against the motion."
+          },
+          {
+            "name": "unanimous",
+            "type": "integer"
+          },
+          {
+            "name": "split",
+            "type": "integer"
+          },
+          {
+            "name": "direction",
+            "type": "string",
+            "description": "restrict, regulate, advance, procedural or unclear, read from the vote's own clause."
+          },
+          {
+            "name": "recommendation",
+            "type": "integer",
+            "description": "1 when the vote was a recommendation to another body."
+          },
+          {
+            "name": "act_date",
+            "type": "string",
+            "description": "Day of the vote, as date_basis says it was found."
+          },
+          {
+            "name": "date_basis",
+            "type": "string",
+            "description": "sentence_day (the sentence names the day), sentence_month_end (only the month) or record_date (the record's own date)."
+          },
+          {
+            "name": "record_date",
+            "type": "string"
+          },
+          {
+            "name": "sentence",
+            "type": "string",
+            "description": "The sentence that reports the vote, quoted word for word from the record."
+          },
+          {
+            "name": "from_field",
+            "type": "string",
+            "description": "The record field the sentence was quoted from."
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "The source document's address. Required on every row."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "title": "Sabin Center for Climate Change Law, Opposition to Renewable Energy Facilities in the United States (June 2025 and September 2026 editions)",
+          "path": "https://climate.law.columbia.edu/content/opposition-renewable-energy-facilities-united-states-september-2026-edition",
+          "license": "Reuse terms not stated; cited as the compiled source of each row"
+        },
+        {
+          "title": "Moratorium Nation (mjbommar/moratorium-data-2026)",
+          "path": "https://github.com/mjbommar/moratorium-data-2026",
+          "license": "CC-BY-4.0"
+        },
+        {
+          "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
+          "path": "https://github.com/pricephillips/renewable-opposition",
+          "license": "see each evidence URL"
+        }
+      ]
     }
   ]
 }

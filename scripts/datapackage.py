@@ -58,6 +58,10 @@ RESOURCES = {
     "sources": ("One row per cited source document, with its Internet Archive snapshot.", ["review"]),
     "group_registry": ("Opposition groups named in the records, with the sources that name them.",
                        ["sabin", "review"]),
+    "local_body_votes": ("Votes by local bodies (county boards, councils, planning commissions) on solar, "
+                         "wind and storage, quoted from a published record's text, one row per vote "
+                         "(scripts/local_body_votes.py, docs/local_body_votes.md). A county with no row may "
+                         "still have voted.", ["sabin", "moratorium_nation", "review"]),
 }
 
 DESCRIPTIONS = {
@@ -278,6 +282,19 @@ DESCRIPTIONS = {
     "county_severe_restriction_ids": "Severe renewables-only restriction instruments for the same technology in "
                                      "any county the project touches. A fact about the county, not a link "
                                      "between the records.",
+    "act_id": "Stable id of one vote.",
+    "record_kind": "project or restriction: which published table the vote's record is in.",
+    "body": "The local body named in the sentence.",
+    "body_class": "county_government, municipal, advisory (planning or zoning commission) or other.",
+    "votes_for": "Votes in favor of the motion; empty for a unanimous vote with no tally.",
+    "votes_against": "Votes against the motion.",
+    "direction": "restrict, regulate, advance, procedural or unclear, read from the vote's own clause.",
+    "recommendation": "1 when the vote was a recommendation to another body.",
+    "act_date": "Day of the vote, as date_basis says it was found.",
+    "date_basis": "sentence_day (the sentence names the day), sentence_month_end (only the month) or "
+                  "record_date (the record's own date).",
+    "sentence": "The sentence that reports the vote, quoted word for word from the record.",
+    "from_field": "The record field the sentence was quoted from.",
     "negative_check_grade": "A to C: how many independence classes (instrument, proceeding, secondary) the "
                             "county's newest negative check spans, and whether it is stale. Grades the check, "
                             "not the county.",
