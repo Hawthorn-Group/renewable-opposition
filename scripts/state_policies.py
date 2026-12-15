@@ -24,6 +24,16 @@ Columns
   reviewer, reviewed_on, review_access, review_archived_url, review_verdict,
   review_note      the recorded review (docs/AGENT_REVIEW.md)
 
+The summary in parts: data/review/state_policy_parts.csv splits each published
+summary into the same four parts for every state, so a reader scans labeled
+lines instead of a block of text (Price, 2026-12-15): law (what the law says),
+local (what local governments can do), courts (what courts have ruled) and
+open (what is not yet settled: untested, pending, end dates, not found). The
+parts restate the summary and add nothing: every number in them must appear in
+the summary, a drafter and a different reviewer sign each row, and summary_sha
+records the summary they were drafted from. When the summary changes, its
+parts are left out (the row shows the summary alone) until they are redrafted.
+
 A row publishes only when it has a recorded review by someone other than its
 drafter, that review read the statute (review_access opened or archived) and
 its verdict is confirmed. Published rows are evidence_level primary_source and
@@ -34,6 +44,7 @@ stops the build.
 """
 from __future__ import annotations
 
+import hashlib
 import re
 import sys
 from pathlib import Path
@@ -43,6 +54,9 @@ from common import PROCESSED_DIR, REVIEW_DIR, STATE_CODES, read_csv  # noqa: E40
 
 SEED_PATH = REVIEW_DIR / "state_policies_candidates.csv"
 HELD_PATH = PROCESSED_DIR / "state_policies_held.csv"
+PARTS_PATH = REVIEW_DIR / "state_policy_parts.csv"
+PART_KEYS = ("law", "local", "courts", "open")
+PART_FIELDS = ["policy_id", "summary_sha", *PART_KEYS, "drafted_by", "reviewer", "reviewed_on"]
 
 POLICY_TYPES = ("siting_authority", "local_preemption", "state_setback_standard", "local_opt_out",
                 "state_moratorium", "other")
@@ -57,7 +71,7 @@ FIELDS = [
     "drafted_on", "draft_access", "draft_note", "reviewer", "reviewed_on", "review_access",
     "review_archived_url", "review_verdict", "review_note",
 ]
-OUT_FIELDS = ["id"] + FIELDS[1:13] + ["evidence_level", "verification", "reviewer", "reviewed_on",
+OUT_FIELDS = ["id"] + FIELDS[1:13] + [f"summary_{k}" for k in PART_KEYS] + ["evidence_level", "verification", "reviewer", "reviewed_on",
                                       "review_access", "review_archived_url", "source", "source_url"]
 HELD_FIELDS = ["policy_id", "state", "policy_type", "technology", "statute_citation", "reason"]
 LBNL_SOURCE = ("Laws in Order: An Inventory of State Renewable Energy Siting Policies (LBNL / RAP, "
@@ -136,10 +150,58 @@ def hold_reason(r: dict) -> str:
     return ""
 
 
-def build(rows: list[dict] | None = None) -> tuple[list[dict], list[dict], list[str]]:
+def summary_sha(summary: str) -> str:
+    """The first 12 hex digits of the summary's SHA-256, to tie parts to it."""
+    return hashlib.sha256(_s(summary).encode("utf-8")).hexdigest()[:12]
+
+
+_NUM = re.compile(r"\d+(?:[.,]\d+)*")
+
+
+def parts_for(rows: list[dict], parts: list[dict]) -> tuple[dict, list[str]]:
+    """{policy_id: {key: text}} for parts that match their row's current
+    summary, and the structural errors (each stops the build)."""
+    summaries = {_s(r.get("policy_id")): _s(r.get("summary")) for r in rows}
+    out, errors, seen = {}, [], set()
+    for i, p in enumerate(parts, start=2):
+        where = f"{PARTS_PATH.name}: row {i}"
+        pid = _s(p.get("policy_id"))
+        if pid not in summaries:
+            errors.append(f"{where}: policy_id {pid!r} is not in {SEED_PATH.name}")
+            continue
+        if pid in seen:
+            errors.append(f"{where}: policy_id {pid} repeats")
+        seen.add(pid)
+        texts = {k: _s(p.get(k)) for k in PART_KEYS}
+        if not any(texts.values()):
+            errors.append(f"{where}: every part is blank")
+        drafter, reviewer = _s(p.get("drafted_by")), _s(p.get("reviewer"))
+        if not drafter or not reviewer or drafter == reviewer:
+            errors.append(f"{where}: needs a drafter and a different reviewer")
+        if not _ISO.match(_s(p.get("reviewed_on"))):
+            errors.append(f"{where}: reviewed_on is not YYYY-MM-DD")
+        joined = " ".join(texts.values())
+        if "\u2014" in joined:
+            errors.append(f"{where}: contains an em dash")
+        if _s(p.get("summary_sha")) != summary_sha(summaries[pid]):
+            continue  # the summary changed since: show it alone until redrafted
+        new = set(_NUM.findall(joined)) - set(_NUM.findall(summaries[pid]))
+        if new:
+            errors.append(f"{where}: numbers not in the summary: {', '.join(sorted(new))}")
+            continue
+        out[pid] = texts
+    return out, errors
+
+
+def build(rows: list[dict] | None = None, parts: list[dict] | None = None
+          ) -> tuple[list[dict], list[dict], list[str]]:
     """(published rows, held rows, errors)."""
+    if parts is None:  # the review file goes with the seed file, never with given rows
+        parts = read_csv(PARTS_PATH) if rows is None and PARTS_PATH.exists() else []
     rows = read_csv(SEED_PATH) if rows is None else rows
     errors = validate(rows)
+    split, part_errors = parts_for(rows, parts)
+    errors += part_errors
     if errors:
         return [], [], errors
     published, held = [], []
@@ -150,6 +212,8 @@ def build(rows: list[dict] | None = None) -> tuple[list[dict], list[dict], list[
             continue
         out = {k: _s(r.get(k)) for k in FIELDS}
         out["id"] = out.pop("policy_id")
+        for k, v in split.get(out["id"], {}).items():
+            out[f"summary_{k}"] = v
         out["evidence_level"] = "primary_source"
         out["verification"] = "verified"
         out["source"] = _s(r.get("statute_citation")) or LBNL_SOURCE
