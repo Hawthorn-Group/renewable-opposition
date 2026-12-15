@@ -1191,6 +1191,26 @@
             "description": "Amendments after the 2024 inventory, through the review date."
           },
           {
+            "name": "summary_law",
+            "type": "string",
+            "description": "The summary's part on what the state law says (who permits, thresholds, standards, exemptions); blank when the summary has none or its parts await a redraft."
+          },
+          {
+            "name": "summary_local",
+            "type": "string",
+            "description": "The summary's part on what counties, cities and towns can do under the law."
+          },
+          {
+            "name": "summary_courts",
+            "type": "string",
+            "description": "The summary's part on what courts have ruled."
+          },
+          {
+            "name": "summary_open",
+            "type": "string",
+            "description": "The summary's part on what is not yet settled: untested questions, pending cases, end dates, and what was not found."
+          },
+          {
             "name": "evidence_level",
             "type": "string",
             "description": "Best evidence behind the row: primary_source, confirmed, court_record, compiled_record, compiled_flagged, report_citation."
