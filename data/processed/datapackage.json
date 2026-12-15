@@ -43,7 +43,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Local and state laws that constrain renewable deployment, one row per technology of one instrument.",
-      "rows": 3483,
+      "rows": 3428,
       "schema": {
         "fields": [
           {
@@ -1424,7 +1424,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Plain-English county briefs: one row per headline bullet or section line, each citing the published records it rests on (scripts/county_briefs.py).",
-      "rows": 31,
+      "rows": 23,
       "schema": {
         "fields": [
           {
@@ -1505,7 +1505,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "One row per cited source document, with its Internet Archive snapshot.",
-      "rows": 96,
+      "rows": 95,
       "schema": {
         "fields": [
           {
@@ -1626,7 +1626,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Votes by local bodies (county boards, councils, planning commissions) on solar, wind and storage, quoted from a published record's text, one row per vote (scripts/local_body_votes.py, docs/local_body_votes.md). A county with no row may still have voted.",
-      "rows": 214,
+      "rows": 239,
       "schema": {
         "fields": [
           {
