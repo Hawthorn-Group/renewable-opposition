@@ -1,0 +1,98 @@
+{
+ "dev_community_payments": {
+  "drafter": 5,
+  "reviewer": 3,
+  "both": 3,
+  "kappa": 0.747
+ },
+ "dev_redesign": {
+  "drafter": 21,
+  "reviewer": 22,
+  "both": 20,
+  "kappa": 0.926
+ },
+ "dev_mitigation_terms": {
+  "drafter": 12,
+  "reviewer": 10,
+  "both": 9,
+  "kappa": 0.812
+ },
+ "dev_outreach": {
+  "drafter": 3,
+  "reviewer": 3,
+  "both": 3,
+  "kappa": 1.0
+ },
+ "dev_local_support": {
+  "drafter": 8,
+  "reviewer": 8,
+  "both": 5,
+  "kappa": 0.616
+ },
+ "dev_state_route": {
+  "drafter": 13,
+  "reviewer": 37,
+  "both": 11,
+  "kappa": 0.408
+ },
+ "dev_litigation": {
+  "drafter": 23,
+  "reviewer": 25,
+  "both": 23,
+  "kappa": 0.955
+ },
+ "dev_reapply": {
+  "drafter": 11,
+  "reviewer": 11,
+  "both": 10,
+  "kappa": 0.906
+ },
+ "opp_organised_group": {
+  "drafter": 108,
+  "reviewer": 114,
+  "both": 108,
+  "kappa": 0.961
+ },
+ "opp_hearing_turnout": {
+  "drafter": 27,
+  "reviewer": 30,
+  "both": 27,
+  "kappa": 0.943
+ },
+ "opp_petition_referendum": {
+  "drafter": 28,
+  "reviewer": 29,
+  "both": 28,
+  "kappa": 0.981
+ },
+ "opp_electoral": {
+  "drafter": 2,
+  "reviewer": 3,
+  "both": 2,
+  "kappa": 0.799
+ },
+ "opp_local_rules": {
+  "drafter": 36,
+  "reviewer": 38,
+  "both": 36,
+  "kappa": 0.97
+ },
+ "opp_litigation": {
+  "drafter": 90,
+  "reviewer": 90,
+  "both": 90,
+  "kappa": 1.0
+ },
+ "opp_state_intervention": {
+  "drafter": 25,
+  "reviewer": 24,
+  "both": 22,
+  "kappa": 0.89
+ },
+ "opp_expert_evidence": {
+  "drafter": 1,
+  "reviewer": 4,
+  "both": 1,
+  "kappa": 0.397
+ }
+}

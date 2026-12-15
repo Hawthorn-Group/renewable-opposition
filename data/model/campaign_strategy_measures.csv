@@ -1,0 +1,33 @@
+code,side,label,sample,n_projects,n_with,blocked_with,advanced_with,blocked_share_with,blocked_share_without,odds_ratio_adj,or_lo90,or_hi90,enough_cases
+dev_community_payments,developer,Community payments,confirmed_and_unverified,354,2,2,0,1.0,0.651,,,,False
+dev_redesign,developer,Redesign or downsizing,confirmed_and_unverified,354,11,9,2,0.818,0.647,,,,False
+dev_mitigation_terms,developer,Mitigation commitments,confirmed_and_unverified,354,4,3,1,0.75,0.651,,,,False
+dev_outreach,developer,Early outreach,confirmed_and_unverified,354,3,2,1,0.667,0.652,,,,False
+dev_local_support,developer,Organised local support,confirmed_and_unverified,354,4,3,1,0.75,0.651,,,,False
+dev_state_route,developer,State siting route,confirmed_and_unverified,354,8,5,3,0.625,0.653,,,,False
+dev_litigation,developer,Developer lawsuit or appeal,confirmed_and_unverified,354,4,3,1,0.75,0.651,,,,False
+dev_reapply,developer,Reapplication,confirmed_and_unverified,354,1,1,0,1.0,0.652,,,,False
+opp_organised_group,opposition,Organised group,confirmed_and_unverified,354,74,50,24,0.676,0.646,1.24,0.75,2.06,True
+opp_hearing_turnout,opposition,Hearing turnout,confirmed_and_unverified,354,23,18,5,0.783,0.644,1.72,0.85,4.65,True
+opp_petition_referendum,opposition,Petition or referendum,confirmed_and_unverified,354,19,11,8,0.579,0.657,0.77,0.32,2.01,True
+opp_electoral,opposition,Electoral pressure,confirmed_and_unverified,354,1,0,1,0.0,0.654,,,,False
+opp_local_rules,opposition,New local rules,confirmed_and_unverified,354,31,23,8,0.742,0.644,1.9,0.98,4.29,True
+opp_litigation,opposition,Opponent lawsuit or appeal,confirmed_and_unverified,354,23,13,10,0.565,0.659,0.88,0.42,2.06,True
+opp_state_intervention,opposition,State proceeding intervention,confirmed_and_unverified,354,18,9,9,0.5,0.661,0.52,0.22,1.23,True
+opp_expert_evidence,opposition,Expert or technical challenge,confirmed_and_unverified,354,1,1,0,1.0,0.652,,,,False
+dev_community_payments,developer,Community payments,confirmed,207,1,1,0,1.0,0.524,,,,False
+dev_redesign,developer,Redesign or downsizing,confirmed,207,4,3,1,0.75,0.522,,,,False
+dev_mitigation_terms,developer,Mitigation commitments,confirmed,207,2,1,1,0.5,0.527,,,,False
+dev_outreach,developer,Early outreach,confirmed,207,1,0,1,0.0,0.529,,,,False
+dev_local_support,developer,Organised local support,confirmed,207,2,1,1,0.5,0.527,,,,False
+dev_state_route,developer,State siting route,confirmed,207,5,2,3,0.4,0.53,,,,False
+dev_litigation,developer,Developer lawsuit or appeal,confirmed,207,1,1,0,1.0,0.524,,,,False
+dev_reapply,developer,Reapplication,confirmed,207,0,0,0,,0.527,,,,False
+opp_organised_group,opposition,Organised group,confirmed,207,44,27,17,0.614,0.503,1.51,0.84,2.95,True
+opp_hearing_turnout,opposition,Hearing turnout,confirmed,207,9,5,4,0.556,0.525,,,,False
+opp_petition_referendum,opposition,Petition or referendum,confirmed,207,12,6,6,0.5,0.528,0.78,0.23,2.4,True
+opp_electoral,opposition,Electoral pressure,confirmed,207,0,0,0,,0.527,,,,False
+opp_local_rules,opposition,New local rules,confirmed,207,14,8,6,0.571,0.523,1.18,0.46,3.63,True
+opp_litigation,opposition,Opponent lawsuit or appeal,confirmed,207,15,10,5,0.667,0.516,1.62,0.59,5.53,True
+opp_state_intervention,opposition,State proceeding intervention,confirmed,207,11,3,8,0.273,0.541,,,,False
+opp_expert_evidence,opposition,Expert or technical challenge,confirmed,207,0,0,0,,0.527,,,,False
