@@ -1,0 +1,15 @@
+{
+  "_comment": [
+    "Pins the swarm harness and the (L)SAGE worker shared with data-centers (docs/swarm_method.md).",
+    "scripts/swarm.py and scripts/lsage_coverage.py are the same bytes as the files of those names in data-centers.",
+    "tests/test_swarm_format.py fails when a local file's SHA-256 differs from this lock, so a change is made in",
+    "data-centers first and this repository then moves the pin in its own pull request."
+  ],
+  "source_repo": "data-centers",
+  "source_commit": "ca98ca2 (data-centers PR 890, on top of PR 889)",
+  "files": {
+    "scripts/swarm.py": "1a777641924eb041f10fceed8f5caf307f90e48cb010b4d73480f57aed395e12",
+    "scripts/lsage_coverage.py": "8d6b73e9739f3ddc5bb033589dd1800584052fc917042bff584c181435399c21"
+  },
+  "updated": "2026-12-15"
+}

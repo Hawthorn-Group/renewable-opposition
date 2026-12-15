@@ -21,3 +21,6 @@ data/db/tmp*/
 # Packets the research agents pass between them (docs/AGENTS.md). Per run,
 # never committed: the pull request description carries what a reader needs.
 .packets/
+
+# swarm harness state (scripts/swarm.py); only merged outputs are committed
+work/swarm/

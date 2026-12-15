@@ -50,6 +50,9 @@
     "data/reference/headwind_inputs/saipe.csv": {"layer": "raw", "writers": ["scripts/fetch_headwind_saipe.py"], "reason": "Headwind Model plug-in input: county poverty rate and median household income by year, from Census SAIPE (public domain)."},
     "data/reference/headwind_inputs/cbp.csv": {"layer": "raw", "writers": ["scripts/fetch_headwind_cbp.py"], "reason": "Headwind Model plug-in input: county employment, establishments and sector shares by year, from Census County Business Patterns (public domain)."},
     "data/reference/headwind_inputs/local_govts.csv": {"layer": "raw", "writers": ["scripts/build_headwind_local_govts.py"], "reason": "Headwind Model plug-in input: local governments per county, counted from data/census_governments_2024.csv (Census Gazetteer, public domain)."},
+    "data/reference/lsage_county_coverage.csv": {"layer": "raw", "writers": ["scripts/lsage_coverage.py"], "reason": "What the pinned (L)SAGE local election release holds for each county (years, contests, governing-body contests, one-candidate contests, the pre-2023 shares), merged by the swarm job lsage-county-coverage. CC0; cite Dasanaike, SAGE, doi:10.7910/DVN/YGJR1L."},
+    "data/reference/lsage_county_years.csv": {"layer": "raw", "writers": ["scripts/lsage_coverage.py"], "reason": "The same (L)SAGE window measures through each general-election year a county holds, merged by the swarm job lsage-county-coverage, so a model reads no later election. CC0; cite Dasanaike, SAGE, doi:10.7910/DVN/YGJR1L."},
+    "data/reference/headwind_inputs/lsage_local_elections.csv": {"layer": "raw", "writers": ["scripts/build_headwind_lsage.py"], "reason": "Headwind Model plug-in inputs: the share of local contests with one candidate and the share of county board contests won by a new face, by county and election year, from data/reference/lsage_county_years.csv ((L)SAGE, CC0)."},
     "data/reference/headwind_inputs/county_opposition.csv": {"layer": "derived", "writers": ["scripts/build_headwind_opposition.py"], "reason": "Headwind Model plug-in inputs: contested projects, strong tactics and named opposition groups per county by year, counted from data/processed/ with county_opposition_measures.py's counting code."},
     "data/reference/county_covariates_manifest.csv": {"layer": "raw", "writers": ["scripts/fetch_county_covariates.py"]},
     "data/reference/county_covariates_catalog.json": {"layer": "raw", "writers": ["scripts/fetch_county_covariates.py"]},
@@ -361,6 +364,8 @@
     "scripts/promote_reviewed.py": "The gated step from review to seed; marks each promoted row and records its decisions (derived)."
   },
   "dynamic": {
+    "scripts/swarm.py": {"files": [], "reason": "The swarm harness, the same bytes as data-centers swarm.py (pinned by config/swarm_format.lock). It writes job state, logs and boards under work/swarm/<job>/, which git ignores, and runs each job's own worker, validator and merge commands from config/swarm_jobs.json. Its selftest writes to a temporary directory only."},
+    "scripts/lsage_coverage.py": {"files": ["data/reference/lsage_county_coverage.csv", "data/reference/lsage_county_years.csv"], "reason": "The (L)SAGE worker, the same bytes as data-centers lsage_coverage.py (pinned by config/swarm_format.lock). Per-state files go to the swarm job's git-ignored out/ folder; merge writes the two tables that config/lsage.json names. Its selftest writes to a temporary directory only."},
     "scripts/cost_core.py": {
       "files": [],
       "reason": "The shared cost core, the same bytes as data-centers cost_core.py (pinned by config/cost_format.lock). Its selftest writes fixture files to a temporary directory only; it writes no repository file."
