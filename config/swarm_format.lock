@@ -6,7 +6,7 @@
     "data-centers first and this repository then moves the pin in its own pull request."
   ],
   "source_repo": "data-centers",
-  "source_commit": "ca98ca2 (data-centers PR 890, on top of PR 889)",
+  "source_commit": "6c6c99b8c6e3ee4255e24632f0af778f22201c79 (data-centers main, PR 890 merged)",
   "files": {
     "scripts/swarm.py": "1a777641924eb041f10fceed8f5caf307f90e48cb010b4d73480f57aed395e12",
     "scripts/lsage_coverage.py": "8d6b73e9739f3ddc5bb033589dd1800584052fc917042bff584c181435399c21"
