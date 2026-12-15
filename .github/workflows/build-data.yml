@@ -26,6 +26,8 @@ on:
       - 'data/reference/facilities.csv'
       - 'data/seed/*.csv'
       - 'scripts/build_seed_outputs.py'
+      - 'scripts/local_body_votes.py'
+      - 'data/review/local_votes_read.csv'
       - 'scripts/county_typology.py'
       - 'scripts/county_record_score.py'
       - 'scripts/moratorium_terms.py'
