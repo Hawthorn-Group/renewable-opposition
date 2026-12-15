@@ -1,0 +1,6648 @@
+{
+  "meta": {
+    "as_of": "2026-12-15",
+    "table": "dc_county_features",
+    "source": "pricephillips/data-centers, data/county_features_expanded.csv and its catalog (a local checkout beside this repository; never copied here)",
+    "n_columns": 442,
+    "n_eligible": 316,
+    "n_left_out": 96,
+    "n_dropped": 28,
+    "left_out": {
+      "has_enacted_restrictive": "data center only (data center counts, projects, bills and labels)",
+      "has_enacted_moratorium": "data center only (data center counts, projects, bills and labels)",
+      "in_conversion_frame": "data center only (data center counts, projects, bills and labels)",
+      "window_defined": "data center only (data center counts, projects, bills and labels)",
+      "first_enacted_date": "data center only (data center counts, projects, bills and labels)",
+      "has_enacted_restrictive_county": "data center only (data center counts, projects, bills and labels)",
+      "margin_2024": "already in the pool, or counted later than the test years (plants built since)",
+      "existing_dc_count": "data center only (data center counts, projects, bills and labels)",
+      "n_projects_tracked": "data center only (data center counts, projects, bills and labels)",
+      "state_legislation_events": "data center only (data center counts, projects, bills and labels)",
+      "median_hh_income": "already in the pool, or counted later than the test years (plants built since)",
+      "pop_density_sqmi": "already in the pool, or counted later than the test years (plants built since)",
+      "pct_bachelors_plus": "already in the pool, or counted later than the test years (plants built since)",
+      "population": "already in the pool, or counted later than the test years (plants built since)",
+      "dc_per_100k": "data center only (data center counts, projects, bills and labels)",
+      "dc_per_1k_sqmi": "data center only (data center counts, projects, bills and labels)",
+      "dc_sqft_total": "data center only (data center counts, projects, bills and labels)",
+      "proposed_mw_total": "data center only (data center counts, projects, bills and labels)",
+      "proposed_mw_max": "data center only (data center counts, projects, bills and labels)",
+      "proposed_mw_per_capita": "data center only (data center counts, projects, bills and labels)",
+      "projects_since_2024": "data center only (data center counts, projects, bills and labels)",
+      "hyperscale_projects": "data center only (data center counts, projects, bills and labels)",
+      "projects_per_100k": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_events": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_lawsuits": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_public_comment": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_withdrawals": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_ordinance_activity": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_groups": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_projects": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_petition_max": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_online_org": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_severity_mean": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_hyperscaler": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_contested_mw": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_contested_acres": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_span_days": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_water": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_noise": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_grid_energy": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_farmland": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_property_values": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_ratepayer": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_tax_incentive": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_environmental": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_transparency": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_traffic": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_air_quality": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_anti_ai": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_zoning": "data center only (data center counts, projects, bills and labels)",
+      "opp_pre_community_impact": "data center only (data center counts, projects, bills and labels)",
+      "nbr_existing_dc": "data center only (data center counts, projects, bills and labels)",
+      "nbr_projects": "data center only (data center counts, projects, bills and labels)",
+      "nbr_proposed_mw": "data center only (data center counts, projects, bills and labels)",
+      "nbr_opp_pre_events": "data center only (data center counts, projects, bills and labels)",
+      "nbr_restrict_share": "data center only (data center counts, projects, bills and labels)",
+      "state_restrict_rate_loo": "data center only (data center counts, projects, bills and labels)",
+      "state_projects_loo": "data center only (data center counts, projects, bills and labels)",
+      "plg_acsm_lang_spanish": "policy: a client score does not rank counties by race or ethnicity",
+      "plg_acs_nh_white_share": "policy: a client score does not rank counties by race or ethnicity",
+      "plg_acs_nh_black_share": "policy: a client score does not rank counties by race or ethnicity",
+      "plg_acs_hispanic_share": "policy: a client score does not rank counties by race or ethnicity",
+      "plg_cbp_data_hosting_est": "data center only (data center counts, projects, bills and labels)",
+      "nrel_wind_rule_groups": "outcome: the renewables restrictions or contests themselves, or projects cancelled",
+      "nrel_solar_rule_groups": "outcome: the renewables restrictions or contests themselves, or projects cancelled",
+      "nrel_energy_sound_limit": "outcome: the renewables restrictions or contests themselves, or projects cancelled",
+      "nrel_wind_ban": "outcome: the renewables restrictions or contests themselves, or projects cancelled",
+      "nyserda_storage_projects": "data center only (data center counts, projects, bills and labels)",
+      "nyserda_storage_kw_ac": "data center only (data center counts, projects, bills and labels)",
+      "plg_pwrcan_all": "outcome: the renewables restrictions or contests themselves, or projects cancelled",
+      "plg_pwrcan_fossil": "outcome: the renewables restrictions or contests themselves, or projects cancelled",
+      "plg_pwrcan_wind": "outcome: the renewables restrictions or contests themselves, or projects cancelled",
+      "plg_pwrcan_solar": "outcome: the renewables restrictions or contests themselves, or projects cancelled",
+      "plg_pwrcan_storage": "outcome: the renewables restrictions or contests themselves, or projects cancelled",
+      "plg_pwrcan_mw": "outcome: the renewables restrictions or contests themselves, or projects cancelled",
+      "plg_renhist_restrictions": "outcome: the renewables restrictions or contests themselves, or projects cancelled",
+      "plg_renhist_moratoria_bans": "outcome: the renewables restrictions or contests themselves, or projects cancelled",
+      "plg_renhist_county_level": "outcome: the renewables restrictions or contests themselves, or projects cancelled",
+      "plg_renhist_solar": "outcome: the renewables restrictions or contests themselves, or projects cancelled",
+      "plg_renhist_wind": "outcome: the renewables restrictions or contests themselves, or projects cancelled",
+      "plg_renhist_contested": "outcome: the renewables restrictions or contests themselves, or projects cancelled",
+      "plg_renhist_litigated": "outcome: the renewables restrictions or contests themselves, or projects cancelled",
+      "plg_renhist_years_since_first": "outcome: the renewables restrictions or contests themselves, or projects cancelled",
+      "plg_svi_minority": "policy: a client score does not rank counties by race or ethnicity",
+      "st_bills_restrictive": "data center only (data center counts, projects, bills and labels)",
+      "st_bills_enacted": "data center only (data center counts, projects, bills and labels)",
+      "st_bills_ratepayer": "data center only (data center counts, projects, bills and labels)",
+      "st_bills_moratorium": "data center only (data center counts, projects, bills and labels)",
+      "st_bills_incentive_repeal": "data center only (data center counts, projects, bills and labels)",
+      "st_sut_protection": "data center only (data center counts, projects, bills and labels)",
+      "usgs_solar_facilities": "already in the pool, or counted later than the test years (plants built since)",
+      "usgs_solar_area_m2": "already in the pool, or counted later than the test years (plants built since)",
+      "usgs_solar_capacity_mw_ac": "already in the pool, or counted later than the test years (plants built since)",
+      "usgs_wind_turbines": "already in the pool, or counted later than the test years (plants built since)",
+      "usgs_wind_capacity_kw": "already in the pool, or counted later than the test years (plants built since)",
+      "usgs_wind_tip_height_m": "already in the pool, or counted later than the test years (plants built since)",
+      "bps_multi5_share": "dropped: values for 2339 of 2925 counties",
+      "plg_gen_fossil_share": "dropped: values for 2001 of 2925 counties",
+      "plg_gen_renewable_share": "dropped: values for 2001 of 2925 counties",
+      "plg_nri_hurricane_damage_score": "dropped: values for 2218 of 2925 counties",
+      "plg_hpi_change_5y": "dropped: values for 2463 of 2925 counties",
+      "plg_qcew_datacenter_share": "dropped: values for 1727 of 2925 counties",
+      "plg_qcew_datacenter_lq": "dropped: values for 1727 of 2925 counties",
+      "plg_qcew_utilities_share": "dropped: values for 1562 of 2925 counties",
+      "plg_qcew_utilities_lq": "dropped: values for 1562 of 2925 counties",
+      "plg_qcew_construction_share": "dropped: values for 2558 of 2925 counties",
+      "plg_qcew_construction_lq": "dropped: values for 2558 of 2925 counties",
+      "plg_qcew_manufacturing_share": "dropped: values for 2564 of 2925 counties",
+      "plg_qcew_manufacturing_lq": "dropped: values for 2564 of 2925 counties",
+      "plg_qcew_agriculture_share": "dropped: values for 1475 of 2925 counties",
+      "plg_qcew_agriculture_lq": "dropped: values for 1475 of 2925 counties",
+      "plg_qcew_mining_share": "dropped: values for 1559 of 2925 counties",
+      "plg_qcew_mining_lq": "dropped: values for 1559 of 2925 counties",
+      "plg_qcew_information_share": "dropped: values for 2184 of 2925 counties",
+      "plg_qcew_information_lq": "dropped: values for 2184 of 2925 counties",
+      "plg_qcew_professional_share": "dropped: values for 1974 of 2925 counties",
+      "plg_qcew_professional_lq": "dropped: values for 1974 of 2925 counties",
+      "plg_qcew_health_share": "dropped: values for 1691 of 2925 counties",
+      "plg_qcew_health_lq": "dropped: values for 1691 of 2925 counties",
+      "plg_qcew_hospitality_share": "dropped: values for 2088 of 2925 counties",
+      "plg_qcew_hospitality_lq": "dropped: values for 2088 of 2925 counties",
+      "plg_qcew_transport_share": "dropped: values for 1929 of 2925 counties",
+      "plg_qcew_transport_lq": "dropped: values for 1929 of 2925 counties",
+      "st_county_zoning_everywhere": "dropped: values for 2631 of 2925 counties"
+    },
+    "test_years": [
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "confirm": 2026,
+    "screen": {
+      "note": "The wide screen (scripts/headwind_screen.py, docs/model_program.md stage three): a whole table of outside county variables, each added to the pool on its own on the stage two test years, without shuffled controls; the shortlist goes through the full rule above, and bundles test the pool with many variables at once. A new table is one more entry under tables.",
+      "median_gain_min": 0.005,
+      "years_positive_min": 3,
+      "shortlist_max": 25,
+      "min_coverage": 0.9,
+      "tables": {
+        "dc_county_features": {
+          "source": "pricephillips/data-centers, data/county_features_expanded.csv and its catalog (a local checkout beside this repository; never copied here)",
+          "file": "../data-centers/data/county_features_expanded.csv",
+          "catalog": "../data-centers/data/county_features_catalog.json",
+          "fips_column": "fips",
+          "id_columns": [
+            "state"
+          ],
+          "exclude": {
+            "policy: a client score does not rank counties by race or ethnicity": [
+              "plg_acs_nh_white_share",
+              "plg_acs_nh_black_share",
+              "plg_acs_hispanic_share",
+              "plg_acsm_lang_spanish",
+              "plg_svi_minority"
+            ],
+            "outcome: the renewables restrictions or contests themselves, or projects cancelled": [
+              "nrel_*",
+              "plg_renhist_*",
+              "plg_pwrcan_*"
+            ],
+            "data center only (data center counts, projects, bills and labels)": [
+              "has_*",
+              "in_conversion_frame",
+              "window_defined",
+              "first_enacted_date",
+              "existing_dc_count",
+              "n_projects_tracked",
+              "state_legislation_events",
+              "dc_*",
+              "proposed_mw_*",
+              "projects_*",
+              "hyperscale_projects",
+              "nbr_*",
+              "state_projects_loo",
+              "state_restrict_rate_loo",
+              "opp_pre_*",
+              "st_bills_*",
+              "st_sut_protection",
+              "plg_cbp_data_hosting_est",
+              "nyserda_*"
+            ],
+            "already in the pool, or counted later than the test years (plants built since)": [
+              "median_hh_income",
+              "pop_density_sqmi",
+              "pct_bachelors_plus",
+              "population",
+              "margin_2024",
+              "usgs_*"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "screened": {
+    "land_sqmi": {
+      "label": "land area, log",
+      "gains": [
+        -0.0009,
+        -0.0021,
+        -0.0017,
+        0.0002
+      ],
+      "median_gain": -0.0013,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.031,
+        -0.0416,
+        -0.0436,
+        -0.0196
+      ]
+    },
+    "margin_2016": {
+      "label": "2016 presidential margin",
+      "gains": [
+        0.0002,
+        -0.0019,
+        0.0005,
+        0.0002
+      ],
+      "median_gain": 0.0002,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": false,
+      "coefs": [
+        0.0938,
+        -0.0041,
+        0.0492,
+        0.0815
+      ]
+    },
+    "margin_shift": {
+      "label": "margin shift 2016 to 2024",
+      "gains": [
+        0.0004,
+        -0.0009,
+        -0.0131,
+        0.006
+      ],
+      "median_gain": -0.0003,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.2582,
+        0.2791,
+        0.2359,
+        0.1584
+      ]
+    },
+    "competitiveness": {
+      "label": "closeness of 2024 race (1 minus absolute margin)",
+      "gains": [
+        0.0011,
+        0.0016,
+        0.0035,
+        -0.0008
+      ],
+      "median_gain": 0.0014,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        0.1012,
+        0.1693,
+        0.1628,
+        0.2216
+      ]
+    },
+    "swing_magnitude": {
+      "label": "absolute margin shift 2016 to 2024",
+      "gains": [
+        -0.0034,
+        -0.0033,
+        -0.0075,
+        0.0004
+      ],
+      "median_gain": -0.0033,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.2636,
+        -0.227,
+        -0.1596,
+        -0.0795
+      ]
+    },
+    "plg_pol_house_r_share": {
+      "label": "share of county residents with a Republican U.S. House member, window average",
+      "gains": [
+        -0.0028,
+        -0.0006,
+        0.0005,
+        0.001
+      ],
+      "median_gain": -0.0,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": false,
+      "coefs": [
+        -0.0268,
+        0.0795,
+        0.0298,
+        0.0808
+      ]
+    },
+    "plg_pol_senate_r_share": {
+      "label": "share of the state's two U.S. Senate seats held by Republicans, window average",
+      "gains": [
+        -0.0016,
+        -0.0015,
+        -0.001,
+        -0.0002
+      ],
+      "median_gain": -0.0013,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": true,
+      "coefs": [
+        -0.0622,
+        -0.0263,
+        -0.0467,
+        -0.0414
+      ]
+    },
+    "plg_pol_governor_r_share": {
+      "label": "share of the window with a Republican governor",
+      "gains": [
+        0.0007,
+        -0.0021,
+        -0.0012,
+        -0.0009
+      ],
+      "median_gain": -0.001,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        -0.0198,
+        0.0096,
+        0.046,
+        0.0208
+      ]
+    },
+    "plg_pol_offices_r_share": {
+      "label": "Republican share of the four seats (House member, two senators, governor), window average",
+      "gains": [
+        0.0001,
+        -0.0024,
+        -0.0009,
+        -0.0001
+      ],
+      "median_gain": -0.0005,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        -0.056,
+        0.0016,
+        -0.0048,
+        0.0008
+      ]
+    },
+    "plg_pol_one_party_share": {
+      "label": "share of the window with all four seats held by one party",
+      "gains": [
+        0.0003,
+        -0.0003,
+        0.0011,
+        -0.0004
+      ],
+      "median_gain": 0.0,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": false,
+      "coefs": [
+        0.0526,
+        -0.0382,
+        -0.0561,
+        -0.0639
+      ]
+    },
+    "plg_acsm_units_1_attached": {
+      "label": "share of housing units in single attached structures",
+      "gains": [
+        0.0011,
+        -0.0,
+        -0.0016,
+        -0.0003
+      ],
+      "median_gain": -0.0001,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        0.0394,
+        0.0251,
+        0.0259,
+        -0.0052
+      ]
+    },
+    "plg_acsm_units_2to4": {
+      "label": "share of housing units in 2 to 4 unit buildings",
+      "gains": [
+        0.0019,
+        -0.0044,
+        0.0013,
+        -0.0028
+      ],
+      "median_gain": -0.0008,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.186,
+        0.1385,
+        0.1209,
+        0.1445
+      ]
+    },
+    "plg_acsm_units_5to19": {
+      "label": "share of housing units in 5 to 19 unit buildings",
+      "gains": [
+        0.0005,
+        -0.0004,
+        -0.0009,
+        -0.0013
+      ],
+      "median_gain": -0.0006,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        0.0257,
+        -0.0049,
+        -0.0081,
+        -0.0401
+      ]
+    },
+    "plg_acsm_units_20plus": {
+      "label": "share of housing units in buildings of 20 or more units",
+      "gains": [
+        0.0062,
+        -0.0022,
+        -0.0147,
+        -0.0145
+      ],
+      "median_gain": -0.0083,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.1665,
+        -0.3205,
+        -0.3104,
+        -0.1808
+      ]
+    },
+    "plg_acsm_units_mobile": {
+      "label": "share of housing units that are mobile homes",
+      "gains": [
+        0.0025,
+        0.0066,
+        -0.0061,
+        0.0021
+      ],
+      "median_gain": 0.0023,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.3943,
+        -0.3434,
+        -0.3478,
+        -0.2635
+      ]
+    },
+    "plg_acsm_built_2010plus": {
+      "label": "share of housing units built 2010 or later",
+      "gains": [
+        -0.0022,
+        0.0092,
+        0.0043,
+        -0.0141
+      ],
+      "median_gain": 0.001,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.2632,
+        -0.1698,
+        -0.2292,
+        -0.2331
+      ]
+    },
+    "plg_acsm_built_2000s": {
+      "label": "share of housing units built 2000 to 2009",
+      "gains": [
+        -0.007,
+        0.0001,
+        0.0006,
+        -0.0025
+      ],
+      "median_gain": -0.0012,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.1842,
+        -0.0168,
+        -0.0293,
+        -0.0805
+      ]
+    },
+    "plg_acsm_built_1980_99": {
+      "label": "share of housing units built 1980 to 1999",
+      "gains": [
+        -0.0027,
+        0.008,
+        0.0082,
+        0.0003
+      ],
+      "median_gain": 0.0042,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.3394,
+        -0.2225,
+        -0.2296,
+        -0.2529
+      ]
+    },
+    "plg_acsm_built_1960_79": {
+      "label": "share of housing units built 1960 to 1979",
+      "gains": [
+        0.0119,
+        -0.0005,
+        -0.0066,
+        0.0031
+      ],
+      "median_gain": 0.0013,
+      "years_with_gain": 1,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.1729,
+        -0.2523,
+        -0.2232,
+        -0.1803
+      ]
+    },
+    "plg_acsm_built_pre1960": {
+      "label": "share of housing units built before 1960",
+      "gains": [
+        0.0039,
+        0.0185,
+        0.0103,
+        -0.0074
+      ],
+      "median_gain": 0.0071,
+      "years_with_gain": 2,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        0.4087,
+        0.3127,
+        0.3286,
+        0.3466
+      ]
+    },
+    "plg_acsm_heat_gas": {
+      "label": "share of occupied homes heated with utility gas",
+      "gains": [
+        0.0001,
+        -0.0003,
+        -0.0005,
+        0.0005
+      ],
+      "median_gain": -0.0001,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.047,
+        -0.0111,
+        -0.0112,
+        -0.0298
+      ]
+    },
+    "plg_acsm_heat_propane": {
+      "label": "share of occupied homes heated with bottled or tank gas",
+      "gains": [
+        -0.0012,
+        -0.0034,
+        -0.001,
+        0.0012
+      ],
+      "median_gain": -0.0011,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.0135,
+        0.051,
+        0.0329,
+        0.036
+      ]
+    },
+    "plg_acsm_heat_electric": {
+      "label": "share of occupied homes heated with electricity",
+      "gains": [
+        0.0034,
+        0.0009,
+        -0.0017,
+        -0.0033
+      ],
+      "median_gain": -0.0004,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.2463,
+        -0.1854,
+        -0.1816,
+        -0.1761
+      ]
+    },
+    "plg_acsm_heat_oil": {
+      "label": "share of occupied homes heated with fuel oil or kerosene",
+      "gains": [
+        -0.006,
+        0.0003,
+        -0.0024,
+        -0.0063
+      ],
+      "median_gain": -0.0042,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.2011,
+        0.1413,
+        0.1461,
+        0.1484
+      ]
+    },
+    "plg_acsm_heat_wood": {
+      "label": "share of occupied homes heated with wood",
+      "gains": [
+        -0.0024,
+        -0.0061,
+        -0.0026,
+        -0.0017
+      ],
+      "median_gain": -0.0025,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": true,
+      "coefs": [
+        0.1865,
+        0.1996,
+        0.1614,
+        0.1511
+      ]
+    },
+    "plg_acsm_heat_solar": {
+      "label": "share of occupied homes heated with solar energy",
+      "gains": [
+        -0.0014,
+        -0.0006,
+        -0.0048,
+        -0.0002
+      ],
+      "median_gain": -0.001,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": false,
+      "coefs": [
+        -0.0418,
+        -0.068,
+        -0.047,
+        0.023
+      ]
+    },
+    "plg_acsm_commute_drive": {
+      "label": "share of workers who commute by car, truck or van",
+      "gains": [
+        0.0025,
+        -0.0018,
+        -0.0033,
+        -0.0058
+      ],
+      "median_gain": -0.0026,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.1446,
+        0.1991,
+        0.1805,
+        0.1208
+      ]
+    },
+    "plg_acsm_commute_transit": {
+      "label": "share of workers who commute by public transportation",
+      "gains": [
+        0.007,
+        -0.0034,
+        -0.0078,
+        -0.0038
+      ],
+      "median_gain": -0.0036,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.1751,
+        -0.3031,
+        -0.237,
+        -0.0989
+      ]
+    },
+    "plg_acsm_commute_walk": {
+      "label": "share of workers who commute on foot",
+      "gains": [
+        -0.0,
+        -0.0009,
+        -0.001,
+        0.0003
+      ],
+      "median_gain": -0.0004,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        0.0146,
+        -0.0597,
+        -0.0077,
+        0.0058
+      ]
+    },
+    "plg_acsm_commute_bike": {
+      "label": "share of workers who commute by bicycle",
+      "gains": [
+        -0.0011,
+        -0.0029,
+        -0.0015,
+        0.0001
+      ],
+      "median_gain": -0.0013,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.0104,
+        0.0353,
+        0.0365,
+        0.019
+      ]
+    },
+    "plg_acsm_commute_under15": {
+      "label": "share of commuters travelling under 15 minutes",
+      "gains": [
+        -0.0029,
+        -0.0011,
+        0.0043,
+        -0.0011
+      ],
+      "median_gain": -0.0011,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.1476,
+        0.0837,
+        0.142,
+        0.1554
+      ]
+    },
+    "plg_acsm_commute_15to29": {
+      "label": "share of commuters travelling 15 to 29 minutes",
+      "gains": [
+        0.0071,
+        0.0029,
+        -0.0035,
+        -0.0008
+      ],
+      "median_gain": 0.001,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.1976,
+        0.2939,
+        0.2379,
+        0.1945
+      ]
+    },
+    "plg_acsm_commute_30to44": {
+      "label": "share of commuters travelling 30 to 44 minutes",
+      "gains": [
+        0.0007,
+        0.0019,
+        0.0066,
+        -0.0023
+      ],
+      "median_gain": 0.0013,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.1269,
+        -0.1441,
+        -0.1447,
+        -0.1672
+      ]
+    },
+    "plg_acsm_ind_agri_mining": {
+      "label": "share of employed residents working in agriculture, forestry, fishing and mining",
+      "gains": [
+        0.001,
+        0.0018,
+        0.0017,
+        -0.0212
+      ],
+      "median_gain": 0.0014,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.147,
+        -0.2007,
+        -0.2655,
+        -0.2867
+      ]
+    },
+    "plg_acsm_ind_construction": {
+      "label": "share of employed residents working in construction",
+      "gains": [
+        0.0043,
+        -0.0042,
+        0.002,
+        -0.0071
+      ],
+      "median_gain": -0.0011,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.2151,
+        -0.2402,
+        -0.1968,
+        -0.1747
+      ]
+    },
+    "plg_acsm_ind_manufacturing": {
+      "label": "share of employed residents working in manufacturing",
+      "gains": [
+        0.0054,
+        0.0006,
+        -0.0002,
+        -0.0038
+      ],
+      "median_gain": 0.0002,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.0963,
+        0.168,
+        0.1459,
+        0.0969
+      ]
+    },
+    "plg_acsm_ind_wholesale": {
+      "label": "share of employed residents working in wholesale trade",
+      "gains": [
+        0.0009,
+        -0.0071,
+        0.0002,
+        0.0009
+      ],
+      "median_gain": 0.0006,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.0826,
+        -0.1012,
+        -0.0245,
+        -0.0419
+      ]
+    },
+    "plg_acsm_ind_retail": {
+      "label": "share of employed residents working in retail trade",
+      "gains": [
+        0.0012,
+        -0.0006,
+        -0.0001,
+        0.002
+      ],
+      "median_gain": 0.0005,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.0586,
+        0.044,
+        0.0253,
+        0.0386
+      ]
+    },
+    "plg_acsm_ind_transport_util": {
+      "label": "share of employed residents working in transportation, warehousing and utilities",
+      "gains": [
+        -0.0024,
+        -0.0027,
+        -0.0002,
+        0.0002
+      ],
+      "median_gain": -0.0013,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        0.0295,
+        0.0075,
+        -0.0306,
+        -0.0397
+      ]
+    },
+    "plg_acsm_ind_information": {
+      "label": "share of employed residents working in information",
+      "gains": [
+        -0.002,
+        -0.0035,
+        0.0002,
+        0.0008
+      ],
+      "median_gain": -0.0009,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": false,
+      "coefs": [
+        0.0701,
+        -0.0531,
+        -0.0388,
+        -0.0591
+      ]
+    },
+    "plg_acsm_ind_finance_re": {
+      "label": "share of employed residents working in finance, insurance and real estate",
+      "gains": [
+        -0.0012,
+        0.0007,
+        -0.0076,
+        -0.002
+      ],
+      "median_gain": -0.0016,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.2179,
+        -0.1702,
+        -0.162,
+        -0.0819
+      ]
+    },
+    "plg_acsm_ind_professional": {
+      "label": "share of employed residents working in professional, scientific, management and administrative services",
+      "gains": [
+        0.0023,
+        -0.0061,
+        0.0028,
+        0.0013
+      ],
+      "median_gain": 0.0018,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.2172,
+        -0.2504,
+        -0.1838,
+        -0.2343
+      ]
+    },
+    "plg_acsm_ind_educ_health": {
+      "label": "share of employed residents working in education, health care and social assistance",
+      "gains": [
+        -0.0007,
+        0.0011,
+        0.0047,
+        -0.0186
+      ],
+      "median_gain": 0.0002,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.1492,
+        0.1077,
+        0.1163,
+        0.187
+      ]
+    },
+    "plg_acsm_ind_arts_food": {
+      "label": "share of employed residents working in arts, recreation, accommodation and food services",
+      "gains": [
+        -0.0031,
+        -0.0029,
+        -0.0017,
+        0.0003
+      ],
+      "median_gain": -0.0023,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        -0.0957,
+        -0.0032,
+        0.0456,
+        0.0127
+      ]
+    },
+    "plg_acsm_ind_other_svc": {
+      "label": "share of employed residents working in other services",
+      "gains": [
+        -0.0095,
+        -0.0014,
+        0.0014,
+        -0.0021
+      ],
+      "median_gain": -0.0017,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.1747,
+        0.0971,
+        0.0566,
+        0.0723
+      ]
+    },
+    "plg_acsm_ind_public_admin": {
+      "label": "share of employed residents working in public administration",
+      "gains": [
+        0.0013,
+        -0.002,
+        -0.0009,
+        0.0001
+      ],
+      "median_gain": -0.0004,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.0036,
+        0.028,
+        0.0362,
+        0.0331
+      ]
+    },
+    "plg_acsm_occ_mgmt_prof": {
+      "label": "share of employed residents in management, business, science and arts occupations",
+      "gains": [
+        -0.0018,
+        -0.0056,
+        -0.0005,
+        0.0003
+      ],
+      "median_gain": -0.0011,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.2069,
+        -0.195,
+        -0.153,
+        -0.1288
+      ]
+    },
+    "plg_acsm_occ_service": {
+      "label": "share of employed residents in service occupations",
+      "gains": [
+        0.0018,
+        -0.001,
+        -0.0021,
+        -0.0018
+      ],
+      "median_gain": -0.0014,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.0782,
+        0.1082,
+        0.1243,
+        0.1205
+      ]
+    },
+    "plg_acsm_occ_sales_office": {
+      "label": "share of employed residents in sales and office occupations",
+      "gains": [
+        -0.0048,
+        -0.0004,
+        -0.0003,
+        -0.0001
+      ],
+      "median_gain": -0.0003,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": false,
+      "coefs": [
+        0.0957,
+        -0.0031,
+        -0.0282,
+        -0.0022
+      ]
+    },
+    "plg_acsm_occ_natres_constr": {
+      "label": "share of employed residents in natural resources, construction and maintenance occupations",
+      "gains": [
+        0.0015,
+        0.0001,
+        0.0035,
+        -0.0096
+      ],
+      "median_gain": 0.0008,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.0467,
+        -0.1341,
+        -0.1672,
+        -0.1802
+      ]
+    },
+    "plg_acsm_occ_production": {
+      "label": "share of employed residents in production, transportation and material moving occupations",
+      "gains": [
+        0.0019,
+        -0.0039,
+        0.0023,
+        0.0009
+      ],
+      "median_gain": 0.0014,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        0.0817,
+        0.1452,
+        0.1287,
+        0.1082
+      ]
+    },
+    "plg_acsm_lang_english_only": {
+      "label": "share of households speaking only English at home",
+      "gains": [
+        0.0004,
+        0.0006,
+        -0.0014,
+        0.0004
+      ],
+      "median_gain": 0.0004,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        0.0598,
+        0.1543,
+        0.1635,
+        0.1558
+      ]
+    },
+    "plg_acsm_lang_limited_english": {
+      "label": "share of households with limited English",
+      "gains": [
+        -0.0006,
+        0.0005,
+        -0.0032,
+        -0.0004
+      ],
+      "median_gain": -0.0005,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.0396,
+        -0.0924,
+        -0.1001,
+        -0.0794
+      ]
+    },
+    "plg_acsm_veteran": {
+      "label": "share of adults who are veterans",
+      "gains": [
+        -0.0003,
+        -0.0007,
+        -0.0014,
+        0.0
+      ],
+      "median_gain": -0.0005,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": false,
+      "coefs": [
+        -0.1122,
+        0.0001,
+        0.0265,
+        0.0117
+      ]
+    },
+    "plg_acsm_same_house": {
+      "label": "share of residents in the same house a year ago",
+      "gains": [
+        -0.0005,
+        -0.0046,
+        0.0002,
+        -0.0003
+      ],
+      "median_gain": -0.0004,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        -0.0077,
+        -0.0512,
+        0.0004,
+        0.0231
+      ]
+    },
+    "plg_acsm_moved_in_county": {
+      "label": "share of residents who moved within the county in the past year",
+      "gains": [
+        -0.002,
+        -0.0028,
+        -0.001,
+        -0.0005
+      ],
+      "median_gain": -0.0015,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": false,
+      "coefs": [
+        0.0684,
+        0.0279,
+        0.0071,
+        -0.0177
+      ]
+    },
+    "plg_acsm_moved_in_state": {
+      "label": "share of residents who moved from another county in the state in the past year",
+      "gains": [
+        0.0012,
+        -0.0014,
+        -0.0015,
+        -0.0009
+      ],
+      "median_gain": -0.0011,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.0419,
+        0.1058,
+        0.0657,
+        0.0428
+      ]
+    },
+    "plg_acsm_moved_from_state": {
+      "label": "share of residents who moved from another state in the past year",
+      "gains": [
+        0.0013,
+        -0.0016,
+        -0.0003,
+        -0.0028
+      ],
+      "median_gain": -0.0009,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.1003,
+        -0.0465,
+        -0.0826,
+        -0.1025
+      ]
+    },
+    "plg_acsm_no_internet": {
+      "label": "share of households with no internet access",
+      "gains": [
+        0.001,
+        0.0007,
+        -0.001,
+        -0.0074
+      ],
+      "median_gain": -0.0002,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": false,
+      "coefs": [
+        -0.0085,
+        0.061,
+        0.1713,
+        0.183
+      ]
+    },
+    "plg_acsm_inc_under25k": {
+      "label": "share of households with income under $25,000",
+      "gains": [
+        0.0015,
+        -0.0017,
+        0.0002,
+        -0.0014
+      ],
+      "median_gain": -0.0006,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.0759,
+        -0.1528,
+        -0.0628,
+        -0.0731
+      ]
+    },
+    "plg_acsm_inc_25_50k": {
+      "label": "share of households with income $25,000 to $49,999",
+      "gains": [
+        0.0014,
+        0.0003,
+        -0.0014,
+        -0.0016
+      ],
+      "median_gain": -0.0006,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": false,
+      "coefs": [
+        -0.1078,
+        -0.0319,
+        -0.0381,
+        0.0401
+      ]
+    },
+    "plg_acsm_inc_50_100k": {
+      "label": "share of households with income $50,000 to $99,999",
+      "gains": [
+        -0.0039,
+        -0.0047,
+        -0.0005,
+        -0.0014
+      ],
+      "median_gain": -0.0027,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": true,
+      "coefs": [
+        0.3355,
+        0.3357,
+        0.2403,
+        0.197
+      ]
+    },
+    "plg_acsm_inc_100_150k": {
+      "label": "share of households with income $100,000 to $149,999",
+      "gains": [
+        -0.0017,
+        -0.0018,
+        0.0001,
+        -0.0037
+      ],
+      "median_gain": -0.0017,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.2397,
+        0.2115,
+        0.166,
+        0.1278
+      ]
+    },
+    "plg_acsm_inc_150kplus": {
+      "label": "share of households with income $150,000 or more",
+      "gains": [
+        -0.0065,
+        -0.0019,
+        0.0046,
+        -0.0084
+      ],
+      "median_gain": -0.0042,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.4678,
+        -0.4902,
+        -0.4522,
+        -0.4032
+      ]
+    },
+    "plg_acsm_hh_married": {
+      "label": "share of households that are married couples",
+      "gains": [
+        0.0,
+        -0.0038,
+        -0.0029,
+        0.0009
+      ],
+      "median_gain": -0.0014,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.2055,
+        -0.1604,
+        -0.1202,
+        -0.0724
+      ]
+    },
+    "plg_acsm_hh_alone": {
+      "label": "share of households of one person living alone",
+      "gains": [
+        0.002,
+        -0.0009,
+        -0.0002,
+        0.0018
+      ],
+      "median_gain": 0.0008,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.0751,
+        0.0685,
+        0.0759,
+        0.0626
+      ]
+    },
+    "plg_acsm_rent_burden_30": {
+      "label": "share of renters paying 30 percent or more of income in rent",
+      "gains": [
+        0.0026,
+        0.0014,
+        -0.0031,
+        -0.0044
+      ],
+      "median_gain": -0.0008,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.0575,
+        -0.1278,
+        -0.1419,
+        -0.1026
+      ]
+    },
+    "plg_acsm_rent_burden_50": {
+      "label": "share of renters paying 50 percent or more of income in rent",
+      "gains": [
+        0.0021,
+        -0.0016,
+        -0.0024,
+        0.0001
+      ],
+      "median_gain": -0.0008,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": false,
+      "coefs": [
+        0.0039,
+        -0.0445,
+        -0.0773,
+        -0.0335
+      ]
+    },
+    "plg_acsm_no_vehicle": {
+      "label": "share of occupied homes with no vehicle",
+      "gains": [
+        0.0003,
+        -0.0006,
+        0.0005,
+        -0.0005
+      ],
+      "median_gain": -0.0001,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": false,
+      "coefs": [
+        0.0224,
+        -0.013,
+        0.0318,
+        0.0473
+      ]
+    },
+    "plg_acsm_age_under18": {
+      "label": "share of residents under 18",
+      "gains": [
+        0.0045,
+        -0.0003,
+        -0.0019,
+        -0.0011
+      ],
+      "median_gain": -0.0007,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.1258,
+        -0.1184,
+        -0.0995,
+        -0.0816
+      ]
+    },
+    "plg_acsm_age_18_34": {
+      "label": "share of residents aged 18 to 34",
+      "gains": [
+        -0.003,
+        -0.0057,
+        -0.0011,
+        0.0007
+      ],
+      "median_gain": -0.0021,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.0814,
+        0.103,
+        0.0332,
+        0.0249
+      ]
+    },
+    "plg_acsm_age_35_64": {
+      "label": "share of residents aged 35 to 64",
+      "gains": [
+        0.001,
+        -0.0003,
+        -0.0016,
+        -0.0003
+      ],
+      "median_gain": -0.0003,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.0376,
+        0.0068,
+        0.0265,
+        0.0101
+      ]
+    },
+    "plg_acsm_age_65plus": {
+      "label": "share of residents aged 65 or older",
+      "gains": [
+        0.001,
+        -0.0019,
+        0.0,
+        -0.0004
+      ],
+      "median_gain": -0.0002,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        -0.0031,
+        0.0237,
+        0.0415,
+        0.0478
+      ]
+    },
+    "plg_acsm_age_80plus": {
+      "label": "share of residents aged 80 or older",
+      "gains": [
+        -0.0013,
+        -0.0014,
+        -0.0019,
+        -0.0004
+      ],
+      "median_gain": -0.0014,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": false,
+      "coefs": [
+        -0.0935,
+        -0.0714,
+        -0.0349,
+        0.0048
+      ]
+    },
+    "plg_acsm_male": {
+      "label": "male share of residents",
+      "gains": [
+        -0.0012,
+        -0.0028,
+        -0.0001,
+        -0.0
+      ],
+      "median_gain": -0.0006,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": false,
+      "coefs": [
+        -0.0046,
+        0.017,
+        0.0083,
+        0.0067
+      ]
+    },
+    "plg_acsm_edu_less_hs": {
+      "label": "share of adults 25 and over without a high school diploma",
+      "gains": [
+        0.0027,
+        -0.0034,
+        0.0017,
+        -0.0015
+      ],
+      "median_gain": 0.0001,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.1537,
+        -0.1729,
+        -0.15,
+        -0.1672
+      ]
+    },
+    "plg_acsm_edu_hs_only": {
+      "label": "share of adults 25 and over whose highest level is high school",
+      "gains": [
+        0.0017,
+        -0.0027,
+        -0.0006,
+        -0.0052
+      ],
+      "median_gain": -0.0016,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.0933,
+        0.1343,
+        0.1927,
+        0.1848
+      ]
+    },
+    "plg_acsm_edu_some_college": {
+      "label": "share of adults 25 and over with some college or an associate degree",
+      "gains": [
+        0.0029,
+        -0.0007,
+        -0.001,
+        -0.0011
+      ],
+      "median_gain": -0.0009,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        -0.0071,
+        0.0171,
+        -0.0312,
+        -0.0289
+      ]
+    },
+    "plg_acsm_edu_graduate": {
+      "label": "share of adults 25 and over with a graduate or professional degree",
+      "gains": [
+        -0.0006,
+        -0.0041,
+        -0.0004,
+        -0.0048
+      ],
+      "median_gain": -0.0024,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": true,
+      "coefs": [
+        0.0935,
+        0.0223,
+        0.0734,
+        0.1343
+      ]
+    },
+    "plg_acsm_median_rooms": {
+      "label": "median rooms per home",
+      "gains": [
+        0.0027,
+        0.0022,
+        -0.0015,
+        -0.0082
+      ],
+      "median_gain": 0.0004,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.0654,
+        0.1482,
+        0.1667,
+        0.1373
+      ]
+    },
+    "plg_acsm_owner_cost_mortgage": {
+      "label": "median monthly owner costs with a mortgage, dollars",
+      "gains": [
+        0.0031,
+        0.0018,
+        -0.0014,
+        -0.0094
+      ],
+      "median_gain": 0.0002,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.1612,
+        -0.3081,
+        -0.3028,
+        -0.2563
+      ]
+    },
+    "plg_acsm_owner_cost_nomortgage": {
+      "label": "median monthly owner costs without a mortgage, dollars",
+      "gains": [
+        0.0005,
+        -0.0023,
+        -0.0011,
+        0.0014
+      ],
+      "median_gain": -0.0003,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.0084,
+        -0.1241,
+        -0.0885,
+        -0.0704
+      ]
+    },
+    "plg_acs_median_age": {
+      "label": "median age, years",
+      "gains": [
+        -0.0013,
+        -0.0022,
+        -0.0007,
+        -0.001
+      ],
+      "median_gain": -0.0011,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": false,
+      "coefs": [
+        -0.0031,
+        0.0227,
+        0.0383,
+        0.0355
+      ]
+    },
+    "plg_acs_hh_65plus_share": {
+      "label": "share of households with someone 65 or older",
+      "gains": [
+        0.0011,
+        -0.0007,
+        -0.0006,
+        -0.0007
+      ],
+      "median_gain": -0.0006,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        -0.0392,
+        -0.0287,
+        0.0065,
+        0.0288
+      ]
+    },
+    "plg_acs_foreign_born_share": {
+      "label": "foreign-born share of residents",
+      "gains": [
+        0.0039,
+        -0.0029,
+        -0.0157,
+        -0.0061
+      ],
+      "median_gain": -0.0045,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.157,
+        -0.3054,
+        -0.2908,
+        -0.1975
+      ]
+    },
+    "plg_acs_per_capita_income": {
+      "label": "per capita income, dollars, log10",
+      "gains": [
+        -0.0036,
+        -0.0014,
+        -0.0027,
+        -0.0025
+      ],
+      "median_gain": -0.0026,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": true,
+      "coefs": [
+        -0.167,
+        -0.1498,
+        -0.1824,
+        -0.1401
+      ]
+    },
+    "plg_acs_gini": {
+      "label": "Gini index of household income inequality",
+      "gains": [
+        -0.0032,
+        -0.002,
+        -0.0082,
+        -0.001
+      ],
+      "median_gain": -0.0026,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": true,
+      "coefs": [
+        -0.2186,
+        -0.2364,
+        -0.1862,
+        -0.0918
+      ]
+    },
+    "plg_acs_poverty_share": {
+      "label": "share of residents below the poverty line",
+      "gains": [
+        0.0034,
+        0.0031,
+        0.0029,
+        -0.0059
+      ],
+      "median_gain": 0.003,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.1442,
+        -0.1868,
+        -0.1806,
+        -0.215
+      ]
+    },
+    "plg_acs_snap_share": {
+      "label": "share of households receiving SNAP",
+      "gains": [
+        0.0018,
+        -0.0028,
+        -0.0005,
+        -0.0
+      ],
+      "median_gain": -0.0003,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.0581,
+        -0.0729,
+        -0.0414,
+        -0.0259
+      ]
+    },
+    "plg_acs_unemployment_rate": {
+      "label": "unemployment rate, civilian labor force",
+      "gains": [
+        -0.0002,
+        -0.0017,
+        -0.0011,
+        -0.0002
+      ],
+      "median_gain": -0.0007,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": false,
+      "coefs": [
+        0.0056,
+        -0.0386,
+        -0.0672,
+        -0.0485
+      ]
+    },
+    "plg_acs_labor_force_part": {
+      "label": "labor force participation, residents 16 and over",
+      "gains": [
+        0.0018,
+        -0.0025,
+        -0.0014,
+        -0.0003
+      ],
+      "median_gain": -0.0008,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.1283,
+        0.0791,
+        0.0501,
+        0.0012
+      ]
+    },
+    "plg_acs_owner_share": {
+      "label": "owner-occupied share of occupied homes",
+      "gains": [
+        0.0001,
+        -0.0003,
+        -0.0002,
+        0.0015
+      ],
+      "median_gain": -0.0001,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": false,
+      "coefs": [
+        -0.0295,
+        0.0064,
+        -0.0361,
+        -0.0489
+      ]
+    },
+    "plg_acs_vacancy_rate": {
+      "label": "vacant share of housing units",
+      "gains": [
+        0.0009,
+        -0.0002,
+        -0.0004,
+        -0.0036
+      ],
+      "median_gain": -0.0003,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        0.0614,
+        0.0177,
+        -0.0217,
+        -0.04
+      ]
+    },
+    "plg_acs_median_home_value": {
+      "label": "median home value, dollars, log10",
+      "gains": [
+        0.0021,
+        -0.0018,
+        -0.0033,
+        -0.0034
+      ],
+      "median_gain": -0.0026,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.0929,
+        -0.1924,
+        -0.1908,
+        -0.1474
+      ]
+    },
+    "plg_acs_median_rent": {
+      "label": "median gross rent, dollars a month, log10",
+      "gains": [
+        0.0022,
+        0.0016,
+        0.001,
+        -0.0039
+      ],
+      "median_gain": 0.0013,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.1628,
+        -0.2527,
+        -0.2691,
+        -0.2537
+      ]
+    },
+    "plg_acs_rent_pct_income": {
+      "label": "median gross rent as a percent of household income",
+      "gains": [
+        0.0,
+        0.0019,
+        -0.002,
+        -0.0006
+      ],
+      "median_gain": -0.0003,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.0239,
+        -0.0719,
+        -0.1185,
+        -0.0758
+      ]
+    },
+    "plg_acs_median_year_built": {
+      "label": "median year homes were built",
+      "gains": [
+        -0.005,
+        0.0099,
+        0.0079,
+        -0.0076
+      ],
+      "median_gain": 0.0015,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.2988,
+        -0.1746,
+        -0.2016,
+        -0.2413
+      ]
+    },
+    "plg_acs_single_family_share": {
+      "label": "single-family detached share of housing units",
+      "gains": [
+        0.0087,
+        0.0047,
+        -0.0094,
+        -0.0039
+      ],
+      "median_gain": 0.0004,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.1717,
+        0.2662,
+        0.241,
+        0.1528
+      ]
+    },
+    "plg_acs_long_commute_share": {
+      "label": "share of commuters travelling 45 minutes or more",
+      "gains": [
+        0.0024,
+        0.0072,
+        0.0015,
+        -0.0034
+      ],
+      "median_gain": 0.0019,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.2491,
+        -0.2401,
+        -0.268,
+        -0.2151
+      ]
+    },
+    "plg_acs_work_from_home_share": {
+      "label": "share of workers working from home",
+      "gains": [
+        0.0001,
+        -0.0016,
+        -0.0012,
+        -0.0016
+      ],
+      "median_gain": -0.0014,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.0734,
+        -0.0731,
+        -0.0951,
+        -0.0782
+      ]
+    },
+    "plg_acs_wired_broadband_share": {
+      "label": "share of households with cable, fiber or DSL internet",
+      "gains": [
+        0.0013,
+        0.0002,
+        -0.0005,
+        -0.0007
+      ],
+      "median_gain": -0.0002,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.0093,
+        -0.115,
+        -0.1407,
+        -0.1517
+      ]
+    },
+    "plg_acs_household_size": {
+      "label": "average household size, persons",
+      "gains": [
+        0.0038,
+        0.0005,
+        -0.0013,
+        0.0002
+      ],
+      "median_gain": 0.0003,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.1851,
+        -0.2087,
+        -0.1886,
+        -0.1692
+      ]
+    },
+    "plg_bea_pcpi": {
+      "label": "per capita personal income, dollars, log10",
+      "gains": [
+        0.0017,
+        0.0115,
+        -0.0002,
+        -0.0144
+      ],
+      "median_gain": 0.0007,
+      "years_with_gain": 1,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.1694,
+        -0.4039,
+        -0.4672,
+        -0.4274
+      ]
+    },
+    "plg_bea_pcpi_change": {
+      "label": "change in per capita personal income over five years",
+      "gains": [
+        -0.0024,
+        0.0014,
+        0.0007,
+        -0.0045
+      ],
+      "median_gain": -0.0008,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": false,
+      "coefs": [
+        0.0469,
+        -0.0273,
+        -0.1066,
+        -0.1114
+      ]
+    },
+    "bps_units_per_1k": {
+      "label": "housing units authorized per year per 1,000 residents, 2017-2021",
+      "gains": [
+        0.0077,
+        -0.0028,
+        0.0022,
+        0.0121
+      ],
+      "median_gain": 0.005,
+      "years_with_gain": 1,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        0.1687,
+        0.2556,
+        0.2145,
+        0.2056
+      ]
+    },
+    "bps_sf_units_per_1k": {
+      "label": "single-family homes authorized per year per 1,000 residents, 2017-2021",
+      "gains": [
+        0.0097,
+        -0.0021,
+        0.0008,
+        0.0106
+      ],
+      "median_gain": 0.0053,
+      "years_with_gain": 1,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        0.1593,
+        0.2725,
+        0.2268,
+        0.2084
+      ]
+    },
+    "plg_cbp_construction_share": {
+      "label": "construction share of business establishments",
+      "gains": [
+        -0.0011,
+        -0.0033,
+        0.0,
+        0.0
+      ],
+      "median_gain": -0.0006,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": true,
+      "coefs": [
+        0.1495,
+        0.0493,
+        0.0003,
+        0.0095
+      ]
+    },
+    "plg_cbp_manufacturing_share": {
+      "label": "manufacturing share of business establishments",
+      "gains": [
+        0.0033,
+        0.0024,
+        0.0019,
+        -0.0036
+      ],
+      "median_gain": 0.0022,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        0.0754,
+        0.1064,
+        0.1241,
+        0.1232
+      ]
+    },
+    "plg_cbp_mining_share": {
+      "label": "mining, oil and gas share of business establishments",
+      "gains": [
+        0.0092,
+        -0.0039,
+        0.008,
+        -0.0196
+      ],
+      "median_gain": 0.0021,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.2593,
+        -0.3716,
+        -0.3474,
+        -0.391
+      ]
+    },
+    "plg_cbp_utilities_share": {
+      "label": "utilities share of business establishments",
+      "gains": [
+        -0.0018,
+        -0.0027,
+        -0.0008,
+        -0.0001
+      ],
+      "median_gain": -0.0013,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": true,
+      "coefs": [
+        0.0605,
+        0.0017,
+        0.0466,
+        0.0086
+      ]
+    },
+    "plg_cbp_information_share": {
+      "label": "information sector share of business establishments",
+      "gains": [
+        0.0007,
+        0.0006,
+        0.0001,
+        0.0
+      ],
+      "median_gain": 0.0003,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.0153,
+        -0.0321,
+        -0.0256,
+        -0.0123
+      ]
+    },
+    "plg_cbp_pay_per_employee": {
+      "label": "annual payroll per employee, dollars, log10",
+      "gains": [
+        -0.0004,
+        -0.0009,
+        0.0,
+        -0.0025
+      ],
+      "median_gain": -0.0006,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": true,
+      "coefs": [
+        -0.1272,
+        -0.1857,
+        -0.1819,
+        -0.1946
+      ]
+    },
+    "gaz_water_sqmi": {
+      "label": "water area, square miles",
+      "gains": [
+        -0.0071,
+        -0.0035,
+        -0.0006,
+        0.0006
+      ],
+      "median_gain": -0.0021,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.1197,
+        0.0378,
+        0.0076,
+        0.0071
+      ]
+    },
+    "plg_net_migration_rate": {
+      "label": "net migration per 1,000 residents, 2024",
+      "gains": [
+        0.0007,
+        -0.0026,
+        0.001,
+        -0.0058
+      ],
+      "median_gain": -0.0009,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.0358,
+        0.0879,
+        0.0908,
+        0.1247
+      ]
+    },
+    "plg_domestic_migration_rate": {
+      "label": "net domestic migration per 1,000 residents, 2024",
+      "gains": [
+        0.003,
+        0.0013,
+        -0.0022,
+        -0.0103
+      ],
+      "median_gain": -0.0005,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.0929,
+        0.1512,
+        0.1607,
+        0.176
+      ]
+    },
+    "plg_natural_change_rate": {
+      "label": "natural change (births less deaths) per 1,000 residents, 2024",
+      "gains": [
+        0.0024,
+        -0.0003,
+        -0.0013,
+        -0.0057
+      ],
+      "median_gain": -0.0008,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.0712,
+        -0.1068,
+        -0.1259,
+        -0.1222
+      ]
+    },
+    "plg_international_migration_rate": {
+      "label": "net international migration per 1,000 residents, 2024",
+      "gains": [
+        0.002,
+        -0.0019,
+        -0.0089,
+        -0.0051
+      ],
+      "median_gain": -0.0035,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.1531,
+        -0.1951,
+        -0.206,
+        -0.1444
+      ]
+    },
+    "plg_dw_systems": {
+      "label": "community water systems serving the county",
+      "gains": [
+        0.0011,
+        -0.0008,
+        0.0002,
+        0.0031
+      ],
+      "median_gain": 0.0007,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        0.0862,
+        0.069,
+        0.0283,
+        0.0887
+      ]
+    },
+    "plg_dw_largest_pop": {
+      "label": "people served by the largest community water system",
+      "gains": [
+        -0.0002,
+        -0.0011,
+        -0.0016,
+        -0.0006
+      ],
+      "median_gain": -0.0009,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": true,
+      "coefs": [
+        -0.077,
+        -0.0399,
+        -0.0271,
+        -0.0086
+      ]
+    },
+    "plg_dw_surface_share": {
+      "label": "share of people served whose water comes mainly from rivers, lakes or reservoirs",
+      "gains": [
+        -0.0133,
+        -0.0048,
+        -0.0011,
+        0.0005
+      ],
+      "median_gain": -0.0029,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.2127,
+        -0.1205,
+        -0.0598,
+        -0.0636
+      ]
+    },
+    "plg_dw_health_violation_share": {
+      "label": "share of people served by a system with a health-based violation in the last three years",
+      "gains": [
+        -0.0061,
+        -0.0029,
+        0.0033,
+        0.0064
+      ],
+      "median_gain": 0.0002,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.1869,
+        -0.0831,
+        -0.0704,
+        -0.1164
+      ]
+    },
+    "plg_gen_capacity": {
+      "label": "operating generating capacity, MW",
+      "gains": [
+        -0.0037,
+        -0.0048,
+        -0.0035,
+        -0.0003
+      ],
+      "median_gain": -0.0036,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": false,
+      "coefs": [
+        0.1649,
+        0.0907,
+        0.068,
+        -0.0099
+      ]
+    },
+    "plg_planned_capacity": {
+      "label": "planned generating capacity, MW",
+      "gains": [
+        0.0009,
+        -0.0035,
+        -0.0014,
+        0.0009
+      ],
+      "median_gain": -0.0003,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.0914,
+        0.0403,
+        0.0229,
+        0.0232
+      ]
+    },
+    "plg_planned_renewable": {
+      "label": "planned renewable and storage capacity, MW",
+      "gains": [
+        0.0017,
+        -0.0014,
+        -0.0017,
+        0.0007
+      ],
+      "median_gain": -0.0003,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.067,
+        0.0473,
+        0.0222,
+        0.0139
+      ]
+    },
+    "plg_retiring_capacity": {
+      "label": "capacity planned to retire within 5 years, MW",
+      "gains": [
+        -0.0006,
+        0.0001,
+        -0.0002,
+        0.0001
+      ],
+      "median_gain": -0.0001,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": false,
+      "coefs": [
+        -0.0025,
+        0.001,
+        0.0097,
+        0.0037
+      ]
+    },
+    "plg_price_commercial": {
+      "label": "commercial electricity price, cents per kWh",
+      "gains": [
+        0.0001,
+        -0.0003,
+        -0.0001,
+        -0.0008
+      ],
+      "median_gain": -0.0002,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.0454,
+        0.0039,
+        0.0119,
+        0.0253
+      ]
+    },
+    "plg_price_industrial": {
+      "label": "industrial electricity price, cents per kWh",
+      "gains": [
+        -0.0004,
+        -0.0019,
+        0.0011,
+        -0.0026
+      ],
+      "median_gain": -0.0011,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.1387,
+        0.1048,
+        0.0865,
+        0.0854
+      ]
+    },
+    "plg_state_price_industrial": {
+      "label": "statewide industrial electricity price, cents per kWh",
+      "gains": [
+        -0.0006,
+        -0.0021,
+        0.0007,
+        -0.0011
+      ],
+      "median_gain": -0.0009,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.0393,
+        0.0126,
+        0.0216,
+        0.0352
+      ]
+    },
+    "plg_pres_margin_2008": {
+      "label": "2008 presidential margin (positive = Democratic)",
+      "gains": [
+        -0.0054,
+        0.0014,
+        0.0058,
+        -0.0034
+      ],
+      "median_gain": -0.001,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.1791,
+        0.1187,
+        0.181,
+        0.2319
+      ]
+    },
+    "plg_pres_margin_2012": {
+      "label": "2012 presidential margin (positive = Democratic)",
+      "gains": [
+        -0.0026,
+        0.0019,
+        0.0059,
+        -0.0035
+      ],
+      "median_gain": -0.0003,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.1166,
+        0.1009,
+        0.2106,
+        0.2707
+      ]
+    },
+    "plg_pres_margin_2020": {
+      "label": "2020 presidential margin (positive = Democratic)",
+      "gains": [
+        -0.0003,
+        0.0003,
+        0.0001,
+        0.001
+      ],
+      "median_gain": 0.0002,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        0.2224,
+        0.1422,
+        0.1651,
+        0.1608
+      ]
+    },
+    "plg_pres_votes_per_resident_2008": {
+      "label": "2008 presidential votes cast per resident",
+      "gains": [
+        -0.0002,
+        -0.0001,
+        -0.0003,
+        -0.0001
+      ],
+      "median_gain": -0.0002,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": false,
+      "coefs": [
+        -0.0501,
+        0.0119,
+        0.013,
+        -0.0052
+      ]
+    },
+    "plg_pres_votes_per_resident_2012": {
+      "label": "2012 presidential votes cast per resident",
+      "gains": [
+        -0.0016,
+        -0.0002,
+        -0.0013,
+        0.0003
+      ],
+      "median_gain": -0.0008,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.1137,
+        -0.0154,
+        -0.0185,
+        -0.0298
+      ]
+    },
+    "plg_pres_votes_per_resident_2016": {
+      "label": "2016 presidential votes cast per resident",
+      "gains": [
+        0.0006,
+        0.0002,
+        -0.0009,
+        -0.0002
+      ],
+      "median_gain": 0.0,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": false,
+      "coefs": [
+        -0.0633,
+        0.0234,
+        0.0078,
+        0.0011
+      ]
+    },
+    "plg_pres_votes_per_resident_2020": {
+      "label": "2020 presidential votes cast per resident",
+      "gains": [
+        0.001,
+        -0.002,
+        -0.0003,
+        -0.0004
+      ],
+      "median_gain": -0.0003,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.0583,
+        0.1138,
+        0.0731,
+        0.0469
+      ]
+    },
+    "plg_pres_votes_per_resident_2024": {
+      "label": "2024 presidential votes cast per resident",
+      "gains": [
+        0.0018,
+        -0.0021,
+        -0.0016,
+        -0.0018
+      ],
+      "median_gain": -0.0017,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.0988,
+        0.166,
+        0.1191,
+        0.0833
+      ]
+    },
+    "plg_pres_dem_share_chg_2008_2012": {
+      "label": "change in Democratic share of the two-party vote, 2008 to 2012",
+      "gains": [
+        -0.0059,
+        -0.0012,
+        -0.0019,
+        0.0003
+      ],
+      "median_gain": -0.0015,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        -0.1028,
+        -0.0217,
+        0.0427,
+        0.0353
+      ]
+    },
+    "plg_pres_dem_share_chg_2012_2016": {
+      "label": "change in Democratic share of the two-party vote, 2012 to 2016",
+      "gains": [
+        0.0033,
+        0.0013,
+        0.0059,
+        -0.0061
+      ],
+      "median_gain": 0.0023,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.0654,
+        -0.1342,
+        -0.2005,
+        -0.23
+      ]
+    },
+    "plg_pres_dem_share_chg_2016_2020": {
+      "label": "change in Democratic share of the two-party vote, 2016 to 2020",
+      "gains": [
+        -0.0064,
+        0.0009,
+        -0.0137,
+        0.0062
+      ],
+      "median_gain": -0.0028,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.3396,
+        0.3079,
+        0.2702,
+        0.2242
+      ]
+    },
+    "plg_pres_dem_share_chg_2020_2024": {
+      "label": "change in Democratic share of the two-party vote, 2020 to 2024",
+      "gains": [
+        0.0014,
+        -0.0024,
+        -0.0022,
+        0.0027
+      ],
+      "median_gain": -0.0004,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.1155,
+        0.1548,
+        0.1077,
+        0.0673
+      ]
+    },
+    "plg_pres_votes_change_2020_2024": {
+      "label": "change in presidential votes cast, 2020 to 2024",
+      "gains": [
+        0.0041,
+        -0.0072,
+        -0.0057,
+        -0.005
+      ],
+      "median_gain": -0.0054,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.0953,
+        0.1735,
+        0.1318,
+        0.0995
+      ]
+    },
+    "epa_naa_standards_2021": {
+      "label": "air quality standards in nonattainment, 2021",
+      "gains": [
+        0.0013,
+        0.0006,
+        0.0007,
+        -0.0043
+      ],
+      "median_gain": 0.0006,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.0047,
+        -0.0211,
+        -0.0515,
+        -0.0707
+      ]
+    },
+    "epa_naa_ozone_2021": {
+      "label": "in an ozone nonattainment area, 2021 (1 yes, 0 no)",
+      "gains": [
+        -0.0006,
+        -0.0001,
+        0.0008,
+        -0.0028
+      ],
+      "median_gain": -0.0003,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        0.0358,
+        -0.0184,
+        -0.0372,
+        -0.067
+      ]
+    },
+    "epa_naa_years_1992_2021": {
+      "label": "years with any nonattainment, 1992-2021",
+      "gains": [
+        0.0007,
+        -0.0011,
+        0.0,
+        0.0007
+      ],
+      "median_gain": 0.0003,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.0467,
+        -0.0783,
+        -0.0772,
+        -0.0807
+      ]
+    },
+    "tri_facilities_2021": {
+      "label": "facilities reporting to the Toxics Release Inventory, 2021",
+      "gains": [
+        0.0029,
+        0.0027,
+        -0.0035,
+        -0.0001
+      ],
+      "median_gain": 0.0013,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.1221,
+        0.1307,
+        0.1577,
+        0.0539
+      ]
+    },
+    "tri_onsite_lbs_2021": {
+      "label": "pounds of listed chemicals released on site, 2021",
+      "gains": [
+        0.0018,
+        0.0015,
+        -0.0024,
+        0.0
+      ],
+      "median_gain": 0.0008,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.1343,
+        0.1003,
+        0.1516,
+        0.1104
+      ]
+    },
+    "plg_ers_farming_dependent": {
+      "label": "farming-dependent economy (USDA typology), 0/1",
+      "gains": [
+        0.002,
+        -0.0022,
+        -0.0037,
+        -0.0058
+      ],
+      "median_gain": -0.003,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.0783,
+        -0.1433,
+        -0.1606,
+        -0.1132
+      ]
+    },
+    "plg_ers_mining_dependent": {
+      "label": "mining-dependent economy (USDA typology), 0/1",
+      "gains": [
+        0.005,
+        0.002,
+        0.0027,
+        -0.0184
+      ],
+      "median_gain": 0.0024,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.256,
+        -0.2971,
+        -0.2978,
+        -0.3039
+      ]
+    },
+    "plg_ers_manufacturing_dependent": {
+      "label": "manufacturing-dependent economy (USDA typology), 0/1",
+      "gains": [
+        0.0001,
+        0.0002,
+        -0.0001,
+        -0.0001
+      ],
+      "median_gain": 0.0,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": false,
+      "coefs": [
+        -0.001,
+        -0.0197,
+        0.0073,
+        -0.0037
+      ]
+    },
+    "plg_ers_government_dependent": {
+      "label": "federal or state government-dependent economy (USDA typology), 0/1",
+      "gains": [
+        0.001,
+        -0.0005,
+        0.0043,
+        0.0003
+      ],
+      "median_gain": 0.0006,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        0.0996,
+        0.1556,
+        0.1253,
+        0.1466
+      ]
+    },
+    "plg_ers_recreation": {
+      "label": "recreation county (USDA typology), 0/1",
+      "gains": [
+        0.0004,
+        0.0016,
+        -0.0061,
+        0.0003
+      ],
+      "median_gain": 0.0003,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        0.039,
+        0.0624,
+        0.0859,
+        0.0429
+      ]
+    },
+    "plg_ers_nonspecialized": {
+      "label": "nonspecialized economy (USDA typology), 0/1",
+      "gains": [
+        -0.0018,
+        0.0008,
+        0.0004,
+        0.0024
+      ],
+      "median_gain": 0.0006,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.0405,
+        -0.0338,
+        -0.0542,
+        -0.0564
+      ]
+    },
+    "plg_ers_low_education": {
+      "label": "low postsecondary education (USDA typology), 0/1",
+      "gains": [
+        0.0048,
+        -0.0047,
+        0.008,
+        0.0036
+      ],
+      "median_gain": 0.0042,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.3947,
+        -0.3872,
+        -0.3416,
+        -0.3597
+      ]
+    },
+    "plg_ers_low_employment": {
+      "label": "low employment (USDA typology), 0/1",
+      "gains": [
+        -0.0061,
+        -0.0036,
+        0.0011,
+        0.0033
+      ],
+      "median_gain": -0.0012,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.2039,
+        -0.0807,
+        -0.0584,
+        -0.1207
+      ]
+    },
+    "plg_ers_population_loss": {
+      "label": "population decline (USDA typology), 0/1",
+      "gains": [
+        0.0033,
+        -0.002,
+        -0.0019,
+        -0.0006
+      ],
+      "median_gain": -0.0013,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.0169,
+        0.0265,
+        0.0491,
+        0.0226
+      ]
+    },
+    "plg_ers_housing_stress": {
+      "label": "housing stress (USDA typology), 0/1",
+      "gains": [
+        -0.0008,
+        0.0007,
+        0.0027,
+        -0.0039
+      ],
+      "median_gain": -0.0001,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.0256,
+        -0.0858,
+        -0.1045,
+        -0.1223
+      ]
+    },
+    "plg_ers_retirement_destination": {
+      "label": "retirement destination (USDA typology), 0/1",
+      "gains": [
+        -0.0023,
+        -0.0003,
+        -0.0001,
+        -0.0001
+      ],
+      "median_gain": -0.0002,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": false,
+      "coefs": [
+        -0.1135,
+        -0.0186,
+        0.0071,
+        -0.0019
+      ]
+    },
+    "plg_ers_persistent_poverty": {
+      "label": "persistent poverty (USDA typology), 0/1",
+      "gains": [
+        0.0014,
+        0.0003,
+        0.0025,
+        0.0003
+      ],
+      "median_gain": 0.0008,
+      "years_with_gain": 0,
+      "years_positive": 4,
+      "sign_stable": true,
+      "coefs": [
+        -0.1196,
+        -0.129,
+        -0.1858,
+        -0.2103
+      ]
+    },
+    "plg_ers_rucc": {
+      "label": "rural-urban continuum code, 1 most urban to 9 most rural",
+      "gains": [
+        0.0005,
+        -0.0014,
+        -0.001,
+        -0.0007
+      ],
+      "median_gain": -0.0009,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        0.0267,
+        -0.0526,
+        0.0034,
+        -0.011
+      ]
+    },
+    "plg_ers_uic": {
+      "label": "urban influence code, 1 most urban to 9 most remote",
+      "gains": [
+        -0.0041,
+        0.0041,
+        -0.0002,
+        -0.0001
+      ],
+      "median_gain": -0.0002,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.1628,
+        0.0947,
+        0.1435,
+        0.1419
+      ]
+    },
+    "plg_fec_dollars_pc": {
+      "label": "federal political giving per resident, 2019-2020",
+      "gains": [
+        0.0003,
+        -0.002,
+        0.0042,
+        0.0
+      ],
+      "median_gain": 0.0001,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.0904,
+        -0.1414,
+        -0.1622,
+        -0.2261
+      ]
+    },
+    "plg_fec_gifts_per_1k": {
+      "label": "federal political gifts per 1,000 residents, 2019-2020",
+      "gains": [
+        0.0005,
+        -0.0053,
+        -0.0016,
+        -0.0005
+      ],
+      "median_gain": -0.0011,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.1541,
+        0.1119,
+        0.0599,
+        0.0394
+      ]
+    },
+    "plg_fec_dem_share": {
+      "label": "share of federal giving to Democratic committees, 2019-2020",
+      "gains": [
+        -0.0164,
+        -0.0144,
+        0.0039,
+        0.0082
+      ],
+      "median_gain": -0.0052,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.3586,
+        0.2466,
+        0.164,
+        0.2137
+      ]
+    },
+    "plg_fec_rep_share": {
+      "label": "share of federal giving to Republican committees, 2019-2020",
+      "gains": [
+        -0.0065,
+        -0.0082,
+        0.0014,
+        0.0024
+      ],
+      "median_gain": -0.0025,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.2176,
+        -0.1316,
+        -0.0612,
+        -0.1081
+      ]
+    },
+    "plg_fec_small_share": {
+      "label": "share of federal giving in gifts of $200 or less, 2019-2020",
+      "gains": [
+        0.0064,
+        0.0052,
+        0.012,
+        -0.0015
+      ],
+      "median_gain": 0.0058,
+      "years_with_gain": 1,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        0.1413,
+        0.2167,
+        0.2129,
+        0.2487
+      ]
+    },
+    "plg_nri_risk_score": {
+      "label": "natural hazard risk score, national percentile (0 to 100)",
+      "gains": [
+        0.001,
+        -0.0001,
+        -0.0023,
+        -0.0004
+      ],
+      "median_gain": -0.0003,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.0752,
+        0.0719,
+        0.0633,
+        0.0289
+      ]
+    },
+    "plg_nri_eal_score": {
+      "label": "expected yearly damage from natural hazards, national percentile (0 to 100)",
+      "gains": [
+        0.0028,
+        -0.0,
+        -0.004,
+        -0.0
+      ],
+      "median_gain": -0.0,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.1665,
+        0.1876,
+        0.1643,
+        0.1256
+      ]
+    },
+    "plg_nri_resilience_score": {
+      "label": "community resilience score, national percentile (0 to 100)",
+      "gains": [
+        0.0039,
+        0.0053,
+        -0.0085,
+        0.0037
+      ],
+      "median_gain": 0.0038,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        0.5019,
+        0.4725,
+        0.422,
+        0.3448
+      ]
+    },
+    "plg_nri_cold_wave_damage_score": {
+      "label": "expected yearly damage from cold wave, national percentile (0 to 100)",
+      "gains": [
+        0.0012,
+        -0.0025,
+        -0.0009,
+        -0.0003
+      ],
+      "median_gain": -0.0006,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        -0.0457,
+        -0.0009,
+        -0.0194,
+        0.0019
+      ]
+    },
+    "plg_nri_drought_damage_score": {
+      "label": "expected yearly damage from drought, national percentile (0 to 100)",
+      "gains": [
+        -0.0005,
+        -0.0059,
+        -0.0031,
+        -0.0002
+      ],
+      "median_gain": -0.0018,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": true,
+      "coefs": [
+        -0.1118,
+        -0.0851,
+        -0.0606,
+        -0.0369
+      ]
+    },
+    "plg_nri_earthquake_damage_score": {
+      "label": "expected yearly damage from earthquake, national percentile (0 to 100)",
+      "gains": [
+        -0.0018,
+        -0.0028,
+        -0.0016,
+        -0.0005
+      ],
+      "median_gain": -0.0017,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": true,
+      "coefs": [
+        0.0248,
+        0.0473,
+        0.072,
+        0.0454
+      ]
+    },
+    "plg_nri_hail_damage_score": {
+      "label": "expected yearly damage from hail, national percentile (0 to 100)",
+      "gains": [
+        0.0045,
+        -0.0005,
+        -0.0003,
+        -0.001
+      ],
+      "median_gain": -0.0004,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.0362,
+        0.1311,
+        0.1167,
+        0.095
+      ]
+    },
+    "plg_nri_heat_wave_damage_score": {
+      "label": "expected yearly damage from heat wave, national percentile (0 to 100)",
+      "gains": [
+        0.0046,
+        0.0005,
+        0.0017,
+        0.0044
+      ],
+      "median_gain": 0.0031,
+      "years_with_gain": 0,
+      "years_positive": 4,
+      "sign_stable": true,
+      "coefs": [
+        -0.2566,
+        -0.2221,
+        -0.1821,
+        -0.1911
+      ]
+    },
+    "plg_nri_ice_storm_damage_score": {
+      "label": "expected yearly damage from ice storm, national percentile (0 to 100)",
+      "gains": [
+        -0.0044,
+        -0.0017,
+        -0.0009,
+        -0.0002
+      ],
+      "median_gain": -0.0013,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": false,
+      "coefs": [
+        -0.1395,
+        -0.0435,
+        0.0143,
+        0.0071
+      ]
+    },
+    "plg_nri_landslide_damage_score": {
+      "label": "expected yearly damage from landslide, national percentile (0 to 100)",
+      "gains": [
+        0.0039,
+        0.0005,
+        -0.0107,
+        0.0005
+      ],
+      "median_gain": 0.0005,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.0655,
+        -0.1086,
+        -0.1274,
+        -0.0341
+      ]
+    },
+    "plg_nri_lightning_damage_score": {
+      "label": "expected yearly damage from lightning, national percentile (0 to 100)",
+      "gains": [
+        0.0059,
+        -0.008,
+        -0.0068,
+        -0.001
+      ],
+      "median_gain": -0.0039,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.1827,
+        0.3081,
+        0.3128,
+        0.2683
+      ]
+    },
+    "plg_nri_inland_flooding_damage_score": {
+      "label": "expected yearly damage from inland flooding, national percentile (0 to 100)",
+      "gains": [
+        0.0041,
+        -0.0028,
+        -0.0038,
+        -0.0002
+      ],
+      "median_gain": -0.0015,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.1529,
+        0.2336,
+        0.2461,
+        0.2257
+      ]
+    },
+    "plg_nri_strong_wind_damage_score": {
+      "label": "expected yearly damage from strong wind, national percentile (0 to 100)",
+      "gains": [
+        0.0012,
+        0.0003,
+        -0.0011,
+        -0.0009
+      ],
+      "median_gain": -0.0003,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.0394,
+        0.0251,
+        0.0556,
+        0.0472
+      ]
+    },
+    "plg_nri_tornado_damage_score": {
+      "label": "expected yearly damage from tornado, national percentile (0 to 100)",
+      "gains": [
+        -0.0002,
+        -0.003,
+        -0.0012,
+        0.001
+      ],
+      "median_gain": -0.0007,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        -0.0465,
+        0.0586,
+        0.0098,
+        -0.0499
+      ]
+    },
+    "plg_nri_wildfire_damage_score": {
+      "label": "expected yearly damage from wildfire, national percentile (0 to 100)",
+      "gains": [
+        0.008,
+        0.0029,
+        -0.0011,
+        -0.0044
+      ],
+      "median_gain": 0.0009,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.1177,
+        -0.1958,
+        -0.1908,
+        -0.1685
+      ]
+    },
+    "plg_nri_winter_weather_damage_score": {
+      "label": "expected yearly damage from winter weather, national percentile (0 to 100)",
+      "gains": [
+        0.0076,
+        0.0018,
+        -0.0005,
+        0.0028
+      ],
+      "median_gain": 0.0023,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        0.1932,
+        0.197,
+        0.2056,
+        0.187
+      ]
+    },
+    "plg_fd_departments": {
+      "label": "registered fire departments",
+      "gains": [
+        0.009,
+        0.0037,
+        -0.0011,
+        0.0057
+      ],
+      "median_gain": 0.0047,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        0.2431,
+        0.2946,
+        0.3161,
+        0.293
+      ]
+    },
+    "plg_fd_stations": {
+      "label": "fire stations",
+      "gains": [
+        0.0018,
+        0.0001,
+        -0.0018,
+        0.0033
+      ],
+      "median_gain": 0.0009,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        0.0993,
+        0.1013,
+        0.1155,
+        0.1067
+      ]
+    },
+    "plg_fd_volunteer_share": {
+      "label": "share of fire departments that are all or mostly volunteer",
+      "gains": [
+        0.0011,
+        0.0009,
+        0.0006,
+        0.0014
+      ],
+      "median_gain": 0.001,
+      "years_with_gain": 0,
+      "years_positive": 4,
+      "sign_stable": false,
+      "coefs": [
+        -0.0103,
+        0.0813,
+        0.1483,
+        0.1388
+      ]
+    },
+    "plg_fd_firefighters_per_10k": {
+      "label": "active firefighters per 10,000 residents",
+      "gains": [
+        0.0015,
+        0.0037,
+        -0.0009,
+        0.0058
+      ],
+      "median_gain": 0.0026,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        0.3228,
+        0.2831,
+        0.3427,
+        0.3022
+      ]
+    },
+    "plg_fd_career_share": {
+      "label": "career share of active firefighters",
+      "gains": [
+        0.0023,
+        -0.0009,
+        0.0006,
+        0.0007
+      ],
+      "median_gain": 0.0006,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": false,
+      "coefs": [
+        0.0048,
+        -0.0538,
+        -0.1386,
+        -0.1643
+      ]
+    },
+    "plg_hosp_hospitals": {
+      "label": "Medicare-certified hospitals",
+      "gains": [
+        0.0021,
+        -0.0006,
+        -0.0001,
+        -0.0104
+      ],
+      "median_gain": -0.0003,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.058,
+        -0.1533,
+        -0.1664,
+        -0.1928
+      ]
+    },
+    "plg_hosp_emergency": {
+      "label": "hospitals with emergency services",
+      "gains": [
+        0.0015,
+        -0.0038,
+        -0.0014,
+        -0.0053
+      ],
+      "median_gain": -0.0026,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.0211,
+        -0.1294,
+        -0.1221,
+        -0.1392
+      ]
+    },
+    "plg_hosp_critical_access": {
+      "label": "Critical Access Hospitals",
+      "gains": [
+        0.0003,
+        -0.0008,
+        -0.0024,
+        -0.0051
+      ],
+      "median_gain": -0.0016,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.0886,
+        -0.0719,
+        -0.0696,
+        -0.0716
+      ]
+    },
+    "irs_np_all_per10k": {
+      "label": "tax-exempt organizations per 10,000 residents (ruled by 2021)",
+      "gains": [
+        0.0004,
+        -0.0006,
+        -0.0002,
+        -0.0
+      ],
+      "median_gain": -0.0001,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.0945,
+        0.0347,
+        0.0106,
+        0.0099
+      ]
+    },
+    "irs_np_c3_per10k": {
+      "label": "501(c)(3) charities and foundations per 10,000 residents (ruled by 2021)",
+      "gains": [
+        0.0019,
+        -0.0003,
+        -0.0,
+        0.0002
+      ],
+      "median_gain": 0.0001,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": false,
+      "coefs": [
+        0.0576,
+        -0.0062,
+        -0.0199,
+        -0.0141
+      ]
+    },
+    "irs_np_environment_per10k": {
+      "label": "environmental and animal organizations per 10,000 residents (ruled by 2021)",
+      "gains": [
+        0.0008,
+        -0.004,
+        -0.0096,
+        -0.0069
+      ],
+      "median_gain": -0.0054,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.1886,
+        0.2121,
+        0.1639,
+        0.1178
+      ]
+    },
+    "irs_np_civic_per10k": {
+      "label": "civic, community and advocacy organizations per 10,000 residents (ruled by 2021)",
+      "gains": [
+        0.0001,
+        -0.0009,
+        -0.0001,
+        -0.0002
+      ],
+      "median_gain": -0.0002,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        -0.0495,
+        -0.0388,
+        -0.0123,
+        0.0115
+      ]
+    },
+    "irs_np_c4_per10k": {
+      "label": "501(c)(4) social welfare organizations per 10,000 residents (ruled by 2021)",
+      "gains": [
+        0.0006,
+        0.0003,
+        0.0008,
+        0.0007
+      ],
+      "median_gain": 0.0006,
+      "years_with_gain": 0,
+      "years_positive": 4,
+      "sign_stable": true,
+      "coefs": [
+        0.1186,
+        0.1268,
+        0.1037,
+        0.0804
+      ]
+    },
+    "plg_lf_opened_by_2022": {
+      "label": "large landfills opened by 2022",
+      "gains": [
+        0.0027,
+        0.0026,
+        -0.0001,
+        -0.0013
+      ],
+      "median_gain": 0.0013,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.0986,
+        0.1001,
+        0.1194,
+        0.089
+      ]
+    },
+    "plg_lf_opened_1990_2022": {
+      "label": "large landfills opened 1990 to 2022",
+      "gains": [
+        0.0008,
+        0.0005,
+        0.0009,
+        0.0002
+      ],
+      "median_gain": 0.0006,
+      "years_with_gain": 0,
+      "years_positive": 4,
+      "sign_stable": true,
+      "coefs": [
+        0.0201,
+        0.0388,
+        0.0215,
+        0.0096
+      ]
+    },
+    "plg_lfis_school_spending_pc": {
+      "label": "local school spending per resident",
+      "gains": [
+        -0.0025,
+        -0.0001,
+        0.0001,
+        -0.0016
+      ],
+      "median_gain": -0.0009,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        0.1779,
+        0.0022,
+        -0.0016,
+        -0.0619
+      ]
+    },
+    "plg_lfis_roads_pc": {
+      "label": "road and highway spending per resident",
+      "gains": [
+        0.0006,
+        0.0001,
+        0.0049,
+        -0.0053
+      ],
+      "median_gain": 0.0003,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.0122,
+        -0.0786,
+        -0.1202,
+        -0.1412
+      ]
+    },
+    "plg_lfis_ptax_per_sqmi": {
+      "label": "property tax collected per square mile of land",
+      "gains": [
+        -0.0011,
+        0.0001,
+        -0.0015,
+        -0.003
+      ],
+      "median_gain": -0.0013,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.2555,
+        0.2183,
+        0.1961,
+        0.1863
+      ]
+    },
+    "plg_lfis_spending_per_sqmi": {
+      "label": "local government spending per square mile of land",
+      "gains": [
+        -0.0009,
+        -0.0001,
+        0.0003,
+        -0.0022
+      ],
+      "median_gain": -0.0005,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.1745,
+        0.1313,
+        0.1215,
+        0.1706
+      ]
+    },
+    "plg_lfis_ptax_per_1k_home": {
+      "label": "property tax per $1,000 of owner-occupied home value",
+      "gains": [
+        0.0035,
+        0.0014,
+        -0.0016,
+        -0.0021
+      ],
+      "median_gain": -0.0001,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.2188,
+        0.1676,
+        0.1421,
+        0.1204
+      ]
+    },
+    "plg_lfis_aid_share": {
+      "label": "share of local revenue that is federal and state aid",
+      "gains": [
+        -0.0018,
+        -0.0004,
+        0.0018,
+        -0.0016
+      ],
+      "median_gain": -0.001,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        0.0072,
+        -0.0613,
+        -0.0587,
+        -0.0793
+      ]
+    },
+    "plg_lfis_debt_to_revenue": {
+      "label": "long-term debt, in years of locally raised revenue",
+      "gains": [
+        0.0016,
+        0.0015,
+        -0.0038,
+        -0.0068
+      ],
+      "median_gain": -0.0011,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.0765,
+        -0.1112,
+        -0.1475,
+        -0.1
+      ]
+    },
+    "plg_lfis_interest_share": {
+      "label": "share of local spending that goes to interest on debt",
+      "gains": [
+        -0.0011,
+        -0.0024,
+        -0.0003,
+        -0.0015
+      ],
+      "median_gain": -0.0013,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": true,
+      "coefs": [
+        -0.0296,
+        -0.0263,
+        -0.0569,
+        -0.0345
+      ]
+    },
+    "plg_lfis_capital_share": {
+      "label": "share of local spending on construction and equipment",
+      "gains": [
+        0.0007,
+        -0.0018,
+        -0.0001,
+        0.0007
+      ],
+      "median_gain": 0.0003,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.0203,
+        0.0551,
+        0.0076,
+        0.0183
+      ]
+    },
+    "plg_lfis_sales_tax_share": {
+      "label": "sales tax share of local taxes",
+      "gains": [
+        -0.0023,
+        0.0022,
+        0.0012,
+        -0.001
+      ],
+      "median_gain": 0.0001,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.2443,
+        -0.2015,
+        -0.1759,
+        -0.1718
+      ]
+    },
+    "plg_lfis_budget_balance": {
+      "label": "revenue left after spending, as a share of revenue (negative when spending was higher)",
+      "gains": [
+        -0.003,
+        0.0001,
+        0.0012,
+        -0.0029
+      ],
+      "median_gain": -0.0014,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.0871,
+        -0.0497,
+        -0.0333,
+        -0.068
+      ]
+    },
+    "plg_lfis_ptax_real_chg": {
+      "label": "property tax per resident, yearly change after inflation, fiscal 2017 to 2022",
+      "gains": [
+        -0.0017,
+        0.0044,
+        0.0005,
+        -0.0017
+      ],
+      "median_gain": -0.0006,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.099,
+        -0.0444,
+        -0.1245,
+        -0.1036
+      ]
+    },
+    "plg_lfis_own_revenue_real_chg": {
+      "label": "locally raised revenue per resident, yearly change after inflation, fiscal 2017 to 2022",
+      "gains": [
+        -0.0069,
+        -0.0005,
+        -0.0001,
+        -0.0021
+      ],
+      "median_gain": -0.0013,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": false,
+      "coefs": [
+        -0.1147,
+        0.0108,
+        -0.049,
+        -0.0373
+      ]
+    },
+    "plg_lfis_spending_real_chg": {
+      "label": "local spending per resident, yearly change after inflation, fiscal 2017 to 2022",
+      "gains": [
+        0.0009,
+        -0.0029,
+        0.0009,
+        -0.0018
+      ],
+      "median_gain": -0.0004,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.0768,
+        0.1094,
+        0.0442,
+        0.0629
+      ]
+    },
+    "plg_lfis_debt_real_chg": {
+      "label": "long-term debt per resident, yearly change after inflation, fiscal 2017 to 2022",
+      "gains": [
+        0.0004,
+        0.0006,
+        -0.004,
+        -0.0007
+      ],
+      "median_gain": -0.0001,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": false,
+      "coefs": [
+        -0.0074,
+        -0.0087,
+        -0.0549,
+        0.0141
+      ]
+    },
+    "plg_lfis_school_spending_real_chg": {
+      "label": "local school spending per resident, yearly change after inflation, fiscal 2017 to 2022",
+      "gains": [
+        0.001,
+        0.0008,
+        0.001,
+        -0.0046
+      ],
+      "median_gain": 0.0009,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.0582,
+        -0.0647,
+        -0.1107,
+        -0.1065
+      ]
+    },
+    "plg_lfis_fire_real_chg": {
+      "label": "fire protection spending per resident, yearly change after inflation, fiscal 2017 to 2022",
+      "gains": [
+        -0.0003,
+        0.0002,
+        0.0003,
+        -0.0013
+      ],
+      "median_gain": -0.0,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.0358,
+        -0.0107,
+        -0.0177,
+        -0.0306
+      ]
+    },
+    "plg_lfis_pop_chg": {
+      "label": "residents, change a year, 2017 to 2022",
+      "gains": [
+        0.0014,
+        -0.0023,
+        -0.0014,
+        0.005
+      ],
+      "median_gain": 0.0,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.0879,
+        0.1265,
+        0.1409,
+        0.1514
+      ]
+    },
+    "plg_lfis_school_enrollment_chg": {
+      "label": "public school enrollment, change a year, fiscal 2017 to 2022",
+      "gains": [
+        -0.0001,
+        -0.0003,
+        0.0009,
+        -0.0018
+      ],
+      "median_gain": -0.0002,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.0673,
+        0.0558,
+        0.0314,
+        0.0625
+      ]
+    },
+    "plg_lfis_school_per_pupil_real_chg": {
+      "label": "school spending per pupil, yearly change after inflation, fiscal 2017 to 2022",
+      "gains": [
+        -0.0011,
+        0.0004,
+        0.0008,
+        -0.0036
+      ],
+      "median_gain": -0.0004,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.0122,
+        -0.036,
+        -0.019,
+        -0.0578
+      ]
+    },
+    "plg_lfis_school_debt_per_pupil": {
+      "label": "school system debt per pupil",
+      "gains": [
+        -0.001,
+        -0.005,
+        -0.001,
+        0.0021
+      ],
+      "median_gain": -0.001,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.2017,
+        0.1527,
+        0.0788,
+        0.0814
+      ]
+    },
+    "plg_lfis_school_capital_per_pupil": {
+      "label": "school construction and equipment spending per pupil",
+      "gains": [
+        -0.0003,
+        -0.0028,
+        -0.0007,
+        -0.0011
+      ],
+      "median_gain": -0.0009,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": false,
+      "coefs": [
+        0.0148,
+        0.0028,
+        -0.0481,
+        -0.0149
+      ]
+    },
+    "plg_gov_places": {
+      "label": "incorporated places with territory in the county, log",
+      "gains": [
+        -0.0023,
+        -0.0062,
+        -0.0006,
+        -0.0003
+      ],
+      "median_gain": -0.0014,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": true,
+      "coefs": [
+        -0.1809,
+        -0.144,
+        -0.0795,
+        -0.0619
+      ]
+    },
+    "plg_gov_township_govts": {
+      "label": "town and township governments, log",
+      "gains": [
+        0.0021,
+        -0.0041,
+        -0.0013,
+        -0.0004
+      ],
+      "median_gain": -0.0008,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.1288,
+        0.1008,
+        0.109,
+        0.0984
+      ]
+    },
+    "plg_gov_local_govts": {
+      "label": "general-purpose local governments, counted once, log",
+      "gains": [
+        0.0032,
+        0.0013,
+        -0.0018,
+        0.0005
+      ],
+      "median_gain": 0.0009,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        0.0954,
+        0.1485,
+        0.1589,
+        0.1138
+      ]
+    },
+    "plg_gov_per_10k": {
+      "label": "local governments per 10,000 residents, log",
+      "gains": [
+        -0.0019,
+        0.0004,
+        0.0004,
+        -0.0047
+      ],
+      "median_gain": -0.0008,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.2534,
+        -0.3191,
+        -0.3011,
+        -0.2881
+      ]
+    },
+    "plg_gov_incorporated_share": {
+      "label": "share of residents living in an incorporated place",
+      "gains": [
+        -0.0007,
+        -0.0018,
+        -0.0009,
+        -0.0001
+      ],
+      "median_gain": -0.0008,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": true,
+      "coefs": [
+        -0.0771,
+        -0.0674,
+        -0.0853,
+        -0.0787
+      ]
+    },
+    "plg_pop_change_2020_2024": {
+      "label": "population change, 2020 to 2024",
+      "gains": [
+        -0.0001,
+        -0.0036,
+        -0.0014,
+        -0.0003
+      ],
+      "median_gain": -0.0008,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": false,
+      "coefs": [
+        -0.0398,
+        0.0896,
+        0.0634,
+        0.0476
+      ]
+    },
+    "plg_lge_ft_per_10k": {
+      "label": "full-time local government employees per 10,000 residents",
+      "gains": [
+        0.0022,
+        -0.0054,
+        -0.0005,
+        -0.0016
+      ],
+      "median_gain": -0.0011,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.0762,
+        -0.1501,
+        -0.0772,
+        -0.0671
+      ]
+    },
+    "plg_lge_firefighters_per_10k": {
+      "label": "full-time paid firefighters per 10,000 residents",
+      "gains": [
+        0.0019,
+        0.0043,
+        -0.0119,
+        -0.0024
+      ],
+      "median_gain": -0.0002,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.1771,
+        0.1514,
+        0.213,
+        0.1308
+      ]
+    },
+    "plg_lge_police_per_10k": {
+      "label": "full-time police officers per 10,000 residents",
+      "gains": [
+        -0.0036,
+        -0.0011,
+        -0.0029,
+        0.0022
+      ],
+      "median_gain": -0.002,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.157,
+        -0.1052,
+        -0.0885,
+        -0.063
+      ]
+    },
+    "plg_lge_hospital_per_10k": {
+      "label": "full-time public hospital employees per 10,000 residents",
+      "gains": [
+        -0.0004,
+        -0.0059,
+        -0.0058,
+        -0.0013
+      ],
+      "median_gain": -0.0035,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": true,
+      "coefs": [
+        -0.1503,
+        -0.1758,
+        -0.1286,
+        -0.0852
+      ]
+    },
+    "plg_lge_health_per_10k": {
+      "label": "full-time public health employees per 10,000 residents",
+      "gains": [
+        -0.0005,
+        -0.0021,
+        0.0004,
+        -0.0021
+      ],
+      "median_gain": -0.0013,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.1302,
+        0.1333,
+        0.1202,
+        0.0998
+      ]
+    },
+    "plg_lge_part_time_share": {
+      "label": "part-time share of local government employees",
+      "gains": [
+        0.0031,
+        0.0003,
+        -0.003,
+        0.0001
+      ],
+      "median_gain": 0.0002,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": false,
+      "coefs": [
+        0.0226,
+        -0.0099,
+        -0.0585,
+        -0.0331
+      ]
+    },
+    "plg_lge_ft_monthly_pay": {
+      "label": "average monthly pay of full-time local government employees",
+      "gains": [
+        0.0002,
+        -0.0031,
+        -0.0017,
+        -0.0002
+      ],
+      "median_gain": -0.0009,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        0.0727,
+        -0.0256,
+        -0.03,
+        0.0004
+      ]
+    },
+    "plg_lge_teachers_per_100_pupils": {
+      "label": "full-time teachers and instructional staff per 100 pupils",
+      "gains": [
+        -0.0015,
+        -0.0021,
+        -0.0014,
+        0.0017
+      ],
+      "median_gain": -0.0014,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.0352,
+        0.0042,
+        0.0386,
+        0.0366
+      ]
+    },
+    "plg_lgf_property_tax_pc": {
+      "label": "property tax collected per resident",
+      "gains": [
+        0.0012,
+        -0.0016,
+        -0.0004,
+        0.0008
+      ],
+      "median_gain": 0.0002,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.1977,
+        0.0864,
+        0.0692,
+        0.073
+      ]
+    },
+    "plg_lgf_property_tax_share": {
+      "label": "property tax share of local taxes",
+      "gains": [
+        -0.0072,
+        -0.0002,
+        0.0007,
+        -0.001
+      ],
+      "median_gain": -0.0006,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.1661,
+        0.0699,
+        0.0316,
+        0.0482
+      ]
+    },
+    "plg_lgf_own_revenue_pc": {
+      "label": "revenue raised locally per resident (taxes, charges and fees)",
+      "gains": [
+        0.0011,
+        -0.0031,
+        -0.0011,
+        0.0007
+      ],
+      "median_gain": -0.0002,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": false,
+      "coefs": [
+        0.0006,
+        -0.035,
+        -0.0109,
+        0.0276
+      ]
+    },
+    "plg_lgf_spending_pc": {
+      "label": "local government spending per resident",
+      "gains": [
+        -0.0013,
+        -0.0038,
+        -0.0024,
+        0.0011
+      ],
+      "median_gain": -0.0018,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        0.059,
+        -0.0613,
+        -0.0426,
+        0.0318
+      ]
+    },
+    "plg_lgf_police_pc": {
+      "label": "police spending per resident",
+      "gains": [
+        -0.0006,
+        -0.0035,
+        -0.0004,
+        -0.0033
+      ],
+      "median_gain": -0.0019,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": true,
+      "coefs": [
+        -0.1161,
+        -0.1008,
+        -0.0676,
+        -0.0732
+      ]
+    },
+    "plg_lgf_fire_pc": {
+      "label": "fire protection spending per resident",
+      "gains": [
+        0.0012,
+        0.0008,
+        -0.0056,
+        0.0043
+      ],
+      "median_gain": 0.001,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        0.1601,
+        0.1467,
+        0.1616,
+        0.1056
+      ]
+    },
+    "plg_lgf_health_pc": {
+      "label": "health and public hospital spending per resident",
+      "gains": [
+        -0.0013,
+        -0.0014,
+        -0.0017,
+        -0.0013
+      ],
+      "median_gain": -0.0014,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": false,
+      "coefs": [
+        -0.0588,
+        -0.0424,
+        -0.0202,
+        0.0325
+      ]
+    },
+    "plg_lgf_debt_pc": {
+      "label": "long-term debt owed per resident",
+      "gains": [
+        -0.0014,
+        0.0031,
+        -0.0091,
+        -0.0096
+      ],
+      "median_gain": -0.0053,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.1424,
+        -0.1522,
+        -0.1881,
+        -0.1194
+      ]
+    },
+    "plg_lgf_fire_districts": {
+      "label": "fire protection districts",
+      "gains": [
+        0.0009,
+        -0.0028,
+        0.0015,
+        0.0027
+      ],
+      "median_gain": 0.0012,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": false,
+      "coefs": [
+        -0.0103,
+        -0.0069,
+        0.0756,
+        0.0888
+      ]
+    },
+    "plg_lgf_water_pc": {
+      "label": "water utility spending per resident",
+      "gains": [
+        -0.0077,
+        0.0017,
+        -0.0124,
+        -0.0092
+      ],
+      "median_gain": -0.0084,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.1902,
+        -0.1717,
+        -0.1524,
+        -0.1035
+      ]
+    },
+    "plg_lgf_sewerage_pc": {
+      "label": "sewer and wastewater spending per resident",
+      "gains": [
+        0.0065,
+        0.0039,
+        -0.0047,
+        0.0056
+      ],
+      "median_gain": 0.0047,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        0.184,
+        0.2187,
+        0.1953,
+        0.141
+      ]
+    },
+    "plg_lgf_solid_waste_pc": {
+      "label": "trash and recycling spending per resident",
+      "gains": [
+        -0.0019,
+        0.0026,
+        0.0029,
+        -0.0004
+      ],
+      "median_gain": 0.0011,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.1632,
+        0.1295,
+        0.1229,
+        0.1375
+      ]
+    },
+    "plg_lgf_libraries_pc": {
+      "label": "public library spending per resident",
+      "gains": [
+        0.0,
+        -0.0009,
+        0.0015,
+        0.0047
+      ],
+      "median_gain": 0.0008,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.0769,
+        0.0634,
+        0.0636,
+        0.0742
+      ]
+    },
+    "plg_lgf_water_districts": {
+      "label": "water supply districts",
+      "gains": [
+        -0.0007,
+        0.0,
+        0.0023,
+        -0.0046
+      ],
+      "median_gain": -0.0003,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.0449,
+        -0.0645,
+        -0.0785,
+        -0.0851
+      ]
+    },
+    "plg_lgf_sewer_districts": {
+      "label": "sewer districts",
+      "gains": [
+        -0.0021,
+        -0.0027,
+        -0.0009,
+        -0.0013
+      ],
+      "median_gain": -0.0017,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": false,
+      "coefs": [
+        0.07,
+        0.0064,
+        -0.0176,
+        -0.0202
+      ]
+    },
+    "plg_lgf_public_power": {
+      "label": "local governments that run an electric utility",
+      "gains": [
+        -0.0012,
+        -0.0025,
+        -0.0009,
+        -0.0011
+      ],
+      "median_gain": -0.0011,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": true,
+      "coefs": [
+        0.1388,
+        0.0915,
+        0.067,
+        0.0563
+      ]
+    },
+    "plg_mine_all": {
+      "label": "mines on record by 2022",
+      "gains": [
+        0.0003,
+        -0.0031,
+        -0.0014,
+        0.0014
+      ],
+      "median_gain": -0.0006,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.0254,
+        0.047,
+        0.0343,
+        0.0279
+      ]
+    },
+    "plg_mine_coal": {
+      "label": "coal mines on record by 2022",
+      "gains": [
+        -0.0005,
+        -0.0023,
+        -0.0,
+        -0.0003
+      ],
+      "median_gain": -0.0004,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": true,
+      "coefs": [
+        -0.027,
+        -0.0435,
+        -0.0078,
+        -0.0425
+      ]
+    },
+    "plg_mine_metal_mineral": {
+      "label": "metal and nonmetal mineral mines on record by 2022",
+      "gains": [
+        -0.0005,
+        -0.0014,
+        -0.0011,
+        0.0007
+      ],
+      "median_gain": -0.0008,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        -0.0005,
+        0.0242,
+        -0.0136,
+        0.0042
+      ]
+    },
+    "plg_mine_quarry": {
+      "label": "stone, sand and gravel quarries on record by 2022",
+      "gains": [
+        -0.0006,
+        -0.0025,
+        -0.0004,
+        -0.0006
+      ],
+      "median_gain": -0.0006,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": false,
+      "coefs": [
+        -0.0768,
+        -0.0108,
+        0.0049,
+        0.0236
+      ]
+    },
+    "plg_mine_abandoned": {
+      "label": "mines abandoned by 2022",
+      "gains": [
+        0.0015,
+        -0.0027,
+        -0.0008,
+        0.002
+      ],
+      "median_gain": 0.0003,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.0288,
+        0.0478,
+        0.0425,
+        0.0454
+      ]
+    },
+    "plg_farmland_share": {
+      "label": "land in farms, share of county land",
+      "gains": [
+        0.0046,
+        0.0039,
+        -0.0005,
+        -0.0002
+      ],
+      "median_gain": 0.0018,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.0445,
+        0.1401,
+        0.1653,
+        0.1295
+      ]
+    },
+    "plg_cropland_share": {
+      "label": "cropland, share of county land",
+      "gains": [
+        0.0079,
+        0.006,
+        0.0038,
+        0.0032
+      ],
+      "median_gain": 0.0049,
+      "years_with_gain": 0,
+      "years_positive": 4,
+      "sign_stable": true,
+      "coefs": [
+        0.1024,
+        0.1746,
+        0.2079,
+        0.1784
+      ]
+    },
+    "noaa_temp_mean_f": {
+      "label": "average temperature, 1991-2020, F",
+      "gains": [
+        0.0011,
+        0.0055,
+        0.0136,
+        0.0108
+      ],
+      "median_gain": 0.0082,
+      "years_with_gain": 2,
+      "years_positive": 4,
+      "sign_stable": true,
+      "coefs": [
+        -0.3397,
+        -0.2953,
+        -0.297,
+        -0.3359
+      ]
+    },
+    "noaa_july_tmax_f": {
+      "label": "average daily high in July, 1991-2020, F",
+      "gains": [
+        -0.0026,
+        0.0033,
+        0.0036,
+        0.0069
+      ],
+      "median_gain": 0.0034,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.2191,
+        -0.1661,
+        -0.1828,
+        -0.202
+      ]
+    },
+    "noaa_precip_in": {
+      "label": "yearly precipitation, 1991-2020 average, inches",
+      "gains": [
+        0.0028,
+        -0.0011,
+        0.0004,
+        0.0025
+      ],
+      "median_gain": 0.0015,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.0902,
+        -0.1113,
+        -0.0492,
+        -0.0547
+      ]
+    },
+    "noaa_cooling_dd": {
+      "label": "yearly cooling degree days, 1991-2020 average",
+      "gains": [
+        -0.0026,
+        0.0009,
+        0.0002,
+        0.0088
+      ],
+      "median_gain": 0.0006,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.1824,
+        -0.1336,
+        -0.1495,
+        -0.1529
+      ]
+    },
+    "noaa_heating_dd": {
+      "label": "yearly heating degree days, 1991-2020 average",
+      "gains": [
+        0.0015,
+        0.0031,
+        0.0117,
+        0.0118
+      ],
+      "median_gain": 0.0074,
+      "years_with_gain": 2,
+      "years_positive": 4,
+      "sign_stable": true,
+      "coefs": [
+        0.3201,
+        0.278,
+        0.2709,
+        0.3035
+      ]
+    },
+    "oz_tracts": {
+      "label": "census tracts designated Opportunity Zones, 2018",
+      "gains": [
+        0.0006,
+        -0.0033,
+        -0.0013,
+        -0.0033
+      ],
+      "median_gain": -0.0023,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.0649,
+        -0.1087,
+        -0.0931,
+        -0.0792
+      ]
+    },
+    "oz_rural_tracts": {
+      "label": "rural census tracts designated Opportunity Zones, 2018",
+      "gains": [
+        0.0029,
+        0.0044,
+        -0.0005,
+        0.0019
+      ],
+      "median_gain": 0.0024,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        0.1344,
+        0.1522,
+        0.2037,
+        0.2175
+      ]
+    },
+    "plg_pipe_all": {
+      "label": "pipeline incidents 2010 to 2022",
+      "gains": [
+        0.0032,
+        0.0009,
+        0.002,
+        -0.0065
+      ],
+      "median_gain": 0.0014,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.1723,
+        -0.1945,
+        -0.1968,
+        -0.1881
+      ]
+    },
+    "plg_pipe_gas_tx": {
+      "label": "gas transmission and gathering pipeline incidents 2010 to 2022",
+      "gains": [
+        0.0008,
+        -0.0005,
+        0.0014,
+        -0.0028
+      ],
+      "median_gain": 0.0002,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.0236,
+        -0.0878,
+        -0.073,
+        -0.0903
+      ]
+    },
+    "plg_pipe_liquid": {
+      "label": "hazardous liquid pipeline accidents 2010 to 2022",
+      "gains": [
+        0.0008,
+        0.0018,
+        -0.0003,
+        -0.0069
+      ],
+      "median_gain": 0.0003,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.1872,
+        -0.1712,
+        -0.1854,
+        -0.1658
+      ]
+    },
+    "plg_prot_pipeline": {
+      "label": "protests against oil and gas pipelines, 2017 to 2022",
+      "gains": [
+        0.0011,
+        0.0001,
+        0.0008,
+        0.001
+      ],
+      "median_gain": 0.0009,
+      "years_with_gain": 0,
+      "years_positive": 4,
+      "sign_stable": true,
+      "coefs": [
+        0.0223,
+        0.0353,
+        0.0373,
+        0.0356
+      ]
+    },
+    "plg_prot_transmission": {
+      "label": "protests against power lines and substations, 2017 to 2022",
+      "gains": [
+        0.0003,
+        0.0004,
+        -0.0021,
+        -0.0004
+      ],
+      "median_gain": -0.0001,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": false,
+      "coefs": [
+        -0.0983,
+        -0.0936,
+        -0.1047,
+        0.0273
+      ]
+    },
+    "plg_prot_drilling": {
+      "label": "protests against drilling and fracking, 2017 to 2022",
+      "gains": [
+        -0.0015,
+        -0.001,
+        -0.0006,
+        0.0001
+      ],
+      "median_gain": -0.0008,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        -0.0075,
+        -0.0238,
+        -0.0075,
+        0.0168
+      ]
+    },
+    "plg_prot_mining": {
+      "label": "protests against mines and quarries, 2017 to 2022",
+      "gains": [
+        -0.0025,
+        0.0006,
+        -0.0,
+        -0.0008
+      ],
+      "median_gain": -0.0004,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.0297,
+        0.0197,
+        0.0143,
+        0.0191
+      ]
+    },
+    "plg_prot_power_lng": {
+      "label": "protests against power plants, LNG terminals, compressor stations and refineries, 2017 to 2022",
+      "gains": [
+        -0.0013,
+        0.0019,
+        -0.001,
+        -0.0047
+      ],
+      "median_gain": -0.0011,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.0548,
+        -0.0563,
+        -0.0779,
+        -0.0574
+      ]
+    },
+    "plg_prot_waste": {
+      "label": "protests against landfills, incinerators and waste facilities, 2017 to 2022",
+      "gains": [
+        0.0007,
+        -0.002,
+        0.0001,
+        0.0005
+      ],
+      "median_gain": 0.0003,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.0195,
+        -0.0949,
+        -0.0597,
+        -0.0458
+      ]
+    },
+    "plg_prot_cafo": {
+      "label": "protests against factory farms, 2017 to 2022",
+      "gains": [
+        -0.0005,
+        -0.0005,
+        -0.0003,
+        -0.0005
+      ],
+      "median_gain": -0.0005,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": false,
+      "coefs": [
+        0.0056,
+        0.0077,
+        -0.0082,
+        -0.0014
+      ]
+    },
+    "plg_prot_warehouse": {
+      "label": "protests against warehouses and distribution centers, 2017 to 2022",
+      "gains": [
+        -0.0159,
+        0.0001,
+        -0.0006,
+        -0.0005
+      ],
+      "median_gain": -0.0005,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        -0.1691,
+        0.0034,
+        0.0045,
+        0.0108
+      ]
+    },
+    "plg_prot_highway": {
+      "label": "protests against highway building and widening, 2017 to 2022",
+      "gains": [
+        -0.0001,
+        0.0004,
+        0.0,
+        -0.0016
+      ],
+      "median_gain": -0.0001,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.024,
+        -0.0453,
+        -0.0464,
+        -0.0622
+      ]
+    },
+    "plg_prot_nuclear": {
+      "label": "protests against nuclear plants and nuclear waste, 2017 to 2022",
+      "gains": [
+        0.0004,
+        -0.0001,
+        0.0005,
+        -0.0001
+      ],
+      "median_gain": 0.0002,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.046,
+        0.0052,
+        0.019,
+        0.018
+      ]
+    },
+    "plg_prot_land_development": {
+      "label": "protests against rezonings and local land development, 2017 to 2022",
+      "gains": [
+        0.0032,
+        0.0004,
+        -0.0078,
+        0.0007
+      ],
+      "median_gain": 0.0006,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.1045,
+        -0.167,
+        -0.1376,
+        -0.0729
+      ]
+    },
+    "plg_prot_any": {
+      "label": "protests against any of these kinds of development, 2017 to 2022",
+      "gains": [
+        0.002,
+        -0.0025,
+        -0.0004,
+        0.0
+      ],
+      "median_gain": -0.0002,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        -0.0271,
+        -0.0133,
+        -0.0081,
+        0.0139
+      ]
+    },
+    "plg_qcew_avg_pay": {
+      "label": "average annual pay, all jobs covered by unemployment insurance",
+      "gains": [
+        0.0013,
+        -0.0005,
+        -0.0052,
+        -0.0033
+      ],
+      "median_gain": -0.0019,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.0299,
+        -0.1482,
+        -0.1772,
+        -0.1311
+      ]
+    },
+    "plg_qcew_job_growth": {
+      "label": "change in average employment over the year before, percent",
+      "gains": [
+        -0.0054,
+        -0.0041,
+        -0.001,
+        0.0
+      ],
+      "median_gain": -0.0026,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": true,
+      "coefs": [
+        0.1085,
+        0.0511,
+        0.0043,
+        0.0003
+      ]
+    },
+    "plg_qcew_government_share": {
+      "label": "share of jobs in federal, state and local government",
+      "gains": [
+        -0.0011,
+        -0.001,
+        -0.0015,
+        -0.0001
+      ],
+      "median_gain": -0.0011,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": false,
+      "coefs": [
+        -0.1142,
+        -0.0433,
+        -0.0312,
+        0.0216
+      ]
+    },
+    "plg_qcew_datacenter_estabs": {
+      "label": "private computing infrastructure, data processing and web hosting establishments",
+      "gains": [
+        -0.0025,
+        -0.002,
+        -0.0033,
+        -0.0011
+      ],
+      "median_gain": -0.0023,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": true,
+      "coefs": [
+        -0.2842,
+        -0.3369,
+        -0.2762,
+        -0.2283
+      ]
+    },
+    "plg_qcew_utilities_estabs": {
+      "label": "private utilities establishments",
+      "gains": [
+        0.0015,
+        0.0008,
+        -0.0013,
+        -0.003
+      ],
+      "median_gain": -0.0002,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.0039,
+        -0.114,
+        -0.1453,
+        -0.1172
+      ]
+    },
+    "plg_qcew_construction_estabs": {
+      "label": "private construction establishments",
+      "gains": [
+        -0.0012,
+        -0.0005,
+        -0.0005,
+        -0.0018
+      ],
+      "median_gain": -0.0008,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": false,
+      "coefs": [
+        0.1137,
+        0.02,
+        -0.0451,
+        -0.0497
+      ]
+    },
+    "plg_qcew_manufacturing_estabs": {
+      "label": "private manufacturing establishments",
+      "gains": [
+        -0.0002,
+        -0.0001,
+        0.0004,
+        0.0002
+      ],
+      "median_gain": 0.0001,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.1906,
+        0.1352,
+        0.1289,
+        0.1592
+      ]
+    },
+    "plg_qcew_agriculture_estabs": {
+      "label": "private agriculture, forestry, fishing and hunting establishments",
+      "gains": [
+        0.0021,
+        0.0044,
+        0.003,
+        0.0042
+      ],
+      "median_gain": 0.0036,
+      "years_with_gain": 0,
+      "years_positive": 4,
+      "sign_stable": true,
+      "coefs": [
+        0.2218,
+        0.1434,
+        0.1521,
+        0.1823
+      ]
+    },
+    "plg_qcew_mining_estabs": {
+      "label": "private mining, quarrying and oil and gas extraction establishments",
+      "gains": [
+        0.0038,
+        -0.0018,
+        0.0021,
+        -0.0067
+      ],
+      "median_gain": 0.0001,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.1218,
+        -0.126,
+        -0.0979,
+        -0.1032
+      ]
+    },
+    "plg_qcew_information_estabs": {
+      "label": "private information establishments",
+      "gains": [
+        0.0004,
+        0.0,
+        -0.0011,
+        -0.0014
+      ],
+      "median_gain": -0.0006,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.0193,
+        -0.1499,
+        -0.142,
+        -0.1052
+      ]
+    },
+    "plg_qcew_professional_estabs": {
+      "label": "private professional, scientific and technical services establishments",
+      "gains": [
+        0.0004,
+        -0.0002,
+        -0.0007,
+        -0.001
+      ],
+      "median_gain": -0.0004,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        0.0368,
+        -0.0381,
+        -0.0533,
+        -0.04
+      ]
+    },
+    "plg_qcew_health_estabs": {
+      "label": "private health care and social assistance establishments",
+      "gains": [
+        0.0009,
+        -0.0015,
+        -0.0031,
+        -0.0006
+      ],
+      "median_gain": -0.001,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        0.0026,
+        -0.1172,
+        -0.1029,
+        -0.022
+      ]
+    },
+    "plg_qcew_hospitality_estabs": {
+      "label": "private accommodation and food services establishments",
+      "gains": [
+        -0.0002,
+        -0.004,
+        -0.0008,
+        -0.0013
+      ],
+      "median_gain": -0.001,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": false,
+      "coefs": [
+        0.138,
+        0.0707,
+        0.0061,
+        -0.025
+      ]
+    },
+    "plg_qcew_transport_estabs": {
+      "label": "private transportation and warehousing establishments",
+      "gains": [
+        0.0011,
+        0.0013,
+        -0.001,
+        -0.0032
+      ],
+      "median_gain": 0.0001,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": false,
+      "coefs": [
+        0.0263,
+        -0.1049,
+        -0.1638,
+        -0.138
+      ]
+    },
+    "plg_sch_systems": {
+      "label": "public school systems",
+      "gains": [
+        0.0031,
+        -0.0027,
+        -0.0022,
+        -0.0002
+      ],
+      "median_gain": -0.0012,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.0249,
+        0.0319,
+        0.0868,
+        0.0624
+      ]
+    },
+    "plg_sch_enrollment": {
+      "label": "public school enrollment",
+      "gains": [
+        0.0016,
+        -0.001,
+        -0.0009,
+        -0.0005
+      ],
+      "median_gain": -0.0007,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        0.054,
+        0.0385,
+        -0.0292,
+        -0.004
+      ]
+    },
+    "plg_sch_per_pupil": {
+      "label": "school spending per pupil",
+      "gains": [
+        0.0012,
+        0.0004,
+        0.001,
+        0.0012
+      ],
+      "median_gain": 0.0011,
+      "years_with_gain": 0,
+      "years_positive": 4,
+      "sign_stable": true,
+      "coefs": [
+        0.1855,
+        0.0851,
+        0.113,
+        0.1363
+      ]
+    },
+    "plg_sch_local_share": {
+      "label": "share of school revenue from local sources",
+      "gains": [
+        0.0029,
+        -0.0034,
+        -0.0019,
+        -0.0004
+      ],
+      "median_gain": -0.0011,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        0.0642,
+        0.0753,
+        0.0237,
+        -0.0127
+      ]
+    },
+    "plg_sch_state_share": {
+      "label": "share of school revenue from the state",
+      "gains": [
+        0.0013,
+        -0.0011,
+        -0.0003,
+        0.0
+      ],
+      "median_gain": -0.0001,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        -0.0139,
+        -0.0299,
+        -0.0041,
+        0.0282
+      ]
+    },
+    "plg_sch_federal_share": {
+      "label": "share of school revenue from the federal government",
+      "gains": [
+        0.0028,
+        -0.0016,
+        -0.0008,
+        -0.0018
+      ],
+      "median_gain": -0.0012,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.2027,
+        -0.1078,
+        -0.0819,
+        -0.094
+      ]
+    },
+    "plg_sch_balance_share": {
+      "label": "school revenue left after spending, as a share of revenue (negative when spending was higher)",
+      "gains": [
+        -0.0003,
+        0.0002,
+        0.0019,
+        -0.004
+      ],
+      "median_gain": -0.0,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.1265,
+        0.1036,
+        0.0841,
+        0.1117
+      ]
+    },
+    "sca_economic_connectedness": {
+      "label": "economic connectedness (Social Capital Atlas)",
+      "gains": [
+        0.0016,
+        -0.0015,
+        -0.0014,
+        -0.0049
+      ],
+      "median_gain": -0.0014,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.0157,
+        -0.0526,
+        -0.1184,
+        -0.0908
+      ]
+    },
+    "sca_clustering": {
+      "label": "friendship network clustering (Social Capital Atlas)",
+      "gains": [
+        0.0037,
+        -0.0058,
+        -0.0018,
+        0.0016
+      ],
+      "median_gain": -0.0001,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.0882,
+        -0.1547,
+        -0.0886,
+        -0.0453
+      ]
+    },
+    "sca_support_ratio": {
+      "label": "share of friendships with mutual support (Social Capital Atlas)",
+      "gains": [
+        -0.0078,
+        0.0025,
+        0.0001,
+        -0.0063
+      ],
+      "median_gain": -0.0031,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        0.2487,
+        0.1767,
+        0.2253,
+        0.2451
+      ]
+    },
+    "sca_volunteering_rate": {
+      "label": "share of users in volunteering or activism groups (Social Capital Atlas)",
+      "gains": [
+        0.0007,
+        -0.0051,
+        -0.0032,
+        -0.0018
+      ],
+      "median_gain": -0.0025,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        0.1723,
+        0.1959,
+        0.1335,
+        0.0999
+      ]
+    },
+    "sca_civic_orgs": {
+      "label": "density of civic organization pages, as published (Social Capital Atlas)",
+      "gains": [
+        0.0022,
+        -0.0001,
+        0.0002,
+        0.0003
+      ],
+      "median_gain": 0.0003,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        0.0358,
+        0.0406,
+        0.043,
+        0.0511
+      ]
+    },
+    "plg_svi_overall": {
+      "label": "social vulnerability, overall percentile rank",
+      "gains": [
+        0.0077,
+        -0.0041,
+        -0.0018,
+        -0.0028
+      ],
+      "median_gain": -0.0023,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.1675,
+        -0.2498,
+        -0.193,
+        -0.1724
+      ]
+    },
+    "plg_svi_socioeconomic": {
+      "label": "social vulnerability, socioeconomic status percentile rank",
+      "gains": [
+        0.0059,
+        0.0034,
+        0.0033,
+        -0.0049
+      ],
+      "median_gain": 0.0033,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        -0.1532,
+        -0.1978,
+        -0.218,
+        -0.2327
+      ]
+    },
+    "plg_svi_household": {
+      "label": "social vulnerability, household characteristics percentile rank",
+      "gains": [
+        0.0052,
+        -0.0107,
+        -0.0013,
+        -0.0022
+      ],
+      "median_gain": -0.0018,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": true,
+      "coefs": [
+        -0.1142,
+        -0.179,
+        -0.0866,
+        -0.0795
+      ]
+    },
+    "plg_svi_housing_transport": {
+      "label": "social vulnerability, housing type and transportation percentile rank",
+      "gains": [
+        0.0027,
+        -0.0038,
+        -0.004,
+        0.0
+      ],
+      "median_gain": -0.0019,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        -0.0599,
+        -0.11,
+        -0.0631,
+        0.0103
+      ]
+    },
+    "st_no_county_zoning": {
+      "label": "state where county governments do not zone",
+      "gains": [
+        0.0015,
+        0.0015,
+        0.0015,
+        0.0029
+      ],
+      "median_gain": 0.0015,
+      "years_with_gain": 0,
+      "years_positive": 4,
+      "sign_stable": false,
+      "coefs": [
+        0.0327,
+        -0.0345,
+        -0.0326,
+        -0.0684
+      ]
+    },
+    "st_county_zoning_power": {
+      "label": "zoning power state law gives counties (0 none, 1 restricted, 2 unrestricted)",
+      "gains": [
+        0.0025,
+        -0.0014,
+        -0.0016,
+        -0.0003
+      ],
+      "median_gain": -0.0008,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        -0.0631,
+        -0.0411,
+        -0.0428,
+        0.0068
+      ]
+    },
+    "st_union_members_pct": {
+      "label": "union members, share of the state's wage and salary workers, 2024",
+      "gains": [
+        0.004,
+        -0.0059,
+        0.0018,
+        0.0013
+      ],
+      "median_gain": 0.0015,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        0.1444,
+        0.0853,
+        0.0632,
+        0.121
+      ]
+    },
+    "st_union_represented_pct": {
+      "label": "workers a union contract covers, share of the state's wage and salary workers, 2024",
+      "gains": [
+        0.0047,
+        -0.0066,
+        0.0024,
+        0.0019
+      ],
+      "median_gain": 0.0022,
+      "years_with_gain": 0,
+      "years_positive": 3,
+      "sign_stable": true,
+      "coefs": [
+        0.1672,
+        0.105,
+        0.0766,
+        0.1353
+      ]
+    },
+    "plg_drought_d1_mean": {
+      "label": "average percent of area in moderate drought or worse, 2020-2024",
+      "gains": [
+        -0.0014,
+        -0.0007,
+        -0.0008,
+        -0.0003
+      ],
+      "median_gain": -0.0008,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": false,
+      "coefs": [
+        0.115,
+        0.0192,
+        -0.0404,
+        -0.0294
+      ]
+    },
+    "plg_drought_d2_weeks": {
+      "label": "share of weeks with half the county in severe drought, 2020-2024",
+      "gains": [
+        -0.0018,
+        0.0,
+        -0.0006,
+        0.0004
+      ],
+      "median_gain": -0.0003,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        0.1114,
+        0.018,
+        -0.0199,
+        -0.0
+      ]
+    },
+    "plg_water_withdrawal_density": {
+      "label": "freshwater withdrawals per square mile, million gallons a day",
+      "gains": [
+        -0.0076,
+        -0.002,
+        -0.0003,
+        -0.0001
+      ],
+      "median_gain": -0.0011,
+      "years_with_gain": 0,
+      "years_positive": 0,
+      "sign_stable": false,
+      "coefs": [
+        0.1425,
+        0.0699,
+        0.0171,
+        -0.0051
+      ]
+    },
+    "plg_water_groundwater_share": {
+      "label": "groundwater share of freshwater withdrawals",
+      "gains": [
+        0.0021,
+        -0.0005,
+        -0.0011,
+        0.0005
+      ],
+      "median_gain": 0.0,
+      "years_with_gain": 0,
+      "years_positive": 2,
+      "sign_stable": true,
+      "coefs": [
+        -0.0303,
+        -0.0411,
+        -0.0339,
+        -0.0278
+      ]
+    },
+    "plg_water_irrigation_share": {
+      "label": "irrigation share of freshwater withdrawals",
+      "gains": [
+        -0.0006,
+        -0.0022,
+        -0.0007,
+        0.0007
+      ],
+      "median_gain": -0.0006,
+      "years_with_gain": 0,
+      "years_positive": 1,
+      "sign_stable": false,
+      "coefs": [
+        0.0316,
+        -0.0429,
+        -0.0632,
+        -0.0586
+      ]
+    }
+  },
+  "shortlist": [
+    "noaa_temp_mean_f",
+    "noaa_heating_dd",
+    "plg_acsm_built_pre1960",
+    "plg_fec_small_share",
+    "bps_sf_units_per_1k",
+    "bps_units_per_1k"
+  ],
+  "trials": [
+    {
+      "candidate": "noaa_temp_mean_f",
+      "years": {
+        "2022": {
+          "n": 2779,
+          "events": 62,
+          "auc_champion": 0.7606,
+          "auc_challenger": 0.7617,
+          "auc_gain": 0.0011,
+          "ece_champion": 0.013484846367981038,
+          "ece_challenger": 0.013379692043848214,
+          "coef_candidate": -0.3397
+        },
+        "2023": {
+          "n": 2717,
+          "events": 56,
+          "auc_champion": 0.7109,
+          "auc_challenger": 0.7165,
+          "auc_gain": 0.0055,
+          "ece_champion": 0.003414274976527733,
+          "ece_challenger": 0.0034216297424052803,
+          "coef_candidate": -0.2953
+        },
+        "2024": {
+          "n": 2661,
+          "events": 53,
+          "auc_champion": 0.7324,
+          "auc_challenger": 0.746,
+          "auc_gain": 0.0136,
+          "ece_champion": 0.0047421620647136,
+          "ece_challenger": 0.004492635124323537,
+          "coef_candidate": -0.297
+        },
+        "2025": {
+          "n": 2608,
+          "events": 43,
+          "auc_champion": 0.7356,
+          "auc_challenger": 0.7464,
+          "auc_gain": 0.0108,
+          "ece_champion": 0.008230598004275022,
+          "ece_challenger": 0.008445026193886502,
+          "coef_candidate": -0.3359
+        }
+      },
+      "years_with_gain": 2,
+      "median_auc_gain": 0.0082,
+      "best_control_gain": 0.0018,
+      "years_calibrated": {
+        "champion": 4,
+        "challenger": 4
+      },
+      "candidate_sign_stable": true,
+      "pool_signs_lost": [],
+      "checks": {
+        "gain": false,
+        "calibration": true,
+        "controls": true,
+        "signs": true
+      },
+      "promote": false
+    },
+    {
+      "candidate": "noaa_heating_dd",
+      "years": {
+        "2022": {
+          "n": 2779,
+          "events": 62,
+          "auc_champion": 0.7606,
+          "auc_challenger": 0.7621,
+          "auc_gain": 0.0015,
+          "ece_champion": 0.013484846367981038,
+          "ece_challenger": 0.013402262979968308,
+          "coef_candidate": 0.3201
+        },
+        "2023": {
+          "n": 2717,
+          "events": 56,
+          "auc_champion": 0.7109,
+          "auc_challenger": 0.714,
+          "auc_gain": 0.0031,
+          "ece_champion": 0.003414274976527733,
+          "ece_challenger": 0.0035617902528427767,
+          "coef_candidate": 0.278
+        },
+        "2024": {
+          "n": 2661,
+          "events": 53,
+          "auc_champion": 0.7324,
+          "auc_challenger": 0.7441,
+          "auc_gain": 0.0117,
+          "ece_champion": 0.0047421620647136,
+          "ece_challenger": 0.004528544185867358,
+          "coef_candidate": 0.2709
+        },
+        "2025": {
+          "n": 2608,
+          "events": 43,
+          "auc_champion": 0.7356,
+          "auc_challenger": 0.7474,
+          "auc_gain": 0.0118,
+          "ece_champion": 0.008230598004275022,
+          "ece_challenger": 0.008444876941579107,
+          "coef_candidate": 0.3035
+        }
+      },
+      "years_with_gain": 2,
+      "median_auc_gain": 0.0074,
+      "best_control_gain": 0.0019,
+      "years_calibrated": {
+        "champion": 4,
+        "challenger": 4
+      },
+      "candidate_sign_stable": true,
+      "pool_signs_lost": [
+        "in_ag_support_est_share"
+      ],
+      "checks": {
+        "gain": false,
+        "calibration": true,
+        "controls": true,
+        "signs": false
+      },
+      "promote": false
+    },
+    {
+      "candidate": "plg_acsm_built_pre1960",
+      "years": {
+        "2022": {
+          "n": 2779,
+          "events": 62,
+          "auc_champion": 0.7606,
+          "auc_challenger": 0.7645,
+          "auc_gain": 0.0039,
+          "ece_champion": 0.013484846367981038,
+          "ece_challenger": 0.013904053709143433,
+          "coef_candidate": 0.4087
+        },
+        "2023": {
+          "n": 2717,
+          "events": 56,
+          "auc_champion": 0.7109,
+          "auc_challenger": 0.7295,
+          "auc_gain": 0.0185,
+          "ece_champion": 0.003414274976527733,
+          "ece_challenger": 0.004059938653766126,
+          "coef_candidate": 0.3127
+        },
+        "2024": {
+          "n": 2661,
+          "events": 53,
+          "auc_champion": 0.7324,
+          "auc_challenger": 0.7427,
+          "auc_gain": 0.0103,
+          "ece_champion": 0.0047421620647136,
+          "ece_challenger": 0.0046132816084128985,
+          "coef_candidate": 0.3286
+        },
+        "2025": {
+          "n": 2608,
+          "events": 43,
+          "auc_champion": 0.7356,
+          "auc_challenger": 0.7282,
+          "auc_gain": -0.0074,
+          "ece_champion": 0.008230598004275022,
+          "ece_challenger": 0.008101197069781112,
+          "coef_candidate": 0.3466
+        }
+      },
+      "years_with_gain": 2,
+      "median_auc_gain": 0.0071,
+      "best_control_gain": 0.0005,
+      "years_calibrated": {
+        "champion": 4,
+        "challenger": 4
+      },
+      "candidate_sign_stable": true,
+      "pool_signs_lost": [
+        "in_ag_support_est_share",
+        "in_pop_growth_5y"
+      ],
+      "checks": {
+        "gain": false,
+        "calibration": true,
+        "controls": true,
+        "signs": false
+      },
+      "promote": false
+    },
+    {
+      "candidate": "plg_fec_small_share",
+      "years": {
+        "2022": {
+          "n": 2779,
+          "events": 62,
+          "auc_champion": 0.7606,
+          "auc_challenger": 0.767,
+          "auc_gain": 0.0064,
+          "ece_champion": 0.013484846367981038,
+          "ece_challenger": 0.012659860352098038,
+          "coef_candidate": 0.1413
+        },
+        "2023": {
+          "n": 2717,
+          "events": 56,
+          "auc_champion": 0.7109,
+          "auc_challenger": 0.7161,
+          "auc_gain": 0.0052,
+          "ece_champion": 0.003414274976527733,
+          "ece_challenger": 0.003151958838212761,
+          "coef_candidate": 0.2167
+        },
+        "2024": {
+          "n": 2661,
+          "events": 53,
+          "auc_champion": 0.7324,
+          "auc_challenger": 0.7444,
+          "auc_gain": 0.012,
+          "ece_champion": 0.0047421620647136,
+          "ece_challenger": 0.004794251288951059,
+          "coef_candidate": 0.2129
+        },
+        "2025": {
+          "n": 2608,
+          "events": 43,
+          "auc_champion": 0.7356,
+          "auc_challenger": 0.7341,
+          "auc_gain": -0.0015,
+          "ece_champion": 0.008230598004275022,
+          "ece_challenger": 0.008559656508566379,
+          "coef_candidate": 0.2487
+        }
+      },
+      "years_with_gain": 1,
+      "median_auc_gain": 0.0058,
+      "best_control_gain": 0.0007,
+      "years_calibrated": {
+        "champion": 4,
+        "challenger": 4
+      },
+      "candidate_sign_stable": true,
+      "pool_signs_lost": [],
+      "checks": {
+        "gain": false,
+        "calibration": true,
+        "controls": true,
+        "signs": true
+      },
+      "promote": false
+    },
+    {
+      "candidate": "bps_sf_units_per_1k",
+      "years": {
+        "2022": {
+          "n": 2779,
+          "events": 62,
+          "auc_champion": 0.7606,
+          "auc_challenger": 0.7703,
+          "auc_gain": 0.0097,
+          "ece_champion": 0.013484846367981038,
+          "ece_challenger": 0.01277219113605866,
+          "coef_candidate": 0.1593
+        },
+        "2023": {
+          "n": 2717,
+          "events": 56,
+          "auc_champion": 0.7109,
+          "auc_challenger": 0.7089,
+          "auc_gain": -0.0021,
+          "ece_champion": 0.003414274976527733,
+          "ece_challenger": 0.00305239269393684,
+          "coef_candidate": 0.2725
+        },
+        "2024": {
+          "n": 2661,
+          "events": 53,
+          "auc_champion": 0.7324,
+          "auc_challenger": 0.7332,
+          "auc_gain": 0.0008,
+          "ece_champion": 0.0047421620647136,
+          "ece_challenger": 0.004726956003382002,
+          "coef_candidate": 0.2268
+        },
+        "2025": {
+          "n": 2608,
+          "events": 43,
+          "auc_champion": 0.7356,
+          "auc_challenger": 0.7462,
+          "auc_gain": 0.0106,
+          "ece_champion": 0.008230598004275022,
+          "ece_challenger": 0.008184077686898232,
+          "coef_candidate": 0.2084
+        }
+      },
+      "years_with_gain": 1,
+      "median_auc_gain": 0.0053,
+      "best_control_gain": 0.0002,
+      "years_calibrated": {
+        "champion": 4,
+        "challenger": 4
+      },
+      "candidate_sign_stable": true,
+      "pool_signs_lost": [
+        "margin"
+      ],
+      "checks": {
+        "gain": false,
+        "calibration": true,
+        "controls": true,
+        "signs": false
+      },
+      "promote": false
+    },
+    {
+      "candidate": "bps_units_per_1k",
+      "years": {
+        "2022": {
+          "n": 2779,
+          "events": 62,
+          "auc_champion": 0.7606,
+          "auc_challenger": 0.7683,
+          "auc_gain": 0.0077,
+          "ece_champion": 0.013484846367981038,
+          "ece_challenger": 0.012793120208089816,
+          "coef_candidate": 0.1687
+        },
+        "2023": {
+          "n": 2717,
+          "events": 56,
+          "auc_champion": 0.7109,
+          "auc_challenger": 0.7082,
+          "auc_gain": -0.0028,
+          "ece_champion": 0.003414274976527733,
+          "ece_challenger": 0.002731844496798042,
+          "coef_candidate": 0.2556
+        },
+        "2024": {
+          "n": 2661,
+          "events": 53,
+          "auc_champion": 0.7324,
+          "auc_challenger": 0.7347,
+          "auc_gain": 0.0022,
+          "ece_champion": 0.0047421620647136,
+          "ece_challenger": 0.0046781864012133256,
+          "coef_candidate": 0.2145
+        },
+        "2025": {
+          "n": 2608,
+          "events": 43,
+          "auc_champion": 0.7356,
+          "auc_challenger": 0.7477,
+          "auc_gain": 0.0121,
+          "ece_champion": 0.008230598004275022,
+          "ece_challenger": 0.00822121707682464,
+          "coef_candidate": 0.2056
+        }
+      },
+      "years_with_gain": 1,
+      "median_auc_gain": 0.005,
+      "best_control_gain": 0.0011,
+      "years_calibrated": {
+        "champion": 4,
+        "challenger": 4
+      },
+      "candidate_sign_stable": true,
+      "pool_signs_lost": [
+        "margin"
+      ],
+      "checks": {
+        "gain": false,
+        "calibration": true,
+        "controls": true,
+        "signs": false
+      },
+      "promote": false
+    }
+  ],
+  "passers": [],
+  "bundles": {
+    "pool alone": {
+      "n_variables": 20,
+      "auc": {
+        "2022": 0.7606,
+        "2023": 0.7109,
+        "2024": 0.7324,
+        "2025": 0.7356,
+        "2026": 0.7486
+      },
+      "median_test_auc": 0.734,
+      "confirmation_auc": 0.7486
+    },
+    "pool + shortlist": {
+      "n_variables": 26,
+      "auc": {
+        "2022": 0.7834,
+        "2023": 0.7332,
+        "2024": 0.7625,
+        "2025": 0.7495,
+        "2026": 0.7345
+      },
+      "median_test_auc": 0.756,
+      "confirmation_auc": 0.7345
+    },
+    "pool + every eligible variable (L2)": {
+      "n_variables": 336,
+      "auc": {
+        "2022": 0.7354,
+        "2023": 0.7344,
+        "2024": 0.7109,
+        "2025": 0.5994,
+        "2026": 0.6648
+      },
+      "median_test_auc": 0.7226,
+      "confirmation_auc": 0.6648
+    },
+    "pool + every eligible variable (L1)": {
+      "n_variables": 336,
+      "auc": {
+        "2022": 0.7654,
+        "2023": 0.7315,
+        "2024": 0.7416,
+        "2025": 0.7054,
+        "2026": 0.727
+      },
+      "median_test_auc": 0.7365,
+      "confirmation_auc": 0.727,
+      "l1_kept_last_year": 16
+    }
+  }
+}
