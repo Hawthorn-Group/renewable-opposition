@@ -1,6 +1,6 @@
 # Opposition groups over time and by county
 
-`scripts/opposition_groups.py` follows each local opposition group over time and lists the opposition groups on record in or next to each county (see Tiers). For a project, a county's rows show which groups are on record in or near that county, and since when. It is the renewables counterpart of the data center tracker in pricephillips/data-centers (`opposition_groups.py`, `docs/opposition_groups.md` there, added December 3, 2026). The code is this repository's own. Its output files (see Files) share the data center column format, so each repository can read the other's. The build (`build_seed_outputs.py`) writes them every time it runs. The script downloads nothing; it reads only files already in the repository.
+`scripts/opposition_groups.py` follows each local opposition group over time and lists the opposition groups on record in or next to each county (see Tiers). For a project, a county's rows show which groups are on record in or near that county, and since when. It is the renewables counterpart of the data center tracker in Hawthorn-Group/data-centers (`opposition_groups.py`, `docs/opposition_groups.md` there, added December 3, 2026). The code is this repository's own. Its output files (see Files) share the data center column format, so each repository can read the other's. The build (`build_seed_outputs.py`) writes them every time it runs. The script downloads nothing; it reads only files already in the repository.
 
 ## What a group is
 
@@ -10,7 +10,7 @@ A group counts only on a dated record with a source. The records come from three
 
 - published contested projects that name the group and carry a `group_sources` URL;
 - rows of `data/review/group_candidates.csv` whose source was opened or archived, with the county and date taken from the contested project they name;
-- data center records from pricephillips/data-centers (`data/reference/data_center_events.csv`). A data center record about a whole state places no county.
+- data center records from Hawthorn-Group/data-centers (`data/reference/data_center_events.csv`). A data center record about a whole state places no county.
 
 A record with no date is not counted.
 

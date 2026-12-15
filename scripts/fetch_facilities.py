@@ -64,7 +64,7 @@ EIA_INDEX = "https://www.eia.gov/electricity/data/eia860m/"
 USWTDB_URL = "https://energy.usgs.gov/uswtdb/assets/data/uswtdbCSV.zip"
 USPVDB_URL = "https://energy.usgs.gov/uspvdb/assets/data/uspvdbCSV.zip"
 USER_AGENT = ("renewable-opposition-pipeline/0.1 "
-              "(research; contact: github.com/pricephillips/renewable-opposition)")
+              "(research; contact: github.com/Hawthorn-Group/renewable-opposition)")
 
 FIELDS = ["facility_id", "source", "release", "plant_id", "eia_plant_id", "name", "operator",
           "state", "county", "county_fips", "technology", "status", "status_detail",

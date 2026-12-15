@@ -110,7 +110,7 @@ SESSION = requests.Session()
 SESSION.headers.update({
     "User-Agent": (
         "renewable-opposition-pipeline/0.1 "
-        "(research; contact: github.com/pricephillips/renewable-opposition)"
+        "(research; contact: github.com/Hawthorn-Group/renewable-opposition)"
     )
 })
 

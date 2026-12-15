@@ -33,7 +33,7 @@ source says anything about opposition.
 
 The data center platform already reads the same two sources for data centers
 (`fetch_osm_facilities.py` and `fetch_faa_obstruction.py` in
-`pricephillips/data-centers`). Its FAA reader skips the wind turbine regions,
+`Hawthorn-Group/data-centers`). Its FAA reader skips the wind turbine regions,
 which are the ones this scout reads. No code is shared or copied between the
 two.
 

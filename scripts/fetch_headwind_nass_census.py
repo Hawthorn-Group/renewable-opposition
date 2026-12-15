@@ -52,7 +52,7 @@ VALUE = "AG LAND, INCL BUILDINGS - ASSET VALUE, MEASURED IN $ / ACRE"
 GUARD_YEARS, MIN_COUNTIES = (2012, 2017, 2022), 2500
 FIELDS = ["county_fips", "year", "cropland_acres", "cropland_share", "land_value_per_acre"]
 USER_AGENT = ("renewable-opposition-pipeline/0.1 "
-              "(research; contact: github.com/pricephillips/renewable-opposition)")
+              "(research; contact: github.com/Hawthorn-Group/renewable-opposition)")
 
 
 def _num(v: str) -> float | None:

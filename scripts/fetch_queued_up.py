@@ -73,7 +73,7 @@ WORKBOOK_LINK = re.compile(r"https://eta-publications\.lbl\.gov/sites/default/fi
                            r"[\w.-]*queue[\w.-]*thru(\d{4})\.xlsx", re.I)
 EDITION_LINK = re.compile(r'href="((?:https://emp\.lbl\.gov)?/publications/queued-(\d{4})-edition[\w-]*)"', re.I)
 USER_AGENT = ("renewable-opposition-pipeline/0.1 "
-              "(research; contact: github.com/pricephillips/renewable-opposition)")
+              "(research; contact: github.com/Hawthorn-Group/renewable-opposition)")
 LICENSE = "CC BY 4.0 (Lawrence Berkeley National Laboratory and GridTracker)"
 
 SHEET_SUFFIX = "Complete Queue Data"

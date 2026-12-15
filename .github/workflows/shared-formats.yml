@@ -1,6 +1,6 @@
 name: Shared formats
 
-# Keeps the formats shared with pricephillips/data-centers in step. One weekly
+# Keeps the formats shared with Hawthorn-Group/data-centers in step. One weekly
 # run checks both pins, since both read the same sibling with the same token
 # (2026-11-24; this replaced variable-format.yml and brief-format.yml, which ran
 # six minutes apart every Monday):
@@ -76,7 +76,7 @@ jobs:
         run: |
           fetch() {  # fetch <path on data-centers> <file> <output name>
             if gh api -H "Accept: application/vnd.github.raw" \
-                 "repos/pricephillips/data-centers/contents/$1?ref=main" \
+                 "repos/Hawthorn-Group/data-centers/contents/$1?ref=main" \
                  > "$RUNNER_TEMP/$2" 2> "$RUNNER_TEMP/$2.err"; then
               echo "$3=true" >> "$GITHUB_OUTPUT"
             else

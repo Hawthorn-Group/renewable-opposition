@@ -1,6 +1,6 @@
 # Project outcome model
 
-`scripts/project_outcome_model.py` asks which recorded traits of past contested projects go with a confirmed block rather than a confirmed advance. It is the renewables counterpart of `outcome_model.py` in pricephillips/data-centers. Price asked on 2026-12-08 for the renewables model to be built out with the data center one as the template. The code is this repository's own. The outputs use the data center model's format: the metrics keys `n`, `n_blocked`, `roc_auc` (with `p50`), `brier_skill` and `ece`, and the prediction columns `project_id`, `label_blocked` and `oof_pred_blocked`.
+`scripts/project_outcome_model.py` asks which recorded traits of past contested projects go with a confirmed block rather than a confirmed advance. It is the renewables counterpart of `outcome_model.py` in Hawthorn-Group/data-centers. Price asked on 2026-12-08 for the renewables model to be built out with the data center one as the template. The code is this repository's own. The outputs use the data center model's format: the metrics keys `n`, `n_blocked`, `roc_auc` (with `p50`), `brier_skill` and `ece`, and the prediction columns `project_id`, `label_blocked` and `oof_pred_blocked`.
 
 ## What is fixed in advance
 

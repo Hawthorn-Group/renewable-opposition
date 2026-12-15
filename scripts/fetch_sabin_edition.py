@@ -66,7 +66,7 @@ FILES = {
     "sabin_2026_09_landing_html": (LANDING_URL, ".html", (b"<!DOCTYPE", b"<!doctype", b"<html")),
 }
 USER_AGENT = ("renewable-opposition-pipeline/0.1 "
-              "(research; contact: github.com/pricephillips/renewable-opposition)")
+              "(research; contact: github.com/Hawthorn-Group/renewable-opposition)")
 
 
 def looks_right(data: bytes, starts: tuple[bytes, ...]) -> bool:

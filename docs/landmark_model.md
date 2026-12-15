@@ -1,6 +1,6 @@
 # Landmark model
 
-`scripts/landmark_model.py` is an early warning for pending projects. It asks one question: given a project still undecided some number of days after it was announced, how often were projects like it blocked? It is the renewables counterpart of `landmark_model.py` in pricephillips/data-centers. Price asked on 2026-12-08 for the renewables model to be built out with the data center one as the template. The code is this repository's own. The design is carried over unchanged and fixed in `config/landmark_registration.json`, which was committed before any fit.
+`scripts/landmark_model.py` is an early warning for pending projects. It asks one question: given a project still undecided some number of days after it was announced, how often were projects like it blocked? It is the renewables counterpart of `landmark_model.py` in Hawthorn-Group/data-centers. Price asked on 2026-12-08 for the renewables model to be built out with the data center one as the template. The code is this repository's own. The design is carried over unchanged and fixed in `config/landmark_registration.json`, which was committed before any fit.
 
 ## How it works
 

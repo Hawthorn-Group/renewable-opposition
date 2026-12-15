@@ -17,7 +17,7 @@ their packets go in `.packets/verify-<date>/`, which is not committed.
 
 ## 0. Setup
 
-Start from `main` of `pricephillips/renewable-opposition` on a new branch
+Start from `main` of `Hawthorn-Group/renewable-opposition` on a new branch
 named `claude/verify-<date>`:
 
 ```

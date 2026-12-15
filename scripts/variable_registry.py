@@ -2,7 +2,7 @@
 """
 scripts/variable_registry.py
 
-The variable registry here (spec 033 in pricephillips/data-centers, US5):
+The variable registry here (spec 033 in Hawthorn-Group/data-centers, US5):
 one JSON manifest per county or state variable under
 config/variables/<id>.json, in the format data-centers uses. How an entry is
 read, keyed, filtered, copied from state to county, transformed and bounded
@@ -191,7 +191,7 @@ def lock_problems(root: Path = ROOT) -> list[str]:
             continue
         if got != lock.get(key):
             probs.append(f"{LOCK}: {key} {lock.get(key)} but {rel} is {got}; copy the file from "
-                         "pricephillips/data-centers, or bump the lock there and here together")
+                         "Hawthorn-Group/data-centers, or bump the lock there and here together")
     return probs
 
 
@@ -199,7 +199,7 @@ LOCK_KEYS = ("format_version", "schema_sha256", "core_sha256")
 
 
 def compare_lock(root: Path, other: Path) -> list[str]:
-    """Differences between this repository's lock and pricephillips/data-centers'
+    """Differences between this repository's lock and Hawthorn-Group/data-centers'
     (shared-formats.yml fetches it), plus this repository's own lock problems."""
     probs = lock_problems(root)
     try:

@@ -374,7 +374,7 @@ CREATE TABLE headline_history (
 );
 
 -- Registered county and state variables (config/variables/*.json, read by
--- scripts/variable_registry.py; spec 033 in pricephillips/data-centers):
+-- scripts/variable_registry.py; spec 033 in Hawthorn-Group/data-centers):
 -- outside measures of a county, such as census figures, never a count of
 -- this repository's own records. Only public and client entries that pass
 -- variable_registry.py --check are loaded. A state-basis variable gives each

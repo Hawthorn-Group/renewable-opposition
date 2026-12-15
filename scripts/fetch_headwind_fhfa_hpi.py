@@ -36,7 +36,7 @@ FIRST_YEAR, GUARD_YEARS, MIN_COUNTIES = 2000, range(2008, 2023), 2500
 FIELDS = ["county_fips", "year", "hpi", "hpi_growth_5y"]
 HEADER = ("FIPS code", "Year", "HPI")
 USER_AGENT = ("renewable-opposition-pipeline/0.1 "
-              "(research; contact: github.com/pricephillips/renewable-opposition)")
+              "(research; contact: github.com/Hawthorn-Group/renewable-opposition)")
 
 
 def build(sheet_rows) -> list[dict]:

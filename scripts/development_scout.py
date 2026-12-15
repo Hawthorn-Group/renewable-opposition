@@ -99,7 +99,7 @@ WORKLIST_PATH = ROOT / "data" / "review" / "development_worklist.csv"
 RESOLUTIONS_PATH = ROOT / "data" / "review" / "development_resolutions.csv"
 LOG_PATH = ROOT / "data" / "review" / "verification_log.csv"
 USER_AGENT = ("renewable-opposition-pipeline/0.1 "
-              "(research; contact: github.com/pricephillips/renewable-opposition)")
+              "(research; contact: github.com/Hawthorn-Group/renewable-opposition)")
 
 FIELDS = ["signal_id", "source", "technology", "stage", "name", "sponsor", "description", "state",
           "county_fips", "counties_fips", "latitude", "longitude", "structures", "cranes", "met_towers",

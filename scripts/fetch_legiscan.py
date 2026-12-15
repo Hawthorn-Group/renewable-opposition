@@ -23,7 +23,7 @@ How it keeps the work small (three steps, cheapest first):
 A quiet week costs one query. No Claude run is started: the leads wait for a
 reviewer like any other intake lead.
 
-The key's monthly allowance is shared with pricephillips/data-centers, whose
+The key's monthly allowance is shared with Hawthorn-Group/data-centers, whose
 weekly bill sync uses the same LegiScan account. Two guards keep this feed from
 wasting it: a run stops at run_query_cap queries (config/legiscan.json), and
 the first time LegiScan answers that the monthly limit is reached, the run
@@ -75,7 +75,7 @@ LEADS_PATH = REVIEW_DIR / "state_bill_leads.csv"
 SESSIONS_PATH = ROOT / "data" / "reference" / "legiscan_sessions.csv"
 KEY_ENV = "LEGISCAN_API_KEY"
 USER_AGENT = ("renewable-opposition-pipeline/0.1 "
-              "(research; contact: github.com/pricephillips/renewable-opposition)")
+              "(research; contact: github.com/Hawthorn-Group/renewable-opposition)")
 TIMEOUT_S = 90
 RETRY_STATUSES = (429, 500, 502, 503, 504)
 BACKOFF_S = (10, 30)
