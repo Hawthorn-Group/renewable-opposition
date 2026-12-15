@@ -46,7 +46,10 @@ only some of the votes behind it. data/review/local_votes_read.csv holds
 votes a drafting agent read in minutes, ordinances or news reports and a
 blind reviewer confirmed, each with its own quote and source. When a record
 has read votes, they replace the votes parsed from its text, so one vote
-is never counted twice. Their date_basis is "source_day" (the source names
+is never counted twice. A read vote may also name no record (record_id
+blank, record_kind "county_vote"): a vote found in a county's or town's own
+minutes on a matter the published records do not hold yet. It needs its
+county_fips and replaces nothing. Their date_basis is "source_day" (the source names
 the day) or "source_month_end" (only the month), and from_field is
 "source_read".
 
@@ -388,8 +391,10 @@ def read_votes(read: list[dict], kinds: dict) -> list[dict]:
     out = []
     for r in read:
         rid = r.get("record_id", "")
-        if rid not in kinds:
+        if rid and rid not in kinds:
             raise ValueError(f"local_votes_read {r.get('read_id')}: record {rid!r} is not published")
+        if not rid and not re.fullmatch(r"\d{5}", r.get("county_fips", "")):
+            raise ValueError(f"local_votes_read {r.get('read_id')}: a vote with no record needs its county_fips")
         if not (r.get("quote") and r.get("source_url") and r.get("reviewer")):
             raise ValueError(f"local_votes_read {r.get('read_id')}: quote, source_url and reviewer are required")
         if r.get("direction") not in DIRECTIONS or r.get("body_class") not in BODY_CLASSES:
@@ -398,7 +403,7 @@ def read_votes(read: list[dict], kinds: dict) -> list[dict]:
             raise ValueError(f"local_votes_read {r.get('read_id')}: date_basis must be day or month_end")
         against = r.get("votes_against", "")
         out.append({"act_id": _act_id(rid, r["body"].lower(), r["quote"]), "record_id": rid,
-                    "record_kind": kinds[rid], "state": r.get("state", ""), "county_fips": r.get("county_fips", ""),
+                    "record_kind": kinds[rid] if rid else "county_vote", "state": r.get("state", ""), "county_fips": r.get("county_fips", ""),
                     "technology": r.get("technology", ""), "kind": "body_vote", "body": r["body"],
                     "body_class": r["body_class"], "votes_for": r.get("votes_for", ""), "votes_against": against,
                     "unanimous": r.get("unanimous", ""), "split": int(against not in ("", "0")),
@@ -415,7 +420,7 @@ def build(projects: list[dict], restrictions: list[dict], read: list[dict] = ())
              for r in restrictions]
     latest = _latest([d for _, _, d in recs])
     rows = read_votes(read, {rec.get("id", ""): kind for rec, kind, _ in recs})
-    replaced = {r["record_id"] for r in rows}
+    replaced = {r["record_id"] for r in rows if r["record_id"]}
     for rec, kind, date in recs:
         if rec.get("id", "") not in replaced:
             rows += votes_in(rec, kind, date, latest)
@@ -500,7 +505,19 @@ def selftest() -> int:
     print(("PASS " if ok else "FAIL ") + "a read vote on an unpublished record is an error")
     if not ok:
         bad.append("unpublished")
-    print(f"{len(cases) + 3 - len(bad)}/{len(cases) + 3} passed")
+    county = [dict(read[0], read_id="read_2", record_id="")]
+    rows = build([{"id": "c1", "state": "OH", "event_date_text": "2024-05", "source_url": "https://x.example/1",
+                   "description": "Trustees voted 3-0 to oppose the wind farm."}], [], county)
+    ok = len(rows) == 2 and {r["record_kind"] for r in rows} == {"county_vote", "contested_project"}
+    try:
+        build([], [], [dict(county[0], county_fips="")])
+        ok = False
+    except ValueError:
+        pass
+    print(("PASS " if ok else "FAIL ") + "a read vote with no record keeps its county and replaces nothing")
+    if not ok:
+        bad.append("county")
+    print(f"{len(cases) + 4 - len(bad)}/{len(cases) + 4} passed")
     return 1 if bad else 0
 
 
