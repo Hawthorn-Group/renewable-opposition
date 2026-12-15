@@ -1,0 +1,122 @@
+{
+  "_comment": "Jobs for the swarm harness (scripts/swarm.py, shared with data-centers and pinned by config/swarm_format.lock; docs/swarm_method.md). One entry per sourcing job: its units (one task per jurisdiction or record), its worker (a script, or a helper agent that claims and reports units itself), the validator every unit must pass before it counts as done, and the merge step that writes the job's committed output. Run swarms in a session or on Price's Mac, never in GitHub Actions. This repository is public: name no client.",
+  "jobs": [
+    {
+      "id": "lsage-county-coverage",
+      "title": "(L)SAGE local election returns: what each county holds",
+      "units": {
+        "kind": "list",
+        "values": [
+          "AK",
+          "AL",
+          "AR",
+          "AZ",
+          "CA",
+          "CO",
+          "CT",
+          "DC",
+          "DE",
+          "FL",
+          "GA",
+          "HI",
+          "IA",
+          "ID",
+          "IL",
+          "IN",
+          "KS",
+          "KY",
+          "LA",
+          "MA",
+          "MD",
+          "ME",
+          "MI",
+          "MN",
+          "MO",
+          "MS",
+          "MT",
+          "NC",
+          "ND",
+          "NE",
+          "NH",
+          "NJ",
+          "NM",
+          "NV",
+          "NY",
+          "OH",
+          "OK",
+          "OR",
+          "PA",
+          "RI",
+          "SC",
+          "SD",
+          "TN",
+          "TX",
+          "UT",
+          "VA",
+          "VT",
+          "WA",
+          "WI",
+          "WV",
+          "WY"
+        ]
+      },
+      "worker": {
+        "mode": "script",
+        "cmd": [
+          "python3",
+          "scripts/lsage_coverage.py",
+          "fetch",
+          "{unit}",
+          "{outdir}"
+        ],
+        "timeout_minutes": 30
+      },
+      "validate": {
+        "cmd": [
+          "python3",
+          "scripts/lsage_coverage.py",
+          "validate",
+          "{unit}",
+          "{outdir}"
+        ]
+      },
+      "merge": {
+        "cmd": [
+          "python3",
+          "scripts/lsage_coverage.py",
+          "merge",
+          "{outdir}"
+        ]
+      },
+      "max_workers": 3,
+      "max_attempts": 2,
+      "lease_minutes": 60
+    },
+    {
+      "id": "county-sweep",
+      "_comment": "Agent job for R2 county checks. Write the batch first: mkdir -p work/swarm/county-sweep && python3 scripts/examination_batch.py --counties 30 --csv > work/swarm/county-sweep/batch.csv; then plan, and each county-examiner claims a county, works it and reports. Drafts still go through the blind-reviewer and the record-editor as /sweep-counties says; the validator lints every review file the branch changed.",
+      "title": "County check: local solar, wind and storage rules, one county at a time",
+      "units": {
+        "kind": "csv",
+        "path": "work/swarm/county-sweep/batch.csv",
+        "key": "county_fips"
+      },
+      "worker": {
+        "mode": "agent",
+        "agent": "county-examiner",
+        "brief": "Examine this one county following .claude/agents/county-examiner.md and docs/COUNTY_CHECK.md, and write the draft packet. Report done when every class of source was searched and the packet drafts restrictions or a complete negative check, partial when the packet holds leads only, blocked when the county's sources refuse automated reads (name them in the note), or not_published when no local body publishes a code or minutes."
+      },
+      "validate": {
+        "cmd": [
+          "python3",
+          "scripts/review_lint.py",
+          "--lane",
+          "review"
+        ]
+      },
+      "max_workers": 5,
+      "max_attempts": 1,
+      "lease_minutes": 90
+    }
+  ]
+}

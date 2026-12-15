@@ -15,6 +15,8 @@ This runs the `/examine-county` steps on many counties at once. Before starting,
 
 ## Steps
 
+A sweep of more than one wave can run on the swarm harness (`docs/swarm_method.md`, job `county-sweep`): each examiner claims a county and reports it, and the board shows every county's status. The steps below still apply.
+
 Name the run `<today>-sweep`; packets go in `.packets/<run>/county/`. Give each agent a signature `agent:<name>-<n> (Claude Code, <today>)`, numbering the examiners across the whole sweep.
 
 1. **Pick.** `python scripts/examination_batch.py --counties <N> --wave-size <W> [--state XX ...]` lists the counties in worklist rank, each with its wave. It skips counties attempted in the last 60 days and any whose negative check is drafted and waiting for review. If the session's network blocks most county sites (`curl -sS "$HTTPS_PROXY/__agentproxy/status"`), stop and tell the user which hosts were denied before starting a wave.
