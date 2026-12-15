@@ -41,6 +41,15 @@ names an end or a later step, not the act, and is skipped. No act date is
 later than the newest record date, so a rerun on the same inputs gives the
 same output whatever day it runs.
 
+Votes read from the body's own record (2026-12-15): a record's text names
+only some of the votes behind it. data/review/local_votes_read.csv holds
+votes a drafting agent read in minutes, ordinances or news reports and a
+blind reviewer confirmed, each with its own quote and source. When a record
+has read votes, they replace the votes parsed from its text, so one vote
+is never counted twice. Their date_basis is "source_day" (the source names
+the day) or "source_month_end" (only the month), and from_field is
+"source_read".
+
 Output (rewritten on every build by build_seed_outputs.py):
   data/processed/local_body_votes.csv   one row per vote
 
@@ -62,9 +71,13 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import group_registry as gr  # noqa: E402
-from common import PROCESSED_DIR, read_csv, write_csv  # noqa: E402
+from common import PROCESSED_DIR, REVIEW_DIR, read_csv, write_csv  # noqa: E402
 
 OUT = PROCESSED_DIR / "local_body_votes.csv"
+READ = REVIEW_DIR / "local_votes_read.csv"
+READ_FIELDS = ["read_id", "record_id", "county_fips", "state", "technology", "body", "body_class", "votes_for",
+               "votes_against", "unanimous", "direction", "voted_on", "act_date", "date_basis", "quote",
+               "source_url", "page_date", "access_date", "drafter", "reviewer"]
 FIELDS = ["act_id", "record_id", "record_kind", "state", "county_fips", "technology", "kind", "body",
           "body_class", "votes_for", "votes_against", "unanimous", "split", "direction", "recommendation",
           "act_date", "date_basis", "record_date", "sentence", "from_field", "source_url"]
@@ -368,20 +381,52 @@ def _latest(dates: list[str]) -> dt.date | None:
     return best
 
 
-def build(projects: list[dict], restrictions: list[dict]) -> list[dict]:
+def read_votes(read: list[dict], kinds: dict) -> list[dict]:
+    """Rows of local_votes_read.csv as output rows. A row whose record is not
+    published, or that lacks a quote, source, reviewer or known codes, is an
+    error: the file is hand-kept and a bad row must not pass silently."""
+    out = []
+    for r in read:
+        rid = r.get("record_id", "")
+        if rid not in kinds:
+            raise ValueError(f"local_votes_read {r.get('read_id')}: record {rid!r} is not published")
+        if not (r.get("quote") and r.get("source_url") and r.get("reviewer")):
+            raise ValueError(f"local_votes_read {r.get('read_id')}: quote, source_url and reviewer are required")
+        if r.get("direction") not in DIRECTIONS or r.get("body_class") not in BODY_CLASSES:
+            raise ValueError(f"local_votes_read {r.get('read_id')}: unknown direction or body_class")
+        if r.get("date_basis") not in ("day", "month_end"):
+            raise ValueError(f"local_votes_read {r.get('read_id')}: date_basis must be day or month_end")
+        against = r.get("votes_against", "")
+        out.append({"act_id": _act_id(rid, r["body"].lower(), r["quote"]), "record_id": rid,
+                    "record_kind": kinds[rid], "state": r.get("state", ""), "county_fips": r.get("county_fips", ""),
+                    "technology": r.get("technology", ""), "kind": "body_vote", "body": r["body"],
+                    "body_class": r["body_class"], "votes_for": r.get("votes_for", ""), "votes_against": against,
+                    "unanimous": r.get("unanimous", ""), "split": int(against not in ("", "0")),
+                    "direction": r["direction"], "recommendation": int(r["body_class"] == "advisory"),
+                    "act_date": r.get("act_date", ""), "date_basis": "source_" + r["date_basis"],
+                    "record_date": "", "sentence": r["quote"], "from_field": "source_read",
+                    "source_url": r["source_url"]})
+    return out
+
+
+def build(projects: list[dict], restrictions: list[dict], read: list[dict] = ()) -> list[dict]:
     recs = [(p, "contested_project", gr.iso_date(p.get("event_date_text")) or "") for p in projects]
     recs += [(r, "restriction", r.get("date_enacted_iso") or gr.iso_date(r.get("date_text")) or "")
              for r in restrictions]
     latest = _latest([d for _, _, d in recs])
-    rows = []
+    rows = read_votes(read, {rec.get("id", ""): kind for rec, kind, _ in recs})
+    replaced = {r["record_id"] for r in rows}
     for rec, kind, date in recs:
-        rows += votes_in(rec, kind, date, latest)
+        if rec.get("id", "") not in replaced:
+            rows += votes_in(rec, kind, date, latest)
     rows.sort(key=lambda r: (r["county_fips"] or "", r["act_date"] or "", r["act_id"]))
     return rows
 
 
 def run(datasets: dict, write: bool = True) -> int:
-    rows = build(datasets.get("contested_projects", []), datasets.get("restrictions", []))
+    read = datasets["local_votes_read"] if "local_votes_read" in datasets else \
+        (read_csv(READ) if READ.exists() else [])
+    rows = build(datasets.get("contested_projects", []), datasets.get("restrictions", []), read)
     if write:
         write_csv(OUT, rows, FIELDS)
     return len(rows)
@@ -434,7 +479,28 @@ def selftest() -> int:
     print(("PASS " if ok else "FAIL ") + "a vote repeated in the long description is kept once, with the record date")
     if not ok:
         bad.append("rows")
-    print(f"{len(cases) + 1 - len(bad)}/{len(cases) + 1} passed")
+    read = [{"read_id": "read_1", "record_id": "c1", "county_fips": "39001", "state": "OH", "technology": "wind",
+             "body": "Fixture Township Trustees", "body_class": "municipal", "votes_for": "2", "votes_against": "1",
+             "unanimous": "0", "direction": "restrict", "voted_on": "Opposed the wind farm.",
+             "act_date": "2024-05-07", "date_basis": "day", "quote": "Trustees voted 2-1 Tuesday to oppose it.",
+             "source_url": "https://x.example/minutes", "reviewer": "agent:blind-reviewer-1"}]
+    rows = build([{"id": "c1", "state": "OH", "event_date_text": "2024-05", "source_url": "https://x.example/1",
+                   "description": "Trustees voted 3-0 to oppose the wind farm."}], [], read)
+    ok = len(rows) == 1 and rows[0]["votes_for"] == "2" and rows[0]["date_basis"] == "source_day" \
+        and rows[0]["from_field"] == "source_read" and rows[0]["source_url"] == "https://x.example/minutes" \
+        and rows[0]["split"] == 1
+    print(("PASS " if ok else "FAIL ") + "read votes replace the votes parsed from their record's text")
+    if not ok:
+        bad.append("read")
+    try:
+        build([], [], read)
+        ok = False
+    except ValueError:
+        ok = True
+    print(("PASS " if ok else "FAIL ") + "a read vote on an unpublished record is an error")
+    if not ok:
+        bad.append("unpublished")
+    print(f"{len(cases) + 3 - len(bad)}/{len(cases) + 3} passed")
     return 1 if bad else 0
 
 
