@@ -1,0 +1,48 @@
+{
+  "_comment": [
+    "Codebook for campaign strategies in decided contested projects (scripts/campaign_strategies.py, docs/campaign_strategies.md).",
+    "Asked by Price on 2026-12-15: identify strategies used in successful or failed renewable development campaigns and measure them against the county conditions they developed in.",
+    "A code is marked only when the read text says the side used the strategy. A code that is not marked means the text does not mention it, not that the side did not use it.",
+    "timing says whether the text places the strategy before the local or state decision that settled the outcome. Only before-decision codes enter the measurement, since a strategy used after the decision cannot have shaped it.",
+    "Strategy codes stay internal: they reach no public page and no client unless Price decides otherwise."
+  ],
+  "version": "2026-12-15",
+  "sides": {
+    "developer": "the developer, its owner, or supporters acting with it (participating landowners, unions, local officials who back the project)",
+    "opposition": "residents, groups, neighbouring governments or officials acting against the project"
+  },
+  "strategies": [
+    {"code": "dev_community_payments", "side": "developer", "label": "Community payments", "rule": "A host community agreement, community benefit agreement, PILOT or tax payment deal, payments to a school district or road fund, or a neighbour payment programme offered or signed."},
+    {"code": "dev_redesign", "side": "developer", "label": "Redesign or downsizing", "rule": "The project was cut in size, turbines or acreage, moved, given larger setbacks, or re-laid out in answer to concerns."},
+    {"code": "dev_mitigation_terms", "side": "developer", "label": "Mitigation commitments", "rule": "The developer offered or accepted conditions such as screening, decommissioning bonds, noise or shadow-flicker limits, property value guarantees, drainage or agricultural protections, or pollinator plantings."},
+    {"code": "dev_outreach", "side": "developer", "label": "Early outreach", "rule": "The developer held open houses, information sessions or community meetings, or the text describes its engagement with residents or officials before the vote."},
+    {"code": "dev_local_support", "side": "developer", "label": "Organised local support", "rule": "Participating landowners, farmers, unions, businesses or local officials spoke, petitioned or organised in favour of the project."},
+    {"code": "dev_state_route", "side": "developer", "label": "State siting route", "rule": "The developer took the project to a state siting board or commission, used a state law that overrides or bypasses local approval, or asked a state body to overrule a local denial."},
+    {"code": "dev_litigation", "side": "developer", "label": "Developer lawsuit or appeal", "rule": "The developer sued a local body or appealed a denial to a court or appeals board."},
+    {"code": "dev_reapply", "side": "developer", "label": "Reapplication", "rule": "The developer withdrew and refiled, or applied again after a denial, in the same jurisdiction or a nearby one."},
+    {"code": "opp_organised_group", "side": "opposition", "label": "Organised group", "rule": "Opponents formed or acted through a named or described organised group, coalition or campaign."},
+    {"code": "opp_hearing_turnout", "side": "opposition", "label": "Hearing turnout", "rule": "Large crowds, long public comment, many speakers or many written comments against the project at a hearing or meeting."},
+    {"code": "opp_petition_referendum", "side": "opposition", "label": "Petition or referendum", "rule": "A petition, referendum, ballot measure or survey drive against the project or its zoning."},
+    {"code": "opp_electoral", "side": "opposition", "label": "Electoral pressure", "rule": "A recall, an election campaign or the defeat or resignation of officials tied to the project."},
+    {"code": "opp_local_rules", "side": "opposition", "label": "New local rules", "rule": "A local body adopted or proposed a moratorium, ban, restrictive ordinance or zoning change that bore on the project."},
+    {"code": "opp_litigation", "side": "opposition", "label": "Opponent lawsuit or appeal", "rule": "Opponents sued or appealed an approval to a court, appeals board or state body."},
+    {"code": "opp_state_intervention", "side": "opposition", "label": "State proceeding intervention", "rule": "Opponents or a local government intervened or testified in a state siting, utility commission or environmental review proceeding."},
+    {"code": "opp_expert_evidence", "side": "opposition", "label": "Expert or technical challenge", "rule": "Opponents brought experts, studies or technical evidence (noise, wildlife, property values, glare, health) against the project."}
+  ],
+  "timing": {
+    "before": "the text places the strategy before the decision that settled the outcome",
+    "after": "the text places it after that decision",
+    "unclear": "the text does not say"
+  },
+  "outcomes": {
+    "blocked": ["blocked_confirmed", "blocked_unverified"],
+    "advanced": ["advanced_confirmed", "advanced_unverified"],
+    "confirmed_only": ["blocked_confirmed", "advanced_confirmed"]
+  },
+  "measurement": {
+    "min_cases_per_cell": 10,
+    "controls": ["tech_solar", "tech_wind", "log_capacity_mw", "event_year", "log_pop_density", "pct_bachelors_plus", "log_median_hh_income", "dem_share_2p_2020"],
+    "controls_source": "scripts/project_outcome_model.py raw_inputs (the registered county conditions from data/reference/county_covariates.csv)",
+    "estimator": "L2 logistic regression of blocked on one strategy plus the controls, inputs standardized; odds ratio with a 1,000-draw bootstrap 90% interval, seed 20261215"
+  }
+}

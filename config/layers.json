@@ -77,6 +77,10 @@
     "data/model/project_outcome_predictions.csv": {"layer": "derived", "writers": ["scripts/project_outcome_model.py"]},
     "data/model/project_outcome_metrics.json": {"layer": "derived", "writers": ["scripts/project_outcome_model.py"]},
     "data/model/project_outcome_report.md": {"layer": "derived", "writers": ["scripts/project_outcome_model.py"]},
+    "data/model/campaign_strategy_agreement.json": {"layer": "derived", "writers": ["scripts/campaign_strategies.py"]},
+    "data/model/campaign_strategy_measures.csv": {"layer": "derived", "writers": ["scripts/campaign_strategies.py"]},
+    "data/model/campaign_strategy_report.md": {"layer": "derived", "writers": ["scripts/campaign_strategies.py"]},
+    "data/review/campaign_strategies.csv": {"layer": "review", "writers": ["scripts/campaign_strategies.py"], "reason": "Agreed campaign strategy codes: a drafting agent and a blind-reviewer code the same record text, and apply keeps only the codes both made with quotes found in the text."},
     "data/model/landmark_feasibility.csv": {"layer": "derived", "writers": ["scripts/landmark_model.py"]},
     "data/model/landmark_report.md": {"layer": "derived", "writers": ["scripts/landmark_model.py"]},
     "data/model/landmark_metrics.json": {"layer": "derived", "writers": ["scripts/landmark_model.py"]},
@@ -358,7 +362,8 @@
     "scripts/extract_sabin_edition.py": "Writes the edition's extraction (seed) and its count reconciliation (derived).",
     "scripts/nrel_ordinances.py": "Writes NREL's restriction rows (seed) and the conflicts they raise with other sources (review).",
     "scripts/nrel_sample.py": "Draws the accuracy sample and records passing instruments (review), and reports the error rates (derived).",
-    "scripts/promote_reviewed.py": "The gated step from review to seed; marks each promoted row and records its decisions (derived)."
+    "scripts/promote_reviewed.py": "The gated step from review to seed; marks each promoted row and records its decisions (derived).",
+    "scripts/campaign_strategies.py": "Writes the codes both coders agreed on (review) and measures them against outcomes (derived)."
   },
   "dynamic": {
     "scripts/cost_core.py": {
