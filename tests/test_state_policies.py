@@ -54,3 +54,31 @@ def test_framework_lists_siting_authority_first():
     rows = [{**GOOD, "id": "OH-local_opt_out-1", "policy_type": "local_opt_out"},
             {**GOOD, "id": "OH-siting_authority-1"}, {**GOOD, "id": "IN-x", "state": "IN"}]
     assert [r["id"] for r in sp.framework(rows, "OH")] == ["OH-siting_authority-1", "OH-local_opt_out-1"]
+
+
+def _parts(**change):
+    return {"policy_id": GOOD["policy_id"], "summary_sha": sp.summary_sha(GOOD["summary"]),
+            "law": "The board decides large projects.", "local": "Counties decide smaller ones.",
+            "courts": "", "open": "", "drafted_by": "agent:parts-drafter", "reviewer": "agent:parts-reviewer",
+            "reviewed_on": "2026-12-15", **change}
+
+
+def test_summary_parts_publish_beside_the_summary():
+    (row,), _, errors = sp.build([dict(GOOD)], [_parts()])
+    assert errors == []
+    assert row["summary"] == GOOD["summary"]
+    assert (row["summary_law"], row["summary_local"], row["summary_courts"], row["summary_open"]) == (
+        "The board decides large projects.", "Counties decide smaller ones.", "", "")
+
+
+def test_parts_of_an_older_summary_are_left_out():
+    (row,), _, errors = sp.build([{**GOOD, "summary": "The board now decides every project."}], [_parts()])
+    assert errors == [] and row["summary_law"] == "" and row["summary_local"] == ""
+
+
+def test_parts_that_add_a_number_or_lack_a_second_reader_stop_the_build():
+    for change, why in (({"law": "The board decides projects over 50 MW."}, "numbers not in the summary"),
+                        ({"reviewer": "agent:parts-drafter"}, "different reviewer"),
+                        ({"policy_id": "OH-other-9"}, "is not in")):
+        _, _, errors = sp.build([dict(GOOD)], [_parts(**change)])
+        assert any(why in e for e in errors), why
