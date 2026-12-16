@@ -32,7 +32,7 @@ import fetch  # noqa: E402
 from nrel_ordinances import DATASETS, check_schema, newest_raw  # noqa: E402
 
 USER_AGENT = ("renewable-opposition-pipeline/0.1 "
-              "(research; contact: github.com/pricephillips/renewable-opposition)")
+              "(research; contact: github.com/Hawthorn-Group/renewable-opposition)")
 
 
 def fetch_one(tech: str, manifest: list[dict], session: requests.Session) -> dict:

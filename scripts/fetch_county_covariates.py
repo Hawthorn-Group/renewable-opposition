@@ -100,7 +100,7 @@ POPULATION_RANGE = (300e6, 360e6)
 MIN_MEDSL_2024_COUNTIES = 3000
 
 USER_AGENT = ("renewable-opposition-pipeline/0.1 "
-              "(research; contact: github.com/pricephillips/renewable-opposition)")
+              "(research; contact: github.com/Hawthorn-Group/renewable-opposition)")
 
 FIELDS = (["county_fips", "state", "county", "population", "land_sqmi", "pop_density_sqmi",
            "median_hh_income", "pct_bachelors_plus"]

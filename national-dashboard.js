@@ -1855,7 +1855,7 @@
     view.appendChild(el('section', { class: 'card', 'aria-labelledby': 'covStatesHeading' },
       el('h2', { id: 'covStatesHeading', text: 'Examination progress by state' }),
       el('p', { class: 'muted small' }, 'A county is examined once it has a published record or a reviewed search that found nothing. How a county is checked: ',
-        el('a', { href: 'https://github.com/pricephillips/renewable-opposition/blob/main/docs/COUNTY_CHECK.md', text: 'the county check' }), '.'),
+        el('a', { href: 'https://github.com/Hawthorn-Group/renewable-opposition/blob/main/docs/COUNTY_CHECK.md', text: 'the county check' }), '.'),
       sortableTable('Each state\'s counties by what is known about them. Select a column heading to sort.', [
         { key: 'state_name', label: 'State', render: function (s) { return link(href('state', s.state_code), s.state_name); } },
         { key: 'counties', label: 'Counties', num: true },
@@ -1958,7 +1958,7 @@
     view.appendChild(el('section', { class: 'card', 'aria-labelledby': 'dlHeading' },
       el('h2', { id: 'dlHeading', text: 'Downloads' }),
       el('p', { class: 'muted small' }, 'Parquet opens in DuckDB, pandas, R (arrow) and most data tools. The same data as CSV and JSON, one file per entity, is in ',
-        el('a', { href: 'https://github.com/pricephillips/renewable-opposition/tree/main/data/processed', text: 'data/processed' }), '.'),
+        el('a', { href: 'https://github.com/Hawthorn-Group/renewable-opposition/tree/main/data/processed', text: 'data/processed' }), '.'),
       el('div', { class: 'table-wrap' }, el('table', { id: 'downloadsTable' },
         el('caption', { text: 'Published Parquet files' }),
         el('thead', null, el('tr', null, ['File', 'Kind', 'Rows', 'Size'].map(function (h, i) {

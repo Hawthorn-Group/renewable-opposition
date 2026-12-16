@@ -37,7 +37,7 @@ GUARD_YEARS, MIN_COUNTIES = range(2008, 2022), 3000
 SECTORS = {"23----": "construction_est_share", "22----": "utilities_est_share", "11----": "ag_support_est_share"}
 FIELDS = ["county_fips", "year", "employment", "establishments", *SECTORS.values()]
 USER_AGENT = ("renewable-opposition-pipeline/0.1 "
-              "(research; contact: github.com/pricephillips/renewable-opposition)")
+              "(research; contact: github.com/Hawthorn-Group/renewable-opposition)")
 
 
 def parse(text: str, year: int) -> list[dict]:

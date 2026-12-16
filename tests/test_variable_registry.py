@@ -1,4 +1,4 @@
-"""Registered variables (scripts/variable_registry.py; spec 033 in pricephillips/data-centers):
+"""Registered variables (scripts/variable_registry.py; spec 033 in Hawthorn-Group/data-centers):
 the registry's own selftest, the county_summary columns and the database tables."""
 import duckdb
 

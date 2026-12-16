@@ -4,7 +4,7 @@ This page says how open-source tools and open data reach this repository.
 The scouts are shared with Hawthorn's data center platform. The building is
 separate. Price set this on 2026-11-19.
 
-- **Finding (shared).** Three scouts in the private `pricephillips/data-centers`
+- **Finding (shared).** Three scouts in the private `Hawthorn-Group/data-centers`
   repository look for tools and data for both products. Repo Scout
   (`docs/repo_scout_routine.md` there) searches open-source code and open data
   three times a week, and gives three runs in every twelve to this tracker and
@@ -49,7 +49,7 @@ repository.
 ## 1. Setup
 
 1. Work in this repository's checkout under its `CLAUDE.md`. Attach
-   `pricephillips/data-centers` with the `add_repo` tool (access `read`) and
+   `Hawthorn-Group/data-centers` with the `add_repo` tool (access `read`) and
    clone it shallow, as the tool says. GitHub GraphQL is blocked: use
    `gh api` (REST).
 2. Check GitHub access and what is open:
@@ -57,9 +57,9 @@ repository.
    ```bash
    W=$(mktemp -d)
    git fetch origin main
-   gh api 'repos/pricephillips/renewable-opposition/pulls?state=open&per_page=100' \
+   gh api 'repos/Hawthorn-Group/renewable-opposition/pulls?state=open&per_page=100' \
      --jq '.[] | select(.title | startswith("Renewables scout: builds")) | "\(.number) \(.html_url)"'
-   gh api 'repos/pricephillips/data-centers/issues?state=all&labels=tool-picks&per_page=1' \
+   gh api 'repos/Hawthorn-Group/data-centers/issues?state=all&labels=tool-picks&per_page=1' \
      --jq '.[] | "\(.number) \(.state) \(.title)"'
    ```
 

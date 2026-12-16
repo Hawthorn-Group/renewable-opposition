@@ -1,6 +1,6 @@
 # County measures of local opposition
 
-`scripts/county_opposition_measures.py` counts the local opposition on record in each county, cut at set dates. It is the renewables counterpart of `county_history_measures.py` in pricephillips/data-centers. The code is this repository's own. Measures that mean the same thing in both repositories keep the same column names, so each repository can read the other's file. The build writes `data/processed/county_opposition_measures.csv` every time it runs.
+`scripts/county_opposition_measures.py` counts the local opposition on record in each county, cut at set dates. It is the renewables counterpart of `county_history_measures.py` in Hawthorn-Group/data-centers. The code is this repository's own. Measures that mean the same thing in both repositories keep the same column names, so each repository can read the other's file. The build writes `data/processed/county_opposition_measures.csv` every time it runs.
 
 data-centers counts local news items. This file counts this repository's own sourced records: contested projects, organizing actions, local restrictions and named opposition groups.
 

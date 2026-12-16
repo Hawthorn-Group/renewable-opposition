@@ -393,7 +393,7 @@
     },
     "scripts/variable_registry.py": {
       "files": ["config/variables/*.json"],
-      "reason": "--new writes config/variables/<id>.json, a skeleton for an analyst to fill (spec 033 in pricephillips/data-centers). Its selftest writes only to a temp dir."
+      "reason": "--new writes config/variables/<id>.json, a skeleton for an analyst to fill (spec 033 in Hawthorn-Group/data-centers). Its selftest writes only to a temp dir."
     },
     "scripts/promote_reviewed.py": {
       "files": ["data/seed/restrictions_seed.csv", "data/seed/contested_projects_seed.csv", "data/seed/cases_seed.csv"],

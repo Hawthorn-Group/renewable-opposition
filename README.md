@@ -400,7 +400,7 @@ Neither source file is committed; each manifest records the file's URL, release 
 
 A county or state measure from an outside source (a census figure, a state
 law's class) can be added as one manifest file, `config/variables/<id>.json`,
-in the format `pricephillips/data-centers` uses (its spec 033 and
+in the format `Hawthorn-Group/data-centers` uses (its spec 033 and
 `docs/adding_a_variable.md`). `scripts/variable_core.py` and
 `config/variable_manifest.schema.json` are byte-for-byte copies of that
 repository's files, and `config/variable_format.lock` pins their hashes in

@@ -44,7 +44,7 @@ FIXTURE = ROOT / "tests" / "fixtures" / "headwind_inputs" / "cainc1_sample.csv"
 FIRST_YEAR, GUARD_YEARS, MIN_COUNTIES = 2000, range(2008, 2023), 3000
 FIELDS = ["county_fips", "year", "income_pc", "population", "pop_growth_5y"]
 USER_AGENT = ("renewable-opposition-pipeline/0.1 "
-              "(research; contact: github.com/pricephillips/renewable-opposition)")
+              "(research; contact: github.com/Hawthorn-Group/renewable-opposition)")
 
 
 def _clean(v: str) -> str:

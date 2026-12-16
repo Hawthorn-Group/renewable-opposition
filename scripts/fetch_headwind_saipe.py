@@ -39,7 +39,7 @@ FIXTURE = ROOT / "tests" / "fixtures" / "headwind_inputs" / "saipe_sample.txt"
 GUARD_YEARS, MIN_COUNTIES = range(2008, 2023), 3000
 FIELDS = ["county_fips", "year", "poverty_pct", "median_hh_income"]
 USER_AGENT = ("renewable-opposition-pipeline/0.1 "
-              "(research; contact: github.com/pricephillips/renewable-opposition)")
+              "(research; contact: github.com/Hawthorn-Group/renewable-opposition)")
 
 
 def parse(text: str, year: int) -> list[dict]:
