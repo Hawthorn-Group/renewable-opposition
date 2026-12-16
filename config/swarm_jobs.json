@@ -205,6 +205,32 @@
       "max_workers": 3,
       "max_attempts": 2,
       "lease_minutes": 30
+    },
+    {
+      "id": "state-siting-dockets",
+      "title": "State siting dockets: what became of contested projects, one project at a time",
+      "_comment": "Agent job for R3 outcome and decision dates. Write the batch first: mkdir -p work/swarm/state-siting-dockets && python3 scripts/docket_batch.py --states NY,OH --per-state 4 --csv > work/swarm/state-siting-dockets/batch.csv; then plan, and each outcome-reader claims a project, reads the state's docket (config/state_dockets.json) and reports. Drafts go through the blind-reviewer and the record-editor as the daily routine says; the validator checks the unit's draft packet, and review_lint.py runs after the record-editor writes the rows. A new state is one entry in config/state_dockets.json.",
+      "units": {
+        "kind": "csv",
+        "path": "work/swarm/state-siting-dockets/batch.csv",
+        "key": "source_record_id"
+      },
+      "worker": {
+        "mode": "agent",
+        "agent": "outcome-reader",
+        "brief": "Build the card with python3 scripts/review_packets.py card outcome <unit> and follow .claude/agents/outcome-reader.md, but look in the state siting docket first: the unit's row in work/swarm/state-siting-dockets/batch.csv names the body, its status list and its case portal, and config/state_dockets.json says what each portal returns to a cloud session. Never try to get past a bot check. Report done when the packet reads a document that settles the outcome, partial when it reads one that leaves it open or holds leads only, blocked when only a docket that refused the read would settle it (name the case number if a document gave it), or not_published when the state body has no record of the project."
+      },
+      "lease_minutes": 60,
+      "max_workers": 4,
+      "max_attempts": 1,
+      "validate": {
+        "cmd": [
+          "sh",
+          "-c",
+          "f=$(ls -t .packets/*/outcome/\"$0\".draft.json 2>/dev/null | head -1) && [ -n \"$f\" ] && python3 scripts/review_packets.py check \"$f\"",
+          "{unit}"
+        ]
+      }
     }
   ]
 }
