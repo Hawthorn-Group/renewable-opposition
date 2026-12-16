@@ -1,0 +1,37 @@
+{
+  "_comment": "State siting dockets the state-siting-dockets swarm job reads (docs/swarm_method.md). One entry per state; a new state is one more entry. cloud_access records what a cloud session got back when the portal was tried, so units for a portal that refuses cloud reads go to Price's Mac through Remote Control. Never try to get past a bot check.",
+  "checked": "2026-12-16",
+  "states": {
+    "NY": {
+      "body": "New York Office of Renewable Energy Siting and Electric Transmission (ORES) and the Department of Public Service",
+      "jurisdiction": "Generation of 25 MW or more under Executive Law 94-c (2020) and Public Service Law Article VIII (2024); Article 10 before that",
+      "status_list": "https://dps.ny.gov/ores-permit-applications",
+      "case_portal": "https://documents.dps.ny.gov/public/common/search.html",
+      "case_url": "https://documents.dps.ny.gov/public/MatterManagement/CaseMaster.aspx?MatterCaseNo={case}",
+      "cloud_access": {
+        "status_list": "opened",
+        "case_portal": "the search page answered 403 once; case pages (CaseMaster.aspx), document lists and PDFs (ViewDoc.aspx) opened to a plain request on 2026-12-16"
+      },
+      "search_hint": "Find the project on the status list first: it gives the case number and whether the permit was granted, denied, withdrawn or relinquished, sometimes with the date. Article 10 cases before 2021 have case numbers like 16-F-0205. Article 10 cases (before 2021) are not on the status list: find the case number in news, then open the case page."
+    },
+    "OH": {
+      "body": "Ohio Power Siting Board (OPSB)",
+      "jurisdiction": "Generation of 50 MW or more; since SB 52 (2021) a county may ban or limit solar and wind of that size in unincorporated areas before OPSB decides",
+      "status_list": "",
+      "case_portal": "https://dis.puc.state.oh.us/",
+      "case_url": "https://dis.puc.state.oh.us/CaseRecord.aspx?CaseNo={case}",
+      "cloud_access": {
+        "case_portal": "image check (CAPTCHA) on every case page",
+        "status_list": "opsb.ohio.gov answers 404"
+      },
+      "search_hint": "Case numbers look like 21-0516-EL-BGN. The docket answers cloud sessions with an image check, so name the case number from a news report or order if one gives it, and end the unit blocked when only the docket would settle it."
+    }
+  },
+  "next": [
+    "MI",
+    "MN",
+    "WI",
+    "IL",
+    "CA"
+  ]
+}
