@@ -23,7 +23,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 01043,AL,Cullman,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,0,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,90566,123.26
 01045,AL,Dale,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,0,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,49599,88.39
 01047,AL,Dallas,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,0,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,36858,37.66
-01049,AL,DeKalb,yes,moratorium_in_force,1,2,1,1,0,0,1,wind;battery_storage,2026,0,0,0,0,1,,7,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,72269,93.0
+01049,AL,DeKalb,yes,rules_in_force,1,1,0,0,0,1,1,wind,2026,0,0,0,0,1,,7,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,72269,93.0
 01051,AL,Elmore,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,0,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,89526,144.74
 01053,AL,Escambia,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,7,1,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,36629,38.74
 01055,AL,Etowah,yes,rules_in_force,1,1,0,0,0,0,0,wind,,1,1,0,0,1,,6,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,103105,192.67
@@ -1666,7 +1666,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 31017,NE,Brown,yes,severe_rules_in_force,2,1,1,0,0,1,0,wind,,0,0,0,0,2,,5,1,local_government,no,2869,2.35
 31019,NE,Buffalo,yes,severe_rules_in_force,1,1,1,0,0,0,0,wind,,0,0,0,0,1,,8,4,local_government,no,50579,52.24
 31021,NE,Burt,yes,severe_rules_in_force,2,1,1,0,0,1,0,wind,,1,0,0,0,1,,6,3,local_government,no,6740,13.71
-31023,NE,Butler,yes,moratorium_in_force,6,7,1,1,0,0,1,solar;wind;battery_storage,2026,0,0,0,0,0,,6,2,local_government,no,8424,14.41
+31023,NE,Butler,yes,rules_in_force,6,6,0,0,0,1,1,wind,2026,0,0,0,0,0,,6,2,local_government,no,8424,14.41
 31025,NE,Cass,yes,contested_projects_only,0,0,0,0,0,0,0,,,1,1,0,0,0,,6,3,local_government,no,27161,48.77
 31027,NE,Cedar,yes,severe_rules_in_force,1,1,1,0,0,0,0,wind,,0,0,0,0,1,,6,1,local_government,no,8315,11.23
 31029,NE,Chase,yes,siting_standards_only,0,0,0,0,0,0,0,,,0,0,0,0,1,,5,1,local_government,no,3671,4.1

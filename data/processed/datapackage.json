@@ -2,7 +2,7 @@
   "name": "renewable-opposition",
   "title": "Local opposition to renewable energy facilities in the United States",
   "description": "Restrictions, contested projects, cases, NREL siting standards and state siting law, each row traceable to its source. Count instrument_id, not rows; restrictions that also cover data centers are a separate figure. The numbers to quote are in headline_metrics.json.",
-  "homepage": "https://github.com/pricephillips/renewable-opposition",
+  "homepage": "https://github.com/Hawthorn-Group/renewable-opposition",
   "sources": [
     {
       "title": "Sabin Center for Climate Change Law, Opposition to Renewable Energy Facilities in the United States (June 2025 and September 2026 editions)",
@@ -26,7 +26,7 @@
     },
     {
       "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-      "path": "https://github.com/pricephillips/renewable-opposition",
+      "path": "https://github.com/Hawthorn-Group/renewable-opposition",
       "license": "see each evidence URL"
     },
     {
@@ -411,7 +411,7 @@
         },
         {
           "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-          "path": "https://github.com/pricephillips/renewable-opposition",
+          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
           "license": "see each evidence URL"
         }
       ],
@@ -707,7 +707,7 @@
         },
         {
           "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-          "path": "https://github.com/pricephillips/renewable-opposition",
+          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
           "license": "see each evidence URL"
         },
         {
@@ -848,7 +848,7 @@
         },
         {
           "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-          "path": "https://github.com/pricephillips/renewable-opposition",
+          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
           "license": "see each evidence URL"
         }
       ],
@@ -1255,7 +1255,7 @@
       "sources": [
         {
           "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-          "path": "https://github.com/pricephillips/renewable-opposition",
+          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
           "license": "see each evidence URL"
         }
       ],
@@ -1306,7 +1306,7 @@
       "sources": [
         {
           "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-          "path": "https://github.com/pricephillips/renewable-opposition",
+          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
           "license": "see each evidence URL"
         }
       ]
@@ -1426,7 +1426,7 @@
         },
         {
           "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-          "path": "https://github.com/pricephillips/renewable-opposition",
+          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
           "license": "see each evidence URL"
         },
         {
@@ -1512,7 +1512,7 @@
       "sources": [
         {
           "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-          "path": "https://github.com/pricephillips/renewable-opposition",
+          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
           "license": "see each evidence URL"
         }
       ],
@@ -1568,7 +1568,7 @@
       "sources": [
         {
           "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-          "path": "https://github.com/pricephillips/renewable-opposition",
+          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
           "license": "see each evidence URL"
         }
       ],
@@ -1634,7 +1634,7 @@
         },
         {
           "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-          "path": "https://github.com/pricephillips/renewable-opposition",
+          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
           "license": "see each evidence URL"
         }
       ]
@@ -1769,7 +1769,7 @@
         },
         {
           "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-          "path": "https://github.com/pricephillips/renewable-opposition",
+          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
           "license": "see each evidence URL"
         }
       ]

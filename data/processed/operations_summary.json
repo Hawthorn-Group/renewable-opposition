@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "note": "Every number counts rows another module wrote; check it against the file named in the key.",
  "headline": {
   "restriction_instruments": 3173,
@@ -88,14 +88,14 @@
     "report_citation": 729,
     "primary_source": 19
    },
-   "lapsed": 38,
+   "lapsed": 40,
    "by_county_impact": {
     "none": 2410,
     "sole_severe": 246,
     "sole_record": 364
    },
    "with_located_url": 8,
-   "flagged": 448
+   "flagged": 450
   },
   "negative_checks": {
    "rows": 17,
@@ -208,7 +208,7 @@
   "case_candidates_promoted": 40
  },
  "history": {
-  "snapshot_rows": 243,
+  "snapshot_rows": 244,
   "snapshot_files": 5,
   "headline_history_rows": 31,
   "headline_first_change": "2026-09-29",
