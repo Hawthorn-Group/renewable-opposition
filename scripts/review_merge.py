@@ -37,6 +37,8 @@ Rules, the same whichever branch is merged into which
                   skip window. A third branch that read the item without
                   that line in its log does not bring the row back: its row
                   is left out too, and its attempt stays in the log.
+  by column       In a file marked "columns" (state_bill_leads.csv), a row both
+                  sides edited in different columns keeps each side's columns.
   a real conflict Both sides changed the same existing row differently, one
                   side changed a row the other removed, the header differs,
                   or a file with no conclusion column has the same key added
@@ -67,6 +69,7 @@ LOG_FIELDS = ["date", "queue", "key", "outcome", "note"]
 FILES: dict[str, dict] = {
     LOG: {"key": []},
     "data/review/examination_log.csv": {"key": []},
+    "data/review/client_view_log.csv": {"key": []},
     "data/review/restriction_sources.csv": {"key": ["instrument_id"], "decides": ["verdict"],
                                             "queue": "restriction", "date": "checked_on"},
     "data/review/outcome_resolutions.csv": {"key": ["source_record_id"], "decides": ["outcome"],
@@ -81,6 +84,7 @@ FILES: dict[str, dict] = {
                                                 "queue": "queue_match", "date": "checked_on"},
     "data/review/place_overrides.csv": {"key": ["instrument_id"]},
     "data/review/negative_checks.csv": {"key": ["county_fips", "scope"]},
+    "data/review/state_bill_leads.csv": {"key": ["bill_id"], "columns": True},
 }
 MARK = "scripts/review_merge.py"      # in the note of a disputed line this script wrote
 PENDING_GLOB = "origin/claude/verify-*"
@@ -173,6 +177,21 @@ def merge_rows(path: str, base: str, ours: str, theirs: str,
             return True
         return False
 
+    def by_column(mine, was, other) -> str | None:
+        """A row both sides edited, in different columns (a sync refreshing a lead's
+        dates while a reader writes its review): each column follows the side that
+        changed it. None when any column was changed on both sides."""
+        n = len(header)
+        m, w, t_ = (list(r) + [""] * (n - len(r)) for r in (mine, was, other))
+        merged = []
+        for a, b_, c in zip(m, w, t_):
+            if a != b_ and c != b_ and a != c:
+                return None
+            merged.append(a if a != b_ else c)
+        buf = io.StringIO()
+        csv.writer(buf, lineterminator="\n").writerow(merged)
+        return buf.getvalue()
+
     def both_added(k, mine, other) -> str | None:
         decides = spec.get("decides")
         label = "/".join(k)
@@ -223,8 +242,13 @@ def merge_rows(path: str, base: str, ours: str, theirs: str,
         elif mine[0] == was[0]:
             out.append(other[1])
         else:
-            problems.append(f"{name}: {'/'.join(k)} was changed differently on both sides")
-            out.append(raw)
+            both = by_column(mine[0], was[0], other[0]) if spec.get("columns") else None
+            if both is None:
+                problems.append(f"{name}: {'/'.join(k)} was changed differently on both sides")
+                out.append(raw)
+            else:
+                notes.append(f"{name}: {'/'.join(k)} changed on both sides in different columns; both kept")
+                out.append(both)
     for f, raw in t[1:]:
         k = tuple((f[i] if i < len(f) else "").strip() for i in idx)
         if k in O:
@@ -369,6 +393,17 @@ def selftest() -> int:
     # Both edit it differently: a conflict.
     try:
         merge_rows(path, base, h + row("a", note="x"), h + row("a", note="y"))
+        raise AssertionError("no conflict")
+    except Conflict:
+        pass
+    # A file merged by column: edits to different columns of one row are both kept.
+    bh = "bill_id,last_seen,review_status\n"
+    bpath = "data/review/state_bill_leads.csv"
+    text, _, _ = merge_rows(bpath, bh + "1,2026-12-02,lead\n", bh + "1,2026-12-15,lead\n",
+                            bh + "1,2026-12-02,rejected\n")
+    assert text == bh + "1,2026-12-15,rejected\n", text
+    try:
+        merge_rows(bpath, bh + "1,a,lead\n", bh + "1,a,pending\n", bh + "1,a,rejected\n")
         raise AssertionError("no conflict")
     except Conflict:
         pass
