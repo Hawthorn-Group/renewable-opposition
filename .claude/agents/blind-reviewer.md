@@ -84,7 +84,11 @@ module docstring), with `"packet": "review"`:
   YYYY-MM-DD).
 - outcome: the outcome the document supports (`blocked_confirmed`,
   `advanced_confirmed`, `restricted_conditional`, `pending`) and the
-  `evidence_date` of the event.
+  `evidence_date` of the event. In `fields`, mark `outcome` as agreeing when
+  the document supports the record's direction: a `blocked_unverified`
+  record and a document that shows a denial or a withdrawal agree, as in the
+  outcome-reader's example. Mark `event_date_text` as agreeing only when the
+  record's date is the date of the event that decided the outcome.
 
 Run `python scripts/review_packets.py check <packet>` and fix every error.
 

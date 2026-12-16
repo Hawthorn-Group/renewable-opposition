@@ -73,3 +73,13 @@ For three of the 7, the last decision on record is local: a town planning board 
 
 - New York: the status list at dps.ny.gov opens. It covers only cases since 2021. Case pages and their PDFs on documents.dps.ny.gov opened to a plain request, while the search page answered 403 once.
 - Ohio: the Ohio Power Siting Board's docket (dis.puc.state.oh.us) shows an image check (a bot check) to cloud sessions. A unit that only the docket would settle ends as `blocked` and goes to Price's Mac. Never try to get past a bot check.
+
+The second run (also 2026-12-16) added Michigan, Minnesota, Wisconsin, Illinois and California, three projects each. Price approved the five states. Both readings agreed on 6 of the 15 projects, and each now has a resolution row. Three of the 6 change the published record. Two projects labeled blocked were approved: S26P-3962 in Illinois, by the Winnebago County Board, and S26P-4076 in Michigan, by a consent judgment in St. Clair County Circuit Court after a township denial. One Minnesota project labeled pending received its state site permit (S26P-4367). The other three confirm the record's label with a dated document. Eight are logged as disputed. In seven of them the readers read the same outcome but marked differently whether a field matched the record, so the blind-reviewer's instructions now state the same rule for the `outcome` and `event_date_text` fields as the outcome-reader's. In the eighth (S26P-4358, a Wisconsin wind farm), the readers differ on the outcome itself. One project (S26P-3886, a pumped storage plan under the federal energy regulator) could not be read a second time.
+
+Few of these 15 projects went through a state docket: most were decided by a township, city or county, and none of the Michigan or California projects used the newer state routes. Access in this run:
+
+- Michigan: the MPSC portal is a script-driven page.
+- Minnesota: eDockets answers 403, but the PUC's project pages (puc.eip.mn.gov) open and give docket numbers. The filings they link answer 403.
+- Wisconsin: the PSC records system answers 403.
+- Illinois: no state body sites generation, so the readers used county minutes and news.
+- California: the Energy Commission's docket log opens.

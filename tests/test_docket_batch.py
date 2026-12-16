@@ -16,5 +16,6 @@ def test_state_dockets_config():
     cfg = json.loads((ROOT / "config" / "state_dockets.json").read_text(encoding="utf-8"))
     for st, d in cfg["states"].items():
         assert len(st) == 2 and st.isupper()
-        for k in ("body", "case_portal", "cloud_access", "search_hint"):
+        for k in ("body", "jurisdiction", "search_hint"):
             assert d.get(k), (st, k)
+        assert "cloud_access" in d and "case_portal" in d, st
