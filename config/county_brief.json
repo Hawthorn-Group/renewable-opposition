@@ -16,10 +16,12 @@
   "refused": [
     "Record Score", "record score", "Headwind", "severity", "severe", "tier", "resemblance",
     "typology", "decile", "percentile", "points", "Closed tier", "Open tier",
-    "not yet checked", "not yet reviewed", "not yet confirmed", "awaiting review", "not confirmed by sources", "currency"
+    "not yet checked", "not yet reviewed", "not yet confirmed", "awaiting review", "not confirmed by sources", "currency",
+    "middle county", "middle U.S. county", "Hawthorn's record", "(confirmed)", "could not confirm", "could not find", "we found no", "not yet read"
   ],
   "style": [
     "Plain third person. Name Hawthorn only as Hawthorn, never as we or our.",
+    "Client writing rules (Price, 2026-12-15; deliverables/README.md, What the client sees): state the finding, never what could not be found or confirmed, and no hedge on Hawthorn's own data. Say median or mean, never middle county. Outcome words carry no (confirmed). Use Oxford commas.",
     "Say what public bodies did, with the date and the body: adopted, extended, repealed, approved, denied, withdrew, filed.",
     "Use the record's own words for the instrument: moratorium, ban, setback, height limit, noise limit, zoning amendment, siting ordinance.",
     "Say 'on record' for what the published tables hold, and 'in force' only when currency is in_force. When currency is lapsed_unconfirmed, say the record's end date has passed and no later extension is on record; when it is pending, say the rule is proposed and not adopted, unless the record says the body adopted it and it has not taken effect: then say it was adopted and is not in force.",

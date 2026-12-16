@@ -34,6 +34,8 @@ These are in the reports but not yet in the database; each needs a review row.
 
 ## Using these as templates
 
+These examples predate the client writing rules of December 15, 2026 (`deliverables/README.md`, "What the client sees"). Their sentences on what was not found ("we found no petition", "we could not confirm") do not carry into a new report: follow the rules.
+
 To write a case study for another county, copy a file in `sources/`, replace its text and figures, and render it with `tools/render_docx.py` on the Coweta template. `tools/fit_county_model.py` and `tools/gen_quant.py` produce the score and the appendix tables for any county (add its FIPS code to `SITES` in the fit script).
 
 ## Rebuilding

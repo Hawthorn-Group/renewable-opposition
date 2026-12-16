@@ -24,3 +24,38 @@ labelled "reported, not verified", and is not committed anywhere.
 
 Whether a report is committed is a decision for each engagement. Nothing here
 is needed by the build or the dashboard.
+
+## What the client sees
+
+Price set these rules on December 15, 2026 for every client report and for
+the text that feeds client pages (county reports, case studies, county briefs
+and the portal's renewables sections). The data center reports follow the
+same rules (data-centers `deliverables/README.md`). They cover client copy
+only: this repository's public pages and docs stay descriptive, and the
+evidence rules in `docs/AGENT_REVIEW.md` do not change.
+
+1. Footnotes are welcome for technical detail: a definition, a likely range
+   and the baseline it is compared with. The sentence keeps the finding.
+2. Next steps never include "confirm X" items. Open checks go on Price's
+   to-do list or to an agent, never into the report.
+3. Present what was found, as one full report. Leave out sentences about what
+   could not be found, read or confirmed ("we found no vote", "we could not
+   confirm whether it reached the ballot"). A claim no source supports still
+   stays out.
+4. No self-critique and no hedges on Hawthorn's own data, such as "on
+   Hawthorn's record" or "the sources do not cover every county". State the
+   finding directly.
+5. Say "median" or "mean", whichever the figure is, never "middle county".
+6. Every risk or opportunity says why it is one. A comparison (more
+   generating capacity, more acres of cropland) is not an opportunity or a
+   risk until the data gives a reason.
+7. Oxford commas. No "X, so we do Y" set-up before a colon.
+8. Outcome labels read "Blocked" and "Advanced", with no "(confirmed)"; the
+   data keeps the code (`blocked_confirmed`). An outcome that is not verified
+   is left empty in client text, never shown under a plain Blocked or
+   Advanced. The same goes for a cell that would say "Not recorded" or "Not
+   on file": leave it empty.
+
+Before delivery, this grep should print nothing:
+
+    grep -niE "middle (county|u\.s\.)|hawthorn's record|\(confirmed\)|could not (find|confirm|be confirmed)|we found no|we did not confirm|not yet (checked|confirmed|read)|confirm (whether|that|the)" REPORT.md
