@@ -25,7 +25,7 @@ Design every change to keep two properties of the platform, without being asked.
 
 ## Written text: the humanizer pass
 
-Every piece of prose a session writes that a client, Price or the public could read gets a humanizer pass before it is sent, committed or published: invoke the `humanizer` skill (`/humanizer`) on it. The same rule is in every Hawthorn Intelligence repository. It covers:
+Every piece of prose a session writes that a client, Price or the public could read gets a humanizer pass before it is sent, committed or published: invoke the `price-humanizer` skill (`/price-humanizer`), Price's own humanizer on it. The same rule is in every Hawthorn Intelligence repository. It covers:
 
 - Reports: client reports, case studies, location reports, briefs, scorecards, updates, and written reports for Price.
 - End-of-pass reports: the closing reply that ends a pass or a session's work (files changed, commands, PR links, decisions for Price).
@@ -38,7 +38,7 @@ The pass changes wording only:
 - Prose only. Leave tables, headings, quoted text (a client's own framework or rubric wording, quotes from sources), numbers, dates, FIPS codes, outcome codes and their display labels, defined labels and term names, and URLs untouched. In code, templates and config, change only the human-readable strings; tags, keys, ids and placeholders (`{{ name }}`, `${x}`, `%s`) stay exactly as they are.
 - Nothing new. No new claims, opinions, first person or flourishes, and nothing causal. Keep the text's own register (plain third person in client reports) and every defined-term parenthetical. The house style in `.claude/agents/copy-editor.md` and the review rules in `docs/AGENT_REVIEW.md` win over the pass: run the pass on a draft first, then hand it to `copy-editor` as usual.
 - New and changed text only. The pass is not a sweep of text already in the repository.
-- When no voice fingerprint, overrides file or voice sample is found (the usual case in a cloud session), run at the skill's default strength, say so in its pre-flight line, and carry on without asking.
+- The skill's Enrich pass (its step 4) is off here: the pass adds no context, so "Nothing new" above holds. When the pricephillips/humanizer scripts are not in the session (the usual case in a cloud session), skip the skill's measuring step, say so in one line, and carry on without asking.
 - Check that no number, URL or outcome code changed. Before the pass, copy the text to the scratchpad as `before.md` (for strings in a file, copy the file); after it, run this on the pair, with `report.md` standing for the edited text or file. It must print nothing, and anything it prints goes back as it was:
   `diff <(grep -oE 'https?://[^ )>]+|[0-9]+([.,][0-9]+)*|advanced_confirmed|restricted_conditional|blocked_confirmed|pending' before.md | sort) <(grep -oE 'https?://[^ )>]+|[0-9]+([.,][0-9]+)*|advanced_confirmed|restricted_conditional|blocked_confirmed|pending' report.md | sort)`
 
