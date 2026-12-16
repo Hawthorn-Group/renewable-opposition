@@ -67,6 +67,7 @@ LOG_FIELDS = ["date", "queue", "key", "outcome", "note"]
 FILES: dict[str, dict] = {
     LOG: {"key": []},
     "data/review/examination_log.csv": {"key": []},
+    "data/review/client_view_log.csv": {"key": []},
     "data/review/restriction_sources.csv": {"key": ["instrument_id"], "decides": ["verdict"],
                                             "queue": "restriction", "date": "checked_on"},
     "data/review/outcome_resolutions.csv": {"key": ["source_record_id"], "decides": ["outcome"],
@@ -81,6 +82,7 @@ FILES: dict[str, dict] = {
                                                 "queue": "queue_match", "date": "checked_on"},
     "data/review/place_overrides.csv": {"key": ["instrument_id"]},
     "data/review/negative_checks.csv": {"key": ["county_fips", "scope"]},
+    "data/review/state_bill_leads.csv": {"key": ["bill_id"]},
 }
 MARK = "scripts/review_merge.py"      # in the note of a disputed line this script wrote
 PENDING_GLOB = "origin/claude/verify-*"
