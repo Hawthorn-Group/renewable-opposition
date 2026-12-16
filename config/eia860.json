@@ -1,0 +1,45 @@
+{
+  "_comment": "Form EIA-860 annual archives, read by scripts/eia860_history.py through the swarm job eia860-history (config/swarm_jobs.json): one unit per report year. Each year's generator workbook lists every operable, proposed, retired and canceled generator as of the end of that year. Only solar, wind and battery storage generators are kept (energy_sources). The years run from 2011, the first year in .xlsx; 2001 to 2010 use .dbf and .xls files and need a reader this repository does not pin. A year whose sheets or headers differ from what the worker reads is refused. Public domain (U.S. government work). canceled_statuses: CN (canceled) and, in the earlier years, IP (canceled, indefinitely postponed or no longer in the resource plan) on the Retired and Canceled sheet.",
+  "years": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia860{year}.zip",
+  "page_url": "https://www.eia.gov/electricity/data/eia860/",
+  "license": "public domain",
+  "citation": "U.S. Energy Information Administration, Form EIA-860 detailed data, annual files 2011 to 2024, https://www.eia.gov/electricity/data/eia860/.",
+  "energy_sources": {
+    "SUN": "solar",
+    "WND": "wind",
+    "MWH": "battery_storage"
+  },
+  "proposed_statuses": [
+    "P",
+    "L",
+    "T",
+    "U",
+    "V",
+    "TS",
+    "OT"
+  ],
+  "outputs": {
+    "plants": "data/reference/eia860_plant_history.csv",
+    "headwind_input": "data/reference/headwind_inputs/eia860_cancellations.csv"
+  },
+  "canceled_statuses": [
+    "CN",
+    "IP"
+  ]
+}

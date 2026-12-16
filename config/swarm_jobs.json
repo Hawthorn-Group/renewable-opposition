@@ -161,6 +161,50 @@
       "max_workers": 3,
       "max_attempts": 2,
       "lease_minutes": 120
+    },
+    {
+      "id": "eia860-history",
+      "_comment": "One unit per Form EIA-860 report year (config/eia860.json). The worker keeps the solar, wind and battery storage generators on each year's Operable, Proposed and Retired and Canceled sheets; merge reads the years in order and writes each proposed plant's history and outcome, and a proposed Headwind input. Run in a session or on Price's Mac, never in GitHub Actions.",
+      "title": "Form EIA-860 annual archives: when each planned solar, wind or storage plant appeared and what became of it",
+      "units": {
+        "kind": "command",
+        "cmd": [
+          "python3",
+          "-c",
+          "import json;print('\\n'.join(str(y) for y in json.load(open('config/eia860.json'))['years']))"
+        ]
+      },
+      "worker": {
+        "mode": "script",
+        "cmd": [
+          "python3",
+          "scripts/eia860_history.py",
+          "fetch",
+          "{unit}",
+          "{outdir}"
+        ],
+        "timeout_minutes": 20
+      },
+      "validate": {
+        "cmd": [
+          "python3",
+          "scripts/eia860_history.py",
+          "validate",
+          "{unit}",
+          "{outdir}"
+        ]
+      },
+      "merge": {
+        "cmd": [
+          "python3",
+          "scripts/eia860_history.py",
+          "merge",
+          "{outdir}"
+        ]
+      },
+      "max_workers": 3,
+      "max_attempts": 2,
+      "lease_minutes": 30
     }
   ]
 }
