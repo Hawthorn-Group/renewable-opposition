@@ -911,11 +911,22 @@ def reconcile(card: dict, draft: dict, review: dict, existing: list[dict] | None
         # A field disputes only when the two readers read different values. Both reading the same
         # value (apart from formatting) and judging its match to the record differently is noted
         # with the row, not disputed: the conclusion checks above decide whether the row stands.
+        # The fields the conclusion checks compare directly (the outcome and its evidence date, the
+        # status and its end date) are settled by those checks, however each reader worded the field
+        # or judged it against the record, so a different judgment there is noted, never disputed.
+        settled = set(CONCLUSION_FIELDS[queue])
+        if queue == "status" and _s(draft.get("end_date")) and _s(review.get("end_date")):
+            settled |= END_DATE_FIELDS
         rf = {_s(f.get("field")): f for f in review.get("fields") or []}
         judged = []
         for f in draft.get("fields") or []:
             other = rf.get(_s(f.get("field")))
             if other is None or bool(other.get("agrees")) == bool(f.get("agrees")):
+                continue
+            if _s(f.get("field")) in settled:
+                judged.append(f"{f.get('field')} (draft read {_one_line(f.get('document'))!r} and says it "
+                              f"{_matches(f)}, review read {_one_line(other.get('document'))!r} and says it "
+                              f"{_matches(other)}; the {conclusion} check decides)")
                 continue
             fuller = max((f, other), key=lambda x: len(_words(x.get("document"))))
             same_words = _words(f.get("document")) == _words(other.get("document"))
