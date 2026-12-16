@@ -117,6 +117,50 @@
       "max_workers": 5,
       "max_attempts": 1,
       "lease_minutes": 90
+    },
+    {
+      "id": "localview-meeting-mentions",
+      "_comment": "One unit per LocalView transcript archive (config/localview.json pins the release). The worker streams the archive and keeps only the hits. Merge writes the county-year counts, the siting meetings (leads to read, never findings) and a proposed Headwind input. Run in a session or on Price's Mac (about 5.5 GB downloaded), never in GitHub Actions.",
+      "title": "LocalView meeting transcripts: which local meetings discussed solar, wind or storage siting",
+      "units": {
+        "kind": "list",
+        "values": [
+          "part1",
+          "part2",
+          "part3"
+        ]
+      },
+      "worker": {
+        "mode": "script",
+        "cmd": [
+          "python3",
+          "scripts/localview_mentions.py",
+          "fetch",
+          "{unit}",
+          "{outdir}"
+        ],
+        "timeout_minutes": 90
+      },
+      "validate": {
+        "cmd": [
+          "python3",
+          "scripts/localview_mentions.py",
+          "validate",
+          "{unit}",
+          "{outdir}"
+        ]
+      },
+      "merge": {
+        "cmd": [
+          "python3",
+          "scripts/localview_mentions.py",
+          "merge",
+          "{outdir}"
+        ]
+      },
+      "max_workers": 3,
+      "max_attempts": 2,
+      "lease_minutes": 120
     }
   ]
 }

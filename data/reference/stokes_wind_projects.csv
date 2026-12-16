@@ -1,0 +1,1185 @@
+state,plant_name,county_fips,year,status,is_anti_wind,letters_use,courts_use,legislation_use,protesters_mean,total_mw,source
+AL,turkey heaven mountain wind,01029,2015,Cancelled,1,0,1,1,,,columbia
+AL,noccalula wind,01055,2014,Cancelled,1,0,1,1,,80,columbia
+AK,fire island wind,02020,2012,Operating,1,0,1,1,60,18,operational
+AK,quinhagak,02050,2010,Operating,0,,,,,0.3,awea
+AK,toksook bay,02050,2010,Operating,0,,,,,0.4,awea
+AK,eva creek wind,02068,2013,Operating,0,0,0,1,,24.6,operational
+AK,avtec,02122,2010,Operating,0,,,,,0.1,awea
+AK,pillar mountain wind project,02150,2009,Operating,0,,,,,4.5,operational
+AK,nome,02180,2008,Operating | Decommissioned,1,0,5,0,,0.8,awea
+AK,savoonga,02180,2008,Operating,0,,,,,0.2,awea
+AK,tin city long range radar station,02180,2008,Operating,0,0,0,0,,0.225,awea
+AK,unalakleet,02180,2009,Operating,0,,,,,0.6,awea
+AK,gambell wind,02180,2010,Operating,0,,,,,0.3,awea
+AK,nome newton peak,02180,2013,Operating,0,,,,,1.8,awea
+AK,snake river,02180,2013,Operating,0,0,0,0,,1.8,operational
+AK,kotzebue,02188,2002,Operating,0,0,0,0,,1.9,operational
+AK,delta wind farm,02240,2008,Operating,0,0,0,3,,1.9,operational
+AK,hooper bay,02270,2008,Operating,0,,,,,0.3,awea
+AK,chevak,02270,2009,Operating,0,,,,,0.4,awea
+AZ,fort huachuca,04003,2011,Operating,0,0,0,0,,1,awea
+AZ,red horse 2,04003,2015,Operating,1,0,2,2,,30,operational
+AZ,perrin ranch wind llc,04005,2012,Operating,1,0,0,0,1000,99.2,operational
+AZ,kingman 1,04015,2011,Operating,0,,,,,10,operational
+AZ,dry lake wind llc,04017,2009,Operating,1,0,0,0,,63,operational
+AZ,dry lake wind ii llc,04017,2010,Operating,1,0,0,0,,65.1,operational
+CA,diablo wind llc,06001,2004,Operating,0,,,,,18,operational
+CA,golden hills wind,06001,2015,Operating,0,0,0,0,,85.9,operational
+CA,buena vista energy llc,06013,2006,Operating,0,,,,,38,operational
+CA,vasco winds,06013,2011,Operating,0,0,1,0,,78.2,operational
+CA,ocotillo express llc,06025,2012,Operating,1,0,4,0,27,265.4,operational
+CA,victory garden (tehachapi),06029,2000,Operating,0,,,,,1.5,operational
+CA,tehachapi wind resource ii,06029,2002,Operating,1,0,1,0,,8.3,operational
+CA,ctv power purchase contract trust,06029,2004,Operating,0,,,,,4.6,operational
+CA,oasis wind,06029,2004,Operating,0,,,,,60,operational
+CA,coram energy llc,06029,2005,Operating,0,0,2,0,,3,operational
+CA,coram energy llc (ect),06029,2005,Operating,0,,,,,7.5,operational
+CA,alite,06029,2008,Operating,0,0,0,0,,24,awea
+CA,pine tree wind power project,06029,2009,Operating,1,0,1,1,,135,operational
+CA,windland,06029,2009,Operating,0,0,0,0,,3,awea
+CA,alta wind energy center i,06029,2011,Operating,1,0,1,0,1000,150,operational
+CA,alta wind energy center ii,06029,2011,Operating,1,0,1,0,1000,150,operational
+CA,alta wind energy center iv,06029,2011,Operating,0,,,,,102,operational
+CA,alta wind viii,06029,2012,Operating,0,,,,,150,operational
+CA,brookfield tehachapi 1,06029,2012,Operating,0,0,0,0,,102,operational
+CA,manzana wind llc,06029,2012,Operating,0,,,,,189,operational
+CA,mustang hills llc,06029,2012,Operating,0,,,,,150,operational
+CA,north sky river energy llc,06029,2012,Operating,1,0,16,2,,162,operational
+CA,pacific wind llc,06029,2012,Operating,0,,,,,151.7,operational
+CA,pinyon pine i,06029,2012,Operating,0,,,,,168,operational
+CA,pinyon pine ii,06029,2012,Operating,0,,,,,132,operational
+CA,windstar 1,06029,2012,Operating,0,,,,,120,operational
+CA,alta wind x,06029,2014,Operating,0,0,0,0,,138,operational
+CA,alta wind xi,06029,2014,Operating,0,,,,,90,operational
+CA,ge 1.7-100 prototype,06029,2014,Operating,0,,,,,1.8,operational
+CA,rising tree wind farm,06029,2015,Operating,0,0,3,0,,79.2,operational
+CA,rising tree wind farm ii,06029,2015,Operating,0,0,1,0,,19.8,operational
+CA,rising tree wind farm iii,06029,2015,Operating,0,,,,,99,operational
+CA,mcevoy ranch,06041,2009,Operating,0,0,0,0,,0.225,awea
+CA,city of soledad water reclamation,06053,2014,Operating,0,,,,,1,operational
+CA,taylor farms,06053,2014,Operating,0,,,,,1.85,operational
+CA,mountain view i&2,06065,2001,Operating,0,,,,,66.6,operational
+CA,cabazon wind partners,06065,2002,Operating,0,0,0,0,,41,operational
+CA,whitewater hill wind partners,06065,2002,Operating,0,,,,,61.5,operational
+CA,mountain view iii,06065,2003,Operating,0,,,,,22.4,operational
+CA,dillon wind llc,06065,2008,Operating,0,,,,,45,operational
+CA,edom hills project 1 llc,06065,2008,Operating,0,,,,,20,operational
+CA,garnet wind energy center,06065,2009,Operating,0,,,,,6.5,operational
+CA,san gorgonio windplant wpp1993,06065,2011,Operating,0,,,,,50,operational
+CA,foundation nwna,06065,2012,Operating,0,,,,,3.2,operational
+CA,foundation rrm,06065,2012,Operating,0,0,0,0,,2,operational
+CA,mountain view iv,06065,2012,Operating,0,,,,,49,operational
+CA,nestle waters,06065,2012,Operating,0,0,0,0,,3,awea
+CA,robertsons ready mix,06065,2012,Operating,0,,,,,3.2,awea
+CA,wagner wind llc,06065,2012,Operating,0,,,,,6,operational
+CA,victorville wind project,06071,2005,Operating,0,,,,,0.75,awea
+CA,u.s. marine corp logistics base,06071,2009,Operating,0,0,0,0,,1.5,awea
+CA,foundation ie,06071,2011,Operating,0,,,,,1,operational
+CA,inland empire utility agency (ieua),06071,2011,Operating,0,,,,,1,awea
+CA,cemex black mountain quarry,06071,2012,Operating,0,,,,,3,awea
+CA,cemex river plant,06071,2012,Operating,0,,,,,3.2,awea
+CA,foundation cemex bmq,06071,2012,Operating,0,,,,,3,operational
+CA,foundation cemex river plant,06071,2012,Operating,0,,,,,3.2,operational
+CA,kumeyaay wind,06073,2005,Operating,1,1,6,0,,50,operational
+CA,golden acorn casino,06073,2014,Operating,0,0,0,0,,1.85,operational
+CA,teichert materials-teichert vernalis,06077,2010,Operating,0,,,,,1.5,operational
+CA,foundation st,06077,2011,Operating,0,,,,,2,operational
+CA,safeway tracy,06077,2011,Operating,0,,,,,2,awea
+CA,hatchet ridge wind project,06089,2010,Operating,1,2,2,1,80,101.2,operational
+CA,high winds llc,06095,2003,Operating,0,,,,,162,operational
+CA,shiloh i wind project,06095,2006,Operating,0,,,,,150,operational
+CA,solano wind,06095,2006,Operating,0,0,0,0,,63,operational
+CA,shiloh wind project 2 llc,06095,2009,Operating,0,,,,,150,operational
+CA,fpl energy montezuma winds llc,06095,2010,Operating,0,,,,,36.8,operational
+CA,foundation ab,06095,2011,Operating,0,0,0,0,,1.5,operational
+CA,shiloh iii wind project llc,06095,2011,Operating,0,,,,,102.5,operational
+CA,foundation superior farms,06095,2012,Operating,0,,,,,1,operational
+CA,montezuma wind ii,06095,2012,Operating,0,,,,,78.2,operational
+CA,shiloh iv wind project llc,06095,2012,Operating,0,0,0,0,,102.5,operational
+CA,superior farms,06095,2012,Operating,0,,,,,1,awea
+CA,anheuser-busch #2,06095,2014,Operating,0,,,,,3.7,operational
+CA,foundation wal-mart red bluff,06103,2012,Operating,0,,,,,1.5,operational
+CA,walmart red bluff,06103,2012,Operating,0,,,,,1.5,awea
+CA,cemex madison,06113,2012,Operating,0,,,,,1.5,awea
+CA,foundation cemex madison,06113,2012,Operating,0,,,,,3.6,operational
+CO,twin buttes wind project,08011,2007,Operating,0,0,0,0,,75,operational
+CO,golden west power partners llc,08041,2015,Operating,0,0,0,1,,250,operational
+CO,busch ranch wind energy farm,08055,2012,Operating,0,,,,,29,operational
+CO,huerfano river wind,08055,2013,Operating,0,,,,,8,operational
+CO,peak view wind farm,08055,2016,Operating,0,0,0,0,,60.8,operational
+CO,nrel research,08059,2009,Operating,0,0,0,0,,5.8,awea
+CO,doe golden nwtc turbine side,08059,2010,Operating,0,,,,,8.8,operational
+CO,kit carson windpower,08063,2010,Operating,0,,,,,51,operational
+CO,carousel wind farm llc,08063,2015,Operating,0,,,,,150,operational
+CO,cedar point wind,08073,2011,Operating,0,0,0,0,,252,operational
+CO,limon wind i,08073,2012,Operating,0,,,,,200,operational
+CO,limon wind ii,08073,2012,Operating,0,,,,,200,operational
+CO,limon iii wind llc,08073,2014,Operating,0,,,,,200.6,operational
+CO,ridge crest wind partners,08075,2001,Operating,0,,,,,29.7,operational
+CO,spring canyon,08075,2006,Operating,0,0,0,0,,60,operational
+CO,logan wind energy,08075,2007,Operating,0,0,0,0,,201,operational
+CO,peetz table wind energy,08075,2007,Operating,0,0,0,0,,199.5,operational
+CO,northern colorado wind llc,08075,2009,Operating,0,,,,,174.3,operational
+CO,colorado highlands wind,08075,2012,Operating,0,,,,,91,operational
+CO,spring canyon expansion wind energy ctr,08075,2014,Operating,0,,,,,63,operational
+CO,colorado green holdings llc,08099,2003,Operating,0,,,,,162,operational
+CO,lamar plant,08099,2004,Operating,0,,,,,6,operational
+CO,pueblo towers,08101,2010,Operating,0,,,,,1.8,awea
+CO,"vestas towers america, inc.",08101,2010,Operating,1,0,0,2,,1.8,operational
+CO,ponnequin,08123,2001,Decommissioned,0,0,0,0,,30,awea
+CO,cedar creek wind,08123,2007,Operating,1,0,0,5,2,300.5,operational
+CO,cedar creek ii,08123,2011,Operating,0,0,0,0,,248.3,operational
+CO,wray school district,08125,2008,Operating,0,0,0,0,,0.9,awea
+CT,wind colebrook south,09005,2015,Operating,1,0,2,0,,5.7,operational
+CT,phoenix press,09009,2010,Operating,0,0,0,0,,0.1,awea
+DE,university of delaware wind turbine,10005,2010,Operating,1,2,9,9,1,2,operational
+HI,hawi  wind farm,15001,2006,Operating,0,,,,,10.6,operational
+HI,pakini nui wind farm,15001,2007,Operating,0,0,0,0,,21,operational
+HI,kahuku wind power llc,15003,2011,Operating,0,0,0,0,,30,operational
+HI,kawailoa wind,15003,2012,Operating,1,0,0,0,,69,operational
+HI,kaheawa pastures wind farm,15009,2006,Operating,0,0,0,0,,30,operational
+HI,auwahi wind energy,15009,2012,Operating,0,0,0,0,,24,operational
+HI,kaheawa wind power ii llc,15009,2012,Operating,1,0,1,0,,21,operational
+ID,blue ribbon energy project,16011,2012,Cancelled,1,0,0,0,,67.5,columbia
+ID,wolverine creek,16019,2006,Operating,0,0,0,0,,64.5,operational
+ID,goshen phase ii,16019,2010,Operating,1,0,1,1,,124.5,operational
+ID,ridgeline wind energy project,16019,2010,Cancelled,1,0,0,0,,135,columbia
+ID,"horse butte wind i, llc",16019,2012,Operating,0,0,0,0,,57.6,operational
+ID,meadow creek project company,16019,2012,Operating,0,,,,,119.7,operational
+ID,burley butte windpark,16031,2011,Operating,0,,,,,19.5,operational
+ID,golden valley wind park llc,16031,2011,Operating,0,,,,,12,operational
+ID,milner dam wind park llc,16031,2011,Operating,0,,,,,19.5,operational
+ID,bennett creek windfarm llc,16039,2008,Operating,0,0,0,0,,21,operational
+ID,mountain home,16039,2008,Operating,0,0,0,1,,21,operational
+ID,camp reed,16039,2010,Operating,0,,,,,22.5,operational
+ID,idaho wind partners,16039,2010,Operating,0,0,0,0,,183,awea
+ID,sawtooth wind project,16039,2011,Operating,0,,,,,22.4,operational
+ID,cold springs windfarm,16039,2012,Operating,0,,,,,23,operational
+ID,desert meadow windfarm,16039,2012,Operating,0,,,,,23,operational
+ID,hammett hill windfarm,16039,2012,Operating,0,,,,,23,operational
+ID,mainline windfarm,16039,2012,Operating,0,,,,,23,operational
+ID,mountain air,16039,2012,Operating,0,0,0,0,,138,awea
+ID,ryegrass windfarm,16039,2012,Operating,0,,,,,23,operational
+ID,two ponds windfarm,16039,2012,Operating,0,,,,,23,operational
+ID,power county wind park north,16077,2011,Operating,0,,,,,22.5,operational
+ID,power county wind park south,16077,2011,Operating,0,,,,,22.5,operational
+ID,rockland wind farm,16077,2011,Operating,0,,,,,79.2,operational
+ID,fossil gulch,16083,2005,Operating,0,0,0,0,,10.5,operational
+ID,cassia gulch,16083,2009,Operating,0,0,3,0,,18.9,operational
+ID,cassia wind,16083,2009,Operating,0,0,1,0,,10.5,operational
+ID,payne's ferry,16083,2010,Operating,0,0,0,0,,21,operational
+ID,tuana springs,16083,2010,Operating,0,0,0,0,,16.8,operational
+ID,yahoo creek,16083,2010,Operating,0,,,,,21,operational
+ID,oregon trail wind park,16083,2011,Operating,0,,,,,13.5,operational
+ID,pilgrim stage wind park,16083,2011,Operating,1,0,0,0,110,10.5,operational
+ID,salmon falls wind park,16083,2011,Operating,0,,,,,21,operational
+ID,thousand springs wind park,16083,2011,Operating,0,,,,,12,operational
+ID,tuana gulch wind park,16083,2011,Operating,0,,,,,10.5,operational
+ID,high mesa,16083,2012,Operating,0,,,,,40,operational
+IL,pigeon creek,17001,2009,Operating,0,,,,,0.9,awea
+IL,brown county wind turbine,17009,2011,Operating,0,,,,,1.5,operational
+IL,brown county wind turbine,17009,2011,Operating,0,0,0,0,,1.5,awea
+IL,crescent ridge,17011,2005,Operating,0,0,2,3,,53,operational
+IL,agriwind,17011,2007,Operating,0,0,0,0,,8.4,operational
+IL,providence heights wind llc,17011,2008,Operating,0,0,1,0,,72,operational
+IL,eve turbine,17011,2012,Operating,1,0,0,0,,2.5,awea
+IL,muti wind turbine,17019,2010,Operating,0,,,,,0.1,awea
+IL,arends brothers wind turbine,17029,2009,Operating,0,,,,,0.1,awea
+IL,big windy,17031,2009,Operating,0,,,,,0.11,awea
+IL,testa produce wind turbine,17031,2011,Operating,0,,,,,0.75,awea
+IL,method manufacturing plant,17031,2015,Operating,0,,,,,0.75,awea
+IL,fpl energy illinois wind llc,17037,2009,Operating,1,0,7,1,20,217.5,operational
+IL,lee/dekalb wind,17037,2009,Operating,0,,,,,217.5,awea
+IL,"pioneer trail wind farm, llc",17053,2011,Operating,1,0,0,3,,150.4,operational
+IL,kelly creek wind project,17053,2016,Operating,0,0,0,1,,184,operational
+IL,blackstone wind farm ii llc,17063,2010,Operating,1,0,2,0,,200,operational
+IL,geneseo,17073,2009,Operating,1,0,0,1,,3,operational
+IL,bishop hill energy llc,17073,2012,Operating,0,0,0,0,,200,operational
+IL,bishop hill ii wind farm,17073,2012,Operating,0,,,,,81,operational
+IL,settlers trail wind farm llc,17075,2011,Operating,1,0,3,2,,150.4,operational
+IL,pilot hill wind farm,17091,2015,Operating,1,0,2,0,,175,operational
+IL,grand ridge wind energy center,17099,2008,Operating,0,0,0,0,,99,operational
+IL,blackstone wind farm llc,17099,2009,Operating,0,0,0,0,,102,operational
+IL,top crop wind farm,17099,2009,Operating,1,0,1,0,,300,awea
+IL,"mendota hills, llc",17103,2003,Operating,0,,,,,50.4,operational
+IL,adam turbine,17103,2007,Operating,0,,,,,2.5,awea
+IL,com adam 1wf-1,17103,2007,Operating,0,,,,,5,operational
+IL,gsg llc,17103,2007,Operating,0,0,0,1,,80,operational
+IL,big sky wind llc,17103,2011,Operating,1,0,3,1,9,240,operational
+IL,shady oaks wind farm,17103,2012,Operating,0,0,0,0,,109.5,operational
+IL,streator cayuga ridge south,17105,2010,Operating,1,0,7,1,3,300,operational
+IL,pleasant ridge wind energy,17105,2015,Cancelled,1,1,0,1,,250,columbia
+IL,other world computing,17111,2009,Operating,0,0,0,0,,0.5,awea
+IL,high trail wind farm llc,17113,2007,Operating,0,0,0,0,,198,operational
+IL,twin groves,17113,2007,Operating,1,0,2,0,,396,awea
+IL,white oak energy llc,17113,2011,Operating,1,0,21,6,4,150,operational
+IL,heartland community college,17113,2012,Operating,0,0,0,1,,1.7,operational
+IL,richland community college,17115,2009,Operating,0,,,,,0.1,awea
+IL,porta high school,17129,2009,Operating,0,,,,,0.6,awea
+IL,gobnob wind turbine,17135,2009,Operating,0,,,,,0.9,awea
+IL,eswood school,17141,2012,Operating,0,,,,,0.225,awea
+IL,pike county wind power,17149,2005,Operating,0,,,,,1.7,operational
+IL,sherrard high school,17161,2009,Operating,0,0,0,0,,0.6,awea
+IL,camp grove wind farm,17175,2007,Operating,0,0,0,0,,150,operational
+IL,ecogrove wind llc,17177,2009,Operating,1,0,15,3,14,100.5,operational
+IL,rail splitter wind farm,17179,2009,Operating,1,1,24,7,19,100.5,operational
+IL,invenergy: champaign & vermillion counties (104 turbines),17183,2011,Cancelled,1,0,0,0,,217.1,columbia
+IL,california ridge wind energy llc,17183,2012,Operating,1,0,0,4,,217,operational
+IL,hoopeston wind llc,17183,2015,Operating,0,0,0,0,,98,operational
+IL,erie community school district #1,17195,2008,,0,,,,,1.5,awea
+IL,minonk wind farm,17203,2012,Operating,1,0,3,2,,200,operational
+IN,benton county wind farm,18007,2008,Operating,1,0,1,3,,130.5,operational
+IN,fowler ridge wind farm llc,18007,2009,Operating,0,0,0,0,,600.3,operational
+IN,hoosier wind project llc,18007,2009,Operating,0,0,0,0,,106,operational
+IN,amazon wind farm (fowler ridge),18007,2015,Operating,0,0,0,0,,149.5,awea
+IN,fowler ridge iv wind farm llc,18007,2016,Operating,0,0,0,0,,150,operational
+IN,west fork wind energy project,18041,2015,Cancelled,1,0,0,1,,150,columbia
+IN,shenandoah school corporation,18065,2013,Operating,0,,,,,0.9,awea
+IN,northwestern school corporation,18067,2012,Operating,0,,,,,0.9,awea
+IN,tippecanoe valley school corporation wind turbine,18085,2011,Operating,0,,,,,0.9,awea
+IN,"wildcat wind farm i, llc",18095,2012,Operating,1,0,1,5,19,200,operational
+IN,north newton school corporation,18111,2012,Operating,0,,,,,0.9,awea
+IN,west central school corporation,18131,2012,Operating,0,,,,,0.9,awea
+IN,randolph eastern school wind turbine,18135,2010,Operating,0,0,0,0,,1,operational
+IN,the city of union city wind turbine,18135,2010,Operating,1,0,12,0,,1,awea
+IN,union city wind turbine,18135,2010,Operating,0,,,,,1,operational
+IN,headwaters wind farm llc,18135,2014,Operating,0,0,0,0,,200,operational
+IN,winchester,18135,2014,Operating,1,0,1,0,,0.85,awea
+IN,prairie breeze wind farm,18159,2014,Cancelled,1,0,0,1,,150,columbia
+IN,meadow lake wind farm llc,18181,2009,Operating,0,,,,,199.7,operational
+IN,meadow lake wind farm ii llc,18181,2010,Operating,0,0,0,0,,99,operational
+IN,meadow lake wind farm iii llc,18181,2010,Operating,0,0,0,0,,103.5,operational
+IN,meadow lake wind farm iv,18181,2010,Operating,0,,,,,98.7,operational
+IA,stuart,19001,2005,Operating,1,0,2,0,,0.66,awea
+IA,adair wind farm,19001,2008,Operating,0,,,,,174.8,operational
+IA,carsten farms,19001,2009,Operating,0,,,,,0.2,awea
+IA,bulldog,19001,2010,Operating,0,0,0,0,,1.5,operational
+IA,wolverine,19001,2010,Operating,0,1,16,8,,1.5,operational
+IA,cumberland rose,19001,2012,Operating,0,,,,,1.6,operational
+IA,fontanelle,19001,2012,Operating,0,,,,,1.6,operational
+IA,forward fontanelle,19001,2012,Operating,0,,,,,1.6,awea
+IA,greenfield wind,19001,2012,Operating,0,0,0,2,,1.6,operational
+IA,meadow ridge,19001,2012,Operating,0,,,,,1.6,operational
+IA,morning light wind farm,19001,2012,Operating,0,,,,,101.2,operational
+IA,sky volt,19001,2012,Operating,0,,,,,1.6,operational
+IA,wind gem,19001,2015,Operating,0,,,,,1.9,operational
+IA,adams wind,19003,2015,Operating,0,,,,,154.3,operational
+IA,michelangelo wind 4 llc,19015,2016,Operating,0,,,,,3,operational
+IA,waverly community wind project,19017,2001,Operating,0,,,,,2.7,operational
+IA,cannon,19017,2009,Operating,1,0,1,0,,1.8,awea
+IA,burco farm & feed,19019,2010,Operating,0,,,,,0.1,awea
+IA,carroll wind farm,19027,2008,Operating,0,,,,,150,operational
+IA,carroll area wind farm,19027,2015,Operating,0,,,,,20.7,operational
+IA,rolling hills wind farm,19029,2011,Operating,0,,,,,443.9,operational
+IA,wiota,19029,2012,Operating,0,,,,,1.6,operational
+IA,green energy machine,19029,2016,Operating,0,,,,,1.7,operational
+IA,"anchor wind, llc",19031,2012,Operating,0,,,,,6,operational
+IA,pioneer grove,19031,2012,Operating,0,0,0,0,,6,awea
+IA,crosswind energy project,19041,2007,Operating,0,,,,,21,operational
+IA,victory wind farm,19047,2006,Operating,0,,,,,99,operational
+IA,new harvest wind project llc,19047,2011,Operating,0,,,,,100,operational
+IA,elk wind farm,19055,2011,Operating,0,0,0,0,,42.5,operational
+IA,flying cloud power partners llc,19059,2003,Operating,0,,,,,43.5,operational
+IA,iowa lakes superior wind farm,19059,2009,Operating,0,,,,,10.5,operational
+IA,lost lakes wind farm llc,19059,2009,Operating,0,0,0,0,,100,operational
+IA,iowa lakes community college wind farm,19063,2005,Operating,1,0,0,0,,1.65,operational
+IA,hawkeye wind farm,19065,2012,Operating,0,0,0,0,,36,operational
+IA,tjaden farms,19067,2006,Operating,0,0,0,0,,0.45,awea
+IA,charles city wind farm,19067,2008,Operating,0,0,0,0,,75,operational
+IA,whispering willow wind farm - east,19069,2009,Operating,0,0,0,0,,199.7,operational
+IA,franklin county wind farm,19069,2012,Operating,0,0,0,0,,99,operational
+IA,hardin hilltop wind llc,19073,2007,Operating,0,0,0,0,,14.7,operational
+IA,junction hilltop wind farm,19073,2012,Operating,0,,,,,8,operational
+IA,rippey wind farm,19073,2012,Operating,0,,,,,50,operational
+IA,wellsburg wind project,19075,2014,Operating,0,,,,,140.8,operational
+IA,eclipse wind farm,19077,2012,Operating,0,0,0,0,,200.1,operational
+IA,hancock county wind energy center,19081,2002,Operating,0,0,0,0,,98,operational
+IA,fpl energy crystal lake wind llc,19081,2008,Operating,0,,,,,150,operational
+IA,garden wind llc,19083,2009,Operating,0,0,0,0,,150,operational
+IA,story county wind,19083,2009,Operating,0,0,0,0,,150,awea
+IA,leonardo wind 1 llc,19083,2016,Operating,0,,,,,3,operational
+IA,new london,19087,2011,Operating,0,0,0,0,,1.5,awea
+IA,nlmu wind,19087,2011,Operating,0,,,,,1.5,operational
+IA,crane creek wind energy center,19089,2009,Operating,0,,,,,99,operational
+IA,ida grove wind,19093,2016,Operating,0,0,0,0,,276,operational
+IA,iowa distributed wind generation project,19109,2000,Operating,0,,,,,2.3,operational
+IA,lakota wind wind farm,19109,2009,Operating,0,,,,,10.5,operational
+IA,southern minnesota hills,19109,2009,Operating,0,,,,,10.5,awea
+IA,kirkwood wind turbine,19113,2012,Operating,0,,,,,2.5,operational
+IA,macksburg  wind project,19121,2014,Operating,0,0,0,0,,119.6,operational
+IA,laurel wind farm,19127,2011,Operating,0,,,,,119.6,operational
+IA,vienna wind farm,19127,2012,Operating,0,,,,,103.5,operational
+IA,pioneer prairie wind farm,19131,2008,Operating,0,0,0,0,,300,operational
+IA,wind vision,19131,2008,Operating,0,0,0,0,,0.9,awea
+IA,osage (ia),19131,2009,Operating,0,,,,,1.5,operational
+IA,buffalo center wind llc,19131,2011,Operating,0,,,,,1.5,operational
+IA,little cedar,19131,2011,Operating,0,0,0,0,,1.5,awea
+IA,highland wind project (ia),19141,2015,Operating,0,1,0,1,,502,operational
+IA,o'brien,19141,2016,Operating,1,0,2,0,,250.263,awea
+IA,o'brien wind,19141,2016,Operating,0,0,0,0,,251,operational
+IA,zachary ridge/lj wind farm,19143,2006,Decommissioned,0,,,,,2,awea
+IA,endeavor wind,19143,2007,Operating,0,0,0,0,,147.8,awea
+IA,osceola windpower ii,19143,2008,Operating,0,,,,,50,operational
+IA,pomeroy wind farm,19151,2007,Operating,0,,,,,75,operational
+IA,pocahontas prairie wind farm,19151,2012,Operating,0,,,,,80,operational
+IA,state fair wind turbine,19153,2007,Operating,0,,,,,0.5,awea
+IA,walnut wind farm,19155,2008,Operating,0,,,,,153,operational
+IA,intrepid,19161,2004,Operating,0,0,0,0,,160.5,operational
+IA,fpl energy story wind llc,19169,2008,Operating,0,,,,,150,operational
+IA,story county wind,19169,2008,Operating,0,0,0,0,,150,awea
+IA,story city wind project,19169,2010,Operating,0,,,,,1.5,operational
+IA,ag land 1,19169,2012,Operating,0,,,,,1.6,awea
+IA,"gwe, llc",19169,2012,Operating,0,,,,,4,awea
+IA,traer wind project,19171,2010,Operating,0,,,,,1.5,operational
+IA,lundgren  wind project,19187,2014,Operating,0,0,0,0,,251,operational
+IA,winnebago wind power project,19189,2008,Operating,0,,,,,20,operational
+IA,crystal lake 3 llc,19189,2009,Operating,0,,,,,66,operational
+IA,fpl energy crystal lake wind ii llc,19189,2009,Operating,0,,,,,200,operational
+IA,luther college wind project,19191,2011,Operating,0,,,,,1.6,operational
+IA,top of iowa windfarm,19195,2001,Operating,0,0,0,0,,80,operational
+IA,northern iowa windpower ii,19195,2008,Operating,0,0,0,0,,80,operational
+IA,top of iowa windfarm iii,19195,2008,Operating,0,0,0,0,,29.7,operational
+IA,barton windpower llc,19195,2009,Operating,0,,,,,160,operational
+IA,roeder family wind farm llc,19195,2011,Operating,0,,,,,1.6,operational
+IA,windwalkers llc,19195,2011,Operating,0,,,,,1.6,operational
+IA,century,19197,2005,Operating,0,1,4,0,,150,operational
+KS,anderson county wind farm,20003,2015,Cancelled,1,0,0,0,,200,columbia
+KS,flat ridge wind energy llc,20007,2009,Operating,0,0,0,0,,50,operational
+KS,flat ridge wind farm,20007,2009,Operating,0,0,0,0,,50,operational
+KS,elk river wind,20015,2005,Operating,1,0,4,1,191,150,operational
+KS,leon wind,20015,2005,Cancelled,1,0,0,0,,,columbia
+KS,el dorado wind power,20015,2012,Operating,0,,,,,1,awea
+KS,"cimarron bend wind project i, llc",20025,2016,Operating,0,,,,,200,operational
+KS,cloud county wind farm,20029,2008,Operating,0,,,,,201,operational
+KS,meridian way,20029,2008,Operating,0,0,0,0,,201,awea
+KS,waverly wind farm llc,20031,2016,Operating,0,,,,,199,operational
+KS,caney river wind project,20049,2011,Operating,0,0,0,0,,200,operational
+KS,fort hays state university,20051,2013,Operating,0,0,0,0,,4,awea
+KS,buckeye wind energy center,20051,2015,Operating,1,0,0,1,,200.48,operational
+KS,"post rock wind power project, llc",20053,2012,Operating,0,,,,,201,operational
+KS,spearville,20057,2006,Operating,0,6,0,1,,100.5,operational
+KS,ironwood wind,20057,2012,Operating,0,0,0,0,,167.9,operational
+KS,spearville 3 llc,20057,2012,Operating,0,,,,,100.8,operational
+KS,gray county wind energy,20069,2001,Operating,1,0,0,0,,112,operational
+KS,cimarron wind energy llc,20069,2012,Operating,0,,,,,165.6,operational
+KS,cimarron windpower ii,20069,2012,Operating,0,,,,,131,operational
+KS,ensign wind llc,20069,2012,Operating,0,,,,,98.9,operational
+KS,flat ridge 2 wind energy llc,20077,2012,Operating,0,0,1,0,,470.4,operational
+KS,buffalo dunes,20081,2013,Operating,0,0,0,0,,249.75,awea
+KS,buffalo dunes wind project,20081,2013,Operating,0,0,0,1,,249.8,operational
+KS,kingman wind energy center,20095,2016,Operating,0,0,0,0,,206.55,awea
+KS,greensburg,20097,2010,Operating,0,0,3,0,,12.5,operational
+KS,shooting star,20097,2012,Operating,0,0,0,0,,104,operational
+KS,smoky hills wind project phase i,20105,2008,Operating,1,0,0,2,,100.8,operational
+KS,smoky hills wind project phase ii,20105,2008,Operating,1,0,0,2,,148.5,operational
+KS,marshall wind farm,20117,2016,Operating,0,,,,,73.8,operational
+KS,kingman wind,20151,2016,Operating,0,0,0,0,,206,operational
+KS,ninnescah,20151,2016,Operating,0,0,0,0,,208.265,awea
+KS,kansas state university wind turbine,20161,2010,Operating,0,0,0,0,,0.1,awea
+KS,alexander wind farm llc,20165,2015,Operating,0,0,0,0,,50.7,operational
+KS,stafford,20185,2015,Operating,0,0,0,0,,0.85,awea
+KS,slate creek wind project llc,20191,2015,Operating,0,0,1,0,,150,operational
+KS,"cedar bluff wind, llc",20195,2015,Operating,0,,,,,198.6,operational
+KS,central plains wind farm,20203,2009,Operating,0,0,0,0,,99,operational
+KY,mason county,21161,2014,Cancelled,1,0,0,1,,150,columbia
+ME,mars hill wind farm project,23003,2007,Operating,0,0,2,1,,42,operational
+ME,the university of maine at presque isle's wind project,23003,2009,Operating,1,0,9,0,,0.6,awea
+ME,oakfield wind project,23003,2015,Operating,1,0,7,1,,148,operational
+ME,kibby wind power project,23007,2009,Operating,1,0,0,2,,132,operational
+ME,saddleback ridge wind farm,23007,2014,Operating,1,0,5,3,,34.2,operational
+ME,bull hill wind project,23009,2012,Operating,1,1,4,0,,34.5,operational
+ME,hancock wind plant,23009,2016,Operating,0,0,0,0,,56.1,operational
+ME,passadumkeag windpark llc,23009,2016,Operating,1,0,10,17,4,42.9,operational
+ME,fox island wind llc,23013,2009,Operating,1,0,11,7,26,4.5,operational
+ME,spruce mountain wind,23017,2011,Operating,0,,,,,20,operational
+ME,record hill wind,23017,2012,Operating,1,0,11,13,29,50.6,operational
+ME,rollins wind project,23019,2011,Operating,1,0,3,1,,60,operational
+ME,pisgah mountain wind,23019,2016,Operating,0,6,33,12,,9.1,operational
+ME,jackman land port of entry wind turbines,23025,2010,Operating,0,,,,,0.2,awea
+ME,bingham wind,23025,2016,Operating,1,0,12,0,,186,operational
+ME,beaver ridge wind,23027,2008,Operating,1,1,19,32,21,4.5,operational
+ME,stetson wind i,23029,2009,Operating,0,0,1,0,,57,operational
+ME,stetson wind ii,23029,2010,Operating,0,,,,,25.5,operational
+MD,criterion,24023,2010,Operating,1,3,12,5,8,70,operational
+MD,"roth rock north wind farm, llc",24023,2011,Operating,0,,,,,10,operational
+MD,roth rock wind farm llc,24023,2011,Operating,0,0,0,0,,40,operational
+MD,fourmile ridge,24023,2014,Operating,1,1,2,13,129,40,operational
+MD,fair wind,24023,2015,Operating,0,0,2,3,,30,operational
+MD,talbot county dpw,24041,2010,Operating,0,,,,,0.3,awea
+MA,massachusetts maritime academy (camp edwards wind farm),25001,2006,Operating,1,0,3,0,,0.66,awea
+MA,hyannis country garden,25001,2008,Operating,0,0,0,0,,0.1,awea
+MA,ma military reservation wind project,25001,2009,Operating,0,,,,,4.5,operational
+MA,woods hole research center,25001,2009,Operating,0,0,0,0,,0.1,awea
+MA,barnstable wastewater treatment facility,25001,2010,Operating,0,0,0,0,,0.2,awea
+MA,falmouth wastewater treatment wind turbine,25001,2010,Decommissioned,1,0,0,0,,3.3,awea
+MA,notus wind 1,25001,2010,Operating,0,,,,,1.7,operational
+MA,town of falmouth wwtp,25001,2010,Standby,1,4,20,10,46,3.4,operational
+MA,falmouth ii,25001,2012,Decommissioned,0,,,,,3.3,awea
+MA,cape cod air force station - 6 sws,25001,2014,Operating,0,0,0,1,,3.36,operational
+MA,jiminy peak ski resort,25003,2007,Operating,0,0,0,0,,1.5,awea
+MA,williams stone company,25003,2009,Operating,0,0,0,0,,0.6,awea
+MA,berkshire wind power project,25003,2011,Operating,1,0,18,1,,15,operational
+MA,hoosac,25003,2012,Operating,1,0,4,0,,28.5,awea
+MA,new england wind llc,25003,2012,Operating,1,0,6,0,,28.5,operational
+MA,fairhaven wind,25005,2012,Operating,1,2,15,16,81,3,operational
+MA,lightolier wind i turbine,25005,2012,Operating,0,,,,,2,operational
+MA,philips lightolier,25005,2012,Operating,0,0,0,0,,2,awea
+MA,university of massachussetts dartmouth,25005,2012,Operating,0,,,,,0.6,awea
+MA,mark richey woodworking,25009,2009,Operating,0,0,0,0,,0.6,awea
+MA,ipswich wind turbine,25009,2011,Operating,0,,,,,1.6,operational
+MA,applied materials,25009,2012,Operating,0,0,0,0,,2.5,awea
+MA,equity industrial turbines,25009,2012,Operating,0,,,,,4,operational
+MA,ipswich wind independence,25009,2012,Operating,0,0,0,0,,2,operational
+MA,lwsc wind turbine,25009,2014,Operating,0,,,,,0.6,awea
+MA,berkshire east ski area,25011,2010,Operating,0,0,0,0,,0.9,awea
+MA,city of medford,25017,2009,Operating,0,,,,,0.1,awea
+MA,bartlett's ocean wind farm,25019,2009,Decommissioned,0,,,,,2.5,awea
+MA,nantucket high school,25019,2010,Operating,0,0,0,0,,0.1,awea
+MA,mount saint mary's abbey,25021,2009,Operating,0,,,,,0.1,awea
+MA,hull wind ii,25023,2006,Operating,0,0,0,0,,1.8,operational
+MA,camelot wind llc,25023,2012,Operating,0,,,,,1.5,operational
+MA,kingston wind independence,25023,2012,Operating,1,0,14,13,4,2,operational
+MA,no fossil fuel - kingston,25023,2012,Operating,0,0,0,0,,6,awea
+MA,scituate wind,25023,2012,Operating,1,0,9,2,15,1.5,operational
+MA,future generation wind,25023,2016,Operating,1,0,25,8,6,8,operational
+MA,international brotherhood of electrical workers local 103,25025,2005,Operating,1,0,0,0,,0.1,awea
+MA,forbes park,25025,2008,Operating,0,0,0,0,,0.6,awea
+MA,deer island treatment plant,25025,2009,Operating,0,0,0,0,,1.2,operational
+MA,ma water resources authority: deer island,25025,2009,Operating,0,,,,,1.2,awea
+MA,charlestown wind turbine,25025,2011,Operating,0,0,0,0,,1.5,operational
+MA,holy name central catholic school,25027,2008,Operating,0,0,0,0,,0.6,awea
+MA,nature's classroom,25027,2009,Operating,0,,,,,0.1,awea
+MA,john r.s. leclerc wind turbine,25027,2010,Operating,0,,,,,1.65,awea
+MA,princeton wind farm,25027,2010,Operating,0,1,0,0,,3,operational
+MA,ma department of corrections gardner,25027,2011,Operating,0,0,0,0,,3.3,awea
+MA,mount wachusett community college,25027,2011,Operating,0,0,0,0,,3.3,awea
+MA,mt wachusett community college,25027,2011,Operating,0,,,,,6.3,operational
+MA,dept of corrections ncci wind,25027,2013,Operating,0,,,,,3.3,operational
+MI,clinton county wind farm,26037,2008,Cancelled,1,0,0,3,40,64,columbia
+MI,heritage garden wind farm i llc,26041,2012,Operating,1,0,3,0,,28,operational
+MI,bay windpower i,26047,2001,Operating,0,0,0,0,,1.8,operational
+MI,gratiot wind park,26057,2011,Operating,0,,,,,102,operational
+MI,beebe renewable energy llc,26057,2012,Operating,0,,,,,81.6,operational
+MI,gratiot county wind llc,26057,2012,Operating,1,0,0,0,,110.4,operational
+MI,laker elementary school,26063,2005,Decommissioned,0,0,0,0,,1.95,awea
+MI,harvest,26063,2008,Operating,0,1,8,25,,52.8,operational
+MI,michigan wind 1,26063,2008,Operating,1,1,9,3,189,69,operational
+MI,harvest 2,26063,2012,Operating,0,,,,,59.4,operational
+MI,mckinley wind park,26063,2012,Operating,0,,,,,14.4,operational
+MI,sigel wind park,26063,2012,Operating,0,0,0,0,,64,operational
+MI,pheasant run wind llc,26063,2013,Operating,1,0,0,3,,74.8,operational
+MI,"big turtle wind farm, llc",26063,2014,Operating,1,0,0,4,,20,operational
+MI,brookfield wind park,26063,2014,Operating,0,0,0,0,,74.8,awea
+MI,echo wind park,26063,2014,Operating,0,0,0,0,,112,operational
+MI,meade wind farm,26063,2015,Cancelled,1,0,0,1,222,100,columbia
+MI,pinnebog,26063,2016,Operating,0,0,0,0,,51,awea
+MI,lake winds energy park,26105,2012,Operating,1,1,37,12,7,100.8,operational
+MI,stoney corners wind farm,26113,2009,Operating,1,0,7,3,3,60,operational
+MI,michigan wind 2,26151,2011,Operating,0,0,1,0,,90,operational
+MI,minden wind park,26151,2012,Operating,0,,,,,32,operational
+MI,tuscola bay wind,26157,2012,Operating,0,0,0,1,,120,operational
+MI,tuscola ii,26157,2013,Operating,1,0,0,0,,100.3,awea
+MI,tuscola wind ii llc,26157,2013,Operating,1,0,5,3,,100.3,operational
+MI,cross winds energy park,26157,2014,Operating,1,0,1,0,,111,operational
+MN,hometown windpower,27003,2010,Operating,0,0,0,0,,1.92,awea
+MN,agassiz beach llc,27027,2001,Operating,0,,,,,1.9,operational
+MN,moorhead wind turbine,27027,2001,Operating,0,,,,,0.75,operational
+MN,lakeswind power partners,27027,2014,Operating,0,,,,,48,operational
+MN,bingham lake wind,27033,2006,Operating,0,,,,,15,awea
+MN,windom wind project,27033,2006,Operating,0,,,,,15.6,operational
+MN,mountain lake,27033,2007,Operating,0,0,1,1,,1.2,operational
+MN,jeffers wind 20 llc,27033,2008,Operating,0,,,,,50,operational
+MN,odin wind farm llc,27033,2008,Operating,0,0,0,0,,21,operational
+MN,odell wind farm,27033,2016,Operating,0,0,0,0,,200,operational
+MN,eolos wind energy research field station,27037,2011,Operating,0,,,,,2.5,operational
+MN,g mcneilus wind farm dodge center,27039,2002,Operating,0,,,,,43.05,operational
+MN,blue breezes ii llc,27043,2006,Operating,0,,,,,1.3,operational
+MN,blue breezes llc,27043,2006,Operating,0,,,,,1.3,operational
+MN,cp windfarm,27043,2008,Operating,0,,,,,4.2,awea
+MN,big blue,27043,2012,Operating,1,1,6,1,,36,operational
+MN,bent tree wind farm phase 1,27047,2011,Operating,1,1,4,2,127,201.3,operational
+MN,grant county wind llc,27051,2010,Operating,1,0,1,0,,21,operational
+MN,great river energy headquarters,27053,2008,Operating,0,0,0,0,,0.225,awea
+MN,b&k energy systems llc,27063,2003,Operating,0,,,,,2,operational
+MN,dl windy acres llc,27063,2003,Operating,0,0,0,0,,2,operational
+MN,s&p windfarm llc,27063,2003,Operating,0,,,,,2,operational
+MN,bc energy llc,27063,2008,Operating,0,,,,,4,operational
+MN,christoffer wind energy i llc,27063,2008,Operating,0,,,,,2.1,operational
+MN,christoffer wind energy ii llc,27063,2008,Operating,0,,,,,2.1,operational
+MN,christoffer wind energy iii llc,27063,2008,Operating,0,,,,,2.1,operational
+MN,christoffer wind energy iv llc,27063,2008,Operating,0,,,,,2.1,operational
+MN,cisco,27063,2008,Operating,1,0,7,0,,8.4,awea
+MN,elm creek wind llc,27063,2008,Operating,0,0,0,0,,99,operational
+MN,ewington,27063,2008,Operating,0,0,0,0,,21,awea
+MN,k&d energy llc,27063,2008,Operating,0,,,,,4,operational
+MN,kc energy llc,27063,2008,Operating,0,,,,,4,operational
+MN,kss turbines llc,27063,2008,Operating,0,,,,,4,operational
+MN,nobles cooperative electric,27063,2008,Operating,0,0,0,0,,2.1,awea
+MN,prairie wind power llc,27063,2008,Operating,0,0,0,0,,4,operational
+MN,elm creek wind ii llc,27063,2010,Operating,0,0,0,0,,148.8,operational
+MN,lakefield wind project llc,27063,2011,Operating,0,0,0,0,,205.5,operational
+MN,south fork wind farm,27063,2016,Operating,0,1,1,1,,13.8,operational
+MN,willmar,27067,2009,Operating,0,0,0,1,,4,operational
+MN,hadley ridge llc,27081,2000,Operating,0,,,,,1.9,operational
+MN,twin lake hills llc,27081,2000,Operating,0,,,,,1.9,operational
+MN,autumn hills llc,27081,2001,Operating,0,,,,,1.9,operational
+MN,florence hills llc,27081,2001,Operating,0,,,,,1.9,operational
+MN,hope creek llc,27081,2001,Operating,0,,,,,1.9,operational
+MN,jack river llc,27081,2001,Operating,0,,,,,1.9,operational
+MN,jessica mills llc,27081,2001,Operating,0,,,,,1.9,operational
+MN,julia hills llc,27081,2001,Operating,0,,,,,1.9,operational
+MN,ruthton ridge llc,27081,2001,Operating,0,,,,,1.9,operational
+MN,soliloquoy ridge llc,27081,2001,Operating,0,,,,,1.9,operational
+MN,spartan hills llc,27081,2001,Operating,0,,,,,1.9,operational
+MN,sun river llc,27081,2001,Operating,0,,,,,1.9,operational
+MN,tsar nicholas llc,27081,2001,Operating,0,,,,,1.9,operational
+MN,winters spawn llc,27081,2001,Operating,0,,,,,1.9,operational
+MN,shaokatan power partners,27081,2003,Decommissioned,0,0,0,0,,1.7,awea
+MN,breezy bucks i llc,27081,2006,Operating,0,,,,,1.3,operational
+MN,breezy bucks ii llc,27081,2006,Operating,0,,,,,1.3,operational
+MN,norgaard,27081,2006,Operating,0,0,0,0,,8.75,awea
+MN,roadrunner i llc,27081,2006,Operating,0,,,,,1.3,operational
+MN,salty dog i llc,27081,2006,Operating,0,,,,,1.3,operational
+MN,salty dog ii llc,27081,2006,Operating,0,,,,,1.3,operational
+MN,wallys wind farm llc,27081,2006,Operating,0,,,,,1.3,operational
+MN,windy dog i llc,27081,2006,Operating,0,,,,,1.3,operational
+MN,minndakota wind llc,27081,2008,Operating,0,,,,,150,operational
+MN,community wind north llc,27081,2011,Operating,0,,,,,30,operational
+MN,marshall wind 1 llc,27083,2007,Operating,0,,,,,2.1,operational
+MN,marshall wind 2 llc,27083,2007,Operating,0,,,,,4.2,operational
+MN,marshall wind 3 llc,27083,2007,Operating,0,,,,,4.2,operational
+MN,marshall wind 4 llc,27083,2007,Operating,0,,,,,4.2,operational
+MN,marshall wind 5 llc,27083,2007,Operating,0,,,,,2.1,operational
+MN,marshall wind 6 llc,27083,2007,Operating,0,,,,,2.1,operational
+MN,fairmont wind,27091,2003,Operating,0,,,,,1.9,operational
+MN,trimont area wind farm,27091,2005,Operating,0,,,,,100.5,operational
+MN,welcome wind turbine,27091,2008,Operating,0,,,,,2.1,operational
+MN,adams wind generations llc,27093,2011,Operating,0,,,,,20,operational
+MN,danielson wind farms llc,27093,2011,Operating,0,,,,,20,operational
+MN,adams wind farm,27099,2003,Operating,0,,,,,24,operational
+MN,mower county,27099,2006,Operating,1,0,0,0,,98.9,awea
+MN,mower county wind energy center,27099,2006,Operating,0,,,,,98.9,operational
+MN,prairie star wind farm,27099,2007,Operating,0,0,0,0,,100.6,operational
+MN,grand meadow,27099,2008,Operating,0,0,0,0,,100.5,operational
+MN,wapsipinicon wind project,27099,2009,Operating,0,0,0,0,,100.5,operational
+MN,pleasant valley wind farm,27099,2015,Operating,1,0,3,2,6,200,operational
+MN,champepaden wind power,27101,2001,Operating,0,,,,,2,operational
+MN,moulton wind power,27101,2001,Operating,0,,,,,2,operational
+MN,"chanarambie power partners, llc",27101,2003,Operating,0,,,,,85.5,operational
+MN,viking wind partners,27101,2003,Operating,0,,,,,12,operational
+MN,eastridge wind project,27101,2006,Operating,0,,,,,10,operational
+MN,minnesota wind share,27101,2006,Operating,0,,,,,5.4,awea
+MN,fenton wind farm,27101,2007,Operating,0,,,,,205.5,operational
+MN,valley view transmission llc,27101,2011,Operating,0,,,,,10,operational
+MN,wilmont hills llc,27105,2001,Operating,0,,,,,1.5,operational
+MN,worthington,27105,2002,Operating,0,0,5,8,,3.7,operational
+MN,arnold wind farm,27105,2005,Operating,0,,,,,1.65,awea
+MN,g flow wind llc,27105,2006,Operating,0,,,,,1.3,operational
+MN,green acres breeze llc,27105,2006,Operating,0,,,,,1.3,operational
+MN,minnesota breeze llc,27105,2006,Operating,0,,,,,1.3,operational
+MN,sunset breeze llc,27105,2006,Operating,0,,,,,1.3,operational
+MN,wolf,27105,2006,Operating,1,0,3,0,,6.25,awea
+MN,wolf wind enterprises llc,27105,2006,Operating,0,,,,,1.3,operational
+MN,nobles wind project,27105,2010,Operating,0,0,0,0,,201,operational
+MN,community wind south,27105,2012,Operating,0,,,,,30,operational
+MN,kas brothers windfarm,27117,2001,Operating,0,,,,,1.5,operational
+MN,bisson windfarm llc,27117,2003,Operating,0,,,,,2,operational
+MN,boeve windfarm llc,27117,2003,Operating,0,,,,,2,operational
+MN,cg windfarm llc,27117,2003,Operating,0,0,0,0,,2,operational
+MN,fey windfarm llc,27117,2003,Operating,0,,,,,2,operational
+MN,k-brink windfarm llc,27117,2003,Operating,0,,,,,2,operational
+MN,moraine wind llc,27117,2003,Operating,0,,,,,51,operational
+MN,tg windfarm llc,27117,2003,Operating,0,,,,,2,operational
+MN,tofteland windfarm llc,27117,2003,Operating,0,,,,,2,operational
+MN,westridge windfarm llc,27117,2003,Operating,0,,,,,2,operational
+MN,windcurrent farms llc,27117,2003,Operating,0,,,,,2,operational
+MN,carstensen wind,27117,2004,Operating,0,,,,,1.7,operational
+MN,greenback energy,27117,2004,Operating,0,,,,,1.7,operational
+MN,lucky wind,27117,2004,Operating,0,,,,,1.7,operational
+MN,northern lights wind llc,27117,2004,Operating,0,,,,,1.7,operational
+MN,stahl wind energy,27117,2004,Operating,0,0,0,0,,1.7,operational
+MN,tholen & petersen,27117,2005,Operating,0,,,,,13.2,awea
+MN,shane's wind machine,27117,2006,Operating,0,,,,,1.3,operational
+MN,hilltop power,27117,2009,Operating,0,,,,,2,awea
+MN,moraine ii wind llc,27117,2009,Operating,0,,,,,49.5,operational
+MN,uilk wind llc,27117,2010,Operating,0,,,,,4.5,operational
+MN,woodstock municipal wind,27117,2010,Operating,0,,,,,0.75,awea
+MN,ridgewind,27117,2011,Operating,0,,,,,25.3,operational
+MN,redwood falls wind,27127,2004,Operating,0,,,,,3.3,operational
+MN,carleton college,27131,2004,Operating,1,0,0,1,,1.65,operational
+MN,st. olaf wind turbine,27131,2006,Operating,0,,,,,1.6,operational
+MN,minwind,27133,2002,Operating,0,0,1,2,,3.8,operational
+MN,minwind 3-9,27133,2004,Operating,0,,,,,11.5,operational
+MN,prairie rose wind farm,27133,2012,Operating,0,0,0,0,,200,operational
+MN,taconite ridge 1 wind energy center,27137,2008,Operating,0,,,,,25,operational
+MN,shakopee mdewakanton sioux community wind turbine,27139,2009,Operating,0,,,,,1.5,awea
+MN,dh blattner headquarters,27145,2009,Operating,0,,,,,0.1,awea
+MN,st. cloud va medical center,27145,2011,Operating,0,0,0,0,,0.6,awea
+MN,black oak wind farm,27145,2016,Operating,0,0,2,13,,78,operational
+MN,oak glen wind farm,27147,2011,Operating,0,0,0,0,,43.2,operational
+MN,university of minnesota west central research and outreach center,27149,2005,Operating,1,0,0,0,,3.3,awea
+MN,wcroc wind farm,27149,2005,Operating,0,,,,,1.7,operational
+MN,umm wind turbine,27149,2011,Operating,0,,,,,1.7,operational
+MN,wing river,27153,2007,Operating,0,0,0,0,,2.5,awea
+MN,gl wind,27169,2011,Operating,0,,,,,5,operational
+MN,winona county wind llc,27169,2011,Operating,0,0,2,1,,1.5,operational
+MO,cow branch,29005,2008,Operating,0,0,0,0,,50.4,operational
+MO,loess hills,29005,2008,Operating,0,0,0,2,,5,operational
+MO,farmers city wind llc,29005,2009,Operating,0,0,0,0,,146,operational
+MO,lost creek wind energy facility,29063,2010,Operating,1,1,0,0,2,150,operational
+MO,osborn wind energy,29063,2016,Operating,1,0,7,3,,200.9,operational
+MO,bluegrass ridge,29075,2007,Operating,1,1,3,0,1,56.7,operational
+MO,conception,29147,2008,Operating,0,0,0,0,,50.4,operational
+MT,horseshoe bend wind park,30013,2006,Operating,0,0,0,0,,9,operational
+MT,diamond willow wind facility,30025,2007,Operating,0,0,0,0,,30,operational
+MT,naturener glacier wind energy 2,30035,2009,Operating,0,,,,,103.5,operational
+MT,spion kop wind farm,30045,2012,Operating,0,0,0,0,,40,operational
+MT,gordon butte wind llc,30059,2012,Operating,0,,,,,9,operational
+MT,mission creek wind project,30067,2010,Cancelled,1,1,0,0,,,columbia
+MT,landusky wind energy project,30071,2012,Operating,0,,,,,0.225,awea
+MT,fairfield wind,30099,2014,Operating,1,0,0,0,,10,operational
+MT,greenfield wind - mt,30099,2016,Operating,0,,,,,32.5,operational
+MT,glacier wind,30101,2008,Operating,1,0,0,0,,210,awea
+MT,naturener glacier wind energy 1,30101,2008,Operating,0,,,,,106.5,operational
+MT,naturener rim rock energy,30101,2012,Operating,0,0,0,0,,189,operational
+MT,rim rock,30101,2012,Operating,0,0,0,0,,189,awea
+MT,valley county wind project,30105,2005,Cancelled,1,0,0,0,,500,columbia
+MT,judith gap wind energy center,30107,2005,Operating,0,0,1,1,,135,operational
+MT,martinsdale hutterite colony wind farm,30107,2005,Operating,0,0,0,0,,2.715,awea
+MT,musselshell wind project,30107,2012,Operating,0,,,,,10,operational
+MT,two dot wind farm,30107,2014,Operating,0,0,0,0,,9.7,operational
+NE,ccc hastings wind turbine,31001,2016,Operating,0,,,,,1.7,operational
+NE,central community college-hastings,31001,2016,Operating,0,,,,,1.7,awea
+NE,prairie breeze,31003,2014,Operating,1,0,11,12,11,206.5,operational
+NE,prairie breeze ii,31003,2015,Operating,0,,,,,73.4,operational
+NE,laredo ridge wind llc,31011,2011,Operating,0,0,0,0,,79.9,operational
+NE,tpw petersburg,31011,2011,Operating,0,0,0,0,,40.5,operational
+NE,ainsworth wind,31017,2005,Operating,1,0,0,1,,59.4,operational
+NE,"valentine wind, llc",31031,2014,Operating,0,,,,,1.9,operational
+NE,broken bow wind llc,31041,2012,Operating,0,,,,,79.9,operational
+NE,"broken bow wind ii, llc",31041,2014,Operating,0,,,,,73.1,operational
+NE,pine ridge job corps center wind turbine,31045,2010,Operating,0,0,0,0,,0.1,awea
+NE,valley,31055,2001,Decommissioned,1,0,20,0,,0.66,awea
+NE,grande prairie wind farm,31089,2016,Operating,0,0,0,0,,400,operational
+NE,steele flats wind project llc,31095,2013,Operating,0,0,0,0,,74.8,operational
+NE,springview,31103,2011,Operating,0,0,0,0,,3,operational
+NE,mean wind project,31105,2002,Operating,0,0,0,0,,10.5,operational
+NE,elkhorn ridge wind llc,31107,2009,Operating,1,0,2,0,150,81,operational
+NE,crofton bluffs wind llc,31107,2012,Operating,0,,,,,42,operational
+NE,creston ridge wind farm,31141,2015,Operating,0,0,0,0,,6.8,operational
+NE,flat water wind farm llc,31147,2010,Operating,0,,,,,60,operational
+NV,spring valley wind project,32033,2012,Operating,1,0,5,2,550,150,operational
+NH,mountain view grand,33007,2009,Operating,0,0,0,0,,0.1,awea
+NH,granite reliable power,33007,2012,Operating,1,0,20,13,,99,operational
+NH,jericho power,33007,2016,Operating,1,0,4,3,,14.3,operational
+NH,groton wind llc,33009,2012,Operating,1,0,6,2,3,48,operational
+NH,wild meadows wind power project,33013,2014,Cancelled,1,2,0,1,205,75.9,columbia
+NH,lempster wind llc,33019,2008,Operating,0,1,1,0,,24,operational
+NJ,jersey-atlantic wind farm,34001,2006,Operating,0,0,0,0,,7.5,operational
+NJ,bayonne mua- leitner-poma wind turbine,34017,2012,Operating,0,,,,,1.5,operational
+NM,san juan mesa wind project llc,35005,2005,Operating,0,,,,,120,operational
+NM,anderson wind i,35005,2014,Operating,0,0,0,0,,5,operational
+NM,anderson wind ii,35005,2014,Operating,0,,,,,10,operational
+NM,red mesa,35006,2010,Operating,0,0,0,0,,102.4,awea
+NM,red mesa wind llc,35006,2010,Operating,0,,,,,102.4,operational
+NM,texico wind ranch lp,35009,2003,Operating,0,,,,,1.9,operational
+NM,"brahms wind, llc",35009,2014,Operating,0,,,,,19.8,awea
+NM,broadview energy prime 2 llc,35009,2014,Operating,0,,,,,9.9,operational
+NM,broadview energy prime llc,35009,2014,Operating,0,,,,,9.9,operational
+NM,aragonne wind llc,35019,2006,Operating,0,,,,,90,operational
+NM,wildcat wind,35025,2012,Operating,0,0,2,15,,27.3,operational
+NM,macho springs power i,35029,2011,Operating,0,,,,,50.4,operational
+NM,new mexico wind energy center,35037,2003,Operating,0,,,,,204,operational
+NM,caprock wind farm,35037,2004,Operating,0,,,,,80,operational
+NM,mesalands comm college wind turbine,35037,2008,Operating,0,,,,,1.5,operational
+NM,roosevelt county,35041,2015,Operating,0,0,0,0,,250,operational
+NM,milo wind project llc,35041,2016,Operating,0,0,0,0,,50,operational
+NM,high lonesome mesa  llc,35057,2009,Operating,0,,,,,100,operational
+NY,new york state thruway authority,36013,2015,Operating,1,0,10,0,,11,awea
+NY,noble clinton windpark llc,36019,2008,Operating,1,0,3,0,,100.5,operational
+NY,noble ellenburg windpark,36019,2008,Operating,0,0,0,0,,81,awea
+NY,noble altona windpark llc,36019,2009,Operating,0,0,0,0,,97.5,operational
+NY,marble river wind farm,36019,2012,Operating,0,0,1,1,,215,operational
+NY,steel winds wind farm,36029,2007,Operating,0,,,,,20,operational
+NY,steel winds ii,36029,2012,Operating,0,0,0,0,,15,operational
+NY,noble chateaugay windpark llc,36033,2009,Operating,0,0,5,1,,106.5,operational
+NY,jericho rise wind farm llc,36033,2016,Operating,1,2,3,0,,77.7,operational
+NY,hardscrabble wind power llc,36043,2011,Operating,1,0,9,0,24,74,operational
+NY,cape vincent wind project,36045,2005,Cancelled,1,1,1,1,,285,columbia
+NY,maple ridge wind farm,36049,2005,Operating,0,3,8,13,,322,operational
+NY,madison windpower llc,36053,2000,Operating,0,,,,,11.5,operational
+NY,fenner wind,36053,2001,Operating,1,0,0,1,,30,operational
+NY,munnsville wind farm llc,36053,2007,Operating,0,0,0,0,,34.5,operational
+NY,zotos international wpgf,36069,2012,Operating,0,,,,,3.3,operational
+NY,town of richland,36075,2010,Operating,0,0,0,0,,0.1,awea
+NY,richfield wind,36077,2015,Cancelled,1,0,1,1,,18.4,columbia
+NY,cohocton wind project,36101,2009,Operating,0,,,,,87.5,operational
+NY,dutch hill wind project,36101,2009,Operating,0,0,0,0,,37.5,operational
+NY,howard wind farm,36101,2011,Operating,0,0,1,1,,51.25,operational
+NY,marsh hill wind farm,36101,2014,Operating,0,,,,,16.2,operational
+NY,half hollow nursery,36103,2010,Operating,0,,,,,0.1,awea
+NY,harbec plastics,36117,2002,Operating,0,0,0,0,,0.85,awea
+NY,wethersfield wind farm,36121,2000,Standby,0,,,,,6.6,operational
+NY,noble bliss windpark llc,36121,2008,Operating,1,0,0,0,,100.5,operational
+NY,high sheldon wind farm,36121,2009,Operating,1,3,7,1,10,112,operational
+NY,noble wethersfield windpark llc,36121,2009,Operating,0,0,2,0,,126,operational
+NY,orangeville wind,36121,2013,Operating,0,0,0,0,,93.96,awea
+NY,stony creek wind farm ny,36121,2013,Operating,1,1,6,0,,94.4,operational
+NC,"desert wind farm, llc",37143,2016,Operating,0,,,,,208,operational
+NC,appalachian state,37189,2009,Operating,0,0,0,0,,0.1,awea
+ND,"thunder spirit wind, llc",38001,2015,Operating,1,0,0,2,2,107.5,operational
+ND,ashtabula wind energy center,38003,2008,Operating,0,0,0,0,,48,operational
+ND,fpl energy ashtabula wind llc,38003,2008,Operating,0,,,,,148.5,operational
+ND,ashtabula wind iii llc,38003,2010,Operating,0,,,,,62.4,operational
+ND,charlie creek wind farm,38007,2016,Cancelled,1,0,0,1,,383,columbia
+ND,cedar hills wind farm,38011,2010,Operating,0,,,,,19.5,operational
+ND,fpl energy burleigh county wind,38015,2005,Operating,0,,,,,40,operational
+ND,wilton wind ii llc,38015,2009,Operating,0,,,,,49.5,operational
+ND,baldwin wind llc,38015,2010,Operating,0,,,,,102.4,operational
+ND,langdon wind  llc,38019,2007,Operating,0,0,0,0,,252.84,operational
+ND,langdon wind energy center,38019,2007,Operating,0,0,0,0,,40.5,operational
+ND,langdon wind ii llc,38019,2008,Operating,0,,,,,40.5,operational
+ND,tatanka wind power llc,38021,2008,Operating,0,0,0,0,,180,operational
+ND,brady ii wind energy center,38041,2016,Operating,1,1,5,2,16,150,operational
+ND,fpl energy north dakota wind i/ii,38045,2003,Operating,0,0,0,2,,61.5,operational
+ND,velva windfarm llc,38049,2005,Operating,0,,,,,11.9,operational
+ND,bison i wind energy center,38059,2010,Operating,0,,,,,87.8,operational
+ND,sunflower wind project,38059,2016,Operating,0,,,,,104,operational
+ND,fpl energy oliver wind i llc,38065,2006,Operating,0,,,,,50.6,operational
+ND,oliver,38065,2006,Operating,1,0,1,0,,197.85,awea
+ND,pembina border station,38067,2012,Operating,0,,,,,1,awea
+ND,rugby wind power project,38069,2009,Operating,0,0,0,0,,149,operational
+ND,lake region state college wind turbine,38071,2013,Operating,0,0,0,0,,1.6,awea
+ND,turtle mountain college,38079,2008,Operating,0,,,,,0.66,awea
+ND,border winds wind farm,38079,2015,Operating,0,,,,,150,operational
+ND,brady wind energy center,38089,2016,Operating,1,0,10,8,11,150,operational
+ND,ashtabula wind ii llc,38091,2009,Operating,0,,,,,120,operational
+ND,luverne wind farm,38091,2009,Operating,0,0,0,1,,49.5,operational
+ND,courtenay wind farm,38093,2016,Operating,0,0,0,2,,200,operational
+ND,minot wind project,38101,2003,Operating,0,0,0,0,,4.5,operational
+ND,prairie winds nd1,38101,2009,Operating,0,,,,,115.5,operational
+OH,conneaut middle school,39007,2010,Operating,0,0,0,0,,0.6,awea
+OH,conneaut waste water treatment,39007,2010,Operating,0,,,,,0.4,awea
+OH,boyce dairy farm,39029,2010,Operating,0,,,,,0.1,awea
+OH,great lakes science center,39035,2006,Operating,0,0,0,0,,0.225,awea
+OH,case western university,39035,2010,Operating,0,,,,,1.325,awea
+OH,le wind turbine 1,39035,2011,Operating,0,,,,,2.5,operational
+OH,lincoln electric,39035,2011,Operating,0,0,0,0,,2.5,awea
+OH,cuyahoga county fairgrounds,39035,2012,Operating,0,0,0,0,,0.5,awea
+OH,"euclid farm, stamco n-54",39035,2012,Operating,0,,,,,1,operational
+OH,hasslebach meats,39043,2010,Operating,0,,,,,0.1,awea
+OH,huron schools,39043,2010,Operating,0,0,0,0,,0.1,awea
+OH,margaretta elementary school,39043,2010,Operating,0,,,,,0.1,awea
+OH,byers auto,39049,2010,Operating,0,,,,,0.1,awea
+OH,r.griggs wind turbine,39051,2011,Decommissioned,0,,,,,2.5,awea
+OH,archbold local schools wind turbine,39051,2012,Operating,0,,,,,0.75,awea
+OH,pettisville local schools wind turbine,39051,2012,Operating,0,,,,,0.75,awea
+OH,kenston school district,39055,2012,Operating,0,,,,,0.75,awea
+OH,findlay wind farm,39063,2015,Operating,0,0,0,0,,3,operational
+OH,whirlpool corporation - findlay wind farm,39063,2015,Operating,0,,,,,3,awea
+OH,zephyr wind,39063,2015,Operating,0,0,0,0,,4.5,operational
+OH,upper scioto valley school,39065,2009,Operating,0,0,0,0,,0.2,awea
+OH,ohio northern university,39065,2010,Operating,0,,,,,1.2,awea
+OH,ada school,39065,2011,Operating,1,0,0,0,,0.4,awea
+OH,tj automation,39069,2010,Operating,0,,,,,0.1,awea
+OH,rp wind,39091,2013,Operating,0,0,0,2,,3.4,operational
+OH,russells point honda plant,39091,2013,Operating,0,,,,,3.4,awea
+OH,clay high school,39095,2012,Operating,0,0,0,0,,0.9,awea
+OH,three d metals corporation,39103,2009,Operating,0,,,,,0.1,awea
+OH,erie industrial park,39123,2014,Operating,0,,,,,0.9,awea
+OH,paulding wind farm ii,39125,2011,Operating,0,,,,,99,operational
+OH,timber road,39125,2011,Operating,0,0,0,0,,224,awea
+OH,haviland plastic products,39125,2013,Operating,0,0,1,0,,4.5,operational
+OH,paulding wind farm iii,39125,2016,Operating,0,,,,,100.8,operational
+OH,nexgen,39139,2010,Operating,0,0,0,0,,0.1,awea
+OH,bellevue high school,39143,2010,Operating,0,,,,,0.1,awea
+OH,blue creek wind project,39161,2011,Operating,1,1,5,14,,302,operational
+OH,cooper farms vw project,39161,2012,Operating,0,,,,,4.5,operational
+OH,bowling green wind,39173,2003,Operating,0,0,0,0,,7.2,operational
+OH,harpster wind,39175,2016,Operating,0,,,,,1.5,operational
+OK,balko wind llc,40007,2015,Operating,0,0,0,0,,299.7,operational
+OK,bluestem,40007,2016,Operating,0,2,0,15,,198,operational
+OK,blue canyon windpower ii,40015,2005,Operating,0,,,,,151,operational
+OK,blue canyon windpower vi llc,40015,2011,Operating,0,,,,,100,operational
+OK,"minco wind iii, llc",40015,2012,Operating,0,,,,,100.8,operational
+OK,canadian hills wind,40017,2012,Operating,1,0,5,2,,298.5,operational
+OK,blue canyon windpower,40031,2003,Operating,0,,,,,74.25,operational
+OK,blue canyon windpower v llc,40031,2009,Operating,0,,,,,99,operational
+OK,weatherford wind energy center,40039,2005,Operating,1,0,0,3,,106.5,operational
+OK,taloga wind llc,40043,2011,Operating,0,,,,,130,operational
+OK,crossroads wind farm,40043,2012,Operating,0,,,,,227,operational
+OK,mammoth plains,40043,2014,Operating,0,,,,,199,operational
+OK,seiling,40043,2014,Operating,0,,,,,299.2,awea
+OK,seiling wind i,40043,2014,Operating,0,,,,,199,operational
+OK,chisholm view wind project,40047,2012,Operating,1,0,1,0,,235.2,operational
+OK,breckinridge wind project llc,40047,2015,Operating,0,,,,,98.8,operational
+OK,"minco wind i, llc",40051,2010,Operating,0,,,,,99.2,operational
+OK,"minco wind ii, llc",40051,2011,Operating,0,,,,,100.8,operational
+OK,drift sand wind project llc,40051,2016,Operating,0,,,,,108,operational
+OK,rush springs wind,40051,2016,Operating,0,0,0,0,,249,operational
+OK,"grant plains wind, llc",40053,2016,Operating,0,0,0,0,,147.2,operational
+OK,"grant wind, llc",40053,2016,Operating,0,0,0,0,,151.8,operational
+OK,oklahoma wind energy center,40059,2003,Operating,0,0,2,6,,51,operational
+OK,centennial wind farm,40059,2006,Operating,1,0,0,0,127,120,operational
+OK,sleeping bear llc,40059,2007,Operating,0,,,,,94.5,operational
+OK,buffalo bear llc,40059,2008,Operating,0,,,,,18.9,operational
+OK,blackwell,40071,2012,Operating,1,0,1,0,,59.8,awea
+OK,"nextera-blackwell wind, llc",40071,2012,Operating,0,,,,,59.8,operational
+OK,"kay wind, llc",40071,2015,Operating,0,0,0,0,,299,operational
+OK,frontier windpower,40071,2016,Operating,0,,,,,200,operational
+OK,kingfisher wind llc,40073,2016,Operating,1,0,32,3,,298,operational
+OK,origin wind,40099,2014,Operating,0,0,0,0,,150,operational
+OK,arbuckle mountain wind farm llc,40099,2015,Operating,0,0,0,0,,100,operational
+OK,"osage wind, llc",40113,2015,Operating,0,,,,,150.36,operational
+OK,red hills wind project llc,40129,2008,Operating,0,,,,,123,operational
+OK,elk city llc,40129,2009,Operating,0,,,,,98.9,operational
+OK,big smile wind farm at dempsey ridge,40129,2012,Operating,0,,,,,132,awea
+OK,dempsey ridge wind farm,40129,2012,Operating,0,,,,,132,operational
+OK,kode novus i,40139,2012,Operating,0,,,,,80,operational
+OK,kode novus ii,40139,2012,Operating,0,,,,,40,operational
+OK,goodwell wind project llc,40139,2015,Operating,0,0,0,0,,200,operational
+OK,rocky ridge wind project,40149,2012,Operating,0,,,,,148.8,operational
+OK,little elk wind project llc,40149,2015,Operating,0,0,0,0,,74,operational
+OK,ou spirit wind farm,40153,2009,Operating,1,0,0,0,9,101.2,operational
+OK,high plains tech center,40153,2010,Operating,0,0,0,0,,0.1,awea
+OK,keenan ii renewable energy co llc,40153,2010,Operating,0,0,0,0,,151.8,operational
+OK,"great western wind energy, llc",40153,2016,Operating,0,,,,,225,operational
+OR,lime wind,41001,2011,Operating,0,0,0,0,,3,operational
+OR,condon windpower llc,41021,2001,Operating,0,,,,,24.6,operational
+OR,leaning juniper,41021,2006,Operating,0,0,0,0,,100.5,operational
+OR,arlington wind power project,41021,2008,Operating,0,0,0,0,,103,operational
+OR,rattlesnake road,41021,2008,Operating,0,0,0,0,,102.9,awea
+OR,pebble springs wind llc,41021,2009,Operating,0,,,,,98.7,operational
+OR,wheat field wind power project,41021,2009,Operating,0,0,0,0,,97,operational
+OR,leaning juniper wind power ii,41021,2011,Operating,0,,,,,201,operational
+OR,horseshoe bend wind llc,41021,2012,Operating,0,0,0,0,,290,operational
+OR,north hurlburt wind llc,41021,2012,Operating,0,,,,,265,operational
+OR,south hurlburt wind llc,41021,2012,Operating,0,,,,,290,operational
+OR,doerfler farms,41047,2011,Operating,0,,,,,0.25,awea
+OR,big top llc,41049,2009,Operating,0,,,,,1.7,operational
+OR,echo_mor,41049,2009,Operating,0,,,,,34.75,awea
+OR,four mile canyon windfarm llc,41049,2009,Operating,0,,,,,10,operational
+OR,pacific canyon windfarm llc,41049,2009,Operating,0,,,,,8.3,operational
+OR,sand ranch windfarm llc,41049,2009,Operating,0,,,,,9.9,operational
+OR,threemile canyon,41049,2009,Operating,0,0,0,0,,9.9,operational
+OR,wagon trail llc,41049,2009,Operating,0,,,,,3.3,operational
+OR,willow creek energy center,41049,2009,Operating,1,0,3,1,,72,operational
+OR,klondike wind power,41055,2002,Operating,0,0,0,1,,24.5,operational
+OR,klondike windpower ii,41055,2005,Operating,0,,,,,75,operational
+OR,biglow canyon wind farm,41055,2007,Operating,0,0,0,0,,450,operational
+OR,klondike windpower iii,41055,2007,Operating,0,,,,,297.5,operational
+OR,hay canyon wind power llc,41055,2009,Operating,0,,,,,100.8,operational
+OR,patu wind farm llc,41055,2010,Operating,0,,,,,9,operational
+OR,star point wind project llc,41055,2010,Operating,0,,,,,98.7,operational
+OR,combine hills i,41059,2003,Operating,0,,,,,41,operational
+OR,butter creek power llc,41059,2009,Operating,0,0,1,0,,5,operational
+OR,echo_uma,41059,2009,Operating,0,,,,,44.55,awea
+OR,four corners windfarm llc,41059,2009,Operating,0,,,,,10,operational
+OR,oregon trail windfarm llc,41059,2009,Operating,0,,,,,9.9,operational
+OR,vansycle ii wind energy center,41059,2009,Operating,0,,,,,98.9,operational
+OR,ward butte windfarm llc,41059,2009,Operating,0,,,,,6.6,operational
+OR,chopin wind llc,41059,2016,Operating,0,,,,,10,operational
+OR,elkhorn valley wind farm,41061,2007,Operating,0,0,1,0,,100.7,operational
+PA,north allegheny windpower project,42013,2009,Operating,0,0,0,2,,70,operational
+PA,chestnut flats wind farm,42013,2011,Operating,0,0,0,0,,38,operational
+PA,sandy ridge wind farm,42013,2012,Operating,1,1,0,6,744,50,operational
+PA,armenia mountain wind farm,42015,2009,Operating,1,2,9,0,27,100.5,operational
+PA,allegheny ridge wind farm,42021,2007,Operating,1,0,27,9,12,80,operational
+PA,highland wind project (pa),42021,2009,Operating,0,1,0,1,,62.5,operational
+PA,highland north wind farm,42021,2012,Operating,0,0,0,0,,75,operational
+PA,patton wind farm,42021,2012,Operating,0,,,,,30,operational
+PA,atlantic wind,42025,2016,Cancelled,1,0,1,1,,,columbia
+PA,mill run windpower,42051,2001,Operating,0,,,,,15,operational
+PA,south chestnut llc,42051,2012,Operating,0,,,,,46,operational
+PA,frey farm,42071,2011,Operating,0,0,0,0,,3.2,awea
+PA,ppl frey farm landfill wind,42071,2011,Operating,0,,,,,3.2,operational
+PA,bear creek,42079,2006,Operating,1,0,0,0,,24,awea
+PA,wind park bear creek,42079,2006,Operating,0,,,,,24,operational
+PA,laurel hill wind,42081,2012,Operating,1,0,13,22,,69,operational
+PA,locust ridge,42107,2007,Operating,1,0,1,2,,26,operational
+PA,locust ridge,42107,2009,Operating,0,0,0,0,,102,awea
+PA,locust ridge ii llc,42107,2009,Operating,1,0,0,0,,102,operational
+PA,green mountain,42111,2000,Decommissioned,1,0,10,0,,10.4,awea
+PA,fpl e somerset windpower llc,42111,2001,Operating,0,,,,,9,operational
+PA,meyersdale windpower,42111,2003,Operating,0,0,0,0,,30,operational
+PA,casselman wind power project,42111,2007,Operating,0,0,0,0,,34.5,operational
+PA,forward windpower llc,42111,2008,Operating,0,,,,,29.4,operational
+PA,lookout windpower llc,42111,2008,Operating,0,,,,,37.8,operational
+PA,stony creek wind farm llc,42111,2009,Operating,0,1,8,0,,52.5,operational
+PA,twin ridges wind farm,42111,2012,Operating,0,0,0,1,,139.4,operational
+PA,"ringer hill wind farm, llc",42111,2016,Operating,0,0,0,0,,39.9,operational
+PA,waymart wind,42127,2003,Operating,0,1,2,0,,64.5,operational
+PA,mehoopany wind energy llc,42131,2012,Operating,0,0,3,1,,140.8,operational
+RI,new england tech,44003,2009,Operating,0,0,0,0,,0.1,awea
+RI,wed coventry 1,44003,2016,Operating,0,,,,,1.5,operational
+RI,wed coventry 2,44003,2016,Operating,0,,,,,4.5,operational
+RI,wed coventry 3,44003,2016,Operating,0,,,,,1.5,operational
+RI,wed coventry 4,44003,2016,Operating,0,,,,,1.5,operational
+RI,wed coventry 6,44003,2016,Operating,0,,,,,4.5,operational
+RI,portsmouth abbey school wind turbine,44005,2006,Operating,0,0,0,0,,0.66,awea
+RI,easton pond business center,44005,2009,Operating,0,,,,,0.1,awea
+RI,portsmouth,44005,2009,Decommissioned,1,0,5,0,,1.5,awea
+RI,hodges badge,44005,2012,Operating,0,0,0,0,,0.25,awea
+RI,sandywoods,44005,2012,Operating,0,0,0,0,,0.275,awea
+RI,"wed portsmouth one, llc",44005,2016,Operating,0,,,,,1.5,operational
+RI,field's point wastewater treatment facility ( narragansett bay commission),44007,2012,Operating,0,,,,,4.5,awea
+RI,nbc field's point wind farm,44007,2012,Operating,0,,,,,4.5,operational
+RI,north kingstown green,44009,2012,Operating,0,0,0,0,,1.5,awea
+RI,wed nk green,44009,2012,Operating,0,,,,,1.5,operational
+SD,crow lake wind,46003,2010,Operating,0,0,0,0,,162,awea
+SD,prairie winds sd1,46003,2011,Operating,0,,,,,162,operational
+SD,beethoven wind,46009,2015,Operating,1,0,0,3,,80,operational
+SD,buffalo ridge i llc,46011,2009,Operating,1,0,1,0,50,50.4,operational
+SD,buffalo ridge ii llc,46011,2010,Operating,1,0,1,0,50,210,operational
+SD,chamberlain wind project,46015,2001,Operating,0,,,,,2.6,operational
+SD,campbell county wind farm,46021,2015,Operating,0,0,0,0,,97.8,operational
+SD,oak tree energy,46025,2014,Operating,0,0,0,0,,19.5,operational
+SD,davison county wind project,46035,2016,Cancelled,1,0,0,1,50,20,columbia
+SD,day county wind llc,46037,2010,Operating,0,0,0,0,,99,operational
+SD,rolling thunder wind farm,46059,2009,Operating,0,,,,,25,operational
+SD,titan i,46059,2009,Operating,0,0,0,0,,25,awea
+SD,south dakota wind energy cente,46069,2003,Operating,0,0,0,3,,40.5,operational
+SD,wessington springs,46073,2009,Operating,0,0,0,0,,51,operational
+SD,dakota power community wind project,46083,2014,Cancelled,1,4,0,2,,1000,columbia
+SD,letcher township wind project,46111,2016,Cancelled,1,1,0,1,50,20,columbia
+TN,buffalo mountain,47001,2000,Operating,0,1,0,2,,28.98,operational
+TN,buffalo mountain energy center,47001,2004,Operating,0,0,0,0,,27,operational
+TX,bobcat bluff wind project llc,48009,2012,Operating,0,,,,,150,operational
+TX,windthorst-2,48009,2014,Operating,0,,,,,64.4,operational
+TX,green pastures wind i,48023,2015,Operating,0,,,,,150,operational
+TX,post wind farm lp,48033,2006,Operating,0,,,,,84,operational
+TX,red canyon,48033,2006,Operating,0,0,0,0,,84,awea
+TX,bull creek wind,48033,2008,Operating,0,0,0,0,,180,operational
+TX,stephens ranch wind energy llc,48033,2014,Operating,0,,,,,211,operational
+TX,briscoe wind farm,48045,2015,Operating,0,,,,,150,operational
+TX,cameron wind 1 llc,48061,2015,Operating,0,0,0,0,,165,operational
+TX,san roman,48061,2016,Operating,0,0,0,0,,93,awea
+TX,llano estacado wind ranch,48065,2001,Operating,0,,,,,80,operational
+TX,high plains,48065,2008,Operating,1,0,2,1,,10,operational
+TX,wege wind energy farm,48065,2008,Operating,0,0,0,0,,10,awea
+TX,majestic 1 wind farm,48065,2009,Operating,0,,,,,79.5,operational
+TX,majestic ii wind,48065,2012,Operating,0,,,,,79.6,operational
+TX,"grandview wind farm, llc",48065,2014,Operating,0,,,,,211.2,operational
+TX,panhandle wind,48065,2014,Operating,0,0,0,0,,400,awea
+TX,pantex,48065,2014,Operating,0,0,0,0,,11.5,operational
+TX,pattern panhandle wind 2 llc,48065,2014,Operating,0,,,,,181.7,operational
+TX,pattern panhandle wind llc,48065,2014,Operating,0,,,,,218,operational
+TX,route 66 wind plant,48065,2015,Operating,0,0,0,0,,150,operational
+TX,"colbec's corner, llc",48065,2016,Operating,0,,,,,200,operational
+TX,jumbo road,48069,2015,Operating,0,,,,,299.7,awea
+TX,tx jumbo road wind,48069,2015,Operating,0,,,,,299.7,operational
+TX,shannon wind,48077,2015,Operating,1,0,0,1,,204,operational
+TX,goat wind lp,48081,2008,Operating,0,,,,,149.6,operational
+TX,logans gap wind llc,48093,2015,Operating,0,,,,,200.1,operational
+TX,wolf ridge wind,48097,2008,Operating,1,0,6,1,,112.5,operational
+TX,"tyler bluff wind project, llc",48097,2016,Operating,0,0,0,0,,125.6,operational
+TX,ralls wind farm,48107,2011,Operating,0,0,0,1,,10,operational
+TX,pleasant hill wind energy project,48107,2015,Operating,0,,,,,22,operational
+TX,wake wind energy center,48107,2016,Operating,0,,,,,257.25,operational
+TX,mesquite creek wind,48115,2015,Operating,0,0,0,0,,211.2,operational
+TX,hereford,48117,2014,Operating,0,0,0,0,,199.9,awea
+TX,tx hereford wind,48117,2014,Operating,0,,,,,200,operational
+TX,mcadoo wind energy llc,48125,2008,Operating,0,,,,,150,operational
+TX,"salt fork wind project, llc",48129,2016,Operating,0,0,0,0,,174,operational
+TX,silver star i wind power project,48133,2008,Operating,0,,,,,60,operational
+TX,mountain peak special utility district,48139,2010,Operating,0,,,,,0.1,awea
+TX,whirlwind energy center,48153,2007,Operating,0,,,,,59.8,operational
+TX,longhorn wind,48153,2015,Operating,0,0,0,0,,200,operational
+TX,south plains wind phase i,48153,2015,Operating,0,0,0,0,,200,operational
+TX,south plains ii,48153,2016,Operating,0,0,0,0,,300,operational
+TX,gaines cavern wind project,48165,2012,Operating,0,,,,,2,awea
+TX,texas state technical college,48169,2008,Operating | Decommissioned,0,0,0,0,,2,awea
+TX,sand bluff wind farm,48173,2007,Operating,0,0,0,0,,90,operational
+TX,ec&r panther creek wind farm ii,48173,2008,Operating,0,,,,,115.5,operational
+TX,panther creek,48173,2008,Operating,0,0,0,0,,478.14,awea
+TX,rattlesnake den,48173,2015,Operating,0,,,,,207.2,operational
+TX,aeolus wind facility,48195,2003,Operating,0,,,,,3,operational
+TX,exc wind 1,48195,2006,Operating,0,,,,,10,operational
+TX,exc wind 2,48195,2006,Operating,0,,,,,10,operational
+TX,exc wind 3,48195,2006,Operating,0,,,,,10,operational
+TX,exc wind 4,48195,2008,Operating,0,,,,,79.8,operational
+TX,noble great plains windpark llc,48195,2009,Operating,1,0,1,0,,114,operational
+TX,dewind frisco,48195,2012,Operating,0,,,,,20,operational
+TX,frisco,48195,2012,Operating,0,0,0,0,,20,awea
+TX,suzlon project viii llc,48205,2011,Operating,0,,,,,2.1,operational
+TX,horse creek wind farm,48207,2016,Operating,1,4,8,35,19,230,operational
+TX,miami wind energy center,48211,2014,Operating,0,,,,,288.6,operational
+TX,hidalgo wind farm llc,48215,2016,Operating,0,,,,,150,operational
+TX,ec&r panther creek wind farm i,48227,2008,Operating,0,,,,,142.5,operational
+TX,elbow creek wind project llc,48227,2008,Operating,0,,,,,121.9,operational
+TX,ocotillo windpower,48227,2008,Operating,0,,,,,58.8,operational
+TX,noresco,48227,2009,Operating,0,,,,,0.1,awea
+TX,gunsight mountain wind energy llc,48227,2016,Operating,0,,,,,120,operational
+TX,hueco mountain wind ranch,48229,2001,Decommissioned,0,,,,,1.32,awea
+TX,little pringle i wind farm,48233,2010,Operating,0,,,,,10,operational
+TX,little pringle ii wind farm,48233,2010,Operating,0,,,,,10,operational
+TX,barton chapel wind farm,48237,2009,Operating,1,0,0,1,,120,operational
+TX,senate wind llc,48237,2012,Operating,0,0,1,0,,150,operational
+TX,keechi wind,48237,2015,Operating,0,0,0,0,,110,operational
+TX,sendero wind energy,48247,2015,Operating,0,,,,,78,operational
+TX,pattern gulf wind,48261,2008,Operating,0,,,,,283.2,operational
+TX,gulf wind,48261,2009,Operating,0,0,0,0,,283.2,awea
+TX,penascal wind power llc,48261,2009,Operating,0,,,,,201.6,operational
+TX,penascal ii wind project llc,48261,2010,Operating,0,,,,,201,operational
+TX,baffin wind,48261,2014,Operating,0,0,0,0,,202,operational
+TX,baywa r.e mozart llc,48263,2012,Operating,0,,,,,30,operational
+TX,mozart,48263,2012,Operating,0,,,,,30,awea
+TX,"anacacho wind farm, llc",48271,2012,Operating,0,,,,,99.8,operational
+TX,green pastures wind ii,48275,2015,Operating,0,,,,,150,operational
+TX,american windmill museum,48303,2005,Operating,0,,,,,0.66,awea
+TX,pyco soaring wind farm,48303,2008,Operating,0,,,,,10,awea
+TX,lubbock wind ranch,48303,2010,Out of service (temporarily),0,,,,,7.5,operational
+TX,reese,48303,2014,Decommissioned,1,0,1,0,,2,awea
+TX,cirrus wind 1 llc,48305,2012,Operating,0,,,,,61.2,operational
+TX,stanton wind energy llc,48317,2008,Operating,0,0,0,0,,120,operational
+TX,goldthwaite wind energy facility,48333,2013,Operating,0,,,,,150,operational
+TX,roscoe wind farm llc,48335,2008,Operating,0,0,0,0,,209,operational
+TX,loraine windpark project llc,48335,2009,Operating,0,,,,,150,operational
+TX,exc wind 10,48341,2008,Operating,0,,,,,10,operational
+TX,exc wind 11,48341,2008,Operating,0,,,,,10,operational
+TX,exc wind 7,48341,2008,Operating,0,,,,,10,operational
+TX,exc wind 8,48341,2008,Operating,0,,,,,10,operational
+TX,exc wind 9,48341,2008,Operating,0,,,,,10,operational
+TX,sunray wind i,48341,2009,Operating,0,,,,,49.5,operational
+TX,trent wind farm lp,48353,2001,Operating,0,0,1,0,,150,operational
+TX,sweetwater wind  1 llc,48353,2003,Operating,0,0,0,0,,37.5,operational
+TX,sweetwater wind 2 llc,48353,2005,Operating,0,,,,,91.5,operational
+TX,sweetwater wind 3 llc,48353,2005,Operating,0,,,,,135,operational
+TX,buffalo gap 2 wind farm,48353,2007,Operating,0,0,0,0,,232.5,operational
+TX,sweetwater wind 4 llc,48353,2007,Operating,0,,,,,241,operational
+TX,sweetwater wind 5,48353,2007,Operating,0,,,,,80.5,operational
+TX,champion wind farm llc,48353,2008,Operating,0,0,0,0,,126.5,operational
+TX,turkey track wind  energy llc,48353,2008,Operating,0,,,,,169.5,operational
+TX,inadale wind farm llc,48353,2009,Operating,0,0,0,1,,197,operational
+TX,harbor wind llc,48355,2012,Operating,0,,,,,9,operational
+TX,palo duro wind,48357,2014,Operating,0,0,0,0,,249.9,operational
+TX,wildorado wind llc,48359,2007,Operating,0,,,,,161,operational
+TX,golden spread panhandle wnd rch,48359,2011,Operating,0,0,0,0,,78.2,operational
+TX,spinning spur wind llc,48359,2012,Operating,0,,,,,161,operational
+TX,spinning spur wind ii,48359,2014,Operating,0,0,0,0,,161,operational
+TX,spinning spur wind iii,48359,2015,Operating,0,0,0,0,,194,operational
+TX,mariah del norte,48369,2016,Operating,0,,,,,230.4,operational
+TX,nwp indian mesa wind farm,48371,2001,Operating,0,,,,,82.5,operational
+TX,woodward mountain i,48371,2001,Operating,0,,,,,82,operational
+TX,desert sky,48371,2002,Operating,1,0,2,0,,160.5,operational
+TX,sherbino i wind farm,48371,2008,Operating,0,,,,,150,operational
+TX,sherbino ii,48371,2011,Operating,0,0,0,0,,145,operational
+TX,ec&r papalote creek i llc,48409,2009,Operating,0,,,,,180,operational
+TX,papalote creek,48409,2009,Operating,0,0,0,0,,379.95,awea
+TX,ec&r papalote creek ii llc,48409,2010,Operating,0,,,,,200.1,operational
+TX,langford wind power,48413,2009,Operating,0,0,1,0,,150,operational
+TX,brazos wind farm,48415,2003,Operating,0,,,,,160,operational
+TX,camp springs,48415,2007,Operating,0,0,0,0,,250.5,awea
+TX,scurry county wind ii,48415,2007,Operating,0,,,,,120,operational
+TX,scurry county wind lp,48415,2007,Operating,0,,,,,130.5,operational
+TX,snyder wind farm,48415,2007,Operating,0,0,0,0,,63,operational
+TX,pyron wind farm llc,48415,2009,Operating,0,0,0,0,,249,operational
+TX,lone star,48417,2007,Operating,0,0,0,0,,400,awea
+TX,mesquite wind power llc,48417,2007,Operating,0,,,,,200,operational
+TX,hackberry wind farm,48417,2008,Operating,0,,,,,165.6,operational
+TX,exc wind 5,48421,2006,Operating,0,,,,,10,operational
+TX,exc wind 6,48421,2007,Operating,0,,,,,10,operational
+TX,los vientos v wind power,48427,2015,Operating,0,,,,,110,operational
+TX,los vientos windpower iii,48427,2015,Operating,0,,,,,200,operational
+TX,los vientos windpower iv,48427,2016,Operating,0,,,,,200,operational
+TX,forest creek wind farm llc,48431,2006,Operating,0,,,,,124.2,operational
+TX,capricorn ridge wind llc,48431,2007,Operating,0,,,,,662.5,operational
+TX,ec&r panther creek wind farm iii,48431,2009,Operating,0,,,,,199.5,operational
+TX,callahan divide wind energy center,48441,2005,Operating,0,0,0,0,,114,operational
+TX,horse hollow wind energy center,48441,2005,Operating,1,0,18,0,26,735.5,operational
+TX,buffalo gap wind farm,48441,2006,Operating,0,0,0,0,,120.6,operational
+TX,buffalo gap 3 wind farm,48441,2008,Operating,0,,,,,170.2,operational
+TX,post oak wind llc,48441,2008,Operating,0,,,,,200,operational
+TX,south trent wind farm,48441,2009,Operating,0,,,,,101.2,operational
+TX,king mountain wind ranch 1,48461,2001,Operating,0,,,,,278,operational
+TX,cedro hill wind llc,48479,2010,Operating,0,,,,,150,operational
+TX,whitetail,48479,2012,Operating,0,,,,,92,operational
+TX,"javelina wind energy, llc",48479,2015,Operating,0,,,,,249.7,operational
+TX,"javelina wind energy ii, llc",48479,2016,Operating,0,,,,,200,operational
+TX,blue summit wind llc,48487,2012,Operating,0,0,0,0,,135.4,operational
+TX,electra wind farm,48487,2016,Operating,0,,,,,230,operational
+TX,los vientos wind 1a,48489,2012,Operating,0,,,,,200,operational
+TX,los vientos wind 1b,48489,2012,Operating,0,,,,,201.6,operational
+TX,magic valley wind farm i llc,48489,2012,Operating,1,0,2,0,60,203,operational
+TX,notrees windpower,48495,2009,Operating,0,0,0,0,,152.5,operational
+TX,trinity hills,48503,2011,Operating,0,0,0,0,,225,operational
+UT,milford wind corridor i llc,49001,2009,Operating,0,0,0,0,,203.5,operational
+UT,milford wind corridor stage ii llc,49027,2011,Operating,0,0,0,0,,102,operational
+UT,latigo wind park,49037,2016,Operating,1,0,2,0,,62.1,operational
+UT,tooele army depot,49045,2016,Operating,0,,,,,1.7,operational
+UT,camp williams,49049,2000,Operating,0,0,0,0,,0.885,awea
+UT,spanish fork wind park 2 llc,49049,2008,Operating,0,,,,,18.9,operational
+VT,sheffield wind,50005,2011,Operating,1,4,20,9,33,40,operational
+VT,bolton valley resort,50007,2009,Operating,0,,,,,0.1,awea
+VT,heritage flight,50007,2009,Operating,0,,,,,0.1,awea
+VT,dynapower,50007,2010,Operating,0,0,0,0,,0.1,awea
+VT,georgia mountain community wind farm,50007,2012,Operating,1,1,13,9,94,10,operational
+VT,kingdom community wind,50019,2012,Operating,1,1,23,18,106,65,operational
+VT,rock of ages,50023,2010,Operating,0,,,,,0.1,awea
+WA,nine canyon,53005,2002,Operating,0,0,0,0,,95.9,operational
+WA,hopkins ridge wind,53013,2005,Operating,0,0,0,0,,156.6,operational
+WA,marengo wind plant,53013,2007,Operating,0,,,,,296.4,operational
+WA,tucannon river wind farm,53013,2014,Operating,0,0,0,0,,266.8,operational
+WA,lower snake river wind energy project,53023,2012,Operating,0,0,0,0,,342.7,operational
+WA,wild horse,53037,2006,Operating,0,1,2,2,,272.6,operational
+WA,kittitas valley,53037,2010,Operating,1,0,3,0,,100.8,awea
+WA,sagebrush power partners,53037,2010,Operating,0,0,1,0,,100.7,operational
+WA,vantage wind energy llc,53037,2010,Operating,0,0,0,0,,90,operational
+WA,swauk wind llc,53037,2012,Operating,0,,,,,4.3,operational
+WA,big horn wind project,53039,2006,Operating,0,0,0,0,,199,operational
+WA,white creek wind farm,53039,2007,Operating,0,0,1,0,,204,operational
+WA,goodnoe hills,53039,2008,Operating,0,0,0,0,,94,operational
+WA,harvest wind project,53039,2009,Operating,0,0,0,0,,98.9,operational
+WA,tuolumne wind project,53039,2009,Operating,0,0,0,0,,96.6,operational
+WA,windy flats wind project,53039,2009,Operating,0,,,,,262.2,operational
+WA,windy point,53039,2009,Operating,0,0,0,0,,398.8,awea
+WA,linden wind energy project,53039,2010,Operating,0,,,,,50,operational
+WA,big horn wind ii,53039,2011,Operating,0,0,0,0,,50,operational
+WA,juniper canyon i wind project,53039,2011,Operating,0,0,0,1,,151.2,operational
+WA,coastal energy project,53049,2010,Operating,0,,,,,6,operational
+OR,fpl energy vansycle llc (or),53071,2001,Operating,0,,,,,122.8,operational
+WA,fpl energy vansycle llc (wa),53071,2001,Operating,0,,,,,176.9,operational
+WA,palouse,53075,2012,Operating,1,0,2,1,1,105.3,operational
+WV,laurel mountain,54001,2011,Operating,1,5,10,7,10,97.6,operational
+WV,mount storm wind farm,54023,2002,Operating,1,0,0,0,,264,columbia
+WV,nedpower mount storm,54023,2008,Operating,1,3,55,1,1,164,operational
+WV,new creek wind,54023,2016,Operating,0,0,0,0,,103,operational
+WV,beech ridge energy llc,54025,2010,Operating,1,5,68,9,1,100.5,operational
+WV,pinnacle wind force llc,54057,2011,Operating,1,0,12,1,33,55.2,operational
+WV,mountaineer wind energy center,54093,2002,Operating,0,1,2,4,,66,operational
+WI,shirley wind,55009,2010,Operating,1,3,7,35,40,20,operational
+WI,glacier hills,55021,2011,Operating,1,0,1,18,,162,operational
+WI,galactic wind,55025,2012,Operating,0,,,,,9.9,awea
+WI,forward wind energy center,55027,2008,Operating,1,0,19,7,4,129,operational
+WI,butler ridge,55027,2009,Operating,0,0,1,3,,54,operational
+WI,blue sky green field wind project,55039,2008,Operating,1,1,5,5,57,145.2,operational
+WI,cedar ridge,55039,2008,Operating,1,0,1,0,,67.7,operational
+WI,montfort wind energy center,55049,2002,Operating,0,0,0,0,,30,operational
+WI,madison area technical college (matc),55055,2009,Operating,0,0,0,0,,0.1,awea
+WI,beautiful hill wind farm project,55071,2013,Cancelled,1,0,0,2,,21,columbia
+WI,wausau high school,55073,2009,Operating,0,,,,,0.1,awea
+WI,cashton greens wind farm,55081,2012,Operating,0,,,,,5,operational
+WI,sc johnson waxdale plant,55101,2012,Operating,0,,,,,3,awea
+WI,waxdale,55101,2012,Operating,0,0,0,0,,3,operational
+WI,evansville waste treatment facility,55105,2010,Operating,0,,,,,0.1,awea
+WI,village of cascade,55117,2010,Operating,0,0,0,0,,0.2,awea
+WY,mcfadden ridge,56001,2009,Operating,0,0,0,0,,28.5,operational
+WY,foote creek iv,56007,2000,Operating,0,,,,,16.8,operational
+WY,medicine bow,56007,2000,Operating,0,0,1,3,,6.12,operational
+WY,rock river i llc,56007,2001,Operating,0,,,,,50,operational
+WY,seven mile hill,56007,2008,Operating,1,0,1,1,1,118.5,operational
+WY,blm field office wind turbine,56007,2010,Operating,0,0,0,0,,0.1,awea
+WY,dunlap,56007,2010,Operating,1,0,1,3,,111,operational
+WY,glenrock,56009,2008,Operating,0,4,10,6,,99,operational
+WY,campbell hill windpower,56009,2009,Operating,0,0,0,0,,99,operational
+WY,rolling hills,56009,2009,Operating,0,0,1,0,,99,operational
+WY,top of the world windpower project,56009,2010,Operating,1,1,4,0,,200,operational
+WY,"pioneer wind park, llc",56009,2016,Operating,1,0,8,0,,85.1,operational
+WY,f.e. warren air force base,56021,2005,Operating,0,0,0,0,,1.32,awea
+WY,happy jack windpower project,56021,2008,Operating,0,0,0,0,,29.4,operational
+WY,silver sage windpower,56021,2009,Operating,0,0,1,0,,42,operational
+WY,casper wind farm,56025,2009,Operating,0,,,,,17,operational
+WY,transalta wyoming wind,56041,2003,Operating,0,,,,,144,operational
+WY,mountain wind power  llc,56041,2008,Operating,1,0,5,0,21,61,operational
+WY,mountain wind power ii  llc,56041,2008,Operating,1,0,0,0,,80,operational
