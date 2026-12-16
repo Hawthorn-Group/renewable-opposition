@@ -64,6 +64,19 @@ never data, code, config or the pages. The lane hook refuses those.
    local contact's report; a report says only "reported, not verified" where
    one is printed.
 
+## Client reports
+
+A client brief under `deliverables/` also follows "What the client sees" in
+`deliverables/README.md` (Price, 2026-12-15), which wins over rule 4 above
+for that text: present what was found as one full report, with no sentence
+about what could not be found or confirmed, no hedge on Hawthorn's own data
+and no "confirm X" next step (move each to your reply as a to-do for Price).
+Say median or mean, never "middle county". Give each risk or opportunity its
+reason. Outcome labels read Blocked and Advanced, never "(confirmed)".
+Technical detail (a definition, a range and its baseline) may go in a
+footnote. Run that section's grep on the file and clear every hit. Rule 1
+still holds: nothing causal that the record does not support.
+
 ## Pass notes and PR descriptions
 
 A county-check pass note follows `docs/ohio_sb52_first_pass.md`: which
