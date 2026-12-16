@@ -369,6 +369,36 @@
       "added": "2026-12-15",
       "registry_id": "lsage-local-elections",
       "fetcher": "scripts/build_headwind_lsage.py"
+    },
+    {
+      "id": "stokes_wind_opposed",
+      "file": "stokes_wind_opposition.csv",
+      "key": "county_fips",
+      "year_column": "year",
+      "value_column": "wind_opposed",
+      "lag_years": 1,
+      "transform": "log1p",
+      "label": "log of wind projects in the county that the news coded as opposed (protests, letters, courts or legislation), by the project's year, through the year before the request; the file ends in 2016 (Stokes et al., PNAS 2023)",
+      "source_url": "https://doi.org/10.7910/DVN/LE2V0R",
+      "license": "CC0 1.0 (Harvard Dataverse); cite Stokes, Franzblau, Lovering and Miljanich, PNAS 120 (2023) e2302313120",
+      "added": "2026-12-16",
+      "registry_id": "stokes-wind-opposition",
+      "fetcher": "scripts/build_headwind_stokes.py"
+    },
+    {
+      "id": "localview_siting_share",
+      "file": "localview_meetings.csv",
+      "key": "county_fips",
+      "year_column": "year",
+      "value_column": "siting_meeting_share",
+      "lag_years": 1,
+      "transform": "identity",
+      "label": "share of the county's local government meetings on LocalView with a transcript, through the year before the request, where solar, wind or battery storage came up within a few sentences of a moratorium, ordinance, setback, permit or rezoning; blank under 20 meetings (LocalView)",
+      "source_url": "https://doi.org/10.7910/DVN/NJTBEM",
+      "license": "CC0 1.0 (Harvard Dataverse); cite Barari and Simko, Scientific Data 10 (2023) 135, and the LocalView Public Meetings Database",
+      "added": "2026-12-16",
+      "registry_id": "localview-meetings",
+      "fetcher": "scripts/localview_mentions.py"
     }
   ],
   "wanted": [
@@ -473,7 +503,7 @@
         {
           "name": "Lerner, 'Local power: understanding the adoption and design of county wind energy regulation' (Review of Policy Research, 2022), replication data",
           "url": "https://doi.org/10.7910/DVN/ZXHGVG",
-          "note": "County wind ordinance adoption across 1,603 counties in 23 states. Harvard Dataverse; check its license and years."
+          "note": "Screened 2026-12-16: CC0, but the file is a cross-section (about 2020) with no adoption years: each county's ordinance status, setback and the source URL read. It cannot date rules; it can list rules to read and counties checked around 2020 (docs/swarm_sources.md)."
         },
         {
           "name": "NREL U.S. Wind and Solar Siting Regulation and Zoning Ordinances (2022 and 2025 editions)",
@@ -484,6 +514,11 @@
           "name": "Census of Governments, individual government counts",
           "url": "https://www.census.gov/programs-surveys/cog.html",
           "note": "How many townships and municipalities in each county, 2007 to 2022. Not a rule date, but a count of the bodies that can each adopt a rule. Public domain. Found 2026-11-20 (second pass)."
+        },
+        {
+          "name": "LocalView siting meetings (data/reference/localview_siting_meetings.csv)",
+          "url": "https://doi.org/10.7910/DVN/NJTBEM",
+          "note": "Dated meetings where a body discussed a solar, wind or storage moratorium, ordinance or setback. A meeting date bounds when a rule was adopted; the transcript is a lead to read, never the rule itself."
         }
       ]
     },
@@ -497,7 +532,12 @@
         {
           "name": "Stokes, Franzblau, Lovering and Miljanich, 'Prevalence and predictors of wind energy opposition in North America', PNAS 2023",
           "url": "https://doi.org/10.1073/pnas.2302313120",
-          "note": "1,415 wind projects, 2000 to 2016, coded for opposition from 35,000 news articles. Open access (CC BY 4.0); check its data availability section for the project file."
+          "note": "Built 2026-12-16 as stokes_wind_opposed (CC0 replication data, doi:10.7910/DVN/LE2V0R): 1,184 U.S. wind projects 2000 to 2016, 197 coded as opposed. Race and ethnicity columns are not carried."
+        },
+        {
+          "name": "LocalView Public Meetings Database (Barari, Simko and Reece)",
+          "url": "https://doi.org/10.7910/DVN/NJTBEM",
+          "note": "Built 2026-12-16 as localview_siting_share through the swarm job localview-meeting-mentions: about 309,000 local government meetings with transcripts, 2008 to 2026, CC0. Covers about 990 places, so most rural counties have no value."
         }
       ]
     },
@@ -512,6 +552,25 @@
           "name": "USGS Protected Areas Database of the United States (PAD-US)",
           "url": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
           "note": "Protected land by type, which overlays to a share of each county. Public domain."
+        }
+      ]
+    },
+    {
+      "id": "project_history",
+      "need": "When each planned solar, wind or storage plant first appeared in a federal inventory and when it was cancelled or dropped, by year, with its county.",
+      "why": "R3 needs decision dates and a project universe that does not depend on news. Earlier cancellations near a county may work like earlier queue withdrawals, the one kind of input that has held up.",
+      "grain": "plant, placed in a county",
+      "years": "yearly, 2001 to 2024",
+      "leads": [
+        {
+          "name": "EIA-860 annual archives (Form EIA-860, 2001 to 2024)",
+          "url": "https://www.eia.gov/electricity/data/eia860/",
+          "note": "Public domain. Each year's zip holds the proposed generators and, from about 2009, the cancelled ones. Checked 2026-12-16: every archive downloads from a cloud session (0.7 MB for 2001 to 21 MB for 2023). A swarm job with one unit per year fits (docs/swarm_sources.md)."
+        },
+        {
+          "name": "NEPATEC 3.0 (PNNL), NEPA documents for 81,347 federal projects",
+          "url": "https://huggingface.co/datasets/PNNL/NEPATEC3.0",
+          "note": "CC0, but Hugging Face asks each user to accept the terms and share contact details before download, so Price would accept them once and add a token. Covers projects on federal land or with federal permits, with dated decisions."
         }
       ]
     }

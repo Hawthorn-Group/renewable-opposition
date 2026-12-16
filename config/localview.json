@@ -1,0 +1,31 @@
+{
+  "_comment": "LocalView, the database of local government public meetings on YouTube (Barari, Simko and Reece). Read by scripts/localview_mentions.py through the swarm job localview-meeting-mentions (config/swarm_jobs.json): one unit per transcript archive. The pin is the Dataverse version and the file ids: a newer release fails the fetch until this file is changed on purpose. terms are the patterns (utility-scale wording only, so rooftop panels on a house or a city building are not counted) a transcript is searched for; a meeting is a siting meeting when a restriction word falls within window characters of a technology word. License CC0 1.0; the authors ask to be cited, so every output carries the citation. This repository is public: name no client.",
+  "doi": "doi:10.7910/DVN/NJTBEM",
+  "version": "28.0",
+  "release": "2026-12-14",
+  "api": "https://dataverse.harvard.edu/api",
+  "meta_file_id": 14544366,
+  "units": {
+    "part1": 14544367,
+    "part2": 14544368,
+    "part3": 14544369
+  },
+  "page_url": "https://www.localview.net",
+  "license": "CC0-1.0",
+  "citation": "Barari, Soubhik, and Tyler Simko. \"LocalView, a database of public meetings for the study of local politics and policy-making in the United States.\" Scientific Data 10 (2023): 135; Barari, Soubhik; Simko, Tyler; Reece, Mason, \"LocalView Public Meetings Database\", Harvard Dataverse, https://doi.org/10.7910/DVN/NJTBEM.",
+  "gazetteer_places": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+  "terms": {
+    "solar": "\\b(?:solar (?:farms?|fields?|facilit(?:y|ies)|projects?|arrays?|energy (?:systems?|facilit(?:y|ies)|projects?)|ordinances?|installations?|gardens?|parks?|plants?|developments?|leases?)|(?:utility|commercial|large|grid)[- ]scale solar|community solar)\\b",
+    "wind": "\\bwind (?:farm|farms|turbine|turbines|energy|project|projects|facility|facilities|tower|towers|power)\\b",
+    "storage": "\\b(?:battery (?:energy )?storage|bess)\\b"
+  },
+  "restriction": "\\b(?:moratori(?:um|ums|a)|ordinance|setbacks?|special use permit|conditional use|decommission(?:ing)?|rezon(?:e|ing)|siting|ban)\\b",
+  "window": 300,
+  "snippet_chars": 240,
+  "min_meetings": 20,
+  "outputs": {
+    "county_years": "data/reference/localview_county_years.csv",
+    "meetings": "data/reference/localview_siting_meetings.csv",
+    "headwind_input": "data/reference/headwind_inputs/localview_meetings.csv"
+  }
+}

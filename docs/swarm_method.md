@@ -41,3 +41,15 @@ The data is CC0 on Harvard Dataverse. The author asks for credit, so every table
 ### county-sweep
 
 This is an agent job for the county checks (goal R2). Each unit is one county in `data/review/examination_worklist.csv`, and the worker is the `county-examiner` agent. Write the batch first with `python3 scripts/examination_batch.py --counties 30 --csv > work/swarm/county-sweep/batch.csv`, then `plan`. Drafts still go through the `blind-reviewer` and the `record-editor` as `/sweep-counties` describes, and the validator is `scripts/review_lint.py --lane review`. The harness adds three things: the board, a lease that returns a unit to the queue when a worker stops, and counts of `blocked` units by county. Those counts show where Price's Mac should take over.
+
+### localview-meeting-mentions
+
+This job reads LocalView, a database of about 309,000 local government meetings posted to YouTube from 2008 to 2026, each with an auto-generated transcript. It has one unit for each of the three transcript archives (about 5.5 GB in all). The worker is `scripts/localview_mentions.py`. It streams each archive and saves only the meetings whose transcript names utility-scale solar, wind or battery storage. A meeting is a siting meeting when a word such as moratorium, ordinance, setback, special use permit or rezoning falls near the technology word. `config/localview.json` pins the release and holds the search terms. The merge step places each meeting in its county and writes three tables:
+
+- `data/reference/localview_county_years.csv`: per county and year, the meetings, the meetings with a transcript, and the meetings that name each technology or a siting topic.
+- `data/reference/localview_siting_meetings.csv`: every siting meeting, with its date, body, county, video link and one snippet. Auto-captions make errors, so each row is a lead to read, never a finding. Each count is a floor: a meeting counts only when it was posted with a transcript and the captions caught the search words.
+- `data/reference/headwind_inputs/localview_meetings.csv`: a proposed Headwind input, the share of a county's transcribed meetings through each year that were siting meetings. The share is blank when the county has fewer than 20 transcribed meetings through that year.
+
+The validator checks that each archive was read whole, that no meeting appears twice and that the counts are whole numbers. LocalView covers about 990 places, mostly cities and suburbs, so most rural counties have no value. The data is CC0 on Harvard Dataverse, and the authors ask for credit: Barari, Soubhik, and Tyler Simko, Scientific Data 10 (2023): 135; and the LocalView Public Meetings Database, doi:10.7910/DVN/NJTBEM.
+
+`docs/swarm_sources.md` ranks the other sources screened for the swarm.
