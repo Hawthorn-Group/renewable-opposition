@@ -399,6 +399,21 @@
       "added": "2026-12-16",
       "registry_id": "localview-meetings",
       "fetcher": "scripts/localview_mentions.py"
+    },
+    {
+      "id": "eia860_canceled",
+      "file": "eia860_cancellations.csv",
+      "key": "county_fips",
+      "year_column": "year",
+      "value_column": "canceled_or_dropped_to_date",
+      "lag_years": 1,
+      "transform": "log1p",
+      "label": "log of solar, wind or storage plants in the county that Form EIA-860 reported as proposed and that were later canceled or dropped from the report without operating, counted by the year of that outcome, through the year before the request (EIA-860 annual files from 2011)",
+      "source_url": "https://www.eia.gov/electricity/data/eia860/",
+      "license": "public domain (U.S. Energy Information Administration)",
+      "added": "2026-12-16",
+      "registry_id": "eia860-annual-history",
+      "fetcher": "scripts/eia860_history.py"
     }
   ],
   "wanted": [
@@ -565,7 +580,7 @@
         {
           "name": "EIA-860 annual archives (Form EIA-860, 2001 to 2024)",
           "url": "https://www.eia.gov/electricity/data/eia860/",
-          "note": "Public domain. Each year's zip holds the proposed generators and, from about 2009, the cancelled ones. Checked 2026-12-16: every archive downloads from a cloud session (0.7 MB for 2001 to 21 MB for 2023). A swarm job with one unit per year fits (docs/swarm_sources.md)."
+          "note": "Built 2026-12-16 for 2011 to 2024 as the swarm job eia860-history (one unit per year) and the input eia860_canceled. 2001 to 2010 use .dbf and .xls files and need a reader this repository does not pin yet."
         },
         {
           "name": "NEPATEC 3.0 (PNNL), NEPA documents for 81,347 federal projects",

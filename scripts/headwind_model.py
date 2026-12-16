@@ -32,6 +32,7 @@ from __future__ import annotations
 
 import json
 import math
+import zlib
 import sys
 from pathlib import Path
 
@@ -428,8 +429,12 @@ def _selftest() -> int:
     assert m["contested_check"]["auc"] == 1.0, "the county part ranks the synthetic blocked projects first"
     plugins = headwind_inputs.configured()
     if plugins:
-        for r in rows:
-            r.update({n: str(rng.normal()) for n in plugins})
+        # Each input draws its own noise from a seed of its name, so adding an
+        # input never changes the noise the others get.
+        for n in plugins:
+            draws = np.random.default_rng(zlib.crc32(n.encode())).normal(size=len(rows))
+            for r, v in zip(rows, draws):
+                r[n] = str(float(v))
         lift = fit(rows)["input_lift"]
         assert [i["input"] for i in lift["inputs"]] == plugins, "every configured input gets a lift row"
         assert all(abs(i["gain"]) < 0.02 for i in lift["inputs"]), "a noise input adds no lift"

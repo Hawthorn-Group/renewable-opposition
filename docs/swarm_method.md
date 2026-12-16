@@ -53,3 +53,12 @@ This job reads LocalView, a database of about 309,000 local government meetings 
 The validator checks that each archive was read whole, that no meeting appears twice and that the counts are whole numbers. LocalView covers about 990 places, mostly cities and suburbs, so most rural counties have no value. The data is CC0 on Harvard Dataverse, and the authors ask for credit: Barari, Soubhik, and Tyler Simko, Scientific Data 10 (2023): 135; and the LocalView Public Meetings Database, doi:10.7910/DVN/NJTBEM.
 
 `docs/swarm_sources.md` ranks the other sources screened for the swarm.
+
+### eia860-history
+
+This job reads the Form EIA-860 annual files from the U.S. Energy Information Administration. Each year's file lists every generator that is operable, proposed, retired or canceled at the end of that year. The job has one unit per report year, from 2011 to 2024, and the worker is `scripts/eia860_history.py`. It keeps the solar, wind and battery storage generators. The merge step reads the years in order and writes two files:
+
+- `data/reference/eia860_plant_history.csv`: every plant the report listed as proposed, with its county, the first and last year it was proposed, how its status moved, and its outcome. A plant is operating once a generator is reported operable. It is canceled when the report marks it canceled (code CN, or in the earlier years code IP: canceled, indefinitely postponed or no longer in the resource plan) and it never operated. It is dropped when it left the report while still proposed. A drop is not a confirmed cancellation: an owner can stop reporting a plant or renumber it. Each outcome has the year it was first reported.
+- `data/reference/headwind_inputs/eia860_cancellations.csv`: a proposed Headwind input. For each county and year, it gives the plants proposed to date and the plants canceled or dropped to date.
+
+The first run found 6,982 plants that were ever proposed: 4,786 have operated, 527 canceled, 65 dropped and 1,604 still proposed in the 2024 file. The report gives no reason for a cancellation. A plant already proposed in the 2011 file has 2011 as its first year, even when it was proposed earlier. 313 plants have 2011 as their first year. The files for 2001 to 2010 are in .dbf and .xls formats, which need a reader this repository does not pin yet. The validator checks that every sheet was found, that every plant code is a whole number and that every proposed status is a known code. The data is public domain.
