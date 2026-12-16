@@ -2,25 +2,25 @@
  "generated": "2026-12-16",
  "note": "Every number counts rows another module wrote; check it against the file named in the key.",
  "headline": {
-  "restriction_instruments": 3173,
-  "severe": 1200,
-  "verified": 236,
-  "lapsed_unconfirmed": 33,
-  "severe_where_state_limits_local": 827,
+  "restriction_instruments": 3136,
+  "severe": 1193,
+  "verified": 286,
+  "lapsed_unconfirmed": 32,
+  "severe_where_state_limits_local": 821,
   "projects": 579,
-  "projects_confirmed": 225,
+  "projects_confirmed": 236,
   "decided": {
    "guard_days": 90,
    "young_excluded": 3,
    "all": {
-    "projects": 355,
-    "blocked": 228,
-    "blocked_share": 0.642
+    "projects": 354,
+    "blocked": 226,
+    "blocked_share": 0.638
    },
    "confirmed_only": {
-    "projects": 224,
-    "blocked": 121,
-    "blocked_share": 0.54
+    "projects": 235,
+    "blocked": 131,
+    "blocked_share": 0.557
    },
    "by_technology": {
     "battery_storage": {
@@ -29,9 +29,9 @@
      "blocked_share": 0.542
     },
     "solar": {
-     "projects": 185,
-     "blocked": 134,
-     "blocked_share": 0.724
+     "projects": 184,
+     "blocked": 132,
+     "blocked_share": 0.717
     },
     "transmission": {
      "projects": 8,
@@ -48,30 +48,30 @@
   "cases": 39,
   "county_coverage": {
    "counties": 3144,
-   "with_any_record": 1413,
-   "with_restriction": 1209,
+   "with_any_record": 1412,
+   "with_restriction": 1180,
    "with_contested_project": 458,
    "with_siting_standard": 1158,
    "with_negative_check": 1,
    "with_negative_check_and_no_record": 1,
-   "with_neither": 1730
+   "with_neither": 1731
   }
  },
  "quarantine": {
-  "rows": 247,
+  "rows": 285,
   "by_entity": {
-   "restrictions": 247
+   "restrictions": 285
   },
   "by_blocking_code": {
-   "PRIMARY_SOURCE_CONTRADICTS": 239,
+   "PRIMARY_SOURCE_CONTRADICTS": 277,
    "SCOPE_DATA_CENTER_ONLY": 8
   }
  },
  "worklists": {
   "outcomes": {
-   "rows": 333,
+   "rows": 321,
    "by_tier": {
-    "blocked_unverified": 107,
+    "blocked_unverified": 95,
     "advanced_unverified": 21,
     "needs_review": 24,
     "pending": 181
@@ -81,21 +81,21 @@
    "with_located_url": 0
   },
   "restrictions": {
-   "rows": 3020,
+   "rows": 2932,
    "by_tier": {
-    "compiled_flagged": 2165,
-    "compiled_record": 107,
-    "report_citation": 729,
+    "compiled_flagged": 2087,
+    "compiled_record": 105,
+    "report_citation": 721,
     "primary_source": 19
    },
-   "lapsed": 40,
+   "lapsed": 39,
    "by_county_impact": {
-    "none": 2410,
-    "sole_severe": 246,
-    "sole_record": 364
+    "none": 2398,
+    "sole_severe": 241,
+    "sole_record": 293
    },
-   "with_located_url": 8,
-   "flagged": 450
+   "with_located_url": 7,
+   "flagged": 443
   },
   "negative_checks": {
    "rows": 17,
@@ -104,7 +104,7 @@
    }
   },
   "adjacency": {
-   "rows": 251
+   "rows": 260
   },
   "fips_misses": {
    "rows": 62,
@@ -208,24 +208,24 @@
   "case_candidates_promoted": 40
  },
  "history": {
-  "snapshot_rows": 249,
+  "snapshot_rows": 253,
   "snapshot_files": 5,
   "headline_history_rows": 32,
   "headline_first_change": "2026-09-29",
   "headline_last_change": "2026-12-16",
   "latest": {
-   "restrictions": "3173",
-   "severe_restrictions": "1200",
-   "verified_restrictions": "236",
-   "multi_sector_restrictions": "77",
+   "restrictions": "3136",
+   "severe_restrictions": "1193",
+   "verified_restrictions": "286",
+   "multi_sector_restrictions": "76",
    "contested_projects": "579",
-   "confirmed_outcomes": "225",
-   "verified_projects": "247",
+   "confirmed_outcomes": "236",
+   "verified_projects": "259",
    "cases": "39",
    "siting_standard_rows": "23778",
    "state_policies": "123",
-   "counties_with_records": "1413",
-   "counties_not_examined": "1730"
+   "counties_with_records": "1412",
+   "counties_not_examined": "1731"
   }
  },
  "source_archive": {
@@ -236,25 +236,25 @@
  "evidence_checks": {
   "restriction_sources": {
    "Moratorium Nation": {
-    "access_archived": 4,
-    "access_opened": 77,
-    "checked": 81,
-    "confirmed": 48,
-    "contradicts": 33
+    "access_archived": 3,
+    "access_opened": 80,
+    "checked": 83,
+    "confirmed": 49,
+    "contradicts": 34
    },
    "NREL": {
     "access_archived": 3,
-    "access_opened": 235,
-    "checked": 238,
-    "confirmed": 120,
-    "contradicts": 118
+    "access_opened": 312,
+    "checked": 315,
+    "confirmed": 168,
+    "contradicts": 147
    },
    "Sabin": {
     "access_archived": 5,
-    "access_opened": 78,
-    "checked": 83,
-    "confirmed": 29,
-    "contradicts": 54
+    "access_opened": 85,
+    "checked": 90,
+    "confirmed": 31,
+    "contradicts": 59
    },
    "review queue": {
     "access_opened": 5,
@@ -264,16 +264,16 @@
    }
   },
   "outcome_resolutions": {
-   "rows": 235,
+   "rows": 247,
    "by_outcome": {
-    "blocked_confirmed": 117,
-    "advanced_confirmed": 101,
-    "pending": 15,
+    "blocked_confirmed": 127,
+    "advanced_confirmed": 102,
+    "pending": 16,
     "restricted_conditional": 2
    },
    "by_access": {
     "archived": 7,
-    "opened": 228
+    "opened": 240
    }
   }
  },

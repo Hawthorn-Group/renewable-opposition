@@ -5,7 +5,7 @@ rank,key,state,county,project_name,technology,capacity_mw,outcome,match,conflict
 4,REC-0181,MD,Charles County,Georgetown University’s Charles County Solar Project,solar,32.5,blocked_confirmed,possible,,pjm:af1-003;pjm:af1-005,Charles County Solar I; Charles County Solar II,part of the name and county,possible match
 5,S26P-4154,NV,Clark County,Searchlight Wind Project,wind,200,blocked_confirmed,possible,,caiso:126,SEARCHLIGHT 1,name and county and a different capacity,possible match
 6,S26P-4173,NY,Jefferson County,Galloo Island Wind Project,wind,108,blocked_confirmed,possible,,nyiso:468,Galloo Island Wind,name and capacity,possible match
-7,S26P-4185,NY,St. Lawrence County,North Side Energy Center,solar,180,blocked_unverified,possible,,nyiso:1634,North Farm Solar LLC,part of the name and a different capacity,possible match
+7,S26P-4185,NY,St. Lawrence County,North Side Energy Center,solar,180,blocked_confirmed,possible,,nyiso:1634,North Farm Solar LLC,part of the name and a different capacity,possible match
 8,S26P-4371,NY,Richmond County,Staten Island Battery Storage Project,battery_storage,5.5,advanced_confirmed,possible,,nyiso:915,Staten Island 1 Battery Storage,name and county and a different capacity,possible match
 9,REC-0383,PA,Lancaster County,Brookview Solar 1,solar,,blocked_confirmed,possible,,pjm:ac1-048;pjm:ac2-053;pjm:ae1-006,Brookview Solar I,name,possible match
 10,S26P-4316,VA,Culpeper County,North Ridge Solar,solar,26,blocked_unverified,possible,,pjm:ag2-395,CO-Ridge,part of the name and a different capacity,possible match
