@@ -117,31 +117,31 @@
   "contested_projects": {
     "rows": 579,
     "projects": 579,
-    "confirmed_outcomes": 207,
+    "confirmed_outcomes": 214,
     "by_outcome": {
       "advanced_confirmed": 98,
       "advanced_unverified": 25,
-      "blocked_confirmed": 109,
-      "blocked_unverified": 122,
+      "blocked_confirmed": 116,
+      "blocked_unverified": 115,
       "needs_review": 24,
       "pending": 199,
       "restricted_conditional": 2
     },
     "by_evidence_level": {
-      "confirmed": 207,
-      "report_citation": 372
+      "confirmed": 214,
+      "report_citation": 365
     },
     "by_verification": {
-      "unverified": 351,
-      "verified": 228
+      "unverified": 344,
+      "verified": 235
     },
     "by_source": {
       "Sabin 2026": {
         "instruments": 568,
         "severe_instruments": 395,
         "by_verification": {
-          "unverified": 348,
-          "verified": 220
+          "unverified": 341,
+          "verified": 227
         }
       },
       "Sabin 2025 (not in 2026 edition)": {
@@ -176,9 +176,9 @@
         "blocked_share": 0.652
       },
       "confirmed_only": {
-        "projects": 206,
-        "blocked": 109,
-        "blocked_share": 0.529
+        "projects": 213,
+        "blocked": 116,
+        "blocked_share": 0.545
       },
       "by_technology": {
         "battery_storage": {

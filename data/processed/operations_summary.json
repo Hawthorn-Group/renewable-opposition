@@ -8,7 +8,7 @@
   "lapsed_unconfirmed": 33,
   "severe_where_state_limits_local": 827,
   "projects": 579,
-  "projects_confirmed": 207,
+  "projects_confirmed": 214,
   "decided": {
    "guard_days": 90,
    "young_excluded": 3,
@@ -18,9 +18,9 @@
     "blocked_share": 0.652
    },
    "confirmed_only": {
-    "projects": 206,
-    "blocked": 109,
-    "blocked_share": 0.529
+    "projects": 213,
+    "blocked": 116,
+    "blocked_share": 0.545
    },
    "by_technology": {
     "battery_storage": {
@@ -69,9 +69,9 @@
  },
  "worklists": {
   "outcomes": {
-   "rows": 352,
+   "rows": 345,
    "by_tier": {
-    "blocked_unverified": 121,
+    "blocked_unverified": 114,
     "advanced_unverified": 23,
     "needs_review": 24,
     "pending": 184
@@ -208,19 +208,19 @@
   "case_candidates_promoted": 40
  },
  "history": {
-  "snapshot_rows": 244,
+  "snapshot_rows": 245,
   "snapshot_files": 5,
-  "headline_history_rows": 31,
+  "headline_history_rows": 32,
   "headline_first_change": "2026-09-29",
-  "headline_last_change": "2026-12-15",
+  "headline_last_change": "2026-12-16",
   "latest": {
    "restrictions": "3173",
    "severe_restrictions": "1200",
    "verified_restrictions": "236",
    "multi_sector_restrictions": "77",
    "contested_projects": "579",
-   "confirmed_outcomes": "207",
-   "verified_projects": "228",
+   "confirmed_outcomes": "214",
+   "verified_projects": "235",
    "cases": "39",
    "siting_standard_rows": "23778",
    "state_policies": "123",
@@ -264,16 +264,16 @@
    }
   },
   "outcome_resolutions": {
-   "rows": 216,
+   "rows": 223,
    "by_outcome": {
-    "blocked_confirmed": 105,
+    "blocked_confirmed": 112,
     "advanced_confirmed": 95,
     "pending": 14,
     "restricted_conditional": 2
    },
    "by_access": {
     "archived": 7,
-    "opened": 209
+    "opened": 216
    }
   }
  },
