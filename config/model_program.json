@@ -51,7 +51,29 @@
         "calibration_stage": "pilot",
         "shuffles": 10,
         "seed": 0,
-        "candidates": []
+        "candidates": [],
+        "screen": {
+          "note": "The wide screen (scripts/headwind_screen.py, docs/model_program.md stage three): a whole table of outside county variables, each added to the pool on its own on the stage two test years, without shuffled controls. The shortlist goes through the full rule above, and bundles test the pool with many variables at once. A new table is one more entry under tables.",
+          "median_gain_min": 0.005,
+          "years_positive_min": 3,
+          "shortlist_max": 25,
+          "min_coverage": 0.9,
+          "tables": {
+            "dc_county_features": {
+              "source": "pricephillips/data-centers, data/county_features_expanded.csv and its catalog (a local checkout beside this repository; never copied here)",
+              "file": "../data-centers/data/county_features_expanded.csv",
+              "catalog": "../data-centers/data/county_features_catalog.json",
+              "fips_column": "fips",
+              "id_columns": ["state"],
+              "exclude": {
+                "policy: a client score does not rank counties by race or ethnicity": ["plg_acs_nh_white_share", "plg_acs_nh_black_share", "plg_acs_hispanic_share", "plg_acsm_lang_spanish", "plg_svi_minority"],
+                "outcome: the renewables restrictions or contests themselves, or projects cancelled": ["nrel_*", "plg_renhist_*", "plg_pwrcan_*"],
+                "data center only (data center counts, projects, bills and labels)": ["has_*", "in_conversion_frame", "window_defined", "first_enacted_date", "existing_dc_count", "n_projects_tracked", "state_legislation_events", "dc_*", "proposed_mw_*", "projects_*", "hyperscale_projects", "nbr_*", "state_projects_loo", "state_restrict_rate_loo", "opp_pre_*", "st_bills_*", "st_sut_protection", "plg_cbp_data_hosting_est", "nyserda_*"],
+                "already in the pool, or counted later than the test years (plants built since)": ["median_hh_income", "pop_density_sqmi", "pct_bachelors_plus", "population", "margin_2024", "usgs_*"]
+              }
+            }
+          }
+        }
       },
       "drift": {
         "note": "Between the two latest live vintages (scripts/model_scorecard.py): a rank correlation below the minimum, or a larger share of counties changing band, opens an issue.",

@@ -10,7 +10,7 @@ read through scripts/county_restriction_model.py POOL). A challenger is the
 pool plus one candidate: every plug-in input in config/headwind_inputs.json
 that the pool does not list yet, and every variable named in
 config/model_program.json (headwind_county.stage_three.candidates). So adding
-an input file to the config is enough for the monthly job to trial it.
+an input file to the config is enough for the weekly job to trial it.
 
 The rule (config/model_program.json, stage_three), all four must hold:
   gain       the challenger's AUC is at least auc_gain_min above the
@@ -24,7 +24,7 @@ The rule (config/model_program.json, stage_three), all four must hold:
              fit, and no pool variable that kept its sign in the champion
              loses it in the challenger
 
-A pass changes nothing by itself. The monthly job opens an issue; the
+A pass changes nothing by itself. The weekly job opens an issue; the
 renewables integrator appends the registration amendment in a pull request
 (docs/SCOUT_BUILDS.md, path 3b) and the qc-auditor checks the branch.
 
@@ -34,6 +34,14 @@ Writes (internal)
 
 Usage
   python scripts/headwind_promotion.py [--audit]
+
+The weekly run also scores two bundles beside the single-candidate trials
+(bundle below): the pool plus every candidate at once with the pool's L2
+penalty, and the same with an L1 penalty chosen on the last training year.
+Each is scored on the test years and on the year after the last test year
+(the confirmation year, partly observed), which no selection step looks at.
+They answer "would a model with more variables rank better"; neither changes
+the pool by itself.
 
 --audit also puts each pool variable through the rule as if it were new (the
 pool without it is the champion) and prints the table. It is a one-off check
@@ -176,15 +184,81 @@ def has_values(p: dict, names: list[str], candidate: str) -> bool:
     return all(not np.isnan(p[t]["x"][:, j]).all() for t in p)
 
 
+def bundle(p: dict, ix: list[int], spec: dict, confirm: int | None, l1: bool = False) -> dict:
+    """AUC by test year, and on the confirmation year when the panel has it,
+    of the pool's model on the columns ix (L2, or L1 as headwind_forward.sparse)."""
+    s2 = spec["stage_two"]
+    years = [*s2["test_years"], *([confirm] if confirm in p else [])]
+    out, kept = {}, None
+    for t in years:
+        train = list(range(s2["first_train_year"], t))
+        sub = {s: {**p[s], "x": p[s]["x"][:, ix]} for s in [*train, t]}
+        if l1:
+            pred, k = hf.sparse(sub, t, train)
+            kept = len(k)
+        else:
+            pred, _ = _fit_year(sub, t, train, list(range(len(ix))), s2["C"])
+        out[str(t)] = None if pred is None else _auc(pred, p[t]["y"])
+    test = [out[str(t)] for t in s2["test_years"] if out[str(t)] is not None]
+    c = out.get(str(confirm))
+    return {"n_variables": len(ix), "auc": {k: None if v is None else round(v, 4) for k, v in out.items()},
+            "median_test_auc": round(st.median(test), 4) if test else None,
+            "confirmation_events": int(p[confirm]["y"].sum()) if confirm in p else None,
+            "confirmation_auc": None if c is None else round(c, 4),
+            **({"l1_kept_last_year": kept} if l1 else {})}
+
+
+def bundles(p: dict, names: list[str], champion: list[str], extra: list[str], spec: dict, confirm: int | None,
+            named: dict[str, list[str]] | None = None) -> dict:
+    """The pool alone, any named sets, and the pool plus every extra variable (L2 and L1)."""
+    ix = lambda vs: [names.index(v) for v in [*champion, *vs]]  # noqa: E731
+    out = {"pool alone": bundle(p, ix([]), spec, confirm)}
+    for k, vs in (named or {}).items():
+        if vs:
+            out[k] = bundle(p, ix(vs), spec, confirm)
+    if extra:
+        out["pool + every candidate (L2)"] = bundle(p, ix(extra), spec, confirm)
+        out["pool + every candidate (L1)"] = bundle(p, ix(extra), spec, confirm, l1=True)
+    return out
+
+
+def bundle_table(b: dict, test_years: list[int], confirm: int | None) -> list[str]:
+    lines = ["| Variables | Count | " + " | ".join(str(t) for t in test_years)
+             + f" | Median | {confirm} (confirmation) |",
+             "|---|---:|" + "---:|" * len(test_years) + "---:|---:|"]
+    for name, r in b.items():
+        cnt = r["n_variables"] if "l1_kept_last_year" not in r else f"{r['n_variables']} ({r['l1_kept_last_year']} kept)"
+        lines.append(f"| {name} | {cnt} | " + " | ".join(str(r["auc"].get(str(t))) for t in test_years)
+                     + f" | {r['median_test_auc']} | {r['confirmation_auc']} |")
+    return lines
+
+
 def run(p: dict, names: list[str], champion: list[str], cands: list[str], spec: dict) -> dict:
     no_values = [c for c in cands if not has_values(p, names, c)]
     trials = [trial(p, names, champion, c, spec) for c in cands if c not in no_values]
     signs = champion_signs(p, names, champion, spec)
+    confirm = max(spec["stage_two"]["test_years"]) + 1
+    usable = [c for c in cands if c not in no_values]
     return {"test_years": spec["stage_two"]["test_years"], "rule": spec["stage_three"],
             "champion": champion, "champion_signs": signs,
             "champion_unstable": [n for n, cs in signs.items() if not crm.is_sign_stable(cs)],
             "trials": trials, "no_values": no_values,
+            "confirmation_year": confirm,
+            "bundles": (b := bundles(p, names, champion, usable, spec, confirm) if usable else {}),
+            "bundles_beating_pool": beating(b),
             "promote": [t["candidate"] for t in trials if t["promote"]]}
+
+
+def beating(b: dict) -> list[str]:
+    """Bundles whose median test AUC and confirmation-year AUC are both above
+    the pool alone's: the case for a registration amendment that adds several
+    variables at once."""
+    base = b.get("pool alone")
+    if not base or base["median_test_auc"] is None or base["confirmation_auc"] is None:
+        return []
+    return [k for k, r in b.items() if k != "pool alone" and r["median_test_auc"] is not None
+            and r["confirmation_auc"] is not None and r["median_test_auc"] > base["median_test_auc"]
+            and r["confirmation_auc"] > base["confirmation_auc"]]
 
 
 def _yn(b: bool) -> str:
@@ -206,7 +280,7 @@ def report(out: dict) -> str:
              "candidate's values shuffled across counties within every year.",
              "- Signs: the candidate's coefficient keeps one sign in every test year, and no pool variable that "
              "kept its sign loses it.", "",
-             "A pass changes nothing by itself: the monthly job opens an issue, and the registration amendment "
+             "A pass changes nothing by itself: the weekly job opens an issue, and the registration amendment "
              "comes in a pull request.", ""]
     if not out["trials"]:
         lines += ["No candidate is waiting: every configured input is already in the pool, and "
@@ -223,6 +297,15 @@ def report(out: dict) -> str:
         lines.append("")
     if out.get("no_values"):
         lines += [f"Not trialled, because some year has no value: {', '.join(out['no_values'])}.", ""]
+    if out.get("bundles"):
+        lines += ["## Would more variables rank better?", "",
+                  "The pool's model with every waiting candidate at once, beside the pool alone. The confirmation "
+                  f"year ({out['confirmation_year']}, partly observed: "
+                  f"{next(iter(out['bundles'].values()))['confirmation_events']} first severe restrictions so far) "
+                  "is the year after the last test year; no selection step looks at it. A bundle is worth adopting "
+                  "only if it beats the pool alone on the test years and on the confirmation year.", "",
+                  *bundle_table(out["bundles"], out["test_years"], out["confirmation_year"]), "",
+                  f"Bundles above the pool alone on both: {', '.join(out['bundles_beating_pool']) or 'none'}.", ""]
     lines += ["## The pool's coefficients by test year", "",
               "Standardized coefficients of the pool alone, one fit per test year. A variable whose sign changes "
               "between years is listed as unstable; the rule only asks that a candidate does not make a stable "
@@ -249,7 +332,7 @@ def main() -> int:
     champion = list(crm.POOL)
     cands = candidates(spec, champion, headwind_inputs.configured())
     names = [*champion, *cands]
-    years = range(s2["first_train_year"], max(s2["test_years"]) + 1)
+    years = range(s2["first_train_year"], max(s2["test_years"]) + 2)
     p = hf.panel(read_csv(crm.COVARIATES_PATH), read_csv(crm.RESTRICTIONS_PATH), years, names)
     out = run(p, names, champion, cands, spec)
     JSON_PATH.write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8")

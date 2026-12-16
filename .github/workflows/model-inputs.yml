@@ -31,11 +31,19 @@ name: Fetch model inputs
 #                                       opens when a stage opens or closes
 #                                       or the scores drift
 #   scripts/headwind_promotion.py        each candidate input trialled by the
-#                                       promotion rule; an issue opens when
-#                                       one passes
-# Both sources change about once a year; each script rewrites nothing when
-# every input file's SHA-256 matches its manifest, so a month with no new
-# release commits nothing. Nothing in the build reads these files, so this
+#                                       promotion rule, and the pool tested
+#                                       with every candidate at once; an
+#                                       issue opens when one passes or a
+#                                       bigger model beats the pool on the
+#                                       test years and the confirmation year
+# Weekly since 2026-12-15 (Price asked for weekly tests): the daily
+# verification changes the restriction record, so the backtests and the
+# promotion rule are re-run every week. The vintage is still frozen once a
+# month (model_vintage.py keeps one per month) and the improvement grades
+# replace the month's rows, so a weekly run changes neither twice. The
+# sources change about once a year; each script rewrites nothing when every
+# input file's SHA-256 matches its manifest, so a week with no new release
+# commits only the refit model outputs. Nothing in the build reads these files, so this
 # job never runs the build; it runs only the queue_matches build stage.
 #
 # On main the fetched files are committed. On any other branch nothing is
@@ -48,8 +56,8 @@ name: Fetch model inputs
 on:
   workflow_dispatch:
   schedule:
-    # The 6th of each month, 06:29 UTC.
-    - cron: '29 6 6 * *'
+    # Every Monday, 06:29 UTC.
+    - cron: '29 6 * * 1'
   push:
     branches-ignore: [main]
     paths:
@@ -85,6 +93,9 @@ on:
       - 'config/survival_registration.json'
       - 'tests/test_survival_model.py'
       - 'tests/test_headwind_promotion.py'
+      - 'scripts/headwind_screen.py'
+      - 'scripts/build_headwind_screened.py'
+      - 'tests/test_headwind_screen.py'
       - 'config/improvement_program.json'
       - 'tests/test_improvement_scorecard.py'
       - 'tests/test_headwind_model.py'
@@ -131,7 +142,7 @@ jobs:
         run: uv pip install --system -c requirements/ci.txt -r requirements.txt
 
       - name: Tests for both scripts (fixtures; no network)
-        run: python -m pytest -q tests/test_model_inputs.py tests/test_county_model.py tests/test_headwind_model.py tests/test_headwind_inputs.py tests/test_headwind_search.py tests/test_model_program.py tests/test_improvement_scorecard.py tests/test_headwind_forward.py tests/test_headwind_promotion.py tests/test_project_outcome_model.py tests/test_landmark_model.py tests/test_trigger_backtest.py tests/test_survival_model.py
+        run: python -m pytest -q tests/test_model_inputs.py tests/test_county_model.py tests/test_headwind_model.py tests/test_headwind_inputs.py tests/test_headwind_search.py tests/test_model_program.py tests/test_improvement_scorecard.py tests/test_headwind_forward.py tests/test_headwind_promotion.py tests/test_headwind_screen.py tests/test_project_outcome_model.py tests/test_landmark_model.py tests/test_trigger_backtest.py tests/test_survival_model.py
 
       - name: Fetch
         run: python scripts/run_pipeline.py refresh --only fetch_county_covariates --only fetch_queued_up --only fetch_headwind_bea_income --only fetch_headwind_fhfa_hpi --only fetch_headwind_saipe --only fetch_headwind_cbp --only fetch_headwind_nass_census --only build_headwind_local_govts --only build_headwind_opposition --only queue_matches --only county_labels --only county_restriction_model --only headwind_history --only headwind_model --only project_outcome_model --only landmark_model --only trigger_backtest --only survival_model --only headwind_compare --only headwind_search --only headwind_forward --only headwind_promotion --only model_vintage --only model_scorecard --only improvement_scorecard --skip-build --summary "$GITHUB_STEP_SUMMARY"
@@ -170,11 +181,16 @@ jobs:
             const fs = require('fs');
             const card = JSON.parse(fs.readFileSync('data/model/model_scorecard.json', 'utf8'));
             if (!card.changed || card.changed.length === 0) return;
+            const title = `Model stage changed: ${card.changed.join('; ')}`.slice(0, 250);
+            // Weekly runs within one month read the same vintages: open the issue once.
+            const seen = await github.paginate(github.rest.issues.listForRepo,
+              { owner: context.repo.owner, repo: context.repo.repo, state: 'all', per_page: 100 });
+            if (seen.some(i => i.title === title)) return;
             await github.rest.issues.create({
               owner: context.repo.owner,
               repo: context.repo.repo,
-              title: `Model stage changed: ${card.changed.join('; ')}`.slice(0, 250),
-              body: `The monthly scorecard (data/model/model_scorecard.md) changed a stage on ${card.as_of}:\n\n${card.changed.map(c => '- ' + c).join('\n')}\n\nThe rule is in docs/model_program.md. A stage that opens allows its client form (config/model_program.json, shown_as) to be proposed; nothing reaches a client without that change.`,
+              title,
+              body: `The scorecard (data/model/model_scorecard.md) changed a stage on ${card.as_of}:\n\n${card.changed.map(c => '- ' + c).join('\n')}\n\nThe rule is in docs/model_program.md. A stage that opens allows its client form (config/model_program.json, shown_as) to be proposed; nothing reaches a client without that change.`,
             });
 
       - name: Open an issue when the scores drift between vintages (main only)
@@ -220,6 +236,26 @@ jobs:
               });
             }
 
+      - name: Open an issue when a bigger model beats the pool (main only)
+        if: github.ref == 'refs/heads/main'
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        with:
+          script: |
+            const fs = require('fs');
+            const out = JSON.parse(fs.readFileSync('data/model/headwind_promotion.json', 'utf8'));
+            const won = out.bundles_beating_pool || [];
+            if (won.length === 0) return;
+            const title = `Headwind: a bigger model beats the pool (${out.confirmation_year} confirmation year)`;
+            const open = await github.paginate(github.rest.issues.listForRepo,
+              { owner: context.repo.owner, repo: context.repo.repo, state: 'open', per_page: 100 });
+            if (open.some(i => i.title === title)) return;
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title,
+              body: `In data/model/headwind_promotion.md, these sets of variables rank first severe restrictions better than the registered pool on the median test year and on the confirmation year (${out.confirmation_year}), which no selection step looks at:\n\n${won.map(w => '- ' + w).join('\n')}\n\nNext step, in the weekly build session: check the result holds for two weekly runs, then append a registration amendment that adds the set (config/county_model_registration.json) in a pull request, with every score moving once (docs/model_program.md, stage three).`,
+            });
+
       - name: Open an issue for measures behind two months in a row (main only)
         if: github.ref == 'refs/heads/main'
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
@@ -249,5 +285,5 @@ jobs:
               owner: context.repo.owner,
               repo: context.repo.repo,
               title: `Fetch model inputs failed (${context.sha.slice(0, 7)})`,
-              body: `The monthly fetch of the model inputs failed. Run: ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}\n\nThe files in data/reference/ were not updated. If the log names the MEDSL file, it says how to replace it.`,
+              body: `The weekly fetch of the model inputs failed. Run: ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}\n\nThe files in data/reference/ were not updated. If the log names the MEDSL file, it says how to replace it.`,
             });
