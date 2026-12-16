@@ -25,13 +25,63 @@
         "status_list": "opsb.ohio.gov answers 404"
       },
       "search_hint": "Case numbers look like 21-0516-EL-BGN. The docket answers cloud sessions with an image check, so name the case number from a news report or order if one gives it, and end the unit blocked when only the docket would settle it."
+    },
+    "MI": {
+      "body": "Michigan Public Service Commission (MPSC)",
+      "jurisdiction": "Since 29 November 2024 (Public Act 233 of 2023), solar and storage of 50 MW or more and wind of 100 MW or more may apply to the MPSC when the local unit has no compatible ordinance or denies the project; before that, local governments decided",
+      "status_list": "",
+      "case_portal": "https://mi-psc.my.site.com/s/",
+      "case_url": "https://mi-psc.my.site.com/s/case/{case}",
+      "cloud_access": {
+        "case_portal": "opened (a script-driven page; search results may not render to a plain request)"
+      },
+      "search_hint": "Most Michigan fights before 2025 were decided by township or county boards: read their minutes or local news. Use the MPSC docket for projects filed under Act 233 (case numbers look like U-21xxx)."
+    },
+    "MN": {
+      "body": "Minnesota Public Utilities Commission (PUC)",
+      "jurisdiction": "PUC site permits for wind of 5 MW or more and solar of 50 MW or more; a county may take wind permits under 25 MW, and smaller solar is permitted locally",
+      "status_list": "https://mn.gov/puc/energy/generation/",
+      "case_portal": "https://www.edockets.state.mn.us/EFiling/search.jsp",
+      "case_url": "https://puc.eip.mn.gov/web/project/{case}",
+      "cloud_access": {
+        "status_list": "opened",
+        "case_portal": "403 Forbidden from the site",
+        "project_pages": "puc.eip.mn.gov project pages opened and give docket numbers; the filing PDFs they link (efiling.web.commerce.state.mn.us) answered 403"
+      },
+      "search_hint": "Docket numbers look like IP-6xxx/WS-xx-xxx or GS-xx-xxx. eDockets refuses cloud reads, so name the docket number from the PUC's project pages or news and end the unit blocked when only eDockets would settle it."
+    },
+    "WI": {
+      "body": "Public Service Commission of Wisconsin (PSC)",
+      "jurisdiction": "A certificate of public convenience and necessity for generation of 100 MW or more; smaller projects need local permits, which state law (Wis. Stat. 66.0401) limits",
+      "status_list": "",
+      "case_portal": "https://apps.psc.wi.gov/ERF/ERFsearch/default.aspx",
+      "case_url": "https://apps.psc.wi.gov/APPS/dockets/content/detail.aspx?id=9&case=CE&num={case}",
+      "cloud_access": {
+        "case_portal": "403 Forbidden from the site"
+      },
+      "search_hint": "Docket numbers look like 9xxx-CE-xxx. The PSC's records system refuses cloud reads, so name the docket number from news or the developer and end the unit blocked when only the PSC record would settle it."
+    },
+    "IL": {
+      "body": "County boards (Illinois has no state siting body for generation)",
+      "jurisdiction": "Counties permit wind and solar under statewide standards in 55 ILCS 5/5-12020 (Public Act 102-1123, 2023), which cap local setbacks and require a decision within set time limits; the Illinois Commerce Commission does not site generation",
+      "status_list": "",
+      "case_portal": "",
+      "case_url": "",
+      "cloud_access": {},
+      "search_hint": "Read the county zoning board of appeals or county board minutes and local news. A denial after 2023 may be appealed in circuit court under the state standards, so check for a filed case before calling it final."
+    },
+    "CA": {
+      "body": "California Energy Commission (CEC) opt-in certification, otherwise the county",
+      "jurisdiction": "Since AB 205 (2022), solar and wind of 50 MW or more and storage of 200 MWh or more may opt in to CEC certification; most projects are permitted by counties under CEQA",
+      "status_list": "https://www.energy.ca.gov/programs-and-topics/topics/power-plants/opt-certification-program",
+      "case_portal": "https://efiling.energy.ca.gov/Lists/DocketLog.aspx",
+      "case_url": "https://efiling.energy.ca.gov/Lists/DocketLog.aspx?docketnumber={case}",
+      "cloud_access": {
+        "status_list": "opened",
+        "case_portal": "opened"
+      },
+      "search_hint": "Opt-in dockets look like 23-OPT-01. For a county decision, read the board of supervisors or planning commission minutes and the CEQA record on CEQAnet; check for a CEQA lawsuit before calling a decision final."
     }
   },
-  "next": [
-    "MI",
-    "MN",
-    "WI",
-    "IL",
-    "CA"
-  ]
+  "next": []
 }
