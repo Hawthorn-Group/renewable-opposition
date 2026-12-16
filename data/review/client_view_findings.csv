@@ -6,7 +6,7 @@ county_fips,state,county,check,route,instrument_id,detail
 04001,AZ,Apache,PAUSE_NO_START_DATE,restriction,sabin:S26R-6258,"Apache County (solar;wind): no enactment date, so its time in force is unknown"
 04001,AZ,Apache,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-6258,"Apache County (solar;wind): severity 4 in force, not yet read against its source"
 04015,AZ,Mohave,PAST_END_DATE,status,sabin:REC-0010,"Mohave County (solar): runs to 2024-02 (term); nothing on record says whether it was extended, replaced or lapsed"
-04017,AZ,Navajo,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 26.05, national rank 281 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+04017,AZ,Navajo,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 26.05, national rank 278 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 04021,AZ,Pinal,PAUSE_NO_START_DATE,restriction,sabin:REC-0009,"Coolidge City (solar): no enactment date, so its time in force is unknown"
 04021,AZ,Pinal,BAN_OR_PAUSE_UNCLEAR,restriction,sabin:REC-0009,Coolidge City (solar): the source files it as 'ban or moratorium' without saying which
 04021,AZ,Pinal,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0009,"Coolidge City (solar): severity 4 in force, not yet read against its source"
@@ -358,7 +358,7 @@ county_fips,state,county,check,route,instrument_id,detail
 20087,KS,Jefferson,PAUSE_NO_START_DATE,restriction,nrel:wind:20087,"Jefferson County (wind): no enactment date, so its time in force is unknown"
 20087,KS,Jefferson,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 25.5, national rank 294 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 20093,KS,Kearny,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0127,"Kearny County (wind): severity 3 in force, not yet read against its source"
-20097,KS,Kiowa,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 28.55, national rank 221 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+20097,KS,Kiowa,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 28.56, national rank 221 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 20099,KS,Labette,TIER_WITHOUT_INSTRUMENT,issue,,"tier closed (score 45.38, national rank 19 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 20103,KS,Leavenworth,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0129,"Leavenworth County (wind): severity 3 in force, not yet read against its source"
 20111,KS,Lyon,PAUSE_NO_END_DATE,status,mn:ks-lyon-county-2026-2,Lyon County (solar): in force with no end date on record
@@ -746,7 +746,7 @@ county_fips,state,county,check,route,instrument_id,detail
 31059,NE,Fillmore,UNVERIFIED_IN_HEADLINE,restriction,mn:ne-fillmore-county-2026,"Fillmore County (solar): severity 4 in force, not yet read against its source"
 31065,NE,Furnas,PAUSE_NO_END_DATE,status,mn:ne-furnas-county-2025,Furnas County (solar;wind): in force with no end date on record
 31065,NE,Furnas,PAUSE_DRAFTING_UNKNOWN,status,mn:ne-furnas-county-2025,Furnas County (solar;wind): the record does not say whether rules are being drafted
-31067,NE,Gage,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 28.25, national rank 231 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+31067,NE,Gage,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 28.24, national rank 231 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 31077,NE,Greeley,PAUSE_DRAFTING_UNKNOWN,status,sabin:REC-0249,Greeley County (solar;wind): the record does not say whether rules are being drafted
 31077,NE,Greeley,PAUSE_NO_START_DATE,restriction,sabin:REC-0249,"Greeley County (solar;wind): no enactment date, so its time in force is unknown"
 31077,NE,Greeley,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0249,"Greeley County (solar;wind): severity 4 in force, not yet read against its source"
@@ -1229,7 +1229,7 @@ county_fips,state,county,check,route,instrument_id,detail
 39159,OH,Union,PAUSE_NO_START_DATE,restriction,sabin:S26R-5605,"Union County (solar): no enactment date, so its time in force is unknown"
 39159,OH,Union,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5605,"Union County (solar): severity 4 in force, not yet read against its source"
 39165,OH,Warren,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 28.05, national rank 248 of 3144) with no severe instrument in force; a reader will ask what puts it there"
-39169,OH,Wayne,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 29.84, national rank 197 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+39169,OH,Wayne,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 29.83, national rank 197 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 39175,OH,Wyandot,PAUSE_NO_START_DATE,restriction,sabin:S26R-5603,"Wyandot County (solar;wind): no enactment date, so its time in force is unknown"
 40071,OK,Kay,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5601,"Ponca (wind): severity 3 in force, not yet read against its source"
 40143,OK,Tulsa,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0358,"Owasso (wind): severity 3 in force, not yet read against its source"
@@ -1312,7 +1312,7 @@ county_fips,state,county,check,route,instrument_id,detail
 42033,PA,Clearfield,PAUSE_NO_START_DATE,restriction,sabin:S26R-5555,"Curwensville (solar): no enactment date, so its time in force is unknown"
 42033,PA,Clearfield,BAN_OR_PAUSE_UNCLEAR,restriction,sabin:S26R-5555,Curwensville (solar): the source files it as 'ban or moratorium' without saying which
 42033,PA,Clearfield,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5555,"Curwensville (solar): severity 4 in force, not yet read against its source"
-42041,PA,Cumberland,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 28.12, national rank 233 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+42041,PA,Cumberland,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 28.11, national rank 233 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 42043,PA,Dauphin,PAUSE_NO_START_DATE,restriction,sabin:S26R-5553,"Conewago (solar): no enactment date, so its time in force is unknown"
 42043,PA,Dauphin,BAN_OR_PAUSE_UNCLEAR,restriction,sabin:S26R-5553,Conewago (solar): the source files it as 'ban or moratorium' without saying which
 42043,PA,Dauphin,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5553,"Conewago (solar): severity 4 in force, not yet read against its source"
@@ -1342,9 +1342,9 @@ county_fips,state,county,check,route,instrument_id,detail
 42077,PA,Lehigh,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5548,"Coopersburg (solar;wind): severity 4 in force, not yet read against its source"
 42077,PA,Lehigh,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5546,"Macungie (wind): severity 3 in force, not yet read against its source"
 42077,PA,Lehigh,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5545,"Upper Saucon (wind): severity 3 in force, not yet read against its source"
-42079,PA,Luzerne,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 31.87, national rank 162 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+42079,PA,Luzerne,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 31.86, national rank 162 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 42091,PA,Montgomery,UNVERIFIED_IN_HEADLINE,restriction,nrel:wind:4209179008,"Upper Dublin Township (wind): severity 3 in force, not yet read against its source"
-42095,PA,Northampton,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 28.12, national rank 233 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+42095,PA,Northampton,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 28.11, national rank 233 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 42097,PA,Northumberland,PAUSE_NO_START_DATE,restriction,sabin:REC-0379,"Ralpho Township (solar): no enactment date, so its time in force is unknown"
 42097,PA,Northumberland,BAN_OR_PAUSE_UNCLEAR,restriction,sabin:REC-0379,Ralpho Township (solar): the source files it as 'ban or moratorium' without saying which
 42097,PA,Northumberland,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0379,"Ralpho Township (solar): severity 4 in force, not yet read against its source"
@@ -1368,8 +1368,8 @@ county_fips,state,county,check,route,instrument_id,detail
 42121,PA,Venango,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5537,"Cherrytree (solar): severity 4 in force, not yet read against its source"
 42125,PA,Washington,PAUSE_NO_START_DATE,restriction,nrel:wind:4212512704,"Charleroi Borough (wind): no enactment date, so its time in force is unknown"
 42125,PA,Washington,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 30.0, national rank 182 of 3144) with no severe instrument in force; a reader will ask what puts it there"
-42127,PA,Wayne,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 26.1, national rank 277 of 3144) with no severe instrument in force; a reader will ask what puts it there"
-42129,PA,Westmoreland,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 26.99, national rank 264 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+42127,PA,Wayne,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 26.09, national rank 277 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+42129,PA,Westmoreland,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 26.98, national rank 264 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 42133,PA,York,PAUSE_NO_START_DATE,restriction,nrel:wind:4213337488,"Jackson Township (wind): no enactment date, so its time in force is unknown"
 42133,PA,York,UNVERIFIED_IN_HEADLINE,restriction,nrel:wind:4213350328,"Monaghan Township (wind): severity 3 in force, not yet read against its source"
 44007,RI,Providence,PAUSE_NO_START_DATE,restriction,sabin:REC-0391,"City of Cranston (solar): no enactment date, so its time in force is unknown"
@@ -1583,7 +1583,7 @@ county_fips,state,county,check,route,instrument_id,detail
 55113,WI,Sawyer,BAN_OR_PAUSE_UNCLEAR,restriction,sabin:S26R-5409,Sawyer County (wind): the source files it as 'ban or moratorium' without saying which
 55113,WI,Sawyer,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5409,"Sawyer County (wind): severity 4 in force, not yet read against its source"
 56011,WY,Crook,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0492,"Crook County (wind): severity 3 in force, not yet read against its source"
-56015,WY,Goshen,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 27.71, national rank 260 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+56015,WY,Goshen,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 27.72, national rank 260 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 56033,WY,Sheridan,PAUSE_NO_START_DATE,restriction,sabin:S26R-5402,"Sheridan County (solar): no enactment date, so its time in force is unknown"
 56033,WY,Sheridan,BAN_OR_PAUSE_UNCLEAR,restriction,sabin:S26R-5402,Sheridan County (solar): the source files it as 'ban or moratorium' without saying which
 56033,WY,Sheridan,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5402,"Sheridan County (solar): severity 4 in force, not yet read against its source"

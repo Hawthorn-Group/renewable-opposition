@@ -8,19 +8,19 @@
   "lapsed_unconfirmed": 33,
   "severe_where_state_limits_local": 827,
   "projects": 579,
-  "projects_confirmed": 214,
+  "projects_confirmed": 220,
   "decided": {
    "guard_days": 90,
    "young_excluded": 3,
    "all": {
-    "projects": 353,
-    "blocked": 230,
-    "blocked_share": 0.652
+    "projects": 354,
+    "blocked": 228,
+    "blocked_share": 0.644
    },
    "confirmed_only": {
-    "projects": 213,
-    "blocked": 116,
-    "blocked_share": 0.545
+    "projects": 219,
+    "blocked": 117,
+    "blocked_share": 0.534
    },
    "by_technology": {
     "battery_storage": {
@@ -29,9 +29,9 @@
      "blocked_share": 0.542
     },
     "solar": {
-     "projects": 183,
-     "blocked": 136,
-     "blocked_share": 0.743
+     "projects": 184,
+     "blocked": 134,
+     "blocked_share": 0.728
     },
     "transmission": {
      "projects": 8,
@@ -69,15 +69,15 @@
  },
  "worklists": {
   "outcomes": {
-   "rows": 345,
+   "rows": 339,
    "by_tier": {
-    "blocked_unverified": 114,
-    "advanced_unverified": 23,
+    "blocked_unverified": 111,
+    "advanced_unverified": 21,
     "needs_review": 24,
-    "pending": 184
+    "pending": 183
    },
    "overdue": 121,
-   "with_decision_language": 9,
+   "with_decision_language": 8,
    "with_located_url": 0
   },
   "restrictions": {
@@ -208,7 +208,7 @@
   "case_candidates_promoted": 40
  },
  "history": {
-  "snapshot_rows": 245,
+  "snapshot_rows": 247,
   "snapshot_files": 5,
   "headline_history_rows": 32,
   "headline_first_change": "2026-09-29",
@@ -219,8 +219,8 @@
    "verified_restrictions": "236",
    "multi_sector_restrictions": "77",
    "contested_projects": "579",
-   "confirmed_outcomes": "214",
-   "verified_projects": "235",
+   "confirmed_outcomes": "220",
+   "verified_projects": "241",
    "cases": "39",
    "siting_standard_rows": "23778",
    "state_policies": "123",
@@ -264,16 +264,16 @@
    }
   },
   "outcome_resolutions": {
-   "rows": 223,
+   "rows": 229,
    "by_outcome": {
-    "blocked_confirmed": 112,
-    "advanced_confirmed": 95,
+    "blocked_confirmed": 113,
+    "advanced_confirmed": 100,
     "pending": 14,
     "restricted_conditional": 2
    },
    "by_access": {
     "archived": 7,
-    "opened": 216
+    "opened": 222
    }
   }
  },

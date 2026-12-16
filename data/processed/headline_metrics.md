@@ -33,16 +33,16 @@ Currency: in_force means the status is active or extended and no end date has pa
 
 ## Contested projects
 
-579 projects; 214 with a confirmed outcome; 235 verified (backed by a news article or court record that was read), 344 resting on a compiled report only.
+579 projects; 220 with a confirmed outcome; 241 verified (backed by a news article or court record that was read), 338 resting on a compiled report only.
 
 | Outcome | Projects |
 |---|---:|
-| advanced_confirmed | 98 |
-| advanced_unverified | 25 |
-| blocked_confirmed | 116 |
-| blocked_unverified | 115 |
+| advanced_confirmed | 103 |
+| advanced_unverified | 23 |
+| blocked_confirmed | 117 |
+| blocked_unverified | 112 |
 | needs_review | 24 |
-| pending | 199 |
+| pending | 198 |
 | restricted_conditional | 2 |
 
 132 projects match a plant in the federal inventories (EIA-860M, USWTDB, USPVDB) by name, county and size. What the inventories record for that plant:
@@ -62,10 +62,10 @@ This dataset holds projects because they drew opposition, so every rate below is
 
 | | Decided projects | Blocked | Blocked share |
 |---|---:|---:|---:|
-| All decided | 353 | 230 | 65% |
-| Confirmed outcomes only | 213 | 116 | 55% |
+| All decided | 354 | 228 | 64% |
+| Confirmed outcomes only | 219 | 117 | 53% |
 | battery_storage | 24 | 13 | 54% |
-| solar | 183 | 136 | 74% |
+| solar | 184 | 134 | 73% |
 | transmission | 8 | 3 | 38% |
 | wind | 153 | 84 | 55% |
 
@@ -120,7 +120,7 @@ Instruments (restrictions) and projects by the source they came from, with their
 | Restrictions | NREL | 2263 | 560 | 120 | 0 | 2143 |
 | Restrictions | Moratorium Nation | 177 | 166 | 48 | 0 | 129 |
 | Restrictions | review queue | 56 | 25 | 52 | 0 | 4 |
-| Contested projects | Sabin 2026 | 568 |  | 227 | 0 | 341 |
+| Contested projects | Sabin 2026 | 568 |  | 233 | 0 | 335 |
 | Contested projects | Sabin 2025 (not in 2026 edition) | 6 |  | 3 | 0 | 3 |
 | Contested projects | review queue | 5 |  | 5 | 0 | 0 |
 

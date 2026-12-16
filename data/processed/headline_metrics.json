@@ -117,31 +117,31 @@
   "contested_projects": {
     "rows": 579,
     "projects": 579,
-    "confirmed_outcomes": 214,
+    "confirmed_outcomes": 220,
     "by_outcome": {
-      "advanced_confirmed": 98,
-      "advanced_unverified": 25,
-      "blocked_confirmed": 116,
-      "blocked_unverified": 115,
+      "advanced_confirmed": 103,
+      "advanced_unverified": 23,
+      "blocked_confirmed": 117,
+      "blocked_unverified": 112,
       "needs_review": 24,
-      "pending": 199,
+      "pending": 198,
       "restricted_conditional": 2
     },
     "by_evidence_level": {
-      "confirmed": 214,
-      "report_citation": 365
+      "confirmed": 220,
+      "report_citation": 359
     },
     "by_verification": {
-      "unverified": 344,
-      "verified": 235
+      "unverified": 338,
+      "verified": 241
     },
     "by_source": {
       "Sabin 2026": {
         "instruments": 568,
-        "severe_instruments": 395,
+        "severe_instruments": 393,
         "by_verification": {
-          "unverified": 341,
-          "verified": 227
+          "unverified": 335,
+          "verified": 233
         }
       },
       "Sabin 2025 (not in 2026 edition)": {
@@ -171,14 +171,14 @@
       "guard_days": 90,
       "young_excluded": 3,
       "all": {
-        "projects": 353,
-        "blocked": 230,
-        "blocked_share": 0.652
+        "projects": 354,
+        "blocked": 228,
+        "blocked_share": 0.644
       },
       "confirmed_only": {
-        "projects": 213,
-        "blocked": 116,
-        "blocked_share": 0.545
+        "projects": 219,
+        "blocked": 117,
+        "blocked_share": 0.534
       },
       "by_technology": {
         "battery_storage": {
@@ -187,9 +187,9 @@
           "blocked_share": 0.542
         },
         "solar": {
-          "projects": 183,
-          "blocked": 136,
-          "blocked_share": 0.743
+          "projects": 184,
+          "blocked": 134,
+          "blocked_share": 0.728
         },
         "transmission": {
           "projects": 8,
