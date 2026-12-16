@@ -15,21 +15,18 @@ What the last build changed in `data/processed/`, compared with the previous com
 
 | Entity | Row | Column | Before | After |
 |---|---|---|---|---|
-| contested_projects | con_e59748fa98 (North Sky River Project, CA) | outcome | advanced_unverified | advanced_confirmed |
-| contested_projects | con_e59748fa98 (North Sky River Project, CA) | finality_evidence | outcome_label_only | resolution: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx |
-| contested_projects | con_f5e8bbd668 (Walker Ridge Wind Energy Project, CA) | outcome | blocked_unverified | blocked_confirmed |
-| contested_projects | con_f5e8bbd668 (Walker Ridge Wind Energy Project, CA) | finality_evidence | outcome_label_only | resolution: https://www.lakeconews.com/news/71836-blm-denies-permit-for-walker-ridge-wind-energy-project |
-| contested_projects | con_b88853886c (Indigo Solar Project, IL) | outcome | blocked_unverified | advanced_confirmed |
-| contested_projects | con_b88853886c (Indigo Solar Project, IL) | finality_evidence | outcome_label_only | resolution: https://wincoil.gov/images/government/meeting-agendas-minutes/minutes/2024_Minutes/County_Board_Minutes_9-5-24.pdf |
-| contested_projects | con_b88853886c (Indigo Solar Project, IL) | severity_score | 4 | 1 |
-| contested_projects | con_40013b21d0 (Portside Solar, MI) | outcome | blocked_unverified | advanced_confirmed |
-| contested_projects | con_40013b21d0 (Portside Solar, MI) | finality_evidence | outcome_label_only | resolution: https://www.fortgratiot.us/download/13087/portside-solar-judgement-2024-l5771-p163.pdf |
-| contested_projects | con_40013b21d0 (Portside Solar, MI) | severity_score | 4 | 1 |
-| contested_projects | con_a70a73ed1c (Gopher State Solar Project, MN) | outcome | pending | advanced_confirmed |
-| contested_projects | con_a70a73ed1c (Gopher State Solar Project, MN) | finality_evidence | none | resolution: https://www.grandforksherald.com/business/minnesota-puc-approves-two-solar-energy-projects-in-western-minnesota |
-| contested_projects | con_a70a73ed1c (Gopher State Solar Project, MN) | severity_score | 2 | 1 |
-| contested_projects | con_058276bc0b (Cardinal-Hickory Creek Transmission Line, WI) | outcome | advanced_unverified | advanced_confirmed |
-| contested_projects | con_058276bc0b (Cardinal-Hickory Creek Transmission Line, WI) | finality_evidence | outcome_label_only | resolution: https://pbswisconsin.org/news-item/three-utility-companies-complete-cardinal-hickory-creek-transmission-line/ |
+| contested_projects | con_852d6e000e (Bundleflower Solar LLC, IL) | outcome | blocked_unverified | blocked_confirmed |
+| contested_projects | con_852d6e000e (Bundleflower Solar LLC, IL) | finality_evidence | outcome_label_only | resolution: https://www.cfact.org/2023/03/11/illinois-town-nixes-solar-desert/ |
+| contested_projects | con_a8c1372695 (SolarStone Partners Solar Farm, IL) | outcome | blocked_unverified | blocked_confirmed |
+| contested_projects | con_a8c1372695 (SolarStone Partners Solar Farm, IL) | finality_evidence | outcome_label_only | resolution: https://wgfaradio.com/local-news/tazewell-county-rejects-wind-farm-10971 |
+| contested_projects | con_80e6d4a4a8 (Goodland Township Solar Project, MI) | outcome | blocked_unverified | blocked_confirmed |
+| contested_projects | con_80e6d4a4a8 (Goodland Township Solar Project, MI) | finality_evidence | outcome_label_only | resolution: https://tri-citytimes.com/2022/06/16/solar-permit-denied/ |
+| contested_projects | con_8d6adfd92c (Summit Lake Wind Project, MI) | outcome | blocked_unverified | blocked_confirmed |
+| contested_projects | con_8d6adfd92c (Summit Lake Wind Project, MI) | finality_evidence | outcome_label_only | resolution: https://www.wnmufm.org/2019-04-22/developer-backs-down-from-lanse-township-wind-farm-project |
+| contested_projects | con_b42fc58d44 (Morristown Solar, MN) | outcome | pending | advanced_confirmed |
+| contested_projects | con_b42fc58d44 (Morristown Solar, MN) | finality_evidence | none | resolution: https://www.southernminn.com/faribault_daily_news/news/commissioners-approve-solar-project-split-on-zoning-amendments/article_a8af8690-9785-49a5-985d-86e21de2bae3.html |
+| contested_projects | con_b42fc58d44 (Morristown Solar, MN) | severity_score | 2 | 1 |
+| contested_projects | con_2a93313d10 (Vista Sands Solar, WI) | finality_evidence | none | resolution: https://www.wpr.org/news/doral-vista-sands-solar-project-agreement-protect-prairie-chickens |
 
 ## Detail
 
@@ -37,9 +34,9 @@ What the last build changed in `data/processed/`, compared with the previous com
 
 | @@ | id | state | project_name | severity_score | outcome | finality_evidence | evidence_level | verification | resolution_url | resolution_access | resolution_date |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| -> | con_e59748fa98 | CA | North Sky River Project | 3 | advanced_unverified->advanced_confirmed | outcome_label_only->resolution: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx | report_citation->confirmed | unverified->verified | ->https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx | ->opened | ->2012-12 |
-| -> | con_f5e8bbd668 | CA | Walker Ridge Wind Energy Project | 4 | blocked_unverified->blocked_confirmed | outcome_label_only->resolution: https://www.lakeconews.com/news/71836-blm-denies-permit-for-walker-ridge-wind-energy-project | report_citation->confirmed | unverified->verified | ->https://www.lakeconews.com/news/71836-blm-denies-permit-for-walker-ridge-wind-energy-project | ->opened | ->2022-02-25 |
-| -> | con_b88853886c | IL | Indigo Solar Project | 4->1 | blocked_unverified->advanced_confirmed | outcome_label_only->resolution: https://wincoil.gov/images/government/meeting-agendas-minutes/minutes/2024_Minutes/County_Board_Minutes_9-5-24.pdf | report_citation->confirmed | unverified->verified | ->https://wincoil.gov/images/government/meeting-agendas-minutes/minutes/2024_Minutes/County_Board_Minutes_9-5-24.pdf | ->opened | ->2024-09-05 |
-| -> | con_40013b21d0 | MI | Portside Solar | 4->1 | blocked_unverified->advanced_confirmed | outcome_label_only->resolution: https://www.fortgratiot.us/download/13087/portside-solar-judgement-2024-l5771-p163.pdf | report_citation->confirmed | unverified->verified | ->https://www.fortgratiot.us/download/13087/portside-solar-judgement-2024-l5771-p163.pdf | ->opened | ->2024-11-19 |
-| -> | con_a70a73ed1c | MN | Gopher State Solar Project | 2->1 | pending->advanced_confirmed | none->resolution: https://www.grandforksherald.com/business/minnesota-puc-approves-two-solar-energy-projects-in-western-minnesota | report_citation->confirmed | unverified->verified | ->https://www.grandforksherald.com/business/minnesota-puc-approves-two-solar-energy-projects-in-western-minnesota | ->opened | ->2025-08-07 |
-| -> | con_058276bc0b | WI | Cardinal-Hickory Creek Transmission Line | 3 | advanced_unverified->advanced_confirmed | outcome_label_only->resolution: https://pbswisconsin.org/news-item/three-utility-companies-complete-cardinal-hickory-creek-transmission-line/ | report_citation->confirmed | unverified->verified | ->https://pbswisconsin.org/news-item/three-utility-companies-complete-cardinal-hickory-creek-transmission-line/ | ->opened | ->2024-09-26 |
+| -> | con_852d6e000e | IL | Bundleflower Solar LLC | 4 | blocked_unverified->blocked_confirmed | outcome_label_only->resolution: https://www.cfact.org/2023/03/11/illinois-town-nixes-solar-desert/ | report_citation->confirmed | unverified->verified | ->https://www.cfact.org/2023/03/11/illinois-town-nixes-solar-desert/ | ->opened | ->2023-02 |
+| -> | con_a8c1372695 | IL | SolarStone Partners Solar Farm | 4 | blocked_unverified->blocked_confirmed | outcome_label_only->resolution: https://wgfaradio.com/local-news/tazewell-county-rejects-wind-farm-10971 | report_citation->confirmed | unverified->verified | ->https://wgfaradio.com/local-news/tazewell-county-rejects-wind-farm-10971 | ->opened | ->2023-02-22 |
+| -> | con_80e6d4a4a8 | MI | Goodland Township Solar Project | 4 | blocked_unverified->blocked_confirmed | outcome_label_only->resolution: https://tri-citytimes.com/2022/06/16/solar-permit-denied/ | report_citation->confirmed | unverified->verified | ->https://tri-citytimes.com/2022/06/16/solar-permit-denied/ | ->opened | ->2022-06-11 |
+| -> | con_8d6adfd92c | MI | Summit Lake Wind Project | 4 | blocked_unverified->blocked_confirmed | outcome_label_only->resolution: https://www.wnmufm.org/2019-04-22/developer-backs-down-from-lanse-township-wind-farm-project | report_citation->confirmed | unverified->verified | ->https://www.wnmufm.org/2019-04-22/developer-backs-down-from-lanse-township-wind-farm-project | ->opened | ->2019-04 |
+| -> | con_b42fc58d44 | MN | Morristown Solar | 2->1 | pending->advanced_confirmed | none->resolution: https://www.southernminn.com/faribault_daily_news/news/commissioners-approve-solar-project-split-on-zoning-amendments/article_a8af8690-9785-49a5-985d-86e21de2bae3.html | report_citation->confirmed | unverified->verified | ->https://www.southernminn.com/faribault_daily_news/news/commissioners-approve-solar-project-split-on-zoning-amendments/article_a8af8690-9785-49a5-985d-86e21de2bae3.html | ->opened | ->2026-01-27 |
+| -> | con_2a93313d10 | WI | Vista Sands Solar | 3 | pending | none->resolution: https://www.wpr.org/news/doral-vista-sands-solar-project-agreement-protect-prairie-chickens | report_citation | unverified->verified | ->https://www.wpr.org/news/doral-vista-sands-solar-project-agreement-protect-prairie-chickens | ->opened | ->2025-06-30 |

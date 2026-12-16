@@ -4,9 +4,9 @@ Generated 2026-12-16 by `scripts/operations_summary.py`. Every number counts row
 
 ## Published
 
-3173 renewables-only restriction instruments (1200 severe, 236 verified, 33 past their end date with no confirmed extension, 827 severe ones in states whose siting law limits local reach); 579 contested projects (220 confirmed); 39 cases.
+3173 renewables-only restriction instruments (1200 severe, 236 verified, 33 past their end date with no confirmed extension, 827 severe ones in states whose siting law limits local reach); 579 contested projects (225 confirmed); 39 cases.
 
-Decided projects (events older than 90 days): 354, of which 228 blocked; confirmed outcomes only: 219, 117 blocked. Conditional on opposition being tracked; see headline_metrics.md.
+Decided projects (events older than 90 days): 355, of which 228 blocked; confirmed outcomes only: 224, 121 blocked. Conditional on opposition being tracked; see headline_metrics.md.
 
 ## Held back
 
@@ -16,7 +16,7 @@ Decided projects (events older than 90 days): 354, of which 228 blocked; confirm
 
 | Worklist | Rows | Notes |
 |---|---:|---|
-| outcome_worklist.csv | 339 | 121 overdue, 8 with decision language in their text, 0 with a located source |
+| outcome_worklist.csv | 333 | 120 overdue, 8 with decision language in their text, 0 with a located source |
 | restriction_worklist.csv | 3020 | 40 lapsed, 246 sole severe in a county, 8 with a located source |
 | negative_check_worklist.csv | 17 | 17 no check on record |
 | adjacency_worklist.csv | 251 | neighbours of blocked projects not yet examined |
@@ -50,7 +50,7 @@ Reviewers' verdicts on primary sources, by the source family of the instrument c
 | Sabin | 83 | 29 | 54 | 78 | 5 | 0 |
 | review queue | 5 | 3 | 2 | 5 | 0 | 0 |
 
-Outcome resolutions: 229 (113 blocked_confirmed, 100 advanced_confirmed, 14 pending, 2 restricted_conditional; by access 7 archived, 222 opened).
+Outcome resolutions: 235 (117 blocked_confirmed, 101 advanced_confirmed, 15 pending, 2 restricted_conditional; by access 7 archived, 228 opened).
 
 ## Live intake and fetched sources
 
@@ -78,4 +78,4 @@ Last error by source: gdelt_renewable_news (2026-12-08: 429 Client Error: Too Ma
 
 ## History and archive
 
-247 snapshot rows over 5 published files; 32 headline changes recorded (2026-09-29 to 2026-12-16). Sources: 95, of which 58 have an Internet Archive snapshot.
+249 snapshot rows over 5 published files; 32 headline changes recorded (2026-09-29 to 2026-12-16). Sources: 95, of which 58 have an Internet Archive snapshot.

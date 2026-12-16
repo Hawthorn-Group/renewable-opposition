@@ -1380,7 +1380,7 @@ county_fips,state,county,coverage,restrictions_renewables,restrictions_renewable
 27125,MN,Red Lake,record,2,0,0,0,0,0,0,0,0,0,2,,
 27127,MN,Redwood,record,2,0,0,0,0,0,0,0,0,0,2,,
 27129,MN,Renville,record,2,0,0,0,1,0,1,0,0,0,2,,
-27131,MN,Rice,record,0,0,0,0,1,0,0,1,0,0,0,,
+27131,MN,Rice,record,0,0,0,0,1,0,1,0,0,0,0,,
 27133,MN,Rock,record,1,0,0,0,0,0,0,0,0,0,1,,
 27135,MN,Roseau,none,0,0,0,0,0,0,0,0,0,0,0,,
 27137,MN,St. Louis,record,2,1,0,0,0,0,0,0,0,0,1,,

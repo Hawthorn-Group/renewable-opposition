@@ -1380,7 +1380,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 27125,MN,Red Lake,yes,restrictions_status_unknown,2,0,0,0,0,2,0,,,0,0,0,0,2,,2,0,hybrid,yes,3915,9.05
 27127,MN,Redwood,yes,restrictions_status_unknown,2,0,0,0,0,2,0,,,0,0,0,0,2,,6,1,hybrid,yes,15350,17.47
 27129,MN,Renville,yes,restrictions_status_unknown,2,0,0,0,0,2,0,,,1,0,1,0,2,,9,2,hybrid,yes,14558,14.81
-27131,MN,Rice,yes,contested_projects_only,0,0,0,0,0,0,0,,,1,0,0,1,0,,7,3,hybrid,yes,67917,136.97
+27131,MN,Rice,yes,contested_projects_only,0,0,0,0,0,0,0,,,1,0,1,0,0,,7,3,hybrid,yes,67917,136.97
 27133,MN,Rock,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,0,0,0,0,1,,5,0,hybrid,yes,9621,19.94
 27135,MN,Roseau,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,4,1,hybrid,yes,15302,9.15
 27137,MN,St. Louis,yes,severe_rules_in_force,2,1,1,0,0,1,0,solar;wind,,0,0,0,0,1,,6,2,hybrid,yes,200123,32.03
