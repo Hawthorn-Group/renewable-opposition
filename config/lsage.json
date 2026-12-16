@@ -1,0 +1,35 @@
+{
+  "_comment": "(L)SAGE, the local and down-ballot election returns in the Small-Area Global Elections dataset (Noah Dasanaike). Read by scripts/lsage_coverage.py (shared with data-centers, pinned by config/swarm_format.lock) through the swarm job lsage-county-coverage (config/swarm_jobs.json). The pin is the release date the file's README states: a file from any other release fails the run until this date is changed on purpose. counties names this repository's county set; output and years_output are the committed tables. License: CC0 1.0 on Harvard Dataverse; the author asks that it not be redistributed without attribution, so every output carries the citation.",
+  "release": "2026-12-15",
+  "base_url": "https://storage.googleapis.com/sage-archive/lsage/release/United_States/",
+  "file": "LSAGE_United_States_{state}_all_years_csv.zip",
+  "progress_url": "https://storage.googleapis.com/sage-archive/lsage/progress.json",
+  "page_url": "https://sage-elections.com/lsage/",
+  "license": "CC0-1.0",
+  "doi": "https://doi.org/10.7910/DVN/YGJR1L",
+  "citation": "Dasanaike, Noah. The Small-Area Global Elections (SAGE) Dataset. Harvard Dataverse, https://doi.org/10.7910/DVN/YGJR1L (2026); Dasanaike, Noah. \"The Small-Area Global Elections (SAGE) Dataset.\" Scientific Data (2026).",
+  "local_levels": [
+    "county",
+    "municipal",
+    "township",
+    "school",
+    "special_district"
+  ],
+  "governing_body_types": [
+    "county_commission",
+    "county_council",
+    "county_magistrate",
+    "magistrate",
+    "judge_executive",
+    "county_executive",
+    "supervisor"
+  ],
+  "counties": {
+    "path": "data/reference/county_covariates.csv",
+    "fips": "county_fips",
+    "state": "state",
+    "name": "county"
+  },
+  "output": "data/reference/lsage_county_coverage.csv",
+  "years_output": "data/reference/lsage_county_years.csv"
+}

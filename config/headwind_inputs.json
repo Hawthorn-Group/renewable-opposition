@@ -339,6 +339,36 @@
       "registry_id": "census-building-permits",
       "fetcher": "scripts/build_headwind_screened.py",
       "screened": "data/model/headwind_screen.md"
+    },
+    {
+      "id": "local_uncontested_share",
+      "file": "lsage_local_elections.csv",
+      "key": "county_fips",
+      "year_column": "year",
+      "value_column": "local_uncontested_share",
+      "lag_years": 1,
+      "transform": "identity",
+      "label": "share of the county's local general-election contests with one candidate on the ballot, through the last election before the request ((L)SAGE)",
+      "source_url": "https://sage-elections.com/lsage/",
+      "license": "CC0 1.0 (Harvard Dataverse); cite Dasanaike, The Small-Area Global Elections (SAGE) Dataset, doi:10.7910/DVN/YGJR1L",
+      "added": "2026-12-15",
+      "registry_id": "lsage-local-elections",
+      "fetcher": "scripts/build_headwind_lsage.py"
+    },
+    {
+      "id": "board_new_winner_share",
+      "file": "lsage_local_elections.csv",
+      "key": "county_fips",
+      "year_column": "year",
+      "value_column": "board_new_winner_share",
+      "lag_years": 1,
+      "transform": "identity",
+      "label": "share of the county governing body's general-election contests won by a new face, through the last election before the request ((L)SAGE)",
+      "source_url": "https://sage-elections.com/lsage/",
+      "license": "CC0 1.0 (Harvard Dataverse); cite Dasanaike, The Small-Area Global Elections (SAGE) Dataset, doi:10.7910/DVN/YGJR1L",
+      "added": "2026-12-15",
+      "registry_id": "lsage-local-elections",
+      "fetcher": "scripts/build_headwind_lsage.py"
     }
   ],
   "wanted": [
