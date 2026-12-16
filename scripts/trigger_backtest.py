@@ -48,6 +48,7 @@ import county_opposition_measures as com  # noqa: E402
 import geo  # noqa: E402
 import headwind_forward as hf  # noqa: E402
 from common import PROCESSED_DIR, ROOT, read_csv, write_csv  # noqa: E402
+from common import wilson as common_wilson  # noqa: E402
 
 REGISTRATION = ROOT / "config" / "trigger_backtest_registration.json"
 COVARIATES = ROOT / "data" / "reference" / "county_covariates.csv"
@@ -180,13 +181,7 @@ def panel(reg: dict, covariates: list[dict], restrictions: list[dict], h: dict) 
 
 # ── Measures ────────────────────────────────────────────────────────────────
 def wilson(k: int, n: int) -> tuple[float | None, float | None]:
-    if n == 0:
-        return None, None
-    p = k / n
-    d = 1 + Z90 ** 2 / n
-    c = (p + Z90 ** 2 / (2 * n)) / d
-    w = Z90 * math.sqrt(p * (1 - p) / n + Z90 ** 2 / (4 * n * n)) / d
-    return round(c - w, 4), round(c + w, 4)
+    return common_wilson(k, n, Z90)
 
 
 def mh_ratio(strata: np.ndarray, on: np.ndarray, y: np.ndarray, w: np.ndarray | None = None) -> float | None:
