@@ -37,4 +37,6 @@ def test_queue_rows_reach_a_seed_only_through_promote_reviewed():
                  "data/seed/cases_seed.csv"):
         assert "scripts/parse.py" not in layers[seed]["writers"]
         assert not any("extractors" in w for w in layers[seed]["writers"])
-    assert layers["data/review/queue.csv"]["writers"] == ["scripts/parse.py", "scripts/promote_reviewed.py"]
+    # project_discovery.py apply appends a contested project two readings agreed on (docs/project_discovery.md).
+    assert layers["data/review/queue.csv"]["writers"] == ["scripts/parse.py", "scripts/promote_reviewed.py",
+                                                          "scripts/project_discovery.py"]

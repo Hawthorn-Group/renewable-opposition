@@ -17,7 +17,7 @@ hooks run inside subagents too.
 Lanes
   reader   Research extraction (instrument-reader, status-checker,
            outcome-reader, case-researcher, lead-triager, county-examiner,
-           development-reader, queue-match-reader).
+           development-reader, queue-match-reader, project-reader).
            Reads anything in the repository and on the web; writes only its
            packet, under .packets/ or outside the repository.
   blind    The second reading (blind-reviewer). The reader lane, and it never
@@ -107,7 +107,7 @@ PROSE_FILES = {"README.md"}
 LOOK_SCRIPTS = {"review_packets.py", "review_lint.py", "verification_batch.py", "examination_batch.py"}
 # The blind lane runs only what reads no review file: checking its own packet.
 BLIND_SCRIPTS = {"review_packets.py": {"check"}, "development_scout.py": {"check"},
-                 "queue_matches.py": {"check"}}
+                 "queue_matches.py": {"check"}, "project_discovery.py": {"check"}}
 # Scripts allowed only with a flag (all lanes): the flag keeps them from writing
 # or from reading what the lane may not read. site_profile.py still records the
 # county and date in data/review/profile_requests.csv, as every profile does.
@@ -118,7 +118,8 @@ FLAGGED_SCRIPTS = {"site_profile.py": "--no-local", "promote_reviewed.py": "--dr
 # card, a packet check or an agreed row; they write nothing.
 SUBCOMMAND_SCRIPTS = {"precommit_gates.py": {"emdash", "private", "nodecheck", "--selftest"},
                       "development_scout.py": {"card", "check", "reconcile"},
-                      "queue_matches.py": {"card", "check", "reconcile"}}
+                      "queue_matches.py": {"card", "check", "reconcile"},
+                      "project_discovery.py": {"batch", "card", "check", "reconcile"}}
 
 GIT_LOOK = {
     "status", "diff", "log", "show", "ls-files", "ls-tree", "rev-parse", "merge-base", "blame",

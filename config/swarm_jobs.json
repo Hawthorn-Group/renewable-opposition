@@ -231,6 +231,30 @@
           "{unit}"
         ]
       }
+    },
+    {
+      "id": "project-discovery",
+      "_comment": "Agent job for R3 (docs/project_discovery.md). Write the batch first: mkdir -p work/swarm/project-discovery && (echo candidate_id; python3 scripts/project_discovery.py batch 20) > work/swarm/project-discovery/batch.csv; then plan. Each unit is one candidate: card, project-reader draft, blind-reviewer, then the session runs project_discovery.py apply.",
+      "title": "Project discovery: contested projects from open datasets, read in primary records",
+      "units": {
+        "kind": "csv",
+        "path": "work/swarm/project-discovery/batch.csv",
+        "key": "candidate_id"
+      },
+      "worker": {
+        "mode": "agent",
+        "agent": "project-reader",
+        "brief": "Write the card with python3 scripts/project_discovery.py card <unit>, then work it following .claude/agents/project-reader.md and write the draft packet. Report done when the packet reads a document, partial when it is nothing_found, blocked when the only documents refuse automated reads (name them), failed otherwise."
+      },
+      "validate": {
+        "cmd": [
+          "python3",
+          "scripts/review_lint.py"
+        ]
+      },
+      "max_workers": 4,
+      "max_attempts": 1,
+      "lease_minutes": 60
     }
   ]
 }

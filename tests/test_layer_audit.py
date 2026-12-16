@@ -36,7 +36,7 @@ def test_a_stale_declaration_is_found():
 def test_a_shared_file_needs_a_reason():
     cfg = copy.deepcopy(CONFIG)
     del cfg["files"]["data/review/queue.csv"]["reason"]
-    assert any("data/review/queue.csv: 2 writers and no reason" in f for f in run(config=cfg))
+    assert any("data/review/queue.csv: 3 writers and no reason" in f for f in run(config=cfg))
 
 
 def test_a_reference_file_names_its_source_and_has_no_writer_here():

@@ -1,0 +1,32 @@
+{
+  "_comment": "Project discovery (docs/project_discovery.md): open datasets that name solar, wind or storage projects, read for contested projects that the published record does not hold. A new source is one entry under sources; no place is named here or in code.",
+  "per_run": 6,
+  "skip_days": 14,
+  "technologies": ["solar", "wind", "battery_storage"],
+  "sources": {
+    "stokes_opposed_wind": {
+      "label": "Stokes, Franzblau, Lovering and Miljanich, Prevalence and predictors of wind energy opposition in North America, PNAS 2023 (replication data, CC0)",
+      "citation_url": "https://doi.org/10.7910/DVN/LE2V0R",
+      "file": "data/reference/stokes_wind_projects.csv",
+      "where": {"is_anti_wind": "1"},
+      "fields": {"name": "plant_name", "state": "state", "county_fips": "county_fips", "year": "year", "status": "status", "capacity_mw": "total_mw"},
+      "technology": "wind",
+      "signal": "The authors coded this wind project as opposed, from news coverage, with one rule for every place.",
+      "rank": 1
+    },
+    "eia860_canceled": {
+      "label": "Form EIA-860 annual files 2011 to 2024, plants reported canceled (public domain)",
+      "citation_url": "https://www.eia.gov/electricity/data/eia860/",
+      "file": "data/reference/eia860_plant_history.csv",
+      "where": {"outcome": "canceled"},
+      "fields": {"name": "plant_name", "state": "state", "county_fips": "county_fips", "year": "outcome_year", "status": "outcome", "capacity_mw": "capacity_mw", "technology": "technologies"},
+      "signal": "The owner reported this planned plant as canceled. The report gives no reason, so the plant is a candidate only if a document shows local opposition or a contested decision.",
+      "rank": 2
+    }
+  },
+  "status_order": {"Cancelled": 0, "canceled": 0},
+  "verdicts": ["contested_new", "same_as_record", "not_contested", "not_a_project"],
+  "statuses": ["proposed", "pending", "approved", "approved_after_opposition", "rejected", "cancelled", "operational"],
+  "opposition_types": ["local_residents", "organized_group", "environmental_group", "litigation", "regulatory denial", "public_hearing", "referendum"],
+  "name_stopwords": ["wind", "solar", "farm", "energy", "project", "power", "center", "centre", "llc", "inc", "the", "facility", "park", "phase", "storage", "battery", "renewable", "renewables", "ii", "iii", "i", "of", "and", "co", "company", "plant", "array", "station", "garden"]
+}

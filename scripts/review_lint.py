@@ -82,6 +82,9 @@ from resolutions import access_error  # noqa: E402
 from examination_batch import RESULTS as EXAM_RESULTS  # noqa: E402
 from verification_batch import LOG_OUTCOMES, QUEUES  # noqa: E402
 
+# Queues that log their readings here without a verification_batch worklist.
+LOG_QUEUES = tuple(QUEUES) + ("discovery",)
+
 LAYERS = ROOT / "config" / "layers.json"
 EMDASH = "—"
 NOTE_COLUMNS = ("note", "evidence_note", "reviewer_notes", "review_note", "draft_note")
@@ -98,6 +101,7 @@ FILES = {
     "data/review/date_resolutions.csv": (("instrument_id",), ("reviewer", "checked_on")),
     "data/review/development_resolutions.csv": (("signal_id",), ("reviewer", "checked_on")),
     "data/review/queue_match_resolutions.csv": (("key",), ("reviewer", "checked_on")),
+    "data/review/project_discovery_resolutions.csv": (("candidate_id",), ("reviewer", "checked_on")),
     "data/review/outcome_resolutions.csv": (("source_record_id",), ("reviewer",)),
     "data/review/place_overrides.csv": (("instrument_id",), ("reviewer", "checked_on")),
     "data/review/nrel_sample_review.csv": (("standard_id",), ("reviewer", "checked_on")),
@@ -119,6 +123,7 @@ FILES = {
 ACCESS_REQUIRED = ("data/review/restriction_sources.csv", "data/review/outcome_resolutions.csv",
                    "data/review/development_resolutions.csv",
                    "data/review/queue_match_resolutions.csv",
+                   "data/review/project_discovery_resolutions.csv",
                    "data/review/place_overrides.csv", "data/review/status_resolutions.csv",
                    "data/review/date_resolutions.csv")
 # A queue row with no queue_id yet (hand-added before one was assigned).
@@ -277,8 +282,8 @@ def check_row(name: str, key: str, old: dict | None, new: dict, today: date) -> 
         elif len(v) == 10 and date.fromisoformat(v) > today:
             add("E", "DATE", f"{col} {v} is after today")
     if name.endswith("verification_log.csv"):
-        if _s(new.get("queue")) not in QUEUES:
-            add("E", "LOG", f"queue {new.get('queue')!r} must be one of {', '.join(QUEUES)}")
+        if _s(new.get("queue")) not in LOG_QUEUES:
+            add("E", "LOG", f"queue {new.get('queue')!r} must be one of {', '.join(LOG_QUEUES)}")
         if _s(new.get("outcome")) not in LOG_OUTCOMES:
             add("E", "LOG", f"outcome {new.get('outcome')!r} must be one of {', '.join(LOG_OUTCOMES)}")
     if name.endswith("examination_log.csv"):
