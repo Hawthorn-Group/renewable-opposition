@@ -596,3 +596,31 @@ def test_a_county_row_qualifier_must_be_known_and_name_a_listed_technology():
                        ("noise limit ()", "qualifier")):
         errors = rp.check_packet(county(restrictions=[{**row, "mechanisms": mech}]), TODAY)[0]
         assert any(want in e for e in errors), (mech, errors)
+
+
+def test_a_judgment_on_a_field_the_conclusion_settles_is_never_a_dispute():
+    # Both readers found the same outcome and date; they only marked differently whether the
+    # record's "blocked_unverified" matches, in different words. The outcome check decides.
+    oc = {"queue": "outcome", "key": "S26P-1", "record": {"project_name": "Pine Ridge Solar"}}
+
+    def outcome_reading(packet, agent, document, agrees):
+        return reading(packet, agent, queue="outcome", key="S26P-1", verdict="", relation="",
+                       source_kind="news", outcome="blocked_confirmed", evidence_date="2024-05",
+                       fields=[{"field": "outcome", "record": "blocked_unverified", "document": document,
+                                "agrees": agrees}])
+    res = rp.reconcile(oc, outcome_reading("draft", DRAFTER, "permit denied 4-1; no appeal", True),
+                       outcome_reading("review", REVIEWER, "county board denied the permit", False), [], TODAY)
+    assert res["result"] == "written" and res["differences"] == []
+    assert res["judgment_differences"][0].startswith("outcome (draft read") and "outcome check decides" in \
+        res["judgment_differences"][0]
+    # A real difference in the outcome itself is still a dispute.
+    other = outcome_reading("review", REVIEWER, "approved with conditions", False)
+    other["outcome"] = "advanced_confirmed"
+    res = rp.reconcile(oc, outcome_reading("draft", DRAFTER, "permit denied", True), other, [], TODAY)
+    assert res["result"] == "disputed" and res["differences"][0] == \
+        "outcome: draft blocked_confirmed, review advanced_confirmed"
+    # A restriction field has no conclusion check of its own, so it still disputes.
+    fields = [{"field": "technology", "record": "battery_storage; solar", "document": "storage and solar",
+               "agrees": True}, ADOPTED]
+    assert rp.reconcile(card(), reading(), reading("review", REVIEWER, fields=fields), [], TODAY)["result"] == \
+        "disputed"

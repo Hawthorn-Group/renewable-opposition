@@ -132,6 +132,12 @@ reader of the repository needs.
   same value but differ on whether it matches the record, the field is
   listed in `judgment_differences` and in the row's note and log line, with
   each reader's wording quoted when the two differ, and is not disputed.
+  A field the conclusion check itself compares (an outcome's `outcome` and
+  `event_date_text`, a status's `status`, and its end date when both readings
+  give one, an enactment date) is never disputed on its wording or judgment:
+  the outcome, evidence date, status or date check decides it. Before
+  2026-12-16, 38 of the 136 disputes in the verification log were this kind
+  (both readings found the same outcome).
   Values count as the same when they differ only in case, spacing,
   punctuation or thousands separators, or when one is the other followed by
   a unit ("297" and "297 MW nameplate"). Only one unit may appear, and a
