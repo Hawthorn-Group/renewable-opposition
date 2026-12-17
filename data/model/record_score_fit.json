@@ -1,7 +1,7 @@
 {
   "cases": 199,
-  "county_has_instrument": 123,
-  "instrument_undated": 119,
+  "county_has_instrument": 122,
+  "instrument_undated": 118,
   "auc_p10": 0.483,
   "auc_p50": 0.497,
   "auc_p90": 0.519,

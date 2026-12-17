@@ -6,8 +6,8 @@
       "decided": 105
     },
     "blocked_confirmed|opposed": {
-      "dated": 125,
-      "decided": 131
+      "dated": 126,
+      "decided": 132
     }
   },
   "measure": "share of opposed projects decided in a year that ended blocked_confirmed",
@@ -16,7 +16,7 @@
   "opposed": "every contested project (each record exists because the project drew local opposition)",
   "trend_reported_only_when_both_tables_agree": [
     {
-      "both_tables_agree_on_a_change": true,
+      "both_tables_agree_on_a_change": false,
       "from": 2012,
       "to": 2013
     },
@@ -89,13 +89,13 @@
   "year_on_year": {
     "dated": [
       {
-        "change_in_blocked_share": 0.5556,
+        "change_in_blocked_share": 0.4667,
         "ci95": [
-          0.0663,
-          0.8091
+          -0.0134,
+          0.7432
         ],
         "from": 2012,
-        "interval_excludes_zero": true,
+        "interval_excludes_zero": false,
         "to": 2013,
         "to_year_partial": false
       },
@@ -245,10 +245,10 @@
     ],
     "proxy_year": [
       {
-        "change_in_blocked_share": 0.6032,
+        "change_in_blocked_share": 0.5143,
         "ci95": [
-          0.1223,
-          0.8262
+          0.0428,
+          0.7632
         ],
         "from": 2012,
         "interval_excludes_zero": true,

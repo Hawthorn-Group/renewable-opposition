@@ -6,95 +6,47 @@ What the last build changed in `data/processed/`, compared with the previous com
 
 | Entity | Added | Removed | Modified |
 |---|---|---|---|
-| restrictions | 0 | 0 | 63 |
-| contested_projects | 4 | 0 | 1 |
+| restrictions | 0 | 9 | 7 |
+| contested_projects | 0 | 0 | 2 |
 | cases | 0 | 0 | 0 |
 | state_policies | 0 | 0 | 0 |
 
-## Column changes
-
-- contested_projects: added `placement_url`, `placement_access`
-
 ## Tracked field changes
 
-No changes to outcome, status, case_status, finality_evidence, severity_score.
+| Entity | Row | Column | Before | After |
+|---|---|---|---|---|
+| contested_projects | con_1dfcd20b4c (Scandia Wind, MI) | outcome | blocked_unverified | blocked_confirmed |
+| contested_projects | con_1dfcd20b4c (Scandia Wind, MI) | finality_evidence | outcome_label_only | resolution: https://cleantechnica.com/2012/04/24/great-lakes-could-be-home-to-floating-wind-turbines/ |
+| contested_projects | con_e6955e15ff (Juhl Energy’s Letcher Township Wind Project, SD) | outcome | blocked_unverified | pending |
+| contested_projects | con_e6955e15ff (Juhl Energy’s Letcher Township Wind Project, SD) | finality_evidence | outcome_label_only | resolution: https://www.wind-watch.org/news/2016/06/10/letcher-township-establishes-one-mile-wind-tower-setback/ |
+| contested_projects | con_e6955e15ff (Juhl Energy’s Letcher Township Wind Project, SD) | severity_score | 4 | 2 |
 
 ## Detail
 
 ### restrictions
 
-| @@ | id | state | jurisdiction | months_in_force |
-|---|---|---|---|---|
-| -> | res_683dbf36c2 | CA | Imperial | 6.4->6.5 |
-| -> | res_d15e0601e4 | CA | San Juan Capistrano | 20.9->21.0 |
-| -> | res_e9f1af5f5d | CO | Grand County | 17.7->17.8 |
-| -> | res_1ba648b44c | CO | Grand County | 17.7->17.8 |
-| -> | res_b0a803b9a1 | CO | Grand County | 17.7->17.8 |
-| -> | res_aa0244cd30 | IL | Utica | 8.2->8.3 |
-| -> | res_2e44b5dd8f | IL | Utica | 8.2->8.3 |
-| -> | res_3b1b9e57c3 | IN | Dearborn County | 9.7->9.8 |
-| -> | res_7f59df981c | IN | Dearborn County | 9.7->9.8 |
-| -> | res_fb7e366860 | IN | Elkhart | 3.6->3.7 |
-| -> | res_5ed8f61ebb | IA | Adair County | 8.9->9.0 |
-| -> | res_eb3be1294e | IA | Audubon County | 16.1->16.2 |
-| -> | res_4386dd0d91 | KS | Dickinson County | 4.5->4.6 |
-| -> | res_faab116695 | KS | Dickinson County | 4.5->4.6 |
-| -> | res_e4af898e31 | KS | Dickinson County | 4.5->4.6 |
-| -> | res_5c78669185 | KS | Riley County | 6.9->7.0 |
-| -> | res_83d055e0a7 | LA | Iberville Parish | 5.0->5.1 |
-| -> | res_afc4608b28 | MI | Gun Plain Charter Township | 4.3->4.4 |
-| -> | res_c2a43ef06b | MI | Hillsdale Township (Hillsdale County) | 6.2->6.3 |
-| -> | res_17332b412a | MI | Hillsdale Township (Hillsdale County) | 6.2->6.3 |
-| -> | res_47f6518d82 | MI | Hillsdale Township (Hillsdale County) | 6.2->6.3 |
-| -> | res_56fcf2fc81 | MI | Huron County (solar and battery storage) | 7.1->7.2 |
-| -> | res_2a180b4ea5 | MI | Huron County (solar and battery storage) | 7.1->7.2 |
-| -> | res_20b5316c49 | MI | Kalamazoo Township | 4.6->4.7 |
-| -> | res_bc38ac7804 | MI | Portage | 9.7->9.8 |
-| -> | res_7c97b89755 | MI | Webster Township | 7.8->7.9 |
-| -> | res_d9e7cf22f1 | MO | City of Independence | 5.3->5.4 |
-| -> | res_f2fbb7f97d | NY | Arietta | 6.0->6.1 |
-| -> | res_337e1aa287 | NY | Berne | 19.3->19.4 |
-| -> | res_db4c9ecfa0 | NY | Berne | 19.3->19.4 |
-| -> | res_2c3ebcd3e6 | NY | Byron | 8.2->8.3 |
-| -> | res_b0e70bce37 | NY | Byron | 8.2->8.3 |
-| -> | res_018eb34b3d | NY | Denmark (Lewis County) | 10.4->10.5 |
-| -> | res_cb60d4b791 | NY | Denmark (Lewis County) | 10.4->10.5 |
-| -> | res_beaaa41e63 | NY | Hurley | 14.5->14.6 |
-| -> | res_d70061dcc7 | NY | Lysander (Onondaga County) | 38.8->38.9 |
-| -> | res_253610cf32 | NY | Town of Marcellus | 7.3->7.4 |
-| -> | res_75251bd006 | NC | City of Wilson | 6.8->6.9 |
-| -> | res_a75112e36b | ND | Dunn County | 8.9->9.0 |
-| -> | res_f75f6d74fe | ND | Dunn County | 8.9->9.0 |
-| -> | res_f56ae22ddd | OH | Village of Lordstown | 5.3->5.4 |
-| -> | res_dfb0e7fab7 | PA | West Mahanoy Township | 3.0->3.1 |
-| -> | res_ffe719f142 | TN | Anderson County | 6.0->6.1 |
-| -> | res_fbd8b99662 | TN | Cocke County | 6.0->6.1 |
-| -> | res_238bbaf8f5 | WA | Black Diamond | 9.4->9.5 |
-| -> | res_2b9a846f42 | WA | Enumclaw | 21.7->21.8 |
-| -> | res_14d759540f | WI | Monroe County | 4.8->4.9 |
-| -> | res_3eafc600af | IL | Effingham County, Village of Teutopolis | 41.8->41.9 |
-| -> | res_96ea8a1174 | KY | Nicholas County | 2.9->3.0 |
-| -> | res_41dacebc09 | KS | Bourbon County | 6.0->6.1 |
-| -> | res_fdbf3b9e3d | KS | Bourbon County | 6.0->6.1 |
-| -> | res_ea5a10d01b | KS | Crawford County | 12.1->12.2 |
-| -> | res_bcee17309a | KS | Crawford County | 12.1->12.2 |
-| -> | res_f7d31163a7 | CA | Shasta County | 53.1->53.2 |
-| -> | res_cde1d38773 | KS | Jefferson County | 22.6->22.7 |
-| -> | res_0cf94c07b9 | ME | Cutler Town | 34.0->34.1 |
-| -> | res_aea227b6ca | MA | Peru Town | 261.2->261.3 |
-| -> | res_97a42c1183 | NY | Chemung Town | 41.1->41.2 |
-| -> | res_b4e7540e53 | OH | Wayne County | 41.1->41.2 |
-| -> | res_77f3e42af2 | PA | North Cornwall Township | 115.9->116.0 |
-| -> | res_6cf52bebf8 | NY | Elba | 5.2->5.3 |
-| -> | res_533ec0969c | NY | Elba | 5.2->5.3 |
-| -> | res_b4bc4c55f3 | NY | Elba | 5.2->5.3 |
+| @@ | id | state | jurisdiction | date_enacted_iso | primary_source_verdict | primary_source_access | primary_source_url | status_as_of | evidence_level | verification | primary_source_checked_on | date_checked_on | date_evidence_url |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| --- | res_0110318ca3 | KS | Lyon County | 2026-07-23 |  |  |  | 2026-07-31 | compiled_record | unverified |  |  |  |
+| --- | res_ec2bb89645 | NC | Currituck County |  |  |  |  |  | report_citation | unverified |  |  |  |
+| --- | res_2ad90ef6ce | NC | Currituck County |  |  |  |  |  | report_citation | unverified |  |  |  |
+| -> | res_978e990261 | NE | Greeley County |  | ->confirmed | ->opened | ->https://greeleycounty.ne.gov/wp-content/uploads/sites/34/2026/04/boc-2024-minutes.pdf | ->2026-12-17 | report_citation->primary_source | unverified->verified | ->2026-12-17 |  |  |
+| -> | res_21b64ad370 | NE | Greeley County |  | ->confirmed | ->opened | ->https://greeleycounty.ne.gov/wp-content/uploads/sites/34/2026/04/boc-2024-minutes.pdf | ->2026-12-17 | report_citation->primary_source | unverified->verified | ->2026-12-17 |  |  |
+| -> | res_fd69cd23be | MD | Dorchester County |  | ->confirmed | ->opened | ->https://mgaleg.maryland.gov/pubs/LegisLegal/County-Legislation/2025-Dorchester-County-2024-8.pdf | ->2026-12-17 | compiled_flagged->primary_source | unverified->verified | ->2026-12-17 |  |  |
+| -> | res_673dca0b65 | MD | Frederick County |  | ->confirmed | ->opened | ->https://mgaleg.maryland.gov/pubs/LegisLegal/County-Legislation/2025-Frederick-County-24-10.pdf | ->2026-12-17 | compiled_flagged->primary_source | unverified->verified | ->2026-12-17 |  |  |
+| --- | res_2acbfbd434 | MD | Howard County |  |  |  |  |  | compiled_flagged | unverified |  |  |  |
+| --- | res_c1fd839e61 | MD | Kent County |  |  |  |  |  | compiled_flagged | unverified |  |  |  |
+| --- | res_16ab35422c | ND | Mercer County |  | confirmed | opened | https://mercercountynd.com/image/cache/7-15-2026_Mercer_Co_Solar_Energy_Ordinance.pdf | 2026-11-06 | primary_source | verified | 2026-11-06 |  |  |
+| -> | res_87a8b19b81 | VA | Amelia County | ->2019-09-18 |  |  |  | ->2019-09-18 | compiled_flagged | unverified |  | ->2026-12-17 | ->https://ameliacova.com/Board%20of%20Supervisors/BOS%20Meetings/Minutes/BOS%20MINUTES%202019_001.pdf |
+| --- | res_a4010616a0 | OH | Madison County |  |  |  |  |  | compiled_flagged | unverified |  |  |  |
+| --- | res_3fefe070f3 | OH | Ottawa County |  |  |  |  |  | compiled_flagged | unverified |  |  |  |
+| -> | res_f95f5717ff | TN | Cumberland County | ->2019-10-21 |  |  |  | ->2019-10-21 | compiled_flagged | unverified |  | ->2026-12-17 | ->https://www.tn.gov/content/dam/tn/environment/energy/archive/archive-statutes/tdec-oep_cumberland-county-wind-regulations_archive.pdf |
+| -> | res_77b60dc315 | TX | Rockport City | ->2009-09-08 |  |  |  | ->2009-09-08 | compiled_flagged | unverified |  | ->2026-12-17 | ->https://www.rockporttx.gov/DocumentView.aspx?DID=1472 |
+| --- | res_d0356f4845 | VA | Smyth County |  |  |  |  |  | compiled_flagged | unverified |  |  |  |
 
 ### contested_projects
 
-| @@ | id | state | project_name | county_fips_all | county_fips_method |
-|---|---|---|---|---|---|
-| -> | con_fe6a4f2a28 | NY | Quiogue Solar Project | 36003->36103 | name->override |
-| +++ | con_0c7a6292cc | IL | Invenergy wind farm (Vermilion and Champaign counties) | 17183 | name |
-| +++ | con_bd52357a27 | NH | Jericho Mountain Wind Phase II (Jericho Power LLC) | 33007 | name |
-| +++ | con_6e199bde90 | OK | Kingfisher Wind | 40073 | name |
-| +++ | con_3100e56dc7 | UT | Latigo Wind Park | 49037 | name |
+| @@ | id | state | project_name | severity_score | outcome | finality_evidence | evidence_level | verification | resolution_url | resolution_access | resolution_date |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| -> | con_1dfcd20b4c | MI | Scandia Wind | 4 | blocked_unverified->blocked_confirmed | outcome_label_only->resolution: https://cleantechnica.com/2012/04/24/great-lakes-could-be-home-to-floating-wind-turbines/ | report_citation->confirmed | unverified->verified | ->https://cleantechnica.com/2012/04/24/great-lakes-could-be-home-to-floating-wind-turbines/ | ->opened | ->2012-04-24 |
+| -> | con_e6955e15ff | SD | Juhl Energy’s Letcher Township Wind Project | 4->2 | blocked_unverified->pending | outcome_label_only->resolution: https://www.wind-watch.org/news/2016/06/10/letcher-township-establishes-one-mile-wind-tower-setback/ | report_citation | unverified->verified | ->https://www.wind-watch.org/news/2016/06/10/letcher-township-establishes-one-mile-wind-tower-setback/ | ->opened | ->2016-06 |

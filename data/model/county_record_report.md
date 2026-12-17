@@ -8,12 +8,12 @@ Written by `scripts/county_record_score.py` from `config/county_record_score.jso
 
 | Tier | Counties | Meaning |
 |---|---:|---|
-| closed | 52 | Closed: a moratorium or ban in force, or rules that act as one, county-wide |
-| severe | 269 | Severe: rules likely to block most projects |
-| restrictive | 306 | Restrictive: material rules, or blocked projects |
-| regulated | 693 | Regulated but open: rules in force, projects approved under them |
+| closed | 53 | Closed: a moratorium or ban in force, or rules that act as one, county-wide |
+| severe | 265 | Severe: rules likely to block most projects |
+| restrictive | 307 | Restrictive: material rules, or blocked projects |
+| regulated | 694 | Regulated but open: rules in force, projects approved under them |
 | open | 549 | Open: nothing restrictive on record |
-| no_record | 1275 | No record and no negative check: scored on the profile prior alone |
+| no_record | 1276 | No record and no negative check: scored on the profile prior alone |
 
 ## Reference counties
 
@@ -60,12 +60,12 @@ Each rule in `state_preemption` caps the severity a local instrument counts at (
 
 | Tier with no cap | closed | severe | restrictive | regulated | open | no_record |
 |---|---:|---:|---:|---:|---:|---:|
-| closed | 52 | 12 | 14 | 17 | 1 | 0 |
-| severe | 0 | 257 | 40 | 64 | 5 | 0 |
-| restrictive | 0 | 0 | 252 | 56 | 14 | 0 |
-| regulated | 0 | 0 | 0 | 556 | 40 | 0 |
+| closed | 53 | 12 | 15 | 16 | 1 | 0 |
+| severe | 0 | 253 | 41 | 63 | 5 | 0 |
+| restrictive | 0 | 0 | 251 | 56 | 14 | 0 |
+| regulated | 0 | 0 | 0 | 559 | 40 | 0 |
 | open | 0 | 0 | 0 | 0 | 489 | 0 |
-| no_record | 0 | 0 | 0 | 0 | 0 | 1275 |
+| no_record | 0 | 0 | 0 | 0 | 0 | 1276 |
 
 Rows are the tier with no cap, columns the tier scored.
 
@@ -73,26 +73,26 @@ Rows are the tier with no cap, columns the tier scored.
 
 | County | Tier (no cap to scored) | Combined (no cap to scored) | Record points removed | Rules |
 |---|---|---|---:|---|
-| Monroe, MI | closed to regulated | 52.27 to 5.13 | 58.76 | MI-local_preemption-1 |
+| Monroe, MI | closed to regulated | 52.26 to 5.13 | 58.76 | MI-local_preemption-1 |
 | Pine, MN | closed to regulated | 48.92 to 4.4 | 44.52 | MN-local_preemption-1 |
-| Aitkin, MN | closed to regulated | 48.46 to 4.5 | 54.52 | MN-local_preemption-1 |
+| Aitkin, MN | closed to regulated | 48.45 to 4.5 | 54.52 | MN-local_preemption-1 |
 | Huron, MI | closed to severe | 73.89 to 31.15 | 42.74 | MI-local_preemption-1 |
-| Yolo, CA | closed to regulated | 46.72 to 4.5 | 54.52 | CA-local_preemption-1 |
-| Freeborn, MN | closed to regulated | 45.31 to 4.5 | 50.33 | MN-local_preemption-1 |
+| Yolo, CA | closed to regulated | 46.68 to 4.5 | 54.52 | CA-local_preemption-1 |
+| Freeborn, MN | closed to regulated | 45.3 to 4.5 | 50.33 | MN-local_preemption-1 |
 | Berrien, MI | closed to regulated | 46.38 to 6.7 | 39.68 | MI-local_preemption-1 |
-| Pope, MN | closed to regulated | 44.04 to 4.5 | 49.65 | MN-local_preemption-1 |
+| Pope, MN | closed to regulated | 44.02 to 4.5 | 49.65 | MN-local_preemption-1 |
 | Genesee, MI | closed to regulated | 47.42 to 7.92 | 39.5 | MI-local_preemption-1 |
-| Chisago, MN | closed to open | 41.71 to 2.85 | 47.72 | MN-local_preemption-1 |
-| Marathon, WI | closed to regulated | 48.51 to 9.88 | 51.5 | WI-local_preemption-1 |
-| Wabasha, MN | closed to regulated | 42.45 to 4.5 | 47.52 | MN-local_preemption-1 |
+| Chisago, MN | closed to open | 41.7 to 2.85 | 47.72 | MN-local_preemption-1 |
+| Marathon, WI | closed to regulated | 48.48 to 9.86 | 51.5 | WI-local_preemption-1 |
+| Wabasha, MN | closed to regulated | 42.42 to 4.5 | 47.52 | MN-local_preemption-1 |
+| Ottawa, MI | closed to restrictive | 55.19 to 18.0 | 37.19 | MI-local_preemption-1 |
 | Chautauqua, NY | closed to severe | 65.0 to 28.0 | 37.0 | NY-local_preemption-1 |
 | Orleans, VT | closed to restrictive | 59.4 to 22.43 | 36.97 | VT-local_preemption-1 |
-| Mower, MN | severe to open | 39.8 to 2.85 | 45.18 | MN-local_preemption-1 |
+| Mower, MN | severe to open | 39.79 to 2.85 | 45.18 | MN-local_preemption-1 |
 | St. Clair, MI | closed to regulated | 40.0 to 3.27 | 36.73 | MI-local_preemption-1 |
-| Carlton, MN | closed to regulated | 40.96 to 4.5 | 44.52 | MN-local_preemption-1 |
-| Kalamazoo, MI | closed to regulated | 40.33 to 4.18 | 44.11 | MI-local_preemption-1 |
-| St. Louis, MN | closed to regulated | 40.46 to 4.5 | 42.15 | MN-local_preemption-1 |
-| Stevens, MN | closed to regulated | 40.33 to 4.5 | 44.7 | MN-local_preemption-1 |
+| Carlton, MN | closed to regulated | 40.95 to 4.5 | 44.52 | MN-local_preemption-1 |
+| Kalamazoo, MI | closed to regulated | 40.32 to 4.18 | 44.11 | MI-local_preemption-1 |
+| St. Louis, MN | closed to regulated | 40.47 to 4.5 | 42.15 | MN-local_preemption-1 |
 
 ### Partial exemptions
 
@@ -122,12 +122,12 @@ Deciles of U.S. counties ranked by combined score, ties broken by Headwind score
 | 2 | 314 | 1.07 to 2.15 | -1.279 to -0.842 |
 | 3 | 315 | 2.2 to 2.82 | -0.841 to -0.524 |
 | 4 | 314 | 2.82 to 3.82 | -0.523 to -0.253 |
-| 5 | 314 | 3.82 to 5.59 | -0.253 to 0.0 |
-| 6 | 315 | 5.59 to 7.06 | 0.0 to 0.253 |
-| 7 | 314 | 7.06 to 10.12 | 0.254 to 0.524 |
-| 8 | 315 | 10.12 to 14.03 | 0.525 to 0.842 |
-| 9 | 314 | 14.03 to 25.05 | 0.843 to 1.281 |
-| 10 | 314 | 25.1 to 57.3 | 1.283 to 3.542 |
+| 5 | 314 | 3.82 to 5.56 | -0.253 to 0.0 |
+| 6 | 315 | 5.58 to 7.06 | 0.0 to 0.253 |
+| 7 | 314 | 7.06 to 9.98 | 0.254 to 0.524 |
+| 8 | 315 | 9.98 to 13.94 | 0.525 to 0.842 |
+| 9 | 314 | 13.94 to 25.0 | 0.843 to 1.281 |
+| 10 | 314 | 25.0 to 57.3 | 1.283 to 3.542 |
 
 ## Highest combined scores
 
@@ -150,10 +150,10 @@ Deciles of U.S. counties ranked by combined score, ties broken by Headwind score
 | Miami, IN | closed | 48.1 | sabin:REC-0100 (setback, severity 3, in_force, Miami County) |
 ## Build-out
 
-774 counties have at least one uncontested plant counted as an approval (1807 plants); for 394 of them it is the only evidence on record.
+775 counties have at least one uncontested plant counted as an approval (1808 plants); for 394 of them it is the only evidence on record.
 
 
 ## Record against Headwind score
 
-1331 counties have a record. Of those in the top three Headwind deciles, 332 are open or regulated on their record; of those in the bottom three, 23 are closed or severe. These are the counties where the two scores disagree most.
+1330 counties have a record. Of those in the top three Headwind deciles, 332 are open or regulated on their record; of those in the bottom three, 23 are closed or severe. These are the counties where the two scores disagree most.
 
