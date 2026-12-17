@@ -12,7 +12,7 @@ way is worse and what it means, is each term defined, and does each section
 answer "so what?". Price asked for it on 2026-12-03 ("where people can
 understand the text on the page easier").
 
-Order for every covered text: **humanizer, then reader check, then brevity.**
+Order for every covered text: **`price-humanizer` (Price's own humanizer skill), then reader check, then brevity.**
 The reader check may add a few words (a definition, a direction); brevity runs
 after it and trims what is left.
 
