@@ -424,7 +424,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Project-level opposition, one row per technology of one project, with the plant the project matches in the federal inventories.",
-      "rows": 579,
+      "rows": 583,
       "schema": {
         "fields": [
           {
@@ -696,6 +696,16 @@
             "name": "facility_conflict",
             "type": "string",
             "description": "Set when the plant's status contradicts the published outcome."
+          },
+          {
+            "name": "placement_url",
+            "type": "string",
+            "description": "The document a reviewer's place override rests on (data/review/place_overrides.csv)."
+          },
+          {
+            "name": "placement_access",
+            "type": "string",
+            "description": "How that document was seen: opened, archived or snippet."
           }
         ]
       },
@@ -1525,7 +1535,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "One row per cited source document, with its Internet Archive snapshot.",
-      "rows": 95,
+      "rows": 99,
       "schema": {
         "fields": [
           {
@@ -1646,7 +1656,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Votes by local bodies (county boards, councils, planning commissions) on solar, wind and storage, quoted from a published record's text, one row per vote (scripts/local_body_votes.py, docs/local_body_votes.md). A county with no row may still have voted.",
-      "rows": 296,
+      "rows": 297,
       "schema": {
         "fields": [
           {

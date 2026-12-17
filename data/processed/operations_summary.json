@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "note": "Every number counts rows another module wrote; check it against the file named in the key.",
  "headline": {
   "restriction_instruments": 3136,
@@ -7,15 +7,15 @@
   "verified": 286,
   "lapsed_unconfirmed": 32,
   "severe_where_state_limits_local": 821,
-  "projects": 579,
+  "projects": 583,
   "projects_confirmed": 236,
   "decided": {
    "guard_days": 90,
    "young_excluded": 3,
    "all": {
-    "projects": 354,
+    "projects": 358,
     "blocked": 226,
-    "blocked_share": 0.638
+    "blocked_share": 0.631
    },
    "confirmed_only": {
     "projects": 235,
@@ -39,22 +39,22 @@
      "blocked_share": 0.375
     },
     "wind": {
-     "projects": 153,
+     "projects": 157,
      "blocked": 84,
-     "blocked_share": 0.549
+     "blocked_share": 0.535
     }
    }
   },
   "cases": 39,
   "county_coverage": {
    "counties": 3144,
-   "with_any_record": 1412,
+   "with_any_record": 1413,
    "with_restriction": 1180,
-   "with_contested_project": 458,
+   "with_contested_project": 460,
    "with_siting_standard": 1158,
    "with_negative_check": 1,
    "with_negative_check_and_no_record": 1,
-   "with_neither": 1731
+   "with_neither": 1730
   }
  },
  "quarantine": {
@@ -116,21 +116,49 @@
   }
  },
  "promotion_trail": {
-  "decisions": 134,
+  "decisions": 138,
   "by_action": {
-   "promoted": 104,
+   "promoted": 108,
    "held": 16,
    "awaiting_review": 9,
    "rejected": 4,
    "unpublished": 1
   },
   "by_file": {
-   "queue.csv": 86,
+   "queue.csv": 90,
    "cases_candidates.csv": 48
   },
   "first": "2026-10-13",
-  "last": "2026-12-04",
+  "last": "2026-12-17",
   "recent": [
+   {
+    "date": "2026-12-17",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "UT San Juan County",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-17",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "OK Kingfisher County",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-17",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "NH Berlin",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-17",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "IL Vermilion County",
+    "reason": ""
+   },
    {
     "date": "2026-12-04",
     "file": "queue.csv",
@@ -158,40 +186,12 @@
     "action": "promoted",
     "what": "NY Huntington",
     "reason": ""
-   },
-   {
-    "date": "2026-12-04",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "NY Elba",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-03",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "VA City of Chesapeake",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-03",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "VA City of Chesapeake",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-03",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "UT Emery County",
-    "reason": ""
    }
   ]
  },
  "review": {
   "queue_by_status": {
-   "promoted": 63,
+   "promoted": 67,
    "rejected": 4,
    "confirmed": 6,
    "pending": 2,
@@ -200,7 +200,7 @@
   },
   "queue_by_entity": {
    "restriction": 256,
-   "contested_project": 60,
+   "contested_project": 64,
    "case": 11
   },
   "case_candidates": 230,
@@ -208,30 +208,30 @@
   "case_candidates_promoted": 40
  },
  "history": {
-  "snapshot_rows": 253,
+  "snapshot_rows": 257,
   "snapshot_files": 5,
-  "headline_history_rows": 32,
+  "headline_history_rows": 33,
   "headline_first_change": "2026-09-29",
-  "headline_last_change": "2026-12-16",
+  "headline_last_change": "2026-12-17",
   "latest": {
    "restrictions": "3136",
    "severe_restrictions": "1193",
    "verified_restrictions": "286",
    "multi_sector_restrictions": "76",
-   "contested_projects": "579",
+   "contested_projects": "583",
    "confirmed_outcomes": "236",
-   "verified_projects": "259",
+   "verified_projects": "263",
    "cases": "39",
    "siting_standard_rows": "23778",
    "state_policies": "123",
-   "counties_with_records": "1412",
-   "counties_not_examined": "1731"
+   "counties_with_records": "1413",
+   "counties_not_examined": "1730"
   }
  },
  "source_archive": {
-  "sources": 95,
+  "sources": 99,
   "archived": 58,
-  "archived_share": 0.611
+  "archived_share": 0.586
  },
  "evidence_checks": {
   "restriction_sources": {

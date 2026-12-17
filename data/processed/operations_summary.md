@@ -1,12 +1,12 @@
 # Operations summary
 
-Generated 2026-12-16 by `scripts/operations_summary.py`. Every number counts rows another module wrote; check it against the file named in the key.
+Generated 2026-12-17 by `scripts/operations_summary.py`. Every number counts rows another module wrote; check it against the file named in the key.
 
 ## Published
 
-3136 renewables-only restriction instruments (1193 severe, 286 verified, 32 past their end date with no confirmed extension, 821 severe ones in states whose siting law limits local reach); 579 contested projects (236 confirmed); 39 cases.
+3136 renewables-only restriction instruments (1193 severe, 286 verified, 32 past their end date with no confirmed extension, 821 severe ones in states whose siting law limits local reach); 583 contested projects (236 confirmed); 39 cases.
 
-Decided projects (events older than 90 days): 354, of which 226 blocked; confirmed outcomes only: 235, 131 blocked. Conditional on opposition being tracked; see headline_metrics.md.
+Decided projects (events older than 90 days): 358, of which 226 blocked; confirmed outcomes only: 235, 131 blocked. Conditional on opposition being tracked; see headline_metrics.md.
 
 ## Held back
 
@@ -24,20 +24,20 @@ Decided projects (events older than 90 days): 354, of which 226 blocked; confirm
 
 ## Review and promotion
 
-Queue: 63 promoted, 4 rejected, 6 confirmed, 2 pending, 4 awaiting_review, 248 lead. Case candidates: 230 (40 promoted, 8 started by a reviewer).
+Queue: 67 promoted, 4 rejected, 6 confirmed, 2 pending, 4 awaiting_review, 248 lead. Case candidates: 230 (40 promoted, 8 started by a reviewer).
 
-Promotion trail: 134 decisions from 2026-10-13 to 2026-12-04 (new or changed decisions only): 104 promoted, 16 held, 9 awaiting_review, 4 rejected, 1 unpublished.
+Promotion trail: 138 decisions from 2026-10-13 to 2026-12-17 (new or changed decisions only): 108 promoted, 16 held, 9 awaiting_review, 4 rejected, 1 unpublished.
 
 | Date | File | Action | What | Reason |
 |---|---|---|---|---|
+| 2026-12-17 | queue.csv | promoted | UT San Juan County |  |
+| 2026-12-17 | queue.csv | promoted | OK Kingfisher County |  |
+| 2026-12-17 | queue.csv | promoted | NH Berlin |  |
+| 2026-12-17 | queue.csv | promoted | IL Vermilion County |  |
 | 2026-12-04 | queue.csv | promoted | NY Ellery |  |
 | 2026-12-04 | queue.csv | promoted | NY Ellery |  |
 | 2026-12-04 | queue.csv | promoted | NY Ellery |  |
 | 2026-12-04 | queue.csv | promoted | NY Huntington |  |
-| 2026-12-04 | queue.csv | promoted | NY Elba |  |
-| 2026-12-03 | queue.csv | promoted | VA City of Chesapeake |  |
-| 2026-12-03 | queue.csv | promoted | VA City of Chesapeake |  |
-| 2026-12-03 | queue.csv | promoted | UT Emery County |  |
 
 ## What checking found
 
@@ -78,4 +78,4 @@ Last error by source: gdelt_renewable_news (2026-12-08: 429 Client Error: Too Ma
 
 ## History and archive
 
-253 snapshot rows over 5 published files; 32 headline changes recorded (2026-09-29 to 2026-12-16). Sources: 95, of which 58 have an Internet Archive snapshot.
+257 snapshot rows over 5 published files; 33 headline changes recorded (2026-09-29 to 2026-12-17). Sources: 99, of which 58 have an Internet Archive snapshot.

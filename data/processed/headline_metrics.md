@@ -33,24 +33,24 @@ Currency: in_force means the status is active or extended and no end date has pa
 
 ## Contested projects
 
-579 projects; 236 with a confirmed outcome; 259 verified (backed by a news article or court record that was read), 320 resting on a compiled report only.
+583 projects; 236 with a confirmed outcome; 263 verified (backed by a news article or court record that was read), 320 resting on a compiled report only.
 
 | Outcome | Projects |
 |---|---:|
 | advanced_confirmed | 105 |
-| advanced_unverified | 23 |
+| advanced_unverified | 27 |
 | blocked_confirmed | 131 |
 | blocked_unverified | 96 |
 | needs_review | 24 |
 | pending | 198 |
 | restricted_conditional | 2 |
 
-132 projects match a plant in the federal inventories (EIA-860M, USWTDB, USPVDB) by name, county and size. What the inventories record for that plant:
+135 projects match a plant in the federal inventories (EIA-860M, USWTDB, USPVDB) by name, county and size. What the inventories record for that plant:
 
 | Plant status | Projects |
 |---|---:|
 | canceled_or_postponed | 18 |
-| operating | 76 |
+| operating | 79 |
 | planned | 29 |
 | under_construction | 9 |
 
@@ -62,18 +62,18 @@ This dataset holds projects because they drew opposition, so every rate below is
 
 | | Decided projects | Blocked | Blocked share |
 |---|---:|---:|---:|
-| All decided | 354 | 226 | 64% |
+| All decided | 358 | 226 | 63% |
 | Confirmed outcomes only | 235 | 131 | 56% |
 | battery_storage | 24 | 13 | 54% |
 | solar | 184 | 132 | 72% |
 | transmission | 8 | 3 | 38% |
-| wind | 153 | 84 | 55% |
+| wind | 157 | 84 | 54% |
 
 Quote the confirmed-only figure when the claim is about what happened; the all-decided figure rests partly on the source's label alone.
 
 ### Concerns named in the record
 
-What the record's own text names, by a fixed keyword table (`docs/codebook.md`); 232 projects name none. A concern is what was raised, not why the project ended as it did.
+What the record's own text names, by a fixed keyword table (`docs/codebook.md`); 234 projects name none. A concern is what was raised, not why the project ended as it did.
 
 | Concern | Projects |
 |---|---:|
@@ -81,20 +81,20 @@ What the record's own text names, by a fixed keyword table (`docs/codebook.md`);
 | wildlife | 104 |
 | property_value | 77 |
 | viewshed | 63 |
-| noise | 40 |
+| noise | 42 |
 | tribal_cultural | 33 |
 | fire_safety | 29 |
+| health | 28 |
 | water | 28 |
-| health | 27 |
-| decommissioning | 18 |
+| decommissioning | 19 |
 | wetlands | 13 |
 | military_aviation | 8 |
-| shadow_flicker | 5 |
+| shadow_flicker | 6 |
 | glare | 3 |
 | traffic | 3 |
 | grid_cost | 1 |
 
-181 projects share a county with a severe renewables-only restriction for the same technology (`county_severe_restriction_ids`); a fact about the county, not a link between the records.
+183 projects share a county with a severe renewables-only restriction for the same technology (`county_severe_restriction_ids`); a fact about the county, not a link between the records.
 
 ## Cases
 
@@ -122,7 +122,7 @@ Instruments (restrictions) and projects by the source they came from, with their
 | Restrictions | review queue | 56 | 25 | 52 | 0 | 4 |
 | Contested projects | Sabin 2026 | 568 |  | 251 | 0 | 317 |
 | Contested projects | Sabin 2025 (not in 2026 edition) | 6 |  | 3 | 0 | 3 |
-| Contested projects | review queue | 5 |  | 5 | 0 | 0 |
+| Contested projects | review queue | 9 |  | 9 | 0 | 0 |
 
 ## Siting standards (NREL)
 
@@ -138,12 +138,12 @@ Of 3144 counties and county equivalents (50 states and DC):
 
 | | Counties |
 |---|---:|
-| Any published record | 1412 |
+| Any published record | 1413 |
 | A restriction | 1180 |
-| A contested project | 458 |
+| A contested project | 460 |
 | An NREL siting standard | 1158 |
 | A documented negative check | 1 |
 | A negative check and no record | 1 |
-| Neither a record nor a check | 1731 |
+| Neither a record nor a check | 1730 |
 
 A county with neither has not been looked at; it is not evidence that nothing happened.

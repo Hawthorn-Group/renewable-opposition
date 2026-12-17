@@ -133,3 +133,7 @@ decided_on,file,key,entity_type,state,place,action,reason
 2026-12-04,queue.csv,q_ab4ac2634d,restriction,NY,Ellery,promoted,
 2026-12-04,queue.csv,q_75733d297b,restriction,NY,Ellery,promoted,
 2026-12-04,queue.csv,q_5f38ed9a71,restriction,NY,Ellery,promoted,
+2026-12-17,queue.csv,q_6ea6d9df24,contested_project,IL,Vermilion County,promoted,
+2026-12-17,queue.csv,q_eb8b593007,contested_project,NH,Berlin,promoted,
+2026-12-17,queue.csv,q_4a10aea1d1,contested_project,OK,Kingfisher County,promoted,
+2026-12-17,queue.csv,q_4a59b97cf3,contested_project,UT,San Juan County,promoted,

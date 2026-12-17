@@ -115,12 +115,12 @@
     }
   },
   "contested_projects": {
-    "rows": 579,
-    "projects": 579,
+    "rows": 583,
+    "projects": 583,
     "confirmed_outcomes": 236,
     "by_outcome": {
       "advanced_confirmed": 105,
-      "advanced_unverified": 23,
+      "advanced_unverified": 27,
       "blocked_confirmed": 131,
       "blocked_unverified": 96,
       "needs_review": 24,
@@ -129,11 +129,11 @@
     },
     "by_evidence_level": {
       "confirmed": 236,
-      "report_citation": 343
+      "report_citation": 347
     },
     "by_verification": {
       "unverified": 320,
-      "verified": 259
+      "verified": 263
     },
     "by_source": {
       "Sabin 2026": {
@@ -153,16 +153,16 @@
         }
       },
       "review queue": {
-        "instruments": 5,
+        "instruments": 9,
         "severe_instruments": 1,
         "by_verification": {
-          "verified": 5
+          "verified": 9
         }
       }
     },
     "facility_matches": {
       "canceled_or_postponed": 18,
-      "operating": 76,
+      "operating": 79,
       "planned": 29,
       "under_construction": 9
     },
@@ -171,9 +171,9 @@
       "guard_days": 90,
       "young_excluded": 3,
       "all": {
-        "projects": 354,
+        "projects": 358,
         "blocked": 226,
-        "blocked_share": 0.638
+        "blocked_share": 0.631
       },
       "confirmed_only": {
         "projects": 235,
@@ -197,9 +197,9 @@
           "blocked_share": 0.375
         },
         "wind": {
-          "projects": 153,
+          "projects": 157,
           "blocked": 84,
-          "blocked_share": 0.549
+          "blocked_share": 0.535
         }
       }
     },
@@ -208,21 +208,21 @@
       "wildlife": 104,
       "property_value": 77,
       "viewshed": 63,
-      "noise": 40,
+      "noise": 42,
       "tribal_cultural": 33,
       "fire_safety": 29,
+      "health": 28,
       "water": 28,
-      "health": 27,
-      "decommissioning": 18,
+      "decommissioning": 19,
       "wetlands": 13,
       "military_aviation": 8,
-      "shadow_flicker": 5,
+      "shadow_flicker": 6,
       "glare": 3,
       "traffic": 3,
       "grid_cost": 1
     },
-    "with_no_concern_named": 232,
-    "in_county_with_severe_restriction": 181
+    "with_no_concern_named": 234,
+    "in_county_with_severe_restriction": 183
   },
   "cases": {
     "rows": 40,
@@ -269,12 +269,12 @@
   },
   "county_coverage": {
     "counties": 3144,
-    "with_any_record": 1412,
+    "with_any_record": 1413,
     "with_restriction": 1180,
-    "with_contested_project": 458,
+    "with_contested_project": 460,
     "with_siting_standard": 1158,
     "with_negative_check": 1,
     "with_negative_check_and_no_record": 1,
-    "with_neither": 1731
+    "with_neither": 1730
   }
 }
