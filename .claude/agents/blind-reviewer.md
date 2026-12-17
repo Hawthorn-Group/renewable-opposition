@@ -101,6 +101,16 @@ in the card's `expect` shape, with your own `verdict`, `technology`, `stage`,
 reading it". Run `python scripts/development_scout.py check <packet>` and fix
 every error.
 
+Queue `discovery` (a card from `python scripts/project_discovery.py card
+<candidate_id>`; it holds only what an open dataset says about the project and
+the contested projects already on record in its county): find and read a
+document about the project yourself, and write a packet in the card's
+`expect` shape, with your own `verdict`, `matched_id`, `state`,
+`county_fips`, `technology` and `status` under the rules in
+`.claude/agents/project-reader.md`, sections "Verdicts", "Finding and reading
+it" and "The fields". Run `python scripts/project_discovery.py check
+<packet>` and fix every error.
+
 Queue `queue_match` (a card from `python scripts/queue_matches.py card <key>`;
 it holds the contested project as published and the candidate Queued Up
 requests, never the matcher's level): find and read a document that ties the
