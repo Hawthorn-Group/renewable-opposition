@@ -4,7 +4,7 @@
 
 Start the next session with:
 
-> Read `docs/PASSOFF_2026-10-21_county_record_score.md` and `docs/county_record_score.md`. Pick up step 1 under "Next steps", then go down the list. Run `/humanizer` on any prose before it is committed.
+> Read `docs/PASSOFF_2026-10-21_county_record_score.md` and `docs/county_record_score.md`. Pick up step 1 under "Next steps", then go down the list. Run `/price-humanizer` on any prose before it is committed.
 
 ---
 

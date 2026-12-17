@@ -451,7 +451,7 @@
       return null;
     }
     if (!drawable.length) {
-      box.appendChild(el('p', { class: 'muted', text: 'No map is drawn for Puerto Rico; its counties are in the table below.' }));
+      box.appendChild(el('p', { class: 'muted', text: 'No map is drawn for Puerto Rico. Its counties are in the table below.' }));
       return null;
     }
     var canvas = el('div', { class: 'map-canvas', role: 'region',
@@ -911,7 +911,7 @@
     ];
     view.appendChild(el('section', { class: 'card', 'aria-labelledby': 'statesHeading' },
       el('h2', { id: 'statesHeading', text: 'States' }),
-      el('p', { class: 'muted small', text: 'Restrictions count renewables-only instruments; verified means checked against the instrument or the minutes that adopted it. Select a column heading to sort, or a state for its counties.' }),
+      el('p', { class: 'muted small', text: 'Restrictions count renewables-only instruments. Verified means checked against the instrument or the minutes that adopted it. Select a column heading to sort, or a state for its counties.' }),
       sortableTable('Every state, by its records', cols, stateRows, 'restrictions', { scroll: true })));
 
     view.appendChild(el('div', { class: 'grid-2' }, historyCard(), sourcesCard(M)));
@@ -1302,7 +1302,7 @@
     view.appendChild(el('div', { class: 'hero' },
       crumbs([['National', href('national', null, route.metric)], [sname, href('state', c.state_code, route.metric)], [c.county_name]]),
       el('h1', { text: c.county_name + ', ' + sname }),
-      el('p', { class: 'lede', text: 'Everything the national database records about this county. Descriptive only: no scores and no predictions.' })));
+      el('p', { class: 'lede', text: 'Everything the national database records about this county. It describes the record only, with no scores and no predictions.' })));
 
     var bannerText;
     if (c.coverage_status === 'not_examined') {
@@ -1334,7 +1334,7 @@
       el('p', { class: 'muted small', text: 'Listed by severity, highest first, then verified before not verified. Severity runs from 1 (a procedural step) to 4 (a ban or moratorium).' }),
       el('h3', { text: 'Restrictions (' + n(ren.length) + ')' }),
       ren.length ? recList(ren.slice().sort(bySeverity).map(restrictionRecord), 8, 'restrictions')
-        : el('p', { class: 'muted', text: c.coverage_status === 'not_examined' ? 'Nothing published; the county has not been examined.' : 'No restriction on renewables is published for this county.' }),
+        : el('p', { class: 'muted', text: c.coverage_status === 'not_examined' ? 'The county has not been examined, and nothing is published for it.' : 'No restriction on renewables is published for this county.' }),
       multi.length ? [el('h3', { style: 'margin-top:1.5rem', text: 'Also covering data centers (' + n(multi.length) + ', counted separately)' }),
         recList(multi.slice().sort(bySeverity).map(restrictionRecord), 8, 'restrictions')] : null,
       el('h3', { style: 'margin-top:1.5rem', text: 'Contested projects (' + n(projects.length) + ')' }),
@@ -1708,7 +1708,7 @@
           dlRow('Record id', r.instrument_id)))));
       view.appendChild(el('section', { class: 'card', 'aria-labelledby': 'rowsHeading' },
         el('h2', { id: 'rowsHeading', text: 'By technology' }),
-        el('p', { class: 'muted small', text: 'The instrument counts once; each technology it covers is one row here.' }),
+        el('p', { class: 'muted small', text: 'The instrument counts once, and each technology it covers is one row here.' }),
         el('div', { class: 'table-wrap' }, el('table', null,
           el('caption', { text: 'Technology rows of this instrument' }),
           el('thead', null, el('tr', null, ['Technology', 'Type', 'Severity', 'Basis', 'Mechanisms'].map(function (h) {
