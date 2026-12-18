@@ -33,28 +33,28 @@ Currency: in_force means the status is active or extended and no end date has pa
 
 ## Contested projects
 
-583 projects; 237 with a confirmed outcome; 265 verified (backed by a news article or court record that was read), 318 resting on a compiled report only.
+599 projects; 237 with a confirmed outcome; 273 verified (backed by a news article or court record that was read), 326 resting on a compiled report only.
 
 | Outcome | Projects |
 |---|---:|
 | advanced_confirmed | 105 |
-| advanced_unverified | 27 |
+| advanced_unverified | 34 |
 | blocked_confirmed | 132 |
-| blocked_unverified | 94 |
-| needs_review | 24 |
-| pending | 199 |
+| blocked_unverified | 96 |
+| needs_review | 27 |
+| pending | 203 |
 | restricted_conditional | 2 |
 
-135 projects match a plant in the federal inventories (EIA-860M, USWTDB, USPVDB) by name, county and size. What the inventories record for that plant:
+139 projects match a plant in the federal inventories (EIA-860M, USWTDB, USPVDB) by name, county and size. What the inventories record for that plant:
 
 | Plant status | Projects |
 |---|---:|
-| canceled_or_postponed | 18 |
+| canceled_or_postponed | 20 |
 | operating | 79 |
-| planned | 29 |
-| under_construction | 9 |
+| planned | 30 |
+| under_construction | 10 |
 
-8 of them carry an outcome the plant's status contradicts (see `data/review/facility_matches.csv`). A plant's status says what became of it, not whether opposition had anything to do with it; no outcome is changed by a match.
+10 of them carry an outcome the plant's status contradicts (see `data/review/facility_matches.csv`). A plant's status says what became of it, not whether opposition had anything to do with it; no outcome is changed by a match.
 
 ### Decided projects
 
@@ -62,10 +62,10 @@ This dataset holds projects because they drew opposition, so every rate below is
 
 | | Decided projects | Blocked | Blocked share |
 |---|---:|---:|---:|
-| All decided | 357 | 225 | 63% |
+| All decided | 366 | 227 | 62% |
 | Confirmed outcomes only | 236 | 132 | 56% |
-| battery_storage | 24 | 13 | 54% |
-| solar | 184 | 132 | 72% |
+| battery_storage | 29 | 14 | 48% |
+| solar | 193 | 134 | 69% |
 | transmission | 8 | 3 | 38% |
 | wind | 156 | 83 | 53% |
 
@@ -73,7 +73,7 @@ Quote the confirmed-only figure when the claim is about what happened; the all-d
 
 ### Concerns named in the record
 
-What the record's own text names, by a fixed keyword table (`docs/codebook.md`); 234 projects name none. A concern is what was raised, not why the project ended as it did.
+What the record's own text names, by a fixed keyword table (`docs/codebook.md`); 248 projects name none. A concern is what was raised, not why the project ended as it did.
 
 | Concern | Projects |
 |---|---:|
@@ -88,13 +88,13 @@ What the record's own text names, by a fixed keyword table (`docs/codebook.md`);
 | water | 28 |
 | decommissioning | 19 |
 | wetlands | 13 |
-| military_aviation | 8 |
+| military_aviation | 9 |
 | shadow_flicker | 6 |
 | glare | 3 |
 | traffic | 3 |
-| grid_cost | 1 |
+| grid_cost | 2 |
 
-183 projects share a county with a severe renewables-only restriction for the same technology (`county_severe_restriction_ids`); a fact about the county, not a link between the records.
+195 projects share a county with a severe renewables-only restriction for the same technology (`county_severe_restriction_ids`); a fact about the county, not a link between the records.
 
 ## Cases
 
@@ -122,7 +122,7 @@ Instruments (restrictions) and projects by the source they came from, with their
 | Restrictions | review queue | 58 | 25 | 54 | 0 | 4 |
 | Contested projects | Sabin 2026 | 568 |  | 253 | 0 | 315 |
 | Contested projects | Sabin 2025 (not in 2026 edition) | 6 |  | 3 | 0 | 3 |
-| Contested projects | review queue | 9 |  | 9 | 0 | 0 |
+| Contested projects | review queue | 25 |  | 17 | 0 | 8 |
 
 ## Siting standards (NREL)
 
@@ -138,12 +138,12 @@ Of 3144 counties and county equivalents (50 states and DC):
 
 | | Counties |
 |---|---:|
-| Any published record | 1413 |
+| Any published record | 1415 |
 | A restriction | 1178 |
-| A contested project | 460 |
+| A contested project | 464 |
 | An NREL siting standard | 1158 |
 | A documented negative check | 1 |
 | A negative check and no record | 1 |
-| Neither a record nor a check | 1730 |
+| Neither a record nor a check | 1728 |
 
 A county with neither has not been looked at; it is not evidence that nothing happened.

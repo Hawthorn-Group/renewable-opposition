@@ -9,11 +9,11 @@ Written by `scripts/county_record_score.py` from `config/county_record_score.jso
 | Tier | Counties | Meaning |
 |---|---:|---|
 | closed | 53 | Closed: a moratorium or ban in force, or rules that act as one, county-wide |
-| severe | 263 | Severe: rules likely to block most projects |
-| restrictive | 304 | Restrictive: material rules, or blocked projects |
-| regulated | 703 | Regulated but open: rules in force, projects approved under them |
-| open | 545 | Open: nothing restrictive on record |
-| no_record | 1276 | No record and no negative check: scored on the profile prior alone |
+| severe | 264 | Severe: rules likely to block most projects |
+| restrictive | 303 | Restrictive: material rules, or blocked projects |
+| regulated | 704 | Regulated but open: rules in force, projects approved under them |
+| open | 546 | Open: nothing restrictive on record |
+| no_record | 1274 | No record and no negative check: scored on the profile prior alone |
 
 ## Reference counties
 
@@ -56,16 +56,16 @@ Each rule in `state_preemption` caps the severity a local instrument counts at (
 | SC-local_preemption-1 | discretionary_override | 2 | all_local | solar: 75 MW, 74.95 MW; wind: 75 MW, 100 (fallback) MW | 3 | 48.6 |
 | OR-local_preemption-1 | replaces_local | 1 | all_local | wind: 300 MW, 100 (fallback) MW | 0 | 0 |
 
-340 counties have record points removed and 70 without a record have their prior lowered by the cap; 260 change tier.
+340 counties have record points removed and 70 without a record have their prior lowered by the cap; 261 change tier.
 
 | Tier with no cap | closed | severe | restrictive | regulated | open | no_record |
 |---|---:|---:|---:|---:|---:|---:|
-| closed | 53 | 10 | 16 | 16 | 1 | 0 |
-| severe | 0 | 253 | 38 | 62 | 5 | 0 |
+| closed | 53 | 12 | 15 | 16 | 1 | 0 |
+| severe | 0 | 252 | 38 | 62 | 5 | 0 |
 | restrictive | 0 | 0 | 250 | 58 | 14 | 0 |
-| regulated | 0 | 0 | 0 | 567 | 40 | 0 |
-| open | 0 | 0 | 0 | 0 | 485 | 0 |
-| no_record | 0 | 0 | 0 | 0 | 0 | 1276 |
+| regulated | 0 | 0 | 0 | 568 | 40 | 0 |
+| open | 0 | 0 | 0 | 0 | 486 | 0 |
+| no_record | 0 | 0 | 0 | 0 | 0 | 1274 |
 
 Rows are the tier with no cap, columns the tier scored.
 
@@ -120,14 +120,14 @@ Deciles of U.S. counties ranked by combined score, ties broken by Headwind score
 |---:|---:|---|---|
 | 1 | 315 | 0.0 to 0.91 | -3.542 to -1.281 |
 | 2 | 314 | 0.91 to 2.2 | -1.279 to -0.842 |
-| 3 | 315 | 2.37 to 2.69 | -0.841 to -0.524 |
-| 4 | 314 | 2.69 to 4.18 | -0.523 to -0.253 |
-| 5 | 314 | 4.2 to 5.45 | -0.253 to 0.0 |
+| 3 | 315 | 2.2 to 2.69 | -0.841 to -0.524 |
+| 4 | 314 | 2.69 to 4.12 | -0.523 to -0.253 |
+| 5 | 314 | 4.17 to 5.45 | -0.253 to 0.0 |
 | 6 | 315 | 5.45 to 6.72 | 0.0 to 0.253 |
 | 7 | 314 | 6.72 to 9.94 | 0.254 to 0.524 |
 | 8 | 315 | 9.94 to 13.7 | 0.525 to 0.842 |
-| 9 | 314 | 13.7 to 25.02 | 0.843 to 1.281 |
-| 10 | 314 | 25.05 to 57.3 | 1.283 to 3.542 |
+| 9 | 314 | 13.7 to 25.05 | 0.843 to 1.281 |
+| 10 | 314 | 25.09 to 57.3 | 1.283 to 3.542 |
 
 ## Highest combined scores
 
@@ -150,10 +150,10 @@ Deciles of U.S. counties ranked by combined score, ties broken by Headwind score
 | Miami, IN | closed | 48.1 | sabin:REC-0100 (setback, severity 3, in_force, Miami County) |
 ## Build-out
 
-775 counties have at least one uncontested plant counted as an approval (1808 plants); for 394 of them it is the only evidence on record.
+775 counties have at least one uncontested plant counted as an approval (1802 plants); for 394 of them it is the only evidence on record.
 
 
 ## Record against Headwind score
 
-1330 counties have a record. Of those in the top three Headwind deciles, 336 are open or regulated on their record; of those in the bottom three, 22 are closed or severe. These are the counties where the two scores disagree most.
+1332 counties have a record. Of those in the top three Headwind deciles, 337 are open or regulated on their record; of those in the bottom three, 22 are closed or severe. These are the counties where the two scores disagree most.
 
