@@ -79,6 +79,82 @@
    }
   },
   {
+   "as_of": "2026-12-18",
+   "facts_digest": "70ec4b497f0b4bd4534f71c34fb00a94d1e6bc43a6b1ed32f8109bf8ab3b7417",
+   "fips": "19113",
+   "format": "county_brief",
+   "format_version": 1,
+   "headline": [
+    {
+     "facts": [
+      "queue:q_82dfad9133",
+      "queue:q_67a202417a",
+      "queue:q_e3bc652e64"
+     ],
+     "text": "Linn County has siting rules in force for solar and battery storage, adopted September 20, 2023, and for wind, adopted July 31, 2024. Unless waived, solar equipment sits 300 feet from dwellings, battery storage 500 feet from property lines with an occupied structure off the site, and wind turbines 2 times turbine height from non-participating property lines."
+    },
+    {
+     "facts": [
+      "IA-siting_authority-1",
+      "IA-local_preemption-1"
+     ],
+     "text": "Under Iowa law, a solar or wind facility of 25 MW or more, or storage of 25 MWh or more, needs a certificate from the Iowa Utilities Commission, and once one issues, no county may require further approval. Projects that need no certificate, including wind projects with less than 25 MW on each gathering line, fall under county zoning."
+    },
+    {
+     "facts": [
+      "con_9df550d5b2",
+      "con_e2cc59f0e7"
+     ],
+     "text": "Two contested solar projects advanced. The 100 MW, 640-acre Coggon Solar project is under construction, and Palo-area residents filed a lawsuit in 2022 opposing the rezoning for the Duane Arnold Solar development, which is operating."
+    },
+    {
+     "facts": [
+      "case_15bb824675"
+     ],
+     "text": "The Iowa Court of Appeals ruled for the developer in Robinson v. Linn County Board of Supervisors, the lawsuit over Coggon Solar."
+    }
+   ],
+   "made_by": {
+    "commit": "5abc282",
+    "config_version": "2026-11-24",
+    "drafted_on": "2026-12-18",
+    "drafter": "agent:brief-drafter-1 (Claude Code, 2026-12-18)",
+    "reviewed_on": "2026-12-18",
+    "reviewer": "agent:blind-reviewer-3 (Claude Code, 2026-12-18)"
+   },
+   "product": "renewables",
+   "sections": {
+    "renewable_cases": {
+     "facts": [
+      "case_15bb824675"
+     ],
+     "text": "In Robinson v. Linn County Board of Supervisors, a case over Coggon Solar, the Iowa Court of Appeals ruled for the developer."
+    },
+    "renewable_projects": {
+     "facts": [
+      "con_9df550d5b2",
+      "con_e2cc59f0e7"
+     ],
+     "text": "Two contested solar projects are on record, and both advanced. Coggon Solar, 100 MW on 640 acres, is under construction, and the Duane Arnold Solar development, whose rezoning Palo-area residents challenged in a 2022 lawsuit, is operating."
+    },
+    "renewables": {
+     "facts": [
+      "queue:q_82dfad9133",
+      "queue:q_67a202417a",
+      "queue:q_e3bc652e64"
+     ],
+     "text": "Linn County's code sets setbacks, noise limits, and Renewable Energy overlay rezoning for solar and battery storage, adopted September 20, 2023, and for wind, adopted July 31, 2024. Noise limits of 55 dBA apply to all three, with 50 dBA at night for solar."
+    },
+    "state_rules": {
+     "facts": [
+      "IA-siting_authority-1",
+      "IA-local_preemption-1"
+     ],
+     "text": "Iowa requires a certificate from the Iowa Utilities Commission for a generating plant of 25 MW or more or a storage unit of 25 MWh or more, and once a certificate issues, no county may require further approval. A project that needs no certificate falls under county or city zoning."
+    }
+   }
+  },
+  {
    "as_of": "2026-11-23",
    "facts_digest": "fe0ebb86f47f9a33130e5f36f7b8f1b637e748c9d8e471f0950137592e7e680a",
    "fips": "20021",
@@ -150,37 +226,37 @@
    }
   },
   {
-   "as_of": "2026-11-23",
-   "facts_digest": "89761b342ebec144b26de14433d1906ddc470bb94ab8cb007be30351b7bafbab",
+   "as_of": "2026-12-18",
+   "facts_digest": "74367259edb9b1c4927069f6faa92109abcd2ec4300f5c4b9832aa52b61d0176",
    "fips": "21181",
    "format": "county_brief",
    "format_version": 1,
    "headline": [
     {
      "facts": [
-      "queue:q_f97e808073",
-      "queue:q_ef439d5e2f-2"
+      "queue:q_ef439d5e2f"
      ],
-     "text": "Two one-year moratoria are in force in Nicholas County: the fiscal court adopted one on wind energy projects of any size on August 14, 2026, and one on the solar systems its 2024 solar ordinance covers on September 18, 2026."
+     "text": "The county's solar ordinance, passed 6-0 on June 14, 2024, is in force in all unincorporated areas. It requires a county license for intermediate-scale and large-scale ground-mounted solar and sets the solar footprint back at least 2,000 feet from non-participating property lines and public road and rail rights-of-way."
     },
     {
      "facts": [
-      "queue:q_ef439d5e2f"
+      "queue:q_f97e808073",
+      "queue:q_ef439d5e2f-2"
      ],
-     "text": "The county's solar ordinance, passed 6-0 on June 14, 2024, requires a county license for intermediate-scale and large-scale ground-mounted solar and sets the solar footprint at least 2,000 feet from any non-participating property line and any public road or rail right-of-way."
+     "text": "Two one-year moratoria adopted by the fiscal court are in force: one on wind energy projects of any size, adopted August 14, 2026, and one on solar energy systems of any size, adopted September 18, 2026."
     },
     {
      "facts": [
       "KY-siting_authority-1",
       "KY-local_preemption-1"
      ],
-     "text": "Under Kentucky law, a merchant plant of 10 MW or more needs a certificate from the state siting board, and local planning and zoning setbacks prevail over a conflicting board order. On May 29, 2026 the Kentucky Court of Appeals held that only a planning and zoning commission may adopt such rules, and that ruling is not final."
+     "text": "On May 29, 2026 the Kentucky Court of Appeals held that only a planning and zoning commission can adopt local rules that prevail over a state siting board certificate for a facility of 10 MW or more. Nicholas County has not adopted county-wide planning and zoning, according to South Fork Solar's siting board application and a county attorney letter."
     },
     {
      "facts": [
       "con_b85e18adfa"
      ],
-     "text": "South Fork Solar, Heelstone Energy's large-scale solar project on Carpenter Pike, is pending. The fiscal court voted unanimously to uphold its 2024 ordinance against Heelstone's request for an amendment, and passed the solar moratorium 5-1 on September 18, 2026."
+     "text": "In 2026 the fiscal court voted unanimously to uphold its 2024 solar ordinance against Heelstone Energy's request to exclude its South Fork Solar project on Carpenter Pike, then passed the solar moratorium 5-1 on September 18, 2026. The project is pending."
     },
     {
      "facts": [
@@ -191,12 +267,12 @@
     }
    ],
    "made_by": {
-    "commit": "3bf1ef2",
+    "commit": "5abc282",
     "config_version": "2026-11-24",
-    "drafted_on": "2026-11-24",
-    "drafter": "agent:brief-drafter-1 (Claude Code, 2026-11-24)",
-    "reviewed_on": "2026-11-24",
-    "reviewer": "agent:blind-reviewer-3 (Claude Code, 2026-11-24)"
+    "drafted_on": "2026-12-18",
+    "drafter": "agent:brief-drafter-2 (Claude Code, 2026-12-18)",
+    "reviewed_on": "2026-12-18",
+    "reviewer": "agent:blind-reviewer-5 (Claude Code, 2026-12-18)"
    },
    "product": "renewables",
    "sections": {
@@ -204,23 +280,22 @@
      "facts": [
       "con_b85e18adfa"
      ],
-     "text": "One contested project is on record: South Fork Solar, a large-scale solar project on Carpenter Pike, is pending. The fiscal court upheld its 2024 solar ordinance against the developer's amendment request and adopted a one-year solar moratorium 5-1 on September 18, 2026."
+     "text": "One contested project is on record: Heelstone Energy's South Fork Solar project on Carpenter Pike, which is pending. The fiscal court voted unanimously to uphold its 2024 solar ordinance against Heelstone's request for an exclusion, and passed the solar moratorium 5-1 on September 18, 2026."
     },
     "renewables": {
      "facts": [
       "queue:q_ef439d5e2f",
-      "queue:q_ef439d5e2f-2",
-      "queue:q_f97e808073"
+      "queue:q_f97e808073",
+      "queue:q_ef439d5e2f-2"
      ],
-     "text": "Three county rules are on record and in force, all checked against the instruments themselves: the June 2024 solar ordinance with its 2,000-foot setback, and one-year moratoria on wind (August 14, 2026) and on solar (September 18, 2026)."
+     "text": "Three fiscal court rules are in force: a solar license and 2,000-foot setback ordinance passed 6-0 on June 14, 2024, a one-year wind moratorium adopted August 14, 2026, and a one-year solar moratorium adopted September 18, 2026."
     },
     "state_rules": {
      "facts": [
       "KY-siting_authority-1",
-      "KY-state_setback_standard-1",
       "KY-local_preemption-1"
      ],
-     "text": "The state siting board certifies merchant plants of 10 MW or more, with wind turbines at least 1,000 feet from property lines and all plants 2,000 feet from residential neighborhoods, schools, hospitals and nursing homes. Local zoning setbacks prevail where adopted, and a May 29, 2026 Court of Appeals ruling, not yet final, limits them to planning and zoning commissions."
+     "text": "The Kentucky Court of Appeals held on May 29, 2026 that only planning and zoning commissions can adopt local rules prevailing over siting board certificates, and a Kentucky Supreme Court review request was pending on July 10, 2026. Nicholas County has not adopted county-wide planning and zoning, according to South Fork Solar's siting board application and a county attorney letter."
     }
    }
   },
@@ -312,13 +387,5 @@
    }
   }
  ],
- "held": {
-  "19113": [
-   "stale: the fact sheet changed after the brief was drafted",
-   "headline 1: the number 500 is in no fact it cites",
-   "headline 5: cites facts not in the sheet: nrel:wind:19113",
-   "headline 5: cites no fact",
-   "section renewables: cites facts from elsewhere or not in the sheet: nrel:wind:19113"
-  ]
- }
+ "held": {}
 }

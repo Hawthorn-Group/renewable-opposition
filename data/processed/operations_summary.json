@@ -7,15 +7,15 @@
   "verified": 289,
   "lapsed_unconfirmed": 32,
   "severe_where_state_limits_local": 817,
-  "projects": 583,
+  "projects": 599,
   "projects_confirmed": 237,
   "decided": {
    "guard_days": 90,
    "young_excluded": 3,
    "all": {
-    "projects": 357,
-    "blocked": 225,
-    "blocked_share": 0.63
+    "projects": 366,
+    "blocked": 227,
+    "blocked_share": 0.62
    },
    "confirmed_only": {
     "projects": 236,
@@ -24,14 +24,14 @@
    },
    "by_technology": {
     "battery_storage": {
-     "projects": 24,
-     "blocked": 13,
-     "blocked_share": 0.542
+     "projects": 29,
+     "blocked": 14,
+     "blocked_share": 0.483
     },
     "solar": {
-     "projects": 184,
-     "blocked": 132,
-     "blocked_share": 0.717
+     "projects": 193,
+     "blocked": 134,
+     "blocked_share": 0.694
     },
     "transmission": {
      "projects": 8,
@@ -48,13 +48,13 @@
   "cases": 39,
   "county_coverage": {
    "counties": 3144,
-   "with_any_record": 1413,
+   "with_any_record": 1415,
    "with_restriction": 1178,
-   "with_contested_project": 460,
+   "with_contested_project": 464,
    "with_siting_standard": 1158,
    "with_negative_check": 1,
    "with_negative_check_and_no_record": 1,
-   "with_neither": 1730
+   "with_neither": 1728
   }
  },
  "quarantine": {
@@ -116,16 +116,16 @@
   }
  },
  "promotion_trail": {
-  "decisions": 140,
+  "decisions": 204,
   "by_action": {
-   "promoted": 110,
-   "held": 16,
+   "promoted": 126,
+   "rejected": 36,
+   "held": 32,
    "awaiting_review": 9,
-   "rejected": 4,
    "unpublished": 1
   },
   "by_file": {
-   "queue.csv": 92,
+   "queue.csv": 156,
    "cases_candidates.csv": 48
   },
   "first": "2026-10-13",
@@ -135,68 +135,68 @@
     "date": "2026-12-18",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "IA Linn County",
+    "what": "IN Vigo County",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-18",
+    "file": "queue.csv",
+    "action": "held",
+    "what": "IL Montgomery County",
+    "reason": "missing description"
+   },
+   {
+    "date": "2026-12-18",
+    "file": "queue.csv",
+    "action": "held",
+    "what": "MS Hinds County",
+    "reason": "access is snippet (only search-index text was seen); the source has to be opened or archived first, then set access to opened or archived"
+   },
+   {
+    "date": "2026-12-18",
+    "file": "queue.csv",
+    "action": "held",
+    "what": "WY Wyoming Board of Land Commissioners v. Stephens Land and Livestock, LLC and Michael Stephens",
+    "reason": "access is snippet (only search-index text was seen); the source has to be opened or archived first, then set access to opened or archived"
+   },
+   {
+    "date": "2026-12-18",
+    "file": "queue.csv",
+    "action": "rejected",
+    "what": "",
     "reason": ""
    },
    {
     "date": "2026-12-18",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "IA Linn County",
+    "what": "IL Peoria County",
     "reason": ""
    },
    {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "UT San Juan County",
+    "what": "NY Herkimer County",
     "reason": ""
    },
    {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "file": "queue.csv",
-    "action": "promoted",
-    "what": "OK Kingfisher County",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-17",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "NH Berlin",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-17",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "IL Vermilion County",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-04",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "NY Ellery",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-04",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "NY Ellery",
+    "action": "rejected",
+    "what": "",
     "reason": ""
    }
   ]
  },
  "review": {
   "queue_by_status": {
-   "promoted": 69,
-   "rejected": 4,
-   "confirmed": 6,
-   "pending": 2,
+   "promoted": 85,
+   "rejected": 36,
+   "confirmed": 19,
+   "pending": 5,
    "awaiting_review": 4,
-   "lead": 248
+   "lead": 184
   },
   "queue_by_entity": {
    "restriction": 258,
@@ -208,7 +208,7 @@
   "case_candidates_promoted": 40
  },
  "history": {
-  "snapshot_rows": 268,
+  "snapshot_rows": 271,
   "snapshot_files": 5,
   "headline_history_rows": 34,
   "headline_first_change": "2026-09-29",
@@ -218,20 +218,20 @@
    "severe_restrictions": "1189",
    "verified_restrictions": "289",
    "multi_sector_restrictions": "75",
-   "contested_projects": "583",
+   "contested_projects": "599",
    "confirmed_outcomes": "237",
-   "verified_projects": "265",
+   "verified_projects": "273",
    "cases": "39",
    "siting_standard_rows": "23778",
    "state_policies": "123",
-   "counties_with_records": "1413",
-   "counties_not_examined": "1730"
+   "counties_with_records": "1415",
+   "counties_not_examined": "1728"
   }
  },
  "source_archive": {
-  "sources": 100,
+  "sources": 116,
   "archived": 58,
-  "archived_share": 0.58
+  "archived_share": 0.5
  },
  "evidence_checks": {
   "restriction_sources": {
@@ -289,7 +289,8 @@
    "files_parsed": 9,
    "leads_queued": 11,
    "queue_by_status": {
-    "lead": 11
+    "pending": 3,
+    "rejected": 8
    }
   },
   "gdelt_renewable_news": {
@@ -303,7 +304,10 @@
    "files_parsed": 19,
    "leads_queued": 23,
    "queue_by_status": {
-    "lead": 23
+    "confirmed": 2,
+    "lead": 7,
+    "promoted": 8,
+    "rejected": 6
    }
   },
   "legistar_renewable_matters": {
@@ -317,7 +321,10 @@
    "files_parsed": 11,
    "leads_queued": 50,
    "queue_by_status": {
-    "lead": 50
+    "confirmed": 10,
+    "lead": 22,
+    "promoted": 8,
+    "rejected": 10
    }
   },
   "moratorium_nation_upstream": {
@@ -372,7 +379,7 @@
    "files_parsed": 8,
    "leads_queued": 8,
    "queue_by_status": {
-    "lead": 8
+    "rejected": 8
    }
   },
   "sabin_2026_09_landing_html": {
