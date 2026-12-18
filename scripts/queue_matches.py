@@ -128,19 +128,30 @@ def load_resolutions(path: Path = RESOLUTIONS_PATH) -> dict[str, dict]:
 
 
 def load(path: Path | None = None) -> dict[str, list[dict]]:
-    """State -> named queue requests, each with its name core and technologies."""
+    """State -> queue requests, each with its name core (empty for an unnamed
+    request) and technologies. An unnamed request is kept only when it has a
+    county: it can then be a possible match by county, technology and size."""
     by_state: dict[str, list[dict]] = defaultdict(list)
     for r in read_csv(path or QUEUE_PATH):
         r["_core"] = fm.core(r["project_name"])
-        if not r["_core"]:
+        if not r["_core"] and not r.get("county_fips"):
             continue
         r["_tech"] = fm.techs(r["technology"])
         by_state[r["state"]].append(r)
     return by_state
 
 
-def candidates(project: dict, by_state: dict[str, list[dict]]) -> dict[str, list[tuple[dict, list[str]]]]:
-    """{"strong": [(request, matched_on words)], "possible": [...]} for one project."""
+def candidates(project: dict, by_state: dict[str, list[dict]],
+               unnamed_max: int | None = None) -> dict[str, list[tuple[dict, list[str]]]]:
+    """{"strong": [(request, matched_on words)], "possible": [...]} for one project.
+
+    A project no named request matches may still have its request among the
+    unnamed ones (two thirds of the queue carries no name). When at most
+    unnamed_max unnamed requests in the project's county share its technology
+    and agree on its size, each is a possible match for a reader to settle in
+    a document; an unnamed request is never a strong match by itself."""
+    if unnamed_max is None:
+        unnamed_max = load_config().get("unnamed_candidates_max", 0)
     pcore = fm.core(project.get("project_name") or "")
     ptech = fm.techs(project.get("technology") or "")
     out: dict[str, list[tuple[dict, list[str]]]] = {"strong": [], "possible": []}
@@ -148,9 +159,14 @@ def candidates(project: dict, by_state: dict[str, list[dict]]) -> dict[str, list
         return out
     counties = {c for c in (project.get("county_fips_all") or "").split(";") if c}
     cap_text = project.get("capacity_mw") or ""
+    unnamed = []
     for r in by_state.get(project.get("state") or "", []):
         rcore = r["_core"]
         if not (ptech & r["_tech"]):
+            continue
+        if not rcore:
+            if r["county_fips"] in counties and fm.capacity_agrees(cap_text, r["capacity_mw"]):
+                unnamed.append(r)
             continue
         if rcore == pcore:
             rel = "name"
@@ -174,6 +190,8 @@ def candidates(project: dict, by_state: dict[str, list[dict]]) -> dict[str, list
         on = [rel] + (["county"] if in_county else []) + (["capacity"] if cap_ok else []) \
             + (["a different capacity"] if cap_off else [])
         out[level].append((r, on))
+    if not out["strong"] and not out["possible"] and 0 < len(unnamed) <= unnamed_max:
+        out["possible"] = [(r, ["an unnamed request", "county", "capacity"]) for r in unnamed]
     return out
 
 
@@ -232,7 +250,8 @@ def match_rows(projects: list[dict], by_state: dict[str, list[dict]],
         hits = found[level]
         reqs = [r for r, _ in hits]
         words = {w for _, on in hits for w in on}
-        order = ["an agreed reading", "name", "part of the name", "county", "capacity", "a different capacity"]
+        order = ["an agreed reading", "name", "part of the name", "an unnamed request", "county", "capacity",
+                 "a different capacity"]
         status = group_status(reqs)
         caps = sorted({r["capacity_mw"] for r in reqs if r["capacity_mw"]}, key=float)
         out.append({
@@ -462,7 +481,7 @@ def main(argv: list[str] | None = None) -> int:
     projects = read_csv(PROJECTS_PATH)
     by_state = load()
     queue_rows = sum(1 for _ in read_csv(QUEUE_PATH))
-    named = sum(len(v) for v in by_state.values())
+    named = sum(1 for v in by_state.values() for r in v if r["_core"])
     resolutions = load_resolutions()
     rows = match_rows(projects, by_state, resolutions)
     todo = worklist(rows)

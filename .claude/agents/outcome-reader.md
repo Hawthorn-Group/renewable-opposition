@@ -113,6 +113,14 @@ for `nothing_found`, say in `note` what you searched.
 
 Then run `python scripts/review_packets.py check <packet>` and fix every error.
 
+## Project dates
+
+A card whose `queue` is `project_date` (from `python scripts/project_dates.py
+card <id>`) asks when the project was proposed and when its outcome was
+decided, not what the outcome was. Follow `docs/project_dates.md`, "Reading
+rules", write a packet in the card's `expect` shape, and run
+`python scripts/project_dates.py check <packet>` until it prints nothing.
+
 ## Never
 
 - Infer an outcome from silence, from a plant's absence in an inventory, or

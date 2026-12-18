@@ -5,6 +5,13 @@ data/reference/county_covariates.csv), in data/model/county_labels.csv. The
 labels are defined in config/county_model_registration.json, committed before
 any model was fit; this module computes them and nothing else.
 
+The labels ask when a county first enacted a severe rule, so they read the
+rules in force today (data/processed/restrictions.csv) and the ones enacted
+and since ended (data/processed/ended_restrictions.csv: lifted, expired,
+replaced or rescinded; scripts/ended_restrictions.py), each scored as it stood
+while in force. label_restrictions() is that one reading; every Headwind
+script that dates severe rules uses it.
+
 A restriction is severe when its severity_score is 3 or 4. A pending
 instrument is already capped at 2 (README, "Restrictions: how severity is
 assigned"), so only enacted ones count; NREL rows, whose status is "unknown",
@@ -34,7 +41,7 @@ For the registered sensitivity checks:
 
 The other columns say where each label comes from: the first severe year, the
 severe and severity 4 counts, and the sources behind them. Never edited by
-hand; rebuilt from data/processed/restrictions.csv.
+hand; rebuilt from data/processed/restrictions.csv and ended_restrictions.csv.
 
 Usage
   python scripts/county_labels.py
@@ -50,6 +57,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import PROCESSED_DIR, ROOT, read_csv, write_csv  # noqa: E402
 
 RESTRICTIONS_PATH = PROCESSED_DIR / "restrictions.csv"
+ENDED_PATH = PROCESSED_DIR / "ended_restrictions.csv"
 COVARIATES_PATH = ROOT / "data" / "reference" / "county_covariates.csv"
 LABELS_PATH = ROOT / "data" / "model" / "county_labels.csv"
 
@@ -61,7 +69,14 @@ SEVERE = {"3", "4"}
 FIELDS = ["county_fips", "state", "county", "has_severe", "has_severity_4", "first_severe_year",
           "has_undated_severe", "at_risk_2022", "new_severe_2022_2025", "new_severe_2026",
           "nrel_at_risk_2022", "nrel_new_severe_2022_2025", "positive_rests_on_nrel_year",
-          "n_severe", "n_severity_4", "severe_sources"]
+          "n_severe", "n_severity_4", "n_severe_ended", "severe_sources"]
+
+
+def label_restrictions() -> list[dict]:
+    """Every restriction the labels count: in force today, and enacted then
+    ended. The ended file is absent only before its first build."""
+    ended = read_csv(ENDED_PATH) if ENDED_PATH.exists() else []
+    return read_csv(RESTRICTIONS_PATH) + ended
 
 
 def year_of(row: dict) -> int | None:
@@ -116,6 +131,7 @@ def label_rows(restrictions: list[dict], frame: list[dict]) -> list[dict]:
             "nrel_at_risk_2022": n_at_risk, "nrel_new_severe_2022_2025": n_new,
             "positive_rests_on_nrel_year": int(bool(new) and all(is_nrel(r) for r in in_window)),
             "n_severe": len(rows), "n_severity_4": sum(1 for r in rows if r["severity_score"] == "4"),
+            "n_severe_ended": sum(1 for r in rows if r.get("ended_status")),
             "severe_sources": "; ".join(s for s in sources if s),
         })
     return out
@@ -123,7 +139,7 @@ def label_rows(restrictions: list[dict], frame: list[dict]) -> list[dict]:
 
 def main() -> int:
     frame = read_csv(COVARIATES_PATH)
-    rows = label_rows(read_csv(RESTRICTIONS_PATH), frame)
+    rows = label_rows(label_restrictions(), frame)
     write_csv(LABELS_PATH, rows, FIELDS)
     at_risk = [r for r in rows if r["at_risk_2022"]]
     print(f"Counties: {len(rows)}; has_severe {sum(r['has_severe'] for r in rows)}, "

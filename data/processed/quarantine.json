@@ -147,7 +147,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-11-12 is before 2026-12-17 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-11-12 is before 2026-12-18 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -226,7 +226,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-11-12 is before 2026-12-17 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-11-12 is before 2026-12-18 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -305,7 +305,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-11-18 is before 2026-12-17 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-11-18 is before 2026-12-18 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -384,7 +384,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-11-18 is before 2026-12-17 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-11-18 is before 2026-12-18 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -609,7 +609,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-11-30 is before 2026-12-17 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-11-30 is before 2026-12-18 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -809,7 +809,7 @@
     "ends_on_basis": "",
     "extensions": "0",
     "last_extended_on": "",
-    "months_in_force": "9.5",
+    "months_in_force": "9.6",
     "drafting": "",
     "drafting_note": "",
     "evidence_level": "compiled_flagged",
@@ -881,7 +881,7 @@
     "ends_on_basis": "",
     "extensions": "0",
     "last_extended_on": "",
-    "months_in_force": "9.5",
+    "months_in_force": "9.6",
     "drafting": "",
     "drafting_note": "",
     "evidence_level": "compiled_flagged",
@@ -953,7 +953,7 @@
     "ends_on_basis": "",
     "extensions": "0",
     "last_extended_on": "",
-    "months_in_force": "9.5",
+    "months_in_force": "9.6",
     "drafting": "",
     "drafting_note": "",
     "evidence_level": "compiled_flagged",
@@ -1416,7 +1416,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-11-25 is before 2026-12-17 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-11-25 is before 2026-12-18 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -2198,7 +2198,7 @@
     "ends_on_basis": "term",
     "extensions": "0",
     "last_extended_on": "",
-    "months_in_force": "6.5",
+    "months_in_force": "6.6",
     "drafting": "active",
     "drafting_note": "Town developing commercial solar (and related renewable/storage) development regulations.",
     "evidence_level": "compiled_flagged",
@@ -2271,7 +2271,7 @@
     "ends_on_basis": "term",
     "extensions": "0",
     "last_extended_on": "",
-    "months_in_force": "6.5",
+    "months_in_force": "6.6",
     "drafting": "active",
     "drafting_note": "Town developing commercial solar (and related renewable/storage) development regulations.",
     "evidence_level": "compiled_flagged",
@@ -2344,7 +2344,7 @@
     "ends_on_basis": "term",
     "extensions": "0",
     "last_extended_on": "",
-    "months_in_force": "6.5",
+    "months_in_force": "6.6",
     "drafting": "active",
     "drafting_note": "Town developing commercial solar (and related renewable/storage) development regulations.",
     "evidence_level": "compiled_flagged",
@@ -2587,7 +2587,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-07-31 is before 2026-12-17 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-07-31 is before 2026-12-18 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -2788,7 +2788,7 @@
     "ends_on_basis": "term",
     "extensions": "0",
     "last_extended_on": "",
-    "months_in_force": "6.5",
+    "months_in_force": "6.6",
     "drafting": "",
     "drafting_note": "",
     "evidence_level": "compiled_flagged",
@@ -3518,7 +3518,7 @@
     "ends_on_basis": "",
     "extensions": "1",
     "last_extended_on": "2026-06-01",
-    "months_in_force": "17.5",
+    "months_in_force": "17.6",
     "drafting": "",
     "drafting_note": "",
     "evidence_level": "compiled_flagged",
@@ -3591,7 +3591,7 @@
     "ends_on_basis": "",
     "extensions": "1",
     "last_extended_on": "2026-06-01",
-    "months_in_force": "17.5",
+    "months_in_force": "17.6",
     "drafting": "",
     "drafting_note": "",
     "evidence_level": "compiled_flagged",
@@ -3688,7 +3688,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-11-05 is before 2026-12-17 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-11-05 is before 2026-12-18 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -3986,7 +3986,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-10-25 is before 2026-12-17 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-10-25 is before 2026-12-18 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -4065,7 +4065,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-11-27 is before 2026-12-17 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-11-27 is before 2026-12-18 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -10346,6 +10346,79 @@
         "severity": "HIGH",
         "field": "primary_source_url",
         "detail": "primary source disagrees: https://sawyercowi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=95"
+      }
+    ]
+  },
+  {
+    "entity": "restrictions",
+    "state": "NY",
+    "technology": "battery_storage",
+    "restriction_type": "moratorium",
+    "severity_score": 4,
+    "description": "Town of Ellery Local Law No. 4 of 2026, the Town of Ellery Moratorium on Battery Energy Storage Systems Law, a six-month moratorium on applications, reviews, approvals and permits for battery energy storage systems of 600 kWh or more that are not residential systems, effective on filing with the Secretary of State. The Town Board may renew it twice by resolution, three months each time.",
+    "status": "active",
+    "jurisdiction": "Ellery",
+    "jurisdiction_type": "Town",
+    "date_enacted_iso": "2026-06-09",
+    "date_text": null,
+    "mechanisms": "moratorium",
+    "severity_basis": "in-force moratorium",
+    "long_description": "moratorium: no applications, reviews, approvals or permits for a battery energy storage system (aggregate capacity 600 kWh or more) that is not a residential system, for six months; two three-month extensions by Town Board resolution allowed",
+    "moratorium_id": null,
+    "source_record_id": null,
+    "source": "review queue: r1_mn_corrections_2026-12-03",
+    "source_url": "https://itswebny.widen.net/content/3fws91i6le/pdf/09021343803e3f10.pdf?u=ocgj46",
+    "notes": "Drafted 2026-12-03 by the R1 session (Claude Code) from documents read and blind-reviewed in run 2026-12-03-r1mn (.packets/2026-12-03-r1mn/restriction/). It corrects Moratorium Nation instrument mn:ny-ellery-2026, whose read source contradicted the tracker row (the tracker row joins three local laws; this is Local Law 4 of 2026, battery storage only); that row stays held by the QC gate and this row publishes the instrument as the document states it. Awaiting a blind second reading of each field. Reviewed 2026-12-04 by agent:blind-reviewer-23 (Claude Code, 2026-12-03): confirmed. Each field (place, technology, mechanisms, mechanism detail, adopted date, status, description and evidence text) was confirmed against the source, the NY Department of State filing of Local Law No. 4 of 2026 (opened). That copy omits two body pages; no claimed value depends on them, and the full text is in the Local Law No. 3 filing.",
+    "sabin_edition": null,
+    "edition_status": null,
+    "pinned_id": "res_4a2e6800bd",
+    "source_county_fips": null,
+    "current_end_date_iso": null,
+    "latitude": null,
+    "longitude": null,
+    "needs_verification": null,
+    "sectors": null,
+    "legal_basis": null,
+    "primary_source_verdict": "contradicts",
+    "queue_id": "q_5f38ed9a71",
+    "source_kind": "official_copy",
+    "primary_source_access": "opened",
+    "primary_source_url": "https://itswebny.widen.net/content/3fws91i6le/pdf/09021343803e3f10.pdf?u=ocgj46",
+    "nrel_id": null,
+    "ordinance_url": null,
+    "nrel_jurisdiction_type": null,
+    "conflicts_with": null,
+    "primary_source_archived_url": "",
+    "id": "res_4a2e6800bd",
+    "source_id": "src_277cefa0a629",
+    "instrument_id": "queue:q_5f38ed9a71",
+    "scope": "renewables_only",
+    "currency": "lapsed_unconfirmed",
+    "status_as_of": "2026-12-10",
+    "term": "temporary",
+    "ends_on": "2026-12-09",
+    "ends_on_basis": "term",
+    "extensions": "0",
+    "last_extended_on": "",
+    "months_in_force": "6.0",
+    "drafting": "",
+    "drafting_note": "",
+    "evidence_level": "report_citation",
+    "verification": "located",
+    "primary_source_checked_on": "2026-12-10",
+    "county_fips": null,
+    "county_fips_all": "36013",
+    "county_fips_method": "place",
+    "state_siting_authority": "hybrid",
+    "state_threshold_mw": "",
+    "state_preemption_ids": "NY-local_preemption-1",
+    "state_limits_local": "yes",
+    "qc_issues": [
+      {
+        "code": "PRIMARY_SOURCE_CONTRADICTS",
+        "severity": "HIGH",
+        "field": "primary_source_url",
+        "detail": "primary source disagrees: https://itswebny.widen.net/content/3fws91i6le/pdf/09021343803e3f10.pdf?u=ocgj46"
       }
     ]
   },
@@ -18670,7 +18743,7 @@
     "ends_on_basis": "",
     "extensions": "0",
     "last_extended_on": "",
-    "months_in_force": "74.3",
+    "months_in_force": "74.4",
     "drafting": "",
     "drafting_note": "",
     "evidence_level": "compiled_flagged",
@@ -21397,79 +21470,6 @@
         "severity": "HIGH",
         "field": "primary_source_url",
         "detail": "primary source disagrees: https://www.uintacountywy.gov/DocumentCenter/View/608/Uinta-County-Land-Use-Reso"
-      }
-    ]
-  },
-  {
-    "entity": "restrictions",
-    "state": "NY",
-    "technology": "battery_storage",
-    "restriction_type": "moratorium",
-    "severity_score": 4,
-    "description": "Town of Ellery Local Law No. 4 of 2026, the Town of Ellery Moratorium on Battery Energy Storage Systems Law, a six-month moratorium on applications, reviews, approvals and permits for battery energy storage systems of 600 kWh or more that are not residential systems, effective on filing with the Secretary of State. The Town Board may renew it twice by resolution, three months each time.",
-    "status": "active",
-    "jurisdiction": "Ellery",
-    "jurisdiction_type": "Town",
-    "date_enacted_iso": "2026-06-09",
-    "date_text": null,
-    "mechanisms": "moratorium",
-    "severity_basis": "in-force moratorium",
-    "long_description": "moratorium: no applications, reviews, approvals or permits for a battery energy storage system (aggregate capacity 600 kWh or more) that is not a residential system, for six months; two three-month extensions by Town Board resolution allowed",
-    "moratorium_id": null,
-    "source_record_id": null,
-    "source": "review queue: r1_mn_corrections_2026-12-03",
-    "source_url": "https://itswebny.widen.net/content/3fws91i6le/pdf/09021343803e3f10.pdf?u=ocgj46",
-    "notes": "Drafted 2026-12-03 by the R1 session (Claude Code) from documents read and blind-reviewed in run 2026-12-03-r1mn (.packets/2026-12-03-r1mn/restriction/). It corrects Moratorium Nation instrument mn:ny-ellery-2026, whose read source contradicted the tracker row (the tracker row joins three local laws; this is Local Law 4 of 2026, battery storage only); that row stays held by the QC gate and this row publishes the instrument as the document states it. Awaiting a blind second reading of each field. Reviewed 2026-12-04 by agent:blind-reviewer-23 (Claude Code, 2026-12-03): confirmed. Each field (place, technology, mechanisms, mechanism detail, adopted date, status, description and evidence text) was confirmed against the source, the NY Department of State filing of Local Law No. 4 of 2026 (opened). That copy omits two body pages; no claimed value depends on them, and the full text is in the Local Law No. 3 filing.",
-    "sabin_edition": null,
-    "edition_status": null,
-    "pinned_id": "res_4a2e6800bd",
-    "source_county_fips": null,
-    "current_end_date_iso": null,
-    "latitude": null,
-    "longitude": null,
-    "needs_verification": null,
-    "sectors": null,
-    "legal_basis": null,
-    "primary_source_verdict": "contradicts",
-    "queue_id": "q_5f38ed9a71",
-    "source_kind": "official_copy",
-    "primary_source_access": "opened",
-    "primary_source_url": "https://itswebny.widen.net/content/3fws91i6le/pdf/09021343803e3f10.pdf?u=ocgj46",
-    "nrel_id": null,
-    "ordinance_url": null,
-    "nrel_jurisdiction_type": null,
-    "conflicts_with": null,
-    "primary_source_archived_url": "",
-    "id": "res_4a2e6800bd",
-    "source_id": "src_277cefa0a629",
-    "instrument_id": "queue:q_5f38ed9a71",
-    "scope": "renewables_only",
-    "currency": "lapsed_unconfirmed",
-    "status_as_of": "2026-12-10",
-    "term": "temporary",
-    "ends_on": "2026-12-09",
-    "ends_on_basis": "term",
-    "extensions": "0",
-    "last_extended_on": "",
-    "months_in_force": "6.0",
-    "drafting": "",
-    "drafting_note": "",
-    "evidence_level": "report_citation",
-    "verification": "located",
-    "primary_source_checked_on": "2026-12-10",
-    "county_fips": null,
-    "county_fips_all": "36013",
-    "county_fips_method": "place",
-    "state_siting_authority": "hybrid",
-    "state_threshold_mw": "",
-    "state_preemption_ids": "NY-local_preemption-1",
-    "state_limits_local": "yes",
-    "qc_issues": [
-      {
-        "code": "PRIMARY_SOURCE_CONTRADICTS",
-        "severity": "HIGH",
-        "field": "primary_source_url",
-        "detail": "primary source disagrees: https://itswebny.widen.net/content/3fws91i6le/pdf/09021343803e3f10.pdf?u=ocgj46"
       }
     ]
   }

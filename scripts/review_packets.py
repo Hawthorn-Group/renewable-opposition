@@ -190,13 +190,16 @@ QUEUES = {
         "key": "instrument_id",
         "entity": "restrictions",
         "records": PROCESSED_DIR / "restrictions.csv",
+        # Instruments enacted and since ended need a date too: the Headwind
+        # labels count them (scripts/county_labels.py, label_restrictions).
+        "also_records": [PROCESSED_DIR / "ended_restrictions.csv"],
         "worklist": REVIEW_DIR / "restriction_worklist.csv",
         "review_file": DATE_PATH,
         "review_fields": DATE_FIELDS,
         "record": ["instrument_id", "state", "jurisdiction", "jurisdiction_type", "technology",
                    "restriction_type", "status", "date_enacted_iso", "date_text", "mechanisms",
                    "severity_score", "description", "legal_basis", "source", "source_url", "ordinance_url",
-                   "primary_source_url", "verification"],
+                   "primary_source_url", "verification", "ended_status"],
         "work": ["tier", "flags", "county_impact", "located_url", "search_query"],
         "kinds": INSTRUMENT_KINDS,
     },
@@ -1075,7 +1078,9 @@ def main(argv=None) -> int:
     if a.cmd == "card":
         spec = QUEUES[a.queue]
         try:
-            card = build_card(a.queue, a.key, read_csv(spec["records"]), read_csv(spec["worklist"]),
+            records = read_csv(spec["records"]) + [r for p in spec.get("also_records", ()) if p.exists()
+                                                   for r in read_csv(p)]
+            card = build_card(a.queue, a.key, records, read_csv(spec["worklist"]),
                               read_csv(spec["review_file"]), read_csv(LOG), _held())
         except ValueError as e:
             print(e, file=sys.stderr)

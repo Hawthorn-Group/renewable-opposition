@@ -28,9 +28,10 @@ Excluded on purpose (not a bug): `replaced`, `expired`, and `rescinded`
 instruments. A `replaced` moratorium was superseded by a permanent ordinance
 whose actual stringency this dataset doesn't capture -- scoring it here would
 be a guess, not a fact. `expired`/`rescinded` are no longer in force, so they
-are not currently "restrictions" under this repo's own definition. Revisit
-this decision once restrictions_seed.csv has a status field with a place to
-put the disposition.
+are not currently "restrictions" under this repo's own definition. The
+excluded instruments were still enacted, so ended_rows() hands them to
+scripts/ended_restrictions.py, which keeps them apart (ended_restrictions.csv)
+for the Headwind labels; they never enter restrictions_seed.csv.
 
 Usage:
     python scripts/fetch_moratorium_nation.py
@@ -115,6 +116,38 @@ def build_description(row: dict) -> str:
     return text + "." if text else ""
 
 
+def seed_row(row: dict, tech: str, sectors: set[str], status: str, severity: int) -> dict:
+    """One seed row: one technology of one Moratorium Nation instrument."""
+    description = build_description(row)
+    return {
+        "state": state_code(row.get("state_abbrev") or row.get("state", "")),
+        "technology": tech,
+        "restriction_type": "moratorium",
+        "severity_score": severity,
+        "description": description,
+        "status": status,
+        "jurisdiction": row.get("jurisdiction", ""),
+        "jurisdiction_type": row.get("jurisdiction_type", ""),
+        "date_enacted_iso": row.get("date_enacted_iso", ""),
+        "current_end_date_iso": row.get("current_end_date_iso", ""),
+        "latitude": row.get("latitude", ""),
+        "longitude": row.get("longitude", ""),
+        # Moratorium Nation marks facts it has not yet confirmed
+        # with [VERIFY] tags; carry that flag instead of dropping rows.
+        "needs_verification": "yes" if row.get("has_verify_tags", "").lower() == "true" else "",
+        "moratorium_id": row.get("moratorium_id", ""),
+        # Every sector the instrument covers, not just the renewable
+        # ones: classify.py reads it to tell a renewables-only
+        # moratorium from one that also covers data centers.
+        "sectors": ";".join(sorted(sectors)),
+        # The ordinance or resolution the moratorium rests on: the
+        # primary citation a reviewer checks.
+        "legal_basis": (row.get("legal_basis") or "").strip(),
+        "source": SOURCE_LABEL,
+        "source_url": SOURCE_URL,
+    }
+
+
 def transform(csv_text: str) -> tuple[list[dict], list[tuple[str, str, list[str]]]]:
     reader = csv.DictReader(io.StringIO(csv_text))
     out_rows: list[dict] = []
@@ -135,38 +168,35 @@ def transform(csv_text: str) -> tuple[list[dict], list[tuple[str, str, list[str]
             excluded.append((row.get("moratorium_id", ""), status, hit))
             continue
 
-        description = build_description(row)
         for tech in hit:
-            out_rows.append(
-                {
-                    "state": state_code(row.get("state_abbrev") or row.get("state", "")),
-                    "technology": tech,
-                    "restriction_type": "moratorium",
-                    "severity_score": SEVERITY_BY_STATUS[status],
-                    "description": description,
-                    "status": status,
-                    "jurisdiction": row.get("jurisdiction", ""),
-                    "jurisdiction_type": row.get("jurisdiction_type", ""),
-                    "date_enacted_iso": row.get("date_enacted_iso", ""),
-                    "current_end_date_iso": row.get("current_end_date_iso", ""),
-                    "latitude": row.get("latitude", ""),
-                    "longitude": row.get("longitude", ""),
-                    # Moratorium Nation marks facts it has not yet confirmed
-                    # with [VERIFY] tags; carry that flag instead of dropping rows.
-                    "needs_verification": "yes" if row.get("has_verify_tags", "").lower() == "true" else "",
-                    "moratorium_id": row.get("moratorium_id", ""),
-                    # Every sector the instrument covers, not just the renewable
-                    # ones: classify.py reads it to tell a renewables-only
-                    # moratorium from one that also covers data centers.
-                    "sectors": ";".join(sorted(sectors)),
-                    # The ordinance or resolution the moratorium rests on: the
-                    # primary citation a reviewer checks.
-                    "legal_basis": (row.get("legal_basis") or "").strip(),
-                    "source": SOURCE_LABEL,
-                    "source_url": SOURCE_URL,
-                }
-            )
+            out_rows.append(seed_row(row, tech, sectors, status, SEVERITY_BY_STATUS[status]))
     return out_rows, excluded
+
+
+# Excluded instruments that were once in force, for the Headwind labels
+# (scripts/ended_restrictions.py): scored 4 as the moratorium stood while in
+# force, with the status the history table uses. A replaced or rescinded
+# moratorium was lifted; enacted_status keeps Moratorium Nation's own word.
+ENDED_STATUS = {"expired": "expired", "replaced": "lifted", "rescinded": "lifted"}
+
+
+def ended_rows(csv_text: str) -> list[dict]:
+    """Seed-shaped rows for the renewables instruments transform() excludes
+    because they are no longer in force."""
+    out = []
+    for row in csv.DictReader(io.StringIO(csv_text)):
+        try:
+            sectors = set(json.loads(row["sectors"])) if row.get("sectors") else set()
+        except (json.JSONDecodeError, TypeError):
+            sectors = set()
+        status = row.get("enacted_status", "")
+        if status not in ENDED_STATUS:
+            continue
+        for tech in sorted(sectors & TARGET_SECTORS):
+            r = seed_row(row, tech, sectors, ENDED_STATUS[status], SEVERITY_BY_STATUS["active"])
+            r["ended_status"] = status
+            out.append(r)
+    return out
 
 
 def load_existing_non_moratorium_nation_rows() -> list[dict]:

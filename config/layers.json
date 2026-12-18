@@ -78,6 +78,16 @@
       "reason": "Contested projects matched by name to their Queued Up requests, with the requests' dates; a match never changes an outcome (docs/predictive_foundation_design.md, step 3)."
     },
     "data/reference/queue_matches_report.md": {"layer": "derived", "writers": ["scripts/queue_matches.py"]},
+    "data/reference/project_dates.csv": {
+      "layer": "derived", "writers": ["scripts/project_dates.py"],
+      "reason": "Each contested project's proposal date (the earliest of its first Queued Up request and an agreed reading) and decision date (the published resolution date, else an agreed reading), at month or day precision, so project models read only conditions known when a project was proposed (docs/project_dates.md, R3). Internal."
+    },
+    "data/reference/project_dates_report.md": {"layer": "derived", "writers": ["scripts/project_dates.py"]},
+    "data/reference/project_universe.csv": {
+      "layer": "derived", "writers": ["scripts/project_universe.py"],
+      "reason": "Every Queued Up request with a county, every EIA-860M plant no request stands for, and every contested project matched to neither, with the contested ones marked, so project models see the projects that went through without a recorded fight (docs/project_universe.md, R3). Internal."
+    },
+    "data/reference/project_universe_report.md": {"layer": "derived", "writers": ["scripts/project_universe.py"]},
     "data/model/county_restriction_scores.csv": {
       "layer": "derived", "writers": ["scripts/county_restriction_model.py"],
       "reason": "Internal Renewable Headwind Model output (county part) under config/county_model_registration.json; no page, report or headline figure reads it."
@@ -139,6 +149,8 @@
     "data/model/model_scorecard.md": {"layer": "derived", "writers": ["scripts/model_scorecard.py"]},
     "data/model/headwind_forward.json": {"layer": "derived", "writers": ["scripts/headwind_forward.py"], "reason": "Model program stage two: rolling-origin yearly backtests of the Headwind 12-month chance, each challenger fit on earlier years and scored on the test year (internal, staff only)."},
     "data/model/headwind_forward.md": {"layer": "derived", "writers": ["scripts/headwind_forward.py"]},
+    "data/model/headwind_recurrence.json": {"layer": "derived", "writers": ["scripts/headwind_recurrence.py"], "reason": "A forward target tested against the registered framing: any new severe rule within 12 months, with the county's earlier rules as an input, on the stage two test years (internal, staff only)."},
+    "data/model/headwind_recurrence.md": {"layer": "derived", "writers": ["scripts/headwind_recurrence.py"]},
     "data/model/headwind_promotion.json": {"layer": "derived", "writers": ["scripts/headwind_promotion.py"], "reason": "Model program stage three: the promotion rule, each candidate input trialled against the registered pool on the rolling yearly backtests (internal, staff only)."},
     "data/model/headwind_promotion.md": {"layer": "derived", "writers": ["scripts/headwind_promotion.py"]},
     "data/model/headwind_screen.json": {"layer": "derived", "writers": ["scripts/headwind_screen.py"], "reason": "Model program stage three: the wide screen, a table of outside county variables (data-centers' county features) each trialled against the registered pool, the shortlist through the full rule, and bundles with a confirmation year (internal, staff only)."},
@@ -162,7 +174,7 @@
     "data/cost/cost_brief.md": {"layer": "derived", "writers": ["scripts/cost_cfo.py"]},
     "data/model/county_labels.csv": {
       "layer": "derived", "writers": ["scripts/county_labels.py"],
-      "reason": "Labels for the Renewable Headwind Model's county part, as config/county_model_registration.json defines them, from data/processed/restrictions.csv."
+      "reason": "Labels for the Renewable Headwind Model's county part, as config/county_model_registration.json defines them, from data/processed/restrictions.csv and ended_restrictions.csv."
     },
 
     "data/county_fips_lookup.json": {
@@ -220,9 +232,17 @@
       "layer": "review", "writers": [], "hand_edited": true,
       "reason": "The daily verification routine's log, one line per item attempted (docs/VERIFICATION_ROUTINE.md). scripts/verification_batch.py reads it to skip items attempted in the last 14 days; nothing builds or publishes it."
     },
+    "data/review/agent_rotation_log.csv": {
+      "layer": "review", "writers": ["scripts/agent_rotation.py"],
+      "reason": "The scheduled agent rotation's log, one line per lane a run worked (docs/AGENT_ROTATION.md). agent_rotation.py due reads it to know when each lane last ran; nothing builds or publishes it."
+    },
     "data/review/promotion_trail.csv": {
       "layer": "derived", "writers": ["scripts/promote_reviewed.py"],
       "reason": "Append-only record of promotion decisions, new or changed ones only (scripts/promotion_trail.py, after pricephillips/data-center-map). Never published; committed by build-data.yml."
+    },
+    "data/seed/ended_restrictions_seed.csv": {
+      "layer": "seed", "writers": ["scripts/ended_restrictions.py"],
+      "reason": "Severe local instruments enacted and no longer in force (Sabin entries held back as expired or lifted, Moratorium Nation instruments expired, replaced or rescinded). build_seed_outputs.py publishes them apart, in ended_restrictions.csv, never as in force."
     },
     "data/seed/restrictions_seed.csv": {
       "layer": "seed",
@@ -333,6 +353,8 @@
     "data/review/facility_matches.csv": {"layer": "derived", "writers": ["scripts/build_seed_outputs.py"]},
     "data/review/development_worklist.csv": {"layer": "derived", "writers": ["scripts/development_scout.py"], "reason": "Development candidates no inventory or queue placed and nobody has resolved, ranked for the development-reader (docs/development_scout.md)."},
     "data/review/development_resolutions.csv": {"layer": "review", "writers": [], "hand_edited": true, "reason": "Agreed development readings (development-reader plus blind-reviewer, written by the record-editor): whether a candidate is a new development, a plant or queue request already known, or not a development."},
+    "data/review/project_date_worklist.csv": {"layer": "derived", "writers": ["scripts/project_dates.py"], "reason": "Contested projects still missing a proposal date or, when decided, a decision date, decided projects first, for the outcome-reader and blind-reviewer (docs/project_dates.md)."},
+    "data/review/project_date_resolutions.csv": {"layer": "review", "writers": ["scripts/project_dates.py"], "reason": "Agreed project date readings (outcome-reader plus blind-reviewer; project_dates.py apply writes only the parts both agree on): when a contested project was proposed and when its outcome was decided, each with the document it was read in (docs/project_dates.md)."},
     "data/review/queue_match_worklist.csv": {"layer": "derived", "writers": ["scripts/queue_matches.py"], "reason": "Possible queue matches, and strong ones that contradict the published outcome, that no agreed reading has settled, ranked for the queue-match-reader (docs/VERIFICATION_ROUTINE.md, section 5e)."},
     "data/review/project_discovery_resolutions.csv": {"layer": "review", "writers": ["scripts/project_discovery.py"], "reason": "Agreed project discovery readings (project-reader plus blind-reviewer; project_discovery.py apply writes only what both agree on): whether a project an open dataset names was contested and new to the record (docs/project_discovery.md)."},
     "data/review/queue_match_resolutions.csv": {"layer": "review", "writers": [], "hand_edited": true, "reason": "Agreed queue-match readings (queue-match-reader plus blind-reviewer, written by the record-editor): which of a contested project's candidate Queued Up requests are the project, read in a document. scripts/queue_matches.py uses the agreed requests and drops the ones ruled out."},
@@ -370,6 +392,7 @@
     "docs/surfaces.md": {"layer": "derived", "writers": ["scripts/surface_audit.py"]}
   },
   "crossings": {
+    "scripts/project_dates.py": "Appends a project date reading both readers agreed on (review) and builds the dates, report and worklist from the published records (derived).",
     "scripts/county_briefs.py": "Appends a confirmed brief (review) and publishes the briefs that still match their records (derived).",
     "scripts/parse.py": "Records what it parsed (raw) and queues what it found (review).",
     "scripts/development_scout.py": "Stores the development candidates it fetched (raw) and ranks the unresolved ones for a reader (derived worklist).",
@@ -382,6 +405,7 @@
     "scripts/campaign_strategies.py": "Writes the codes both coders agreed on (review) and measures them against outcomes (derived)."
   },
   "dynamic": {
+    "scripts/agent_rotation.py": {"files": ["data/review/agent_rotation_log.csv"], "reason": "append_log takes the log path so its test can write a temporary file; the command line passes only data/review/agent_rotation_log.csv."},
     "scripts/swarm.py": {"files": [], "reason": "The swarm harness, the same bytes as data-centers swarm.py (pinned by config/swarm_format.lock). It writes job state, logs and boards under work/swarm/<job>/, which git ignores, and runs each job's own worker, validator and merge commands from config/swarm_jobs.json. Its selftest writes to a temporary directory only."},
     "scripts/lsage_coverage.py": {"files": ["data/reference/lsage_county_coverage.csv", "data/reference/lsage_county_years.csv"], "reason": "The (L)SAGE worker, the same bytes as data-centers lsage_coverage.py (pinned by config/swarm_format.lock). Per-state files go to the swarm job's git-ignored out/ folder; merge writes the two tables that config/lsage.json names. Its selftest writes to a temporary directory only."},
     "scripts/eia860_history.py": {"files": ["data/reference/eia860_plant_history.csv", "data/reference/headwind_inputs/eia860_cancellations.csv"], "reason": "The EIA-860 worker. Per-year generator files go to the swarm job's git-ignored out/ folder; merge writes the two tables that config/eia860.json names. Its selftest is offline and writes nothing."},

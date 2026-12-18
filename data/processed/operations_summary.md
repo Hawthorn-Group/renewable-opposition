@@ -1,12 +1,12 @@
 # Operations summary
 
-Generated 2026-12-17 by `scripts/operations_summary.py`. Every number counts rows another module wrote; check it against the file named in the key.
+Generated 2026-12-18 by `scripts/operations_summary.py`. Every number counts rows another module wrote; check it against the file named in the key.
 
 ## Published
 
-3129 renewables-only restriction instruments (1190 severe, 288 verified, 32 past their end date with no confirmed extension, 818 severe ones in states whose siting law limits local reach); 583 contested projects (237 confirmed); 39 cases.
+3129 renewables-only restriction instruments (1189 severe, 289 verified, 32 past their end date with no confirmed extension, 817 severe ones in states whose siting law limits local reach); 599 contested projects (237 confirmed); 39 cases.
 
-Decided projects (events older than 90 days): 357, of which 225 blocked; confirmed outcomes only: 236, 132 blocked. Conditional on opposition being tracked; see headline_metrics.md.
+Decided projects (events older than 90 days): 366, of which 227 blocked; confirmed outcomes only: 236, 132 blocked. Conditional on opposition being tracked; see headline_metrics.md.
 
 ## Held back
 
@@ -17,27 +17,27 @@ Decided projects (events older than 90 days): 357, of which 225 blocked; confirm
 | Worklist | Rows | Notes |
 |---|---:|---|
 | outcome_worklist.csv | 319 | 120 overdue, 8 with decision language in their text, 0 with a located source |
-| restriction_worklist.csv | 2922 | 39 lapsed, 240 sole severe in a county, 5 with a located source |
+| restriction_worklist.csv | 2921 | 39 lapsed, 240 sole severe in a county, 5 with a located source |
 | negative_check_worklist.csv | 17 | 17 no check on record |
-| adjacency_worklist.csv | 256 | neighbours of blocked projects not yet examined |
+| adjacency_worklist.csv | 253 | neighbours of blocked projects not yet examined |
 | fips_misses.csv | 62 | 50 several_counties, 9 not_a_2024_county, 3 not_in_lookup |
 
 ## Review and promotion
 
-Queue: 67 promoted, 4 rejected, 6 confirmed, 2 pending, 4 awaiting_review, 248 lead. Case candidates: 230 (40 promoted, 8 started by a reviewer).
+Queue: 85 promoted, 36 rejected, 19 confirmed, 5 pending, 4 awaiting_review, 184 lead. Case candidates: 230 (40 promoted, 8 started by a reviewer).
 
-Promotion trail: 138 decisions from 2026-10-13 to 2026-12-17 (new or changed decisions only): 108 promoted, 16 held, 9 awaiting_review, 4 rejected, 1 unpublished.
+Promotion trail: 204 decisions from 2026-10-13 to 2026-12-18 (new or changed decisions only): 126 promoted, 36 rejected, 32 held, 9 awaiting_review, 1 unpublished.
 
 | Date | File | Action | What | Reason |
 |---|---|---|---|---|
-| 2026-12-17 | queue.csv | promoted | UT San Juan County |  |
-| 2026-12-17 | queue.csv | promoted | OK Kingfisher County |  |
-| 2026-12-17 | queue.csv | promoted | NH Berlin |  |
-| 2026-12-17 | queue.csv | promoted | IL Vermilion County |  |
-| 2026-12-04 | queue.csv | promoted | NY Ellery |  |
-| 2026-12-04 | queue.csv | promoted | NY Ellery |  |
-| 2026-12-04 | queue.csv | promoted | NY Ellery |  |
-| 2026-12-04 | queue.csv | promoted | NY Huntington |  |
+| 2026-12-18 | queue.csv | promoted | IN Vigo County |  |
+| 2026-12-18 | queue.csv | held | IL Montgomery County | missing description |
+| 2026-12-18 | queue.csv | held | MS Hinds County | access is snippet (only search-index text was seen); the source has to be opened or archived first, then set access to opened or archived |
+| 2026-12-18 | queue.csv | held | WY Wyoming Board of Land Commissioners v. Stephens Land and Livestock, LLC and Michael Stephens | access is snippet (only search-index text was seen); the source has to be opened or archived first, then set access to opened or archived |
+| 2026-12-18 | queue.csv | rejected |  |  |
+| 2026-12-18 | queue.csv | promoted | IL Peoria County |  |
+| 2026-12-18 | queue.csv | promoted | NY Herkimer County |  |
+| 2026-12-18 | queue.csv | rejected |  |  |
 
 ## What checking found
 
@@ -58,14 +58,14 @@ Per source in `data/raw/manifest.csv`: requests made, new content stored, unchan
 
 | Source | Requests | Stored | Unchanged | Failed | Last fetch | Last changed | Leads queued | Queue now |
 |---|---:|---:|---:|---:|---|---|---:|---|
-| courtlistener_renewables | 9 | 9 | 0 | 0 | 2026-12-15 | 2026-12-15 | 11 | 11 lead |
-| gdelt_renewable_news | 40 | 19 | 0 | 21 | 2026-12-15 | 2026-12-15 | 23 | 23 lead |
-| legistar_renewable_matters | 99 | 14 | 61 | 24 | 2026-12-15 | 2026-12-02 | 50 | 50 lead |
+| courtlistener_renewables | 9 | 9 | 0 | 0 | 2026-12-15 | 2026-12-15 | 11 | 3 pending, 8 rejected |
+| gdelt_renewable_news | 40 | 19 | 0 | 21 | 2026-12-15 | 2026-12-15 | 23 | 2 confirmed, 7 lead, 8 promoted, 6 rejected |
+| legistar_renewable_matters | 99 | 14 | 61 | 24 | 2026-12-15 | 2026-12-02 | 50 | 10 confirmed, 22 lead, 8 promoted, 10 rejected |
 | moratorium_nation_upstream | 9 | 3 | 5 | 1 | 2026-12-15 | 2026-11-17 |  |  |
 | nrel_solar_ordinances_2025 | 1 | 1 | 0 | 0 | 2026-10-09 | 2026-10-09 |  |  |
 | nrel_wind_ordinances_2025 | 1 | 1 | 0 | 0 | 2026-10-09 | 2026-10-09 |  |  |
 | ny_dos_local_laws | 6 | 6 | 0 | 0 | 2026-12-15 | 2026-12-15 | 155 | 155 lead |
-| ny_ores_permit_applications | 9 | 8 | 1 | 0 | 2026-12-15 | 2026-12-15 | 8 | 8 lead |
+| ny_ores_permit_applications | 9 | 8 | 1 | 0 | 2026-12-15 | 2026-12-15 | 8 | 8 rejected |
 | sabin_2026_09_landing_html | 1 | 1 | 0 | 0 | 2026-10-09 | 2026-10-09 |  |  |
 | sabin_2026_09_projects_csv | 2 | 1 | 1 | 0 | 2026-10-09 | 2026-10-09 |  |  |
 | sabin_2026_09_report_html | 2 | 2 | 0 | 0 | 2026-10-09 | 2026-10-09 |  |  |
@@ -78,4 +78,4 @@ Last error by source: gdelt_renewable_news (2026-12-08: 429 Client Error: Too Ma
 
 ## History and archive
 
-261 snapshot rows over 5 published files; 33 headline changes recorded (2026-09-29 to 2026-12-17). Sources: 99, of which 58 have an Internet Archive snapshot.
+271 snapshot rows over 5 published files; 34 headline changes recorded (2026-09-29 to 2026-12-18). Sources: 116, of which 58 have an Internet Archive snapshot.

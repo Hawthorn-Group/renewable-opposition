@@ -1,0 +1,77 @@
+{
+  "_comment": [
+    "The agent rotation (docs/AGENT_ROTATION.md): the on-call research skills put on a schedule (Price, 2026-12-18: helper agents should mostly be recurring, at different frequencies depending on need).",
+    "One scheduled task, 'Renewables rotation', runs on the days below. Each run asks scripts/agent_rotation.py which lanes are due, works at most max_lanes_per_run of them (most overdue first), and opens one 'Rotation: <date>' pull request.",
+    "A lane is one slash command with a fixed batch. every_days is the least number of days between two runs of it. extra_months names months in which the lane is due once more after the 1st (state legislatures convene in January).",
+    "owns lists the files only that lane's work changes. A lane is skipped while another open pull request (not a Verification or Rotation one) changes one of them, so a rotation run never works the same files as a thread.",
+    "Adding a lane is one entry here; the script and the routine need no change. The Renewable Daily Check (docs/VERIFICATION_ROUTINE.md) and the Tuesday build run (docs/SCOUT_BUILDS.md) keep their own schedules and are not lanes."
+  ],
+  "schedule": "Mondays, Wednesdays and Fridays, 15:23 UTC",
+  "max_lanes_per_run": 2,
+  "lanes": [
+    {
+      "id": "county-sweep",
+      "goal": "R2",
+      "command": "/sweep-counties",
+      "batch": "8 counties in waves of 4",
+      "agents": ["county-examiner", "blind-reviewer", "record-editor", "qc-auditor"],
+      "every_days": 3,
+      "owns": ["data/review/examination_log.csv", "data/review/negative_checks.csv", "docs/county_checks/"]
+    },
+    {
+      "id": "lead-triage",
+      "goal": "R1",
+      "command": "/triage-leads",
+      "batch": "30 leads, oldest first",
+      "agents": ["lead-triager", "blind-reviewer", "record-editor", "qc-auditor"],
+      "every_days": 7,
+      "owns": ["data/review/queue.csv"]
+    },
+    {
+      "id": "project-dates",
+      "goal": "R3",
+      "command": "/date-projects",
+      "batch": "40 projects",
+      "agents": ["outcome-reader", "blind-reviewer", "qc-auditor"],
+      "every_days": 7,
+      "owns": ["data/review/project_date_resolutions.csv", "config/project_dates.json"]
+    },
+    {
+      "id": "status-check",
+      "goal": "R1",
+      "command": "/check-status",
+      "batch": "10 instruments",
+      "agents": ["status-checker", "blind-reviewer", "record-editor", "qc-auditor"],
+      "every_days": 7,
+      "owns": ["data/review/status_resolutions.csv"]
+    },
+    {
+      "id": "research-cases",
+      "goal": "R1",
+      "command": "/research-cases",
+      "batch": "10 candidates",
+      "agents": ["case-researcher", "blind-reviewer", "record-editor", "qc-auditor"],
+      "every_days": 14,
+      "owns": ["data/review/cases_candidates.csv"]
+    },
+    {
+      "id": "project-discovery",
+      "goal": "R3",
+      "command": "/discover-projects",
+      "batch": "20 candidates",
+      "agents": ["project-reader", "blind-reviewer", "qc-auditor"],
+      "every_days": 14,
+      "owns": ["data/review/project_discovery_resolutions.csv", "config/project_discovery.json"]
+    },
+    {
+      "id": "session-calendars",
+      "goal": "R1",
+      "command": "/check-sessions",
+      "batch": "8 states, those whose next session is soonest first",
+      "agents": ["legislative-clerk", "blind-reviewer", "qc-auditor"],
+      "every_days": 30,
+      "extra_months": [1],
+      "owns": ["config/legislative_sessions.json", "data/review/state_bill_status.csv"]
+    }
+  ]
+}

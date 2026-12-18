@@ -1,0 +1,148 @@
+{
+  "test_years": [
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "rule": {
+    "auc_gain_min": 0.01,
+    "years_needed": 3
+  },
+  "results": {
+    "resemblance": {
+      "2022": {
+        "n": 2974,
+        "events": 78,
+        "auc": 0.75,
+        "brier_skill": -0.1873,
+        "ece": 0.0437,
+        "mean_chance": 0.0699,
+        "repeat_events": 9
+      },
+      "2023": {
+        "n": 2974,
+        "events": 87,
+        "auc": 0.7449,
+        "brier_skill": -0.3132,
+        "ece": 0.0639,
+        "mean_chance": 0.0932,
+        "repeat_events": 18
+      },
+      "2024": {
+        "n": 2974,
+        "events": 91,
+        "auc": 0.7479,
+        "brier_skill": -0.4724,
+        "ece": 0.0858,
+        "mean_chance": 0.1164,
+        "repeat_events": 25
+      },
+      "2025": {
+        "n": 2974,
+        "events": 79,
+        "auc": 0.7512,
+        "brier_skill": -0.8989,
+        "ece": 0.1119,
+        "mean_chance": 0.1385,
+        "repeat_events": 35
+      }
+    },
+    "forward_pool": {
+      "2022": {
+        "n": 2974,
+        "events": 78,
+        "auc": 0.7512,
+        "brier_skill": 0.0103,
+        "ece": 0.0117,
+        "mean_chance": 0.0154,
+        "repeat_events": 9
+      },
+      "2023": {
+        "n": 2974,
+        "events": 87,
+        "auc": 0.7341,
+        "brier_skill": -0.0027,
+        "ece": 0.0056,
+        "mean_chance": 0.0282,
+        "repeat_events": 18
+      },
+      "2024": {
+        "n": 2974,
+        "events": 91,
+        "auc": 0.7355,
+        "brier_skill": 0.0074,
+        "ece": 0.0045,
+        "mean_chance": 0.0351,
+        "repeat_events": 25
+      },
+      "2025": {
+        "n": 2974,
+        "events": 79,
+        "auc": 0.7652,
+        "brier_skill": -0.0028,
+        "ece": 0.0107,
+        "mean_chance": 0.0373,
+        "repeat_events": 35
+      }
+    },
+    "forward_prior": {
+      "2022": {
+        "n": 2974,
+        "events": 78,
+        "auc": 0.7369,
+        "brier_skill": 0.0018,
+        "ece": 0.0121,
+        "mean_chance": 0.016,
+        "repeat_events": 9
+      },
+      "2023": {
+        "n": 2974,
+        "events": 87,
+        "auc": 0.7246,
+        "brier_skill": -0.0013,
+        "ece": 0.0069,
+        "mean_chance": 0.0287,
+        "repeat_events": 18
+      },
+      "2024": {
+        "n": 2974,
+        "events": 91,
+        "auc": 0.7376,
+        "brier_skill": 0.0183,
+        "ece": 0.0056,
+        "mean_chance": 0.0359,
+        "repeat_events": 25
+      },
+      "2025": {
+        "n": 2974,
+        "events": 79,
+        "auc": 0.7785,
+        "brier_skill": 0.0057,
+        "ece": 0.0113,
+        "mean_chance": 0.0379,
+        "repeat_events": 35
+      }
+    }
+  },
+  "verdicts": {
+    "resemblance": {
+      "median_auc": 0.749,
+      "median_brier_skill": -0.3928
+    },
+    "forward_pool": {
+      "median_auc": 0.7433,
+      "median_brier_skill": 0.0024
+    },
+    "forward_prior": {
+      "median_auc": 0.7372,
+      "median_brier_skill": 0.0037
+    }
+  },
+  "forward_prior_wins": {
+    "resemblance": 1,
+    "forward_pool": 1
+  },
+  "passes": false,
+  "frame_note": "2974 counties (those with no undated severe rule)"
+}

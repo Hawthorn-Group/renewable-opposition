@@ -1,0 +1,18 @@
+{
+  "_comment": [
+    "Project dates (scripts/project_dates.py, docs/project_dates.md): when each contested project was proposed and when its outcome was decided, read in documents (Build-Out goal R3).",
+    "An outcome-reader drafts and a blind-reviewer reads the same card; project_dates.py apply writes data/review/project_date_resolutions.csv only for the parts both agree on.",
+    "Proposed dates agree when they lie within proposed_tolerance_days of each other: each is a date by which the project was public, so the earlier one is written.",
+    "Decision dates agree when both readings name the same decision and their dates lie within decision_tolerance_days; the earlier, or the more precise when they share a month, is written.",
+    "Only a month or a day counts as a date here: a bare year cannot place a project before or after a county's ban passed in the same year.",
+    "Nothing here names a place or a technology: a new state or technology needs no change here."
+  ],
+  "per_run": 8,
+  "skip_days": 14,
+  "proposed_tolerance_days": 365,
+  "decision_tolerance_days": 31,
+  "proposed_events": ["application_filed", "public_announcement", "hearing_notice", "interconnection_request", "lease_or_option_reported", "state_siting_filing", "news_first_report", "other"],
+  "decision_events": ["permit_denied", "permit_approved", "rezoning_denied", "rezoning_approved", "application_withdrawn", "project_cancelled", "state_siting_decision", "court_ruling", "construction_started", "commercial_operation", "other"],
+  "decision_statuses": ["blocked", "advanced", "restricted", "pending", "unclear"],
+  "source_kinds": ["official", "minutes", "filing", "court_record", "developer", "news", "queue"]
+}

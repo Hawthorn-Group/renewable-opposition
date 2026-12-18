@@ -206,6 +206,12 @@ the `record-editor` appends the agreed date to `date_resolutions.csv`. The
 next build lays it on the instrument's undated rows and never replaces a date
 the source gave.
 
+**Project dates** (`/date-projects`, `docs/project_dates.md`): an
+`outcome-reader` reads when a contested project was proposed and when its
+outcome was decided, from a `project_dates.py card`; a `blind-reviewer` reads
+the same card; `project_dates.py apply` writes the parts both agree on to
+`project_date_resolutions.csv`.
+
 **Triage** (`/triage-leads`): `lead-triager` drafts decisions for a batch. A
 lead it read and filled gets a `blind-reviewer` triage from
 `blind-row lead`; agreement makes it `confirmed`, disagreement
@@ -239,6 +245,12 @@ one category from the published data; a `county-analyst` per scope writes a
 pattern brief under `deliverables/state_briefs/`, and the `copy-editor`
 checks every figure against its file. Nothing is read from `data/review/` or
 `data/model/`.
+
+**Rotation** (`docs/AGENT_ROTATION.md`): a scheduled routine runs the
+commands above on a timetable. `config/agent_rotation.json` gives each one a
+batch and a frequency, `agent_rotation.py due` names the lanes due today, and
+the run follows each command as written. It logs each lane in
+`data/review/agent_rotation_log.csv`.
 
 **Every pipeline ends the same way**: commit, then the `qc-auditor`
 (`/qc-branch`), then push only on PASS or PASS WITH WARNINGS, with the

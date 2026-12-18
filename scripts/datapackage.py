@@ -40,6 +40,10 @@ SOURCES = {
 RESOURCES = {
     "restrictions": ("Local and state laws that constrain renewable deployment, one row per technology "
                      "of one instrument.", ["sabin", "moratorium_nation", "nrel", "review"]),
+    "ended_restrictions": ("Local restrictions that were enacted and no longer apply (lifted, expired, replaced or "
+                           "rescinded), one row per technology of one instrument, scored as they stood while in "
+                           "force. Not counted as in force anywhere; the Renewable Headwind Model's labels read "
+                           "them to date a county's first severe rule.", ["sabin", "moratorium_nation", "review"]),
     "contested_projects": ("Project-level opposition, one row per technology of one project, with the "
                            "plant the project matches in the federal inventories.",
                            ["sabin", "review", "facilities"]),
@@ -62,9 +66,42 @@ RESOURCES = {
                          "wind and storage, quoted from a published record's text, one row per vote "
                          "(scripts/local_body_votes.py, docs/local_body_votes.md). A county with no row may "
                          "still have voted.", ["sabin", "moratorium_nation", "review"]),
+    "opposition_groups": ("Opposition groups named in the records, one row per group, with when it was first and "
+                          "last on record, how many counties and states it appears in, and its public links "
+                          "(scripts/opposition_groups.py). Groups named on data center records come from the "
+                          "data-centers repository's opposition records.", ["sabin", "review"]),
+    "opposition_groups_county": ("Opposition groups by county and tier, one row per county, group and tier: 1 named "
+                                 "on a record in the county, 2 opposed the same developer elsewhere, 3 active in a "
+                                 "bordering county, 4 opposed another kind of development (data centers) in the "
+                                 "county (scripts/opposition_groups.py). known_from is the date the group first "
+                                 "entered that tier.", ["sabin", "review"]),
 }
 
 DESCRIPTIONS = {
+    "group_id": "Stable id of one opposition group (grp_ and a hash of its name key).",
+    "group_name": "The group's name as the records give it.",
+    "group_type": "The kind of group when a record states it; empty otherwise.",
+    "first_recorded": "Date of the first record that names the group (day, month or year, as recorded).",
+    "last_recorded": "Date of the latest record that names the group.",
+    "n_records": "Records that name the group.",
+    "n_counties": "Counties where a record names the group.",
+    "n_states": "States where a record names the group.",
+    "max_petition_signatures": "The most signatures any record reports for the group's petitions; empty when none.",
+    "signatures_date": "Date of the record that reports max_petition_signatures.",
+    "signatures_source": "URL of the record that reports max_petition_signatures.",
+    "facebook": "The group's public Facebook page or group, when a record links it.",
+    "website": "The group's website, when a record links it.",
+    "instagram": "The group's Instagram account, when a record links it.",
+    "petition_url": "The group's petition, when a record links it.",
+    "industries": "renewables, data_center or both: the kinds of development the group opposed on record.",
+    "fips": "Five-digit county FIPS code.",
+    "tier": "1 named on a record in the county; 2 opposed the same developer elsewhere; 3 active in a bordering county; 4 opposed another kind of development in the county.",
+    "tier_label": "The tier in words: Same county, Same company, Next door or Other development.",
+    "basis": "What put the group in the tier: the project, the company or the neighboring county.",
+    "matched_on": "For tier 2, the developer name the match rests on; empty otherwise.",
+    "known_from": "Date of the first record that put the group in this tier for this county.",
+    "known_from_source": "URL of that record.",
+    "industry": "renewables or data_center: the kind of record behind the row.",
     "brief_row_id": "<fips>:<part>:<position>; one county brief bullet or section line.",
     "part": "headline for a top-of-page bullet, else the page section the line opens.",
     "position": "The bullet's order in the headline; 1 for a section line.",
@@ -166,6 +203,8 @@ DESCRIPTIONS = {
     "extensions": "Temporary instruments: how many extensions the record describes (distinct dates on which one "
                   "was made, at least 1 when the status is extended). A floor, not a full history.",
     "last_extended_on": "The latest date on which the record says the instrument was extended or renewed.",
+    "ended_status": ("ended_restrictions only: how the instrument stopped applying, in its source's word "
+                     "(expired, lifted, replaced or rescinded; a status reading's lifted or expired)."),
     "months_in_force": "Months from the enactment date to the build date, or to ends_on when that has passed.",
     "drafting": "Temporary instruments: active when the record says the government is drafting or studying the "
                 "rules the pause waits for, adopted when it says they were adopted.",
