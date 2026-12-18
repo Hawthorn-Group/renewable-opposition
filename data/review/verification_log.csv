@@ -1520,3 +1520,51 @@ date,queue,key,outcome,note
 2026-12-18,date,mn:ny-putnam-valley-2024,written,"date_enacted 2024-07-10: https://ecode360.com/PU0242/laws/LF2088546.pdf (opened); signed agent:instrument-reader-3 (Claude Code, 2026-12-18) + agent:blind-reviewer-3 (Claude Code, 2026-12-18)."
 2026-12-18,date,mn:ny-port-chester-undated,written,"date_enacted 2024-01-16: https://www.ecode360.com/PO0100/laws/LF1958134.pdf (opened); signed agent:instrument-reader-4 (Claude Code, 2026-12-18) + agent:blind-reviewer-4 (Claude Code, 2026-12-18)."
 2026-12-18,date,mn:mi-wales-township-undated,written,"date_enacted 2024-02-06: https://www.walestownship.org/wp-content/uploads/2024/04/FEB-6-2024-BRD-MINUTES-.docx (opened); signed agent:instrument-reader-5 (Claude Code, 2026-12-18) + agent:blind-reviewer-5 (Claude Code, 2026-12-18)."
+2026-12-18,queue_match,REC-0015,written,same_project miso:j1437
+2026-12-18,queue_match,REC-0012,nothing_found,Read the Cochise County Planning and Zoning staff presentation for docket SU24-07 (2024-09-11): applicants Westland Resources and Horus Energy AZ 1 LL
+2026-12-18,queue_match,S26P-4417,nothing_found,Read the Pinal Post story syndicated by Rose Law Group Reporter (January 2026): Silver King Energy Center (formerly Silver King Solar and Storage) is 
+2026-12-18,queue_match,S26P-3914,nothing_found,"Read the Clean Energy Authority story (2011-07-19, now at solarusa.org): Tessera Solar ended its bid for a concentrating solar plant in the San Luis V"
+2026-12-18,queue_match,S26P-3938,nothing_found,"Read the Iowa Court of Appeals opinion (filed 2024-06-05): in 2021 owners of 750 acres in Linn County leased them to Coggon Solar, LLC, which applied "
+2026-12-18,queue_match,S26P-3944,nothing_found,Read KMA Land stories: Invenergy's Shenandoah Hills Wind Project straddles the Fremont-Page County line south of Shenandoah; after a November settleme
+2026-12-18,queue_match,S26P-3958,nothing_found,"Read WCIA, News-Gazette, Illinois Newsroom and Power Technology: Apex Clean Energy's Goose Creek Wind (renamed Prosperity Wind) is a 300 MW wind proje"
+2026-12-18,queue_match,S26P-3960,nothing_found,"Read T&D World (2017-07-14): MISO filed with FERC a generator interconnection agreement among Broadlands Wind Farm LLC, Ameren and MISO for Project No"
+2026-12-18,queue_match,S26P-3968,nothing_found,"Shaw Local (2024-11-22) names Acciona Energy as the developer of the solar proposal in Custer and Reed townships, the largest submitted to the Will Co"
+2026-12-18,queue_match,S26P-3972,nothing_found,"The Carina Solar conditional use application (third submittal, February 2024) describes a 100 MW AC solar project by Carina Solar, LLC, a subsidiary o"
+2026-12-18,queue_match,S26P-3973,nothing_found,Banner Graphic reports describe Cold Spring Solar Farm as a 200 MW project in Russell Township by developer Tenaska and owner Arevon Energy (petitione
+2026-12-18,queue_match,S26P-4393,written,different_project
+2026-12-18,queue_match,S26P-3977,nothing_found,"WFIE (14 News, 2021-02-26) reports that Arevon Energy Management and Tenaska are developing the 280 MW Gibson Solar Project near Princeton, with NIPSC"
+2026-12-18,queue_match,S26P-3982,nothing_found,"The IURC NIPSCO resource report lists Jordan Creek Wind, 400 MW, Benton and Warren counties, 2020, complete; the Applied Economics Clinic page confirm"
+2026-12-18,queue_match,S26P-3990,nothing_found,"The Bartholomew County BZA minutes of 2024-07-22 record case BDS-2024-009, a conditional use request by Swallowtail Solar, LLC (Arevon Energy, Inc.); "
+2026-12-18,queue_match,S26P-3991,nothing_found,Invenergy's project page describes the Tamarack Solar Energy Center as a proposed 150 MW solar facility in Marshall County. Giant FM's report of the 2
+2026-12-18,queue_match,S26P-3995,nothing_found,Read the Kansas Court of Appeals opinion (kscourts.gov 119073.pdf): Invenergy filed zoning and conditional use applications in 2016 for the 65-turbine
+2026-12-18,queue_match,S26P-4002,written,same_project spp:gen-2017-009
+2026-12-18,queue_match,REC-0154,nothing_found,"Read the Louisiana Third Circuit opinion (FindLaw 219220): in July 2024 Cajun Crossroads Energy Center, LLC, Crescent Coast Energy Center, LLC and Ced"
+2026-12-18,queue_match,REC-0191,nothing_found,"The Daily Hampshire Gazette (November 23, 2021) says Amp Energy withdrew an 11 MW project on about 100 acres off Shutesbury Road in Amherst, on W.D. C"
+2026-12-18,queue_match,S26P-4018,written,different_project
+2026-12-18,queue_match,S26P-4028,not_read,"The card's resolution source, a May 4, 2013 Boston Globe article, could not be read. A web search found only the 1.87 MW Heliovaas array at 265 North "
+2026-12-18,queue_match,REC-0179,written,different_project
+2026-12-18,queue_match,REC-0181,nothing_found,"Maryland Matters (August 28, 2019) says the Georgetown University array is the Shugart Valley project by Origis Energy near Nanjemoy, denied a wetland"
+2026-12-18,queue_match,S26P-4044,not_read,"No document read ties the Bowers Wind Project (Champlain Wind, 48 MW, Carroll Plantation and Kossuth Township) to ISO-NE queue 327 or 476. Search resu"
+2026-12-18,queue_match,S26P-4061,written,same_project miso:j538
+2026-12-18,queue_match,S26P-4064,not_read,"The Tri-City Times article (https://tricitytimes-online.com/2022/06/16/solar-permit-denied/, read) says Orion Renewable Energy sought a 100 MW solar p"
+2026-12-18,queue_match,S26P-4066,not_read,"Pages read (WNMU, October 2018) say Heritage Sustainable Energy built the 14-turbine Garden Wind Farm Phase I north of the Village of Garden in 2012. "
+2026-12-18,queue_match,S26P-4085,not_read,"The WEMU interview (December 11, 2024, read) describes the White Tail Solar Project as a 120 MW solar farm by Ranger Power in Augusta and York Townshi"
+2026-12-18,queue_match,REC-0219,not_read,"The REVE article (October 31, 2011, read) says Exergy’s 18-turbine, 36 MW Big Blue Wind Farm in Faribault County was about to begin construction. It n"
+2026-12-18,queue_match,S26P-4367,written,same_project miso:j1846
+2026-12-18,queue_match,REC-0221,not_read,The AP story on KSL (read) says NextEra subsidiary Marshall Solar was building a 62 MW solar project on 355 acres near Marshall in Lyon County with Xc
+2026-12-18,queue_match,REC-0224,not_read,"No document read ties Soul City Solar (Apex Clean Energy, 396 MW solar with 70 MW storage, Hinds County near Raymond and Bolton) to MISO J2173 or rule"
+2026-12-18,queue_match,REC-0318,nothing_found,"Searched for China Grove Solar (Cooperative Solar LLC, 65 MW on 428 acres in western Rowan County) with the Duke queue number 65312, an NCUC docket an"
+2026-12-18,queue_match,REC-0329,nothing_found,"Searched for Brady Wind (Brady Wind LLC, formerly Dickinson Wind LLC, NextEra, 150 MW and up to 87 turbines in Stark County) with the WAPA queue numbe"
+2026-12-18,queue_match,REC-0330,written,same_project spp:gen-2016-151
+2026-12-18,queue_match,REC-0332,nothing_found,"Searched for Charlie Creek Wind Farm (Orion Renewable Energy Group, 383 MW and 114 turbines in northeast Billings County) with SPP GEN-2014-004IS and "
+2026-12-18,queue_match,REC-0333,written,different_project
+2026-12-18,queue_match,REC-0335,written,same_project miso:j1187
+2026-12-18,queue_match,S26P-4120,nothing_found,"Searched for Platteview Solar (AES with an OPPD power purchase agreement, 81 MW on about 500 acres near Yutan in Saunders County) with SPP GEN-2020-00"
+2026-12-18,queue_match,con_bd52357a27,not_read,"The NHPR article of 2014-10-29 (read) says Berlin approved the Jericho Mountain project and later expanded it from three to five turbines, a 14 MW win"
+2026-12-18,queue_match,REC-0272,not_read,"The NHPR article of 2014-05-27 (read) says Iberdrola stopped development of Wild Meadows, a 23-turbine wind farm proposed for Alexandria and Danbury, "
+2026-12-18,queue_match,REC-0282,written,different_project
+2026-12-18,queue_match,REC-0256,nothing_found,Searched for Battle Born Solar's interconnection and for LADWP request Q88. The Permitting Dashboard page (read) gives the project as 850 MW and says 
+2026-12-18,queue_match,S26P-4141,nothing_found,Searched for Battle Born Solar's interconnection and for LADWP request Q88. The Permitting Dashboard page (read) gives the project as 850 MW and says 
+2026-12-18,queue_match,S26P-4154,written,different_project
+2026-12-18,queue_match,S26P-4173,written,same_project nyiso:468
+2026-12-18,queue_match,S26P-4185,written,different_project
