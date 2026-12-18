@@ -246,6 +246,12 @@ pattern brief under `deliverables/state_briefs/`, and the `copy-editor`
 checks every figure against its file. Nothing is read from `data/review/` or
 `data/model/`.
 
+**Rotation** (`docs/AGENT_ROTATION.md`): a scheduled routine runs the
+commands above on a timetable. `config/agent_rotation.json` gives each one a
+batch and a frequency, `agent_rotation.py due` names the lanes due today, and
+the run follows each command as written. It logs each lane in
+`data/review/agent_rotation_log.csv`.
+
 **Every pipeline ends the same way**: commit, then the `qc-auditor`
 (`/qc-branch`), then push only on PASS or PASS WITH WARNINGS, with the
 report's findings in the pull request description. Merging stays the human
