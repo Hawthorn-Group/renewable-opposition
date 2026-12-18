@@ -18,7 +18,7 @@ A project model needs two dates for each contested project:
 
 Only a month or a day counts as a date. A bare year cannot place a project before or after a ban passed in the same year. A queue withdrawal or operation date is kept beside the project as a bound (`queue_last_withdrawn_date`, `queue_first_operational_date`), never as a decision date. No date is ever inferred.
 
-A project is flagged (`flag`) when its decision date falls before its proposal date, when a reading found a decision in the other direction from the published outcome, or when the published decision date and a reading's differ by more than two months. Models leave a flagged project out until a fresh reading settles it.
+A project is flagged (`flag`) when its decision date falls before its proposal date, when a reading found a decision in the other direction from the published outcome, or when the published decision date and a reading's differ by more than two months. A project whose decision date falls before its proposal date is left out of the models; the other flags are prompts for a fresh reading.
 
 ## The reading
 

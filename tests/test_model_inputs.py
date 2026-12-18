@@ -319,14 +319,19 @@ def test_other_county_technology_or_size_weakens_or_drops_the_match():
     assert qm.match_rows([contested()], by_state(queued(state="NV"))) == []
 
 
-def test_unnamed_requests_are_never_candidates(tmp_path):
+def test_unnamed_requests_load_with_no_name_and_are_never_strong(tmp_path):
     path = tmp_path / "q.csv"
     fields = ["queue_project_id", "project_name", "state", "county_fips", "technology", "capacity_mw"]
     qm.write_csv(path, [{"queue_project_id": "a", "project_name": "", "state": "CA", "county_fips": "06089",
                          "technology": "wind", "capacity_mw": "216"},
                         {"queue_project_id": "b", "project_name": "Solar 1", "state": "CA",
                          "county_fips": "06089", "technology": "solar", "capacity_mw": "5"}], fields)
-    assert qm.load(path) == {}
+    loaded = qm.load(path)["CA"]
+    assert [r["queue_project_id"] for r in loaded] == ["a", "b"] and not any(r["_core"] for r in loaded)
+    project = {"project_name": "Oak Creek Wind", "technology": "wind", "capacity_mw": "216", "state": "CA",
+               "county_fips_all": "06089"}
+    found = qm.candidates(project, {"CA": loaded}, unnamed_max=3)
+    assert not found["strong"] and [r["queue_project_id"] for r, _ in found["possible"]] == ["a"]
 
 
 @pytest.mark.parametrize("outcome,status,flag", [

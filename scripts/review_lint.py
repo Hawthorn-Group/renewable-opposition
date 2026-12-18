@@ -83,7 +83,7 @@ from examination_batch import RESULTS as EXAM_RESULTS  # noqa: E402
 from verification_batch import LOG_OUTCOMES, QUEUES  # noqa: E402
 
 # Queues that log their readings here without a verification_batch worklist.
-LOG_QUEUES = tuple(QUEUES) + ("discovery",)
+LOG_QUEUES = tuple(QUEUES) + ("discovery", "project_date")
 
 LAYERS = ROOT / "config" / "layers.json"
 EMDASH = "—"

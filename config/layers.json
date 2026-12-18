@@ -83,6 +83,11 @@
       "reason": "Each contested project's proposal date (the earliest of its first Queued Up request and an agreed reading) and decision date (the published resolution date, else an agreed reading), at month or day precision, so project models read only conditions known when a project was proposed (docs/project_dates.md, R3). Internal."
     },
     "data/reference/project_dates_report.md": {"layer": "derived", "writers": ["scripts/project_dates.py"]},
+    "data/reference/project_universe.csv": {
+      "layer": "derived", "writers": ["scripts/project_universe.py"],
+      "reason": "Every Queued Up request with a county, every EIA-860M plant no request stands for, and every contested project matched to neither, with the contested ones marked, so project models see the projects that went through without a recorded fight (docs/project_universe.md, R3). Internal."
+    },
+    "data/reference/project_universe_report.md": {"layer": "derived", "writers": ["scripts/project_universe.py"]},
     "data/model/county_restriction_scores.csv": {
       "layer": "derived", "writers": ["scripts/county_restriction_model.py"],
       "reason": "Internal Renewable Headwind Model output (county part) under config/county_model_registration.json; no page, report or headline figure reads it."

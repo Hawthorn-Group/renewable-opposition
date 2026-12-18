@@ -146,7 +146,7 @@ jobs:
         run: python -m pytest -q tests/test_model_inputs.py tests/test_county_model.py tests/test_headwind_model.py tests/test_headwind_inputs.py tests/test_headwind_search.py tests/test_model_program.py tests/test_improvement_scorecard.py tests/test_headwind_forward.py tests/test_headwind_promotion.py tests/test_headwind_screen.py tests/test_project_outcome_model.py tests/test_landmark_model.py tests/test_trigger_backtest.py tests/test_survival_model.py
 
       - name: Fetch
-        run: python scripts/run_pipeline.py refresh --only fetch_county_covariates --only fetch_queued_up --only fetch_headwind_bea_income --only fetch_headwind_fhfa_hpi --only fetch_headwind_saipe --only fetch_headwind_cbp --only fetch_headwind_nass_census --only build_headwind_local_govts --only build_headwind_opposition --only queue_matches --only project_dates --only county_labels --only county_restriction_model --only headwind_history --only headwind_model --only project_outcome_model --only landmark_model --only trigger_backtest --only survival_model --only headwind_compare --only headwind_search --only headwind_forward --only headwind_promotion --only model_vintage --only model_scorecard --only improvement_scorecard --skip-build --summary "$GITHUB_STEP_SUMMARY"
+        run: python scripts/run_pipeline.py refresh --only fetch_county_covariates --only fetch_queued_up --only fetch_headwind_bea_income --only fetch_headwind_fhfa_hpi --only fetch_headwind_saipe --only fetch_headwind_cbp --only fetch_headwind_nass_census --only build_headwind_local_govts --only build_headwind_opposition --only queue_matches --only project_dates --only project_universe --only county_labels --only county_restriction_model --only headwind_history --only headwind_model --only project_outcome_model --only landmark_model --only trigger_backtest --only survival_model --only headwind_compare --only headwind_search --only headwind_forward --only headwind_promotion --only model_vintage --only model_scorecard --only improvement_scorecard --skip-build --summary "$GITHUB_STEP_SUMMARY"
 
       - name: Branch run reproduces the committed files
         if: github.ref != 'refs/heads/main'
@@ -160,7 +160,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/reference/county_covariates.csv data/reference/county_covariates_manifest.csv data/reference/county_covariates_catalog.json data/reference/queue_projects.csv data/reference/queued_up_manifest.csv data/reference/queue_matches.csv data/reference/queue_matches_report.md data/review/queue_match_worklist.csv data/reference/project_dates.csv data/reference/project_dates_report.md data/review/project_date_worklist.csv data/reference/headwind_inputs/ data/model/
+          git add data/reference/county_covariates.csv data/reference/county_covariates_manifest.csv data/reference/county_covariates_catalog.json data/reference/queue_projects.csv data/reference/queued_up_manifest.csv data/reference/queue_matches.csv data/reference/queue_matches_report.md data/review/queue_match_worklist.csv data/reference/project_dates.csv data/reference/project_dates_report.md data/review/project_date_worklist.csv data/reference/project_universe.csv data/reference/project_universe_report.md data/reference/headwind_inputs/ data/model/
           git diff --cached --quiet && exit 0
           git commit -m "Fetch model inputs"
           # Another workflow may have moved the branch since checkout. Rebase
