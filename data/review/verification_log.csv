@@ -1728,3 +1728,43 @@ date,queue,key,outcome,note
 2026-12-18,project_date,con_caf052ae6c,not_read,"both readings must have read a document; signed agent:outcome-reader-84 (Claude Code, 2026-12-18) + agent:blind-reviewer-84 (Claude Code, 2026-12-18)."
 2026-12-18,project_date,con_d22367e571,not_read,"both readings must have read a document; signed agent:outcome-reader-84 (Claude Code, 2026-12-18) + agent:blind-reviewer-84 (Claude Code, 2026-12-18)."
 2026-12-18,project_date,con_98fac8819a,not_read,"both readings must have read a document; signed agent:outcome-reader-84 (Claude Code, 2026-12-18) + agent:blind-reviewer-84 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_b25d14711e,disputed,"decision_date: draft 2011-03, review 2015-09; signed agent:outcome-reader-90 (Claude Code, 2026-12-18) + agent:blind-reviewer-90 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_967e24d307,written,decision advanced 2021-02-16; signed agent:outcome-reader-90 + agent:blind-reviewer-90.
+2026-12-18,project_date,con_bbd76e2b0f,written,"decision pending; not agreed: proposed_date: draft none, review 2020-12-01; signed agent:outcome-reader-90 + agent:blind-reviewer-90."
+2026-12-18,project_date,con_81b69c18cb,written,decision blocked 2017-12; signed agent:outcome-reader-90 + agent:blind-reviewer-90.
+2026-12-18,project_date,con_fcb9982674,written,decision blocked 2024-02; signed agent:outcome-reader-90 + agent:blind-reviewer-90.
+2026-12-18,project_date,con_2df51f90da,written,decision advanced 2024-03-14; signed agent:outcome-reader-90 + agent:blind-reviewer-90.
+2026-12-18,project_date,con_5d1114d5c5,written,decision blocked 2025-08-18; signed agent:outcome-reader-90 + agent:blind-reviewer-90.
+2026-12-18,project_date,con_81104a412a,written,decision blocked 2025-03-11; signed agent:outcome-reader-90 + agent:blind-reviewer-90.
+2026-12-18,project_date,con_a88c0fef67,written,decision blocked 2024-05; signed agent:outcome-reader-91 + agent:blind-reviewer-91.
+2026-12-18,project_date,con_309b5aae14,written,decision blocked 2024-09-19; signed agent:outcome-reader-91 + agent:blind-reviewer-91.
+2026-12-18,project_date,con_74592f9013,written,decision blocked 2023-12; signed agent:outcome-reader-91 + agent:blind-reviewer-91.
+2026-12-18,project_date,con_bce225d473,written,decision blocked 2025-04-17; signed agent:outcome-reader-91 + agent:blind-reviewer-91.
+2026-12-18,project_date,con_f7fd9b6bfe,written,decision advanced 2016-12; signed agent:outcome-reader-91 + agent:blind-reviewer-91.
+2026-12-18,project_date,con_f8379528ac,written,"decision advanced 2025-11-13; not agreed: proposed_date: draft 2025-10-06, review none; signed agent:outcome-reader-91 + agent:blind-reviewer-91."
+2026-12-18,project_date,con_e7913e7fe3,written,decision advanced 2025-08-14; signed agent:outcome-reader-91 + agent:blind-reviewer-91.
+2026-12-18,project_date,con_ec4c3d512b,disputed,"proposed_date: draft 2021-02-24, review none; decision_status: draft unclear, review restricted; signed agent:outcome-reader-91 (Claude Code, 2026-12-18) + agent:blind-reviewer-91 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_4f7ef7193c,disputed,"decision_date: draft 2023-12, review 2023-10-26; signed agent:outcome-reader-92 (Claude Code, 2026-12-18) + agent:blind-reviewer-92 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_2e3bea7d8f,written,decision pending; signed agent:outcome-reader-92 + agent:blind-reviewer-92.
+2026-12-18,project_date,con_6bda829f04,written,decision pending; signed agent:outcome-reader-92 + agent:blind-reviewer-92.
+2026-12-18,project_date,con_8bfc8a478c,written,decision blocked 2024-09; signed agent:outcome-reader-92 + agent:blind-reviewer-92.
+2026-12-18,project_date,con_6d6ae8b1d3,not_read,"both readings must have read a document; signed agent:outcome-reader-92 (Claude Code, 2026-12-18) + agent:blind-reviewer-92 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_bdcedbbcf1,not_read,"both readings must have read a document; signed agent:outcome-reader-92 (Claude Code, 2026-12-18) + agent:blind-reviewer-92 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_b34cb303b8,written,decision pending; signed agent:outcome-reader-92 + agent:blind-reviewer-92.
+2026-12-18,project_date,con_36203fc840,written,proposed 2024-11-19; decision pending; signed agent:outcome-reader-92 + agent:blind-reviewer-92.
+2026-12-18,project_date,con_d175be6f6e,written,proposed 2024-07-30; decision pending; signed agent:outcome-reader-93 + agent:blind-reviewer-93.
+2026-12-18,project_date,con_57b6ac5154,written,proposed 2011-07; decision blocked 2012-12-27; signed agent:outcome-reader-93 + agent:blind-reviewer-93.
+2026-12-18,project_date,con_3e3b105008,written,proposed 2019-02-14; decision advanced 2021-03-17; signed agent:outcome-reader-93 + agent:blind-reviewer-93.
+2026-12-18,project_date,con_1420851eb0,written,"decision pending; not agreed: proposed_date: draft none, review 2019-08-23; signed agent:outcome-reader-93 + agent:blind-reviewer-93."
+2026-12-18,project_date,con_2006ea65be,written,proposed 2022-01-19; decision advanced 2025-11-18; signed agent:outcome-reader-93 + agent:blind-reviewer-93.
+2026-12-18,project_date,con_9d2d4d4faa,written,"proposed 2024-02-27; not agreed: decision_status: draft unclear, review pending; signed agent:outcome-reader-93 + agent:blind-reviewer-93."
+2026-12-18,project_date,con_d111e97df9,written,proposed 2021-06; decision advanced 2022-11-10; signed agent:outcome-reader-93 + agent:blind-reviewer-93.
+2026-12-18,project_date,con_a4b18d7090,written,proposed 2018-09-11; decision pending; signed agent:outcome-reader-93 + agent:blind-reviewer-93.
+2026-12-18,project_date,con_aeefaf09ec,written,"proposed 2010-12-16; not agreed: decision_status: draft unclear, review advanced; signed agent:outcome-reader-94 + agent:blind-reviewer-94."
+2026-12-18,project_date,con_54a869efdc,disputed,"proposed_date: draft 2021-11-12, review 2018-10-19; decision_status: draft unclear, review pending; signed agent:outcome-reader-94 (Claude Code, 2026-12-18) + agent:blind-reviewer-94 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_2accbf3482,written,proposed 2018-06-09; decision advanced 2024-10-15; signed agent:outcome-reader-94 + agent:blind-reviewer-94.
+2026-12-18,project_date,con_0c57b822fa,disputed,"decision_status: draft pending, review blocked; signed agent:outcome-reader-94 (Claude Code, 2026-12-18) + agent:blind-reviewer-94 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_db0d3d4af8,written,"proposed 2022-10; not agreed: decision_status: draft unclear, review pending; signed agent:outcome-reader-94 + agent:blind-reviewer-94."
+2026-12-18,project_date,con_a81bac05c0,nothing_found,"both readings must have read a document; signed agent:outcome-reader-94 (Claude Code, 2026-12-18) + agent:blind-reviewer-94 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_532051ea65,written,proposed 2023-05-16; decision pending; signed agent:outcome-reader-94 + agent:blind-reviewer-94.
+2026-12-18,project_date,con_12fe3b9b18,written,"proposed 2010-10-08; not agreed: decision_date: draft 2014-09-15, review 2011-06-02; signed agent:outcome-reader-94 + agent:blind-reviewer-94."

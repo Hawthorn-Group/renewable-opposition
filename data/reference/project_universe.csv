@@ -991,8 +991,8 @@ q:miso:j894,queue_request,miso:j894,,,AR,05147,solar,45,2017-06-16,withdrawn,201
 q:spp:eras-2025-005,queue_request,spp:eras-2025-005,,,AR,05149,battery_storage;solar,150,2025-09-10,active,,,,,
 q:spp:gen-2024-335,queue_request,spp:gen-2024-335,,,AR,05149,battery_storage;solar,150,2025-03-01,withdrawn,,,,,
 c:con_3d6de038c4,contested_only,,,Black Mesa Pumped Storage Project,AZ,,battery_storage,6000,2021-10-05,,,,,con_3d6de038c4,blocked_confirmed
-c:con_36203fc840,contested_only,,,Lava Run Solar,AZ,04001,solar,450,,,,,,con_36203fc840,pending
-c:con_d175be6f6e,contested_only,,,Lava Run Wind,AZ,04001,wind,500,,,,,,con_d175be6f6e,pending
+c:con_36203fc840,contested_only,,,Lava Run Solar,AZ,04001,solar,450,2024-11-19,,,,,con_36203fc840,pending
+c:con_d175be6f6e,contested_only,,,Lava Run Wind,AZ,04001,wind,500,2024-07-30,,,,,con_d175be6f6e,pending
 eia:8223:operating,plant,,8223,Springerville,AZ,04001,solar,13.4,,operating,,,2001,,
 q:aps:q142,queue_request,aps:q142,,,AZ,04001,wind,99,2010-04-14,withdrawn,,,,,
 q:srp:q73,queue_request,srp:q73,,,AZ,04001,wind,500,2021-04-19,withdrawn,,,,,
@@ -2037,7 +2037,7 @@ q:caiso:841,queue_request,caiso:841,,HYDER SOLAR ENERGY PROJECT,AZ,04027,solar,2
 q:caiso:940,queue_request,caiso:940,,PALMAS C5,AZ,04027,solar,238,2012-04-02,withdrawn,2012-06-15,,,,
 c:con_db31bc839d,contested_only,,,Altamont Pass Wind Resource Area First-Generation Wind Farms,CA,,wind,,,,,,,con_db31bc839d,advanced_confirmed
 c:con_b8b2bb4b41,contested_only,,,Halus Power Wind Turbine,CA,06001,wind,,2012-02-28,,,,,con_b8b2bb4b41,blocked_unverified
-c:con_d111e97df9,contested_only,,,Grant Line Solar Project,CA,06001,solar,2,,,,,,con_d111e97df9,pending
+c:con_d111e97df9,contested_only,,,Grant Line Solar Project,CA,06001,solar,2,2021-06,,,,,con_d111e97df9,pending
 c:con_e0eca2525a,contested_only,,,SunWalker Solar Project,CA,06001,solar,,2016-04-20,,,,,con_e0eca2525a,blocked_unverified
 eia:10581:retired,plant,,10581,Altamont Power LLC,CA,06001,wind,28.7,,retired,,,2004,,
 eia:50534:retired,plant,,50534,Santa Clara (85C),CA,06001,wind,18,,retired,,,2016,,
@@ -2526,7 +2526,7 @@ q:caiso:1844,queue_request,caiso:1844,,KANOA SOLAR,CA,06021,battery_storage;sola
 q:caiso:642,queue_request,caiso:642,,THUNDERHILL SOLAR POWER,CA,06021,solar,20,2010-07-30,withdrawn,2012-07-09,,,,
 q:caiso:773,queue_request,caiso:773,,THUNDERHILL SOLAR POWER UNIT 2,CA,06021,solar,18,2011-03-31,withdrawn,2012-04-17,,,,
 c:con_7ed568f048,contested_only,,,Terra-Gen Wind Project,CA,06023,wind,,2018-05,,,,,con_7ed568f048,blocked_unverified
-c:con_a4b18d7090,contested_only,,,Humboldt Wind Energy Area,CA,06023,wind,,,,,,,con_a4b18d7090,pending
+c:con_a4b18d7090,contested_only,,,Humboldt Wind Energy Area,CA,06023,wind,,2018-09-11,,,,,con_a4b18d7090,pending
 eia:64766:operating,plant,,64766,Redwood Coast Airport Microgrid,CA,06023,battery_storage;solar,4.4,,operating,,,2021,,
 eia:67288:operating,plant,,67288,Foster Clean Power A,CA,06023,battery_storage;solar,4.3,,operating,,,2025,,
 eia:67859:operating,plant,,67859,Foster Clean Power B,CA,06023,battery_storage;solar,5.2,,operating,,,2025,,
@@ -2673,7 +2673,7 @@ q:ladwp:q09,queue_request,ladwp:q09,,,CA,06027,solar,200,2009-11-03,withdrawn,20
 q:ladwp:q20,queue_request,ladwp:q20,,,CA,06027,solar,138,2011-10-03,withdrawn,2015-04-01,,,,
 q:ladwp:q34,queue_request,ladwp:q34,,,CA,06027,solar,200,2012-10-10,withdrawn,,,,,
 q:ladwp:q56,queue_request,ladwp:q56,,,CA,06027,solar,300,2016-09-26,withdrawn,2018-07-05,,,,
-c:con_aeefaf09ec,contested_only,,,Jawbone Wind Energy,CA,06029,wind,339,,,,,,con_aeefaf09ec,needs_review
+c:con_aeefaf09ec,contested_only,,,Jawbone Wind Energy,CA,06029,wind,339,2010-12-16,,,,,con_aeefaf09ec,needs_review
 eia:10191:canceled_or_postponed,plant,,10191,Tehachapi Wind Resource I,CA,06029,wind,0.6,,canceled_or_postponed,,,,,
 eia:10191:operating,plant,,10191,Tehachapi Wind Resource I,CA,06029,wind,8.7,,operating,,,1984,,
 eia:10586:operating,plant,,10586,Cameron Ridge LLC,CA,06029,wind,59.6,,operating,,,1984,,
@@ -3994,7 +3994,7 @@ q:caiso:54789,queue_request,caiso:54789,,Angel Energy Center,CA,06053,battery_st
 q:caiso:645,queue_request,caiso:645,,MONTEREY SOLAR FARM (FKA BFO PV -09),CA,06053,solar,20,2010-08-19,withdrawn,2012-02-17,,,,
 q:caiso:733,queue_request,caiso:733,,MONTEREY WIND,CA,06053,wind,150,2011-03-31,withdrawn,2012-01-19,,,,
 q:caiso:877,queue_request,caiso:877,,CALIFORNIA FLATS SOLAR,CA,06053,battery_storage;solar,340,2012-04-02,operational,,2019-03-05,,,
-c:con_2accbf3482,contested_only,,,Napa Sanitation District Solar Farm,CA,06055,solar,25,,,,,,con_2accbf3482,pending
+c:con_2accbf3482,contested_only,,,Napa Sanitation District Solar Farm,CA,06055,solar,25,2018-06-09,,,,,con_2accbf3482,pending
 eia:58890:operating,plant,,58890,Beringer,CA,06055,solar,1.4,,operating,,,2009,,
 eia:61795:operating,plant,,61795,Pacific Union College BESS,CA,06055,battery_storage,1,,operating,,,2020,,
 eia:62687:operating,plant,,62687,American Canyon Solar,CA,06055,solar,3,,operating,,,2019,,
@@ -4340,7 +4340,7 @@ q:caiso:970,queue_request,caiso:970,,QUARTZ 3 SOLAR,CA,06065,solar,150,2013-04-3
 q:iid:gi-2021-145,queue_request,iid:gi-2021-145,,,CA,06065,battery_storage,125,2021-08-17,active,,,,,
 q:iid:gi-2022-153,queue_request,iid:gi-2022-153,,,CA,06065,battery_storage,100,2022-01-28,active,,,,,
 q:iid:gi-2022-163,queue_request,iid:gi-2022-163,,,CA,06065,battery_storage;solar,125,2022-09-12,active,,,,,
-c:con_2006ea65be,contested_only,,,Coyote Creek Agrivoltaics Farm,CA,06067,solar;battery_storage,300,,,,,,con_2006ea65be,pending
+c:con_2006ea65be,contested_only,,,Coyote Creek Agrivoltaics Farm,CA,06067,solar;battery_storage,300,2022-01-19,,,,,con_2006ea65be,pending
 eia:529:retired,plant,,529,Rancho Seco Solar,CA,06067,solar,2,,retired,,,2013,,
 eia:56875:operating,plant,,56875,Sacramento Soleil LLC,CA,06067,solar,1,,operating,,,2008,,
 eia:57506:operating,plant,,57506,FRV SI Transport Solar LP,CA,06067,solar,1,,operating,,,2010,,
@@ -4439,9 +4439,9 @@ q:caiso:534,queue_request,caiso:534,,PANOCHE VALLEY SOLAR FARM,CA,06069,solar,20
 q:caiso:54595,queue_request,caiso:54595,,Foothills,CA,06069,battery_storage;solar,207,2023-04-17,withdrawn,2024-12-02,,,,
 q:caiso:829,queue_request,caiso:829,,PV2 PANOCHE VALLEY SOLAR (AKA SGE PANOCHE VALLEY SOLAR),CA,06069,solar,140,2011-03-31,operational,,2018-11-26,,con_3f85f07642,advanced_confirmed
 c:con_0c57b822fa,contested_only,,,Silurian Valley Solar Development,CA,06071,solar,200,,,,,,con_0c57b822fa,pending
-c:con_57b6ac5154,contested_only,,,Black Lava Butte Wind Project,CA,06071,wind,,,,,,,con_57b6ac5154,needs_review
+c:con_57b6ac5154,contested_only,,,Black Lava Butte Wind Project,CA,06071,wind,,2011-07,,,,,con_57b6ac5154,needs_review
 c:con_781a588a97,contested_only,,,Resurgence Solar I & II Power Facility,CA,06071,solar;battery_storage,,2021-03-09,,,,,con_781a588a97,advanced_unverified
-c:con_9d2d4d4faa,contested_only,,,E-Group Solar,CA,06071,solar,50,,,,,,con_9d2d4d4faa,pending
+c:con_9d2d4d4faa,contested_only,,,E-Group Solar,CA,06071,solar,50,2024-02-27,,,,,con_9d2d4d4faa,pending
 c:con_afd750e368,contested_only,,,BMT Minneola Solar Project,CA,06071,solar,,2023-05-26,,,,,con_afd750e368,advanced_unverified
 c:con_cd831d7a6b,contested_only,,,Joshua Tree Solar Farm,CA,06071,solar,,2014-11,,,,,con_cd831d7a6b,advanced_unverified
 eia:10437:operating,plant,,10437,Sunray 2,CA,06071,solar,20,,operating,,,2017,,
@@ -4801,7 +4801,7 @@ q:ladwp:q84,queue_request,ladwp:q84,,,CA,06071,battery_storage,500,2021-10-18,ac
 q:ladwp:q92,queue_request,ladwp:q92,,,CA,06071,battery_storage;solar,1650,2022-06-20,active,,,,,
 q:wapa-dsw:2019-g42,queue_request,wapa-dsw:2019-g42,,,CA,06071,battery_storage;solar,160,2019-06-27,active,,,,,
 c:con_19e82c26b0,contested_only,,,"Shu’luuk Wind Project, a/k/a Kumeyaay II",CA,06073,wind,250,2011-05-20,,,,,con_19e82c26b0,blocked_unverified
-c:con_3e3b105008,contested_only,,,Boulder Brush Project,CA,06073,transmission,,,,,,,con_3e3b105008,pending
+c:con_3e3b105008,contested_only,,,Boulder Brush Project,CA,06073,transmission,,2019-02-14,,,,,con_3e3b105008,pending
 eia:50061:operating,plant,,50061,San Diego State University,CA,06073,solar,0.8,,operating,,,2009,,
 eia:55510:operating,plant,,55510,Border Hybrid Energy Center,CA,06073,battery_storage,54.1,,operating,,,2025,,
 eia:57584:retired,plant,,57584,University of California San Diego Hybri,CA,06073,battery_storage,2.5,,retired,,,2025,,
@@ -5910,7 +5910,7 @@ q:tsgt:gi-tc-2024-29,queue_request,tsgt:gi-tc-2024-29,,,CO,08063,wind,170,2024-0
 q:tsgt:ti-08-0204,queue_request,tsgt:ti-08-0204,,,CO,08063,wind,150,2008-02-04,operational,,2015-11-30,,,
 q:tsgt:ti-08-0502,queue_request,tsgt:ti-08-0502,,,CO,08063,wind,51,2008-05-02,operational,,2010-10-15,,,
 q:tsgt:ti-17-0224,queue_request,tsgt:ti-17-0224,,,CO,08063,wind,104,2017-02-24,operational,,2020-09-02,,,
-c:con_db0d3d4af8,contested_only,,,Hesperus Solar Project,CO,08067,solar,155,,,,,,con_db0d3d4af8,pending
+c:con_db0d3d4af8,contested_only,,,Hesperus Solar Project,CO,08067,solar,155,2022-10,,,,,con_db0d3d4af8,pending
 eia:67952:operating,plant,,67952,LPEA Sunnyside Solar 1 Facility,CO,08067,solar,1.7,,operating,,,2024,,
 q:tsgt:ti-19-0227,queue_request,tsgt:ti-19-0227,,,CO,08067,battery_storage;solar,310,2021-03-15,suspended,,,,,
 eia:57141:operating,plant,,57141,CO- CSU- Fort Collins,CO,08069,solar,1.9,,operating,,,2009,,
@@ -6296,7 +6296,7 @@ q:psco:gi-2010-14,queue_request,psco:gi-2010-14,,,CO,08109,solar,20,2010-10-26,w
 q:psco:gi-2016-26,queue_request,psco:gi-2016-26,,,CO,08109,solar,50,2016-10-11,withdrawn,2020-02-24,,,,
 q:psco:gi-2023-11,queue_request,psco:gi-2023-11,,,CO,08109,battery_storage;solar,170,2023-05-22,withdrawn,2023-09-27,,,,
 q:psco:gi-2024-11,queue_request,psco:gi-2024-11,,,CO,08109,battery_storage;solar,170,2024-05-17,active,,,,,
-c:con_532051ea65,contested_only,,,Wright’s Mesa Solar Project,CO,08113,solar,110,,,,,,con_532051ea65,needs_review
+c:con_532051ea65,contested_only,,,Wright’s Mesa Solar Project,CO,08113,solar,110,2023-05-16,,,,,con_532051ea65,needs_review
 q:psco:gi-2008-13,queue_request,psco:gi-2008-13,,,CO,08115,wind,400,2008-07-24,withdrawn,2020-10-23,,,,
 q:psco:gi-2008-14,queue_request,psco:gi-2008-14,,,CO,08115,wind,400,2008-07-24,withdrawn,2009-11-16,,,,
 q:psco:gi-2008-8,queue_request,psco:gi-2008-8,,,CO,08115,wind,400,2008-06-23,withdrawn,2012-07-02,,,,
@@ -6412,7 +6412,7 @@ q:psco:5rsc-2024-29,queue_request,psco:5rsc-2024-29,,,CO,08125,wind,553.5,2024-0
 q:tsgt:gi-cs-2025-29,queue_request,tsgt:gi-cs-2025-29,,,CO,08125,battery_storage;solar;wind,300,2025-10-06,active,,,,,
 q:tsgt:gi-tc-2024-09,queue_request,tsgt:gi-tc-2024-09,,,CO,08125,solar,199,2023-05-26,active,,,,,
 q:tsgt:gi-tc-2024-12,queue_request,tsgt:gi-tc-2024-12,,,CO,08125,wind,170,2024-05-21,active,,,,,
-c:con_12fe3b9b18,contested_only,,,Connecticut Wind Colebrook Project,CT,,wind,10,,,,,,con_12fe3b9b18,pending
+c:con_12fe3b9b18,contested_only,,,Connecticut Wind Colebrook Project,CT,,wind,10,2010-10-08,,,,,con_12fe3b9b18,pending
 c:con_5ce9f5edfc,contested_only,,,Nod Road Solar,CT,,solar,4.65,,,,,,con_5ce9f5edfc,pending
 c:con_6ed1a05d09,contested_only,,,Ellington Airport Solar Project,CT,,solar,4,2023-08-23,,,,,con_6ed1a05d09,advanced_confirmed
 c:con_b4dc027582,contested_only,,,Denslow Hill Road Solar Project,CT,,solar,1.5,2024-04-12,,,,,con_b4dc027582,blocked_confirmed
