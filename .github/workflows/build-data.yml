@@ -30,6 +30,8 @@ on:
       - 'data/review/local_votes_read.csv'
       - 'scripts/county_typology.py'
       - 'scripts/county_record_score.py'
+      - 'scripts/headwind_gap.py'
+      - 'config/headwind_gap.json'
       - 'scripts/moratorium_terms.py'
       - 'scripts/record_score_fit.py'
       - 'scripts/client_view_audit.py'
