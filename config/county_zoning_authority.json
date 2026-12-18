@@ -1621,5 +1621,22 @@
         }
       ]
     }
+  },
+  "counties": {
+    "_note": "Single counties whose own zoning status a brief may state, each read from a source document by a drafting agent and confirmed by an independent blind reviewer. county_zoning: none (the county has not adopted county-wide planning and zoning). statement says what the source says, with its dates; sentence is the wording a county brief uses, with no number (a brief's numbers must come from the records it cites); county_briefs.py puts it on the brief card as county_zoning.",
+    "21181": {
+      "county": "Nicholas County, KY",
+      "county_zoning": "none",
+      "statement": "South Fork Solar's October 26, 2026 application to the state siting board says Nicholas County has not adopted county-wide planning and zoning, and that a county attorney letter of October 14, 2021 says the same.",
+      "sentence": "Nicholas County has not adopted county-wide planning and zoning, according to South Fork Solar's application to the state siting board and a letter from the county attorney.",
+      "source_url": "https://psc.ky.gov/pscecf/2026-00256/tosterloh%40sturgillturner.com/10262026071025/1_South_Fork_Solar_Application.pdf",
+      "access": "opened",
+      "quote": "The ordinance is not applicable to the Project because Nicholas County has not adopted county-wide planning and zoning pursuant to KRS 278.100. (p. 7, footnote 1); County Attorney Letcher provided the Project with a formal letter indicating Nicholas County had not adopted county-wide planning and zoning. (p. 11, entry dated October 14, 2021)",
+      "related_state_policy": "KY-local_preemption-1",
+      "drafted_by": "agent:session-drafter (Claude Code, 2026-12-18)",
+      "reviewed_by": "agent:blind-reviewer-4 (Claude Code, 2026-12-18)",
+      "verdict": "confirmed",
+      "as_of": "2026-12-18"
+    }
   }
 }
