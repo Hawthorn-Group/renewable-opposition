@@ -83,7 +83,7 @@ from examination_batch import RESULTS as EXAM_RESULTS  # noqa: E402
 from verification_batch import LOG_OUTCOMES, QUEUES  # noqa: E402
 
 # Queues that log their readings here without a verification_batch worklist.
-LOG_QUEUES = tuple(QUEUES) + ("discovery",)
+LOG_QUEUES = tuple(QUEUES) + ("discovery", "project_date")
 
 LAYERS = ROOT / "config" / "layers.json"
 EMDASH = "—"
@@ -102,6 +102,7 @@ FILES = {
     "data/review/development_resolutions.csv": (("signal_id",), ("reviewer", "checked_on")),
     "data/review/queue_match_resolutions.csv": (("key",), ("reviewer", "checked_on")),
     "data/review/project_discovery_resolutions.csv": (("candidate_id",), ("reviewer", "checked_on")),
+    "data/review/project_date_resolutions.csv": (("key", "checked_on"), ("reviewer", "checked_on")),
     "data/review/outcome_resolutions.csv": (("source_record_id",), ("reviewer",)),
     "data/review/place_overrides.csv": (("instrument_id",), ("reviewer", "checked_on")),
     "data/review/nrel_sample_review.csv": (("standard_id",), ("reviewer", "checked_on")),

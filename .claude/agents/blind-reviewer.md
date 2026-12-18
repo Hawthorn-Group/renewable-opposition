@@ -120,6 +120,14 @@ in `.claude/agents/queue-match-reader.md`, sections "Verdicts" and "Finding
 and reading it". Copy `candidate_ids` from the card. Run
 `python scripts/queue_matches.py check <packet>` and fix every error.
 
+Queue `project_date` (a card from `python scripts/project_dates.py card <id>`;
+it holds the contested project as published, the dates it needs and any queue
+dates already known, never a reading): find and read the documents yourself
+and write a packet in the card's `expect` shape, with your own
+`proposed_date`, `decision_status` and `decision_date` under
+`docs/project_dates.md`, "Reading rules". Run `python scripts/project_dates.py
+check <packet>` and fix every error.
+
 Queues `lead` and `case`: the card holds the lead's or candidate's own columns
 and the source URL. Write your own triage (on topic, placed, the values the
 source states) or your own court-record reading (case name, court, level,

@@ -5,10 +5,10 @@ Written by `scripts/queue_matches.py`. Do not edit by hand.
 - Contested projects: 583, of which 566 are solar, wind or storage.
 - Queue requests: 31008, of which 9941 carry a project name and can be matched.
 - Strong matches: 122 projects (164 requests).
-- Possible matches only: 21 projects.
-- No match: 423 solar, wind or storage projects.
+- Possible matches only: 132 projects.
+- No match: 312 solar, wind or storage projects.
 - Conflicts with the published outcome (strong matches only): 6.
-- Agreed readings in data/review/queue_match_resolutions.csv: 12 (11 the same project); waiting for a reading: 21.
+- Agreed readings in data/review/queue_match_resolutions.csv: 12 (11 the same project); waiting for a reading: 132.
 
 | Outcome | Strong matches | With a request date | With a withdrawal date | With an operation date |
 |---|---:|---:|---:|---:|
