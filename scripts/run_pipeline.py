@@ -88,6 +88,8 @@ REFRESH = [
      "wide search over county variables and pairs, scored forward against shuffled data (internal)", True),
     ("headwind_forward", ["scripts/headwind_forward.py"],
      "rolling-origin yearly backtests of the Headwind 12-month chance (internal)", True),
+    ("headwind_recurrence", ["scripts/headwind_recurrence.py"],
+     "the forward target test: any new severe rule within 12 months, earlier rules as an input (internal)", True),
     ("headwind_promotion", ["scripts/headwind_promotion.py"],
      "the promotion rule: each candidate input trialled against the registered pool (internal)", True),
     ("model_vintage", ["scripts/model_vintage.py"],
