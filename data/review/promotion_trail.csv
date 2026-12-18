@@ -137,3 +137,69 @@ decided_on,file,key,entity_type,state,place,action,reason
 2026-12-17,queue.csv,q_eb8b593007,contested_project,NH,Berlin,promoted,
 2026-12-17,queue.csv,q_4a10aea1d1,contested_project,OK,Kingfisher County,promoted,
 2026-12-17,queue.csv,q_4a59b97cf3,contested_project,UT,San Juan County,promoted,
+2026-12-18,queue.csv,q_67a202417a,restriction,IA,Linn County,promoted,
+2026-12-18,queue.csv,q_e3bc652e64,restriction,IA,Linn County,promoted,
+2026-12-18,queue.csv,q_4952ff166a,case,IN,Frank T. Wike v. Grandview Solar Project LLC,held,"access is snippet (only search-index text was seen); the source has to be opened or archived first, then set access to opened or archived"
+2026-12-18,queue.csv,q_919ca14988,contested_project,NY,Towns of Lyme and Brownville,rejected,
+2026-12-18,queue.csv,q_30e21c350c,contested_project,NY,Towns of Cambria and Pendleton,rejected,
+2026-12-18,queue.csv,q_bef2f6fcc5,contested_project,NY,Town of Canton,rejected,
+2026-12-18,queue.csv,q_44bc665eec,contested_project,NY,Town of Glen,rejected,
+2026-12-18,queue.csv,q_a19cb2fd73,contested_project,NY,Towns of Root and Canajoharie,rejected,
+2026-12-18,queue.csv,q_b97eef0628,contested_project,NY,Town of De Kalb,rejected,
+2026-12-18,queue.csv,q_98728d18d5,contested_project,NY,Town of Copake,rejected,
+2026-12-18,queue.csv,q_39836239ac,contested_project,CA,San Bernardino County,promoted,
+2026-12-18,queue.csv,q_f4fb190d74,contested_project,CA,San Bernardino County,rejected,
+2026-12-18,queue.csv,q_9e01783633,contested_project,CA,San Bernardino County,rejected,
+2026-12-18,queue.csv,q_8c5b5fe48f,contested_project,CA,San Bernardino County,promoted,
+2026-12-18,queue.csv,q_0a1915f349,contested_project,CA,San Bernardino County,rejected,
+2026-12-18,queue.csv,q_5691fdb0b9,contested_project,CA,San Bernardino County,promoted,
+2026-12-18,queue.csv,q_6987641e5b,contested_project,CA,San Bernardino County,promoted,
+2026-12-18,queue.csv,q_9e5fc83664,contested_project,CA,San Bernardino County,promoted,
+2026-12-18,queue.csv,q_48f905018d,contested_project,CA,San Bernardino County,rejected,
+2026-12-18,queue.csv,q_a3b14f883c,contested_project,CA,San Bernardino County,promoted,
+2026-12-18,queue.csv,q_688cb53681,contested_project,CA,San Bernardino County,held,missing project_name
+2026-12-18,queue.csv,q_694e284191,contested_project,CA,San Bernardino County,rejected,
+2026-12-18,queue.csv,q_b4f8c85f87,contested_project,CA,San Bernardino County,held,missing project_name
+2026-12-18,queue.csv,q_14a35bb41e,contested_project,CA,San Bernardino County,rejected,
+2026-12-18,queue.csv,q_c1ecf6a614,contested_project,CA,San Bernardino County,held,missing project_name
+2026-12-18,queue.csv,q_ffb350ac3c,contested_project,CA,San Bernardino County,held,missing project_name
+2026-12-18,queue.csv,q_f549345ef3,contested_project,CA,San Bernardino County,held,missing project_name
+2026-12-18,queue.csv,q_1167aaeb25,contested_project,CA,San Bernardino County,held,missing project_name
+2026-12-18,queue.csv,q_34e78358ca,contested_project,CA,San Bernardino County,rejected,
+2026-12-18,queue.csv,q_2d4f66c126,contested_project,CA,San Bernardino County,held,missing project_name
+2026-12-18,queue.csv,q_d06092018d,contested_project,CA,San Bernardino County,rejected,
+2026-12-18,queue.csv,q_19e35b6a18,contested_project,CA,San Bernardino County,promoted,
+2026-12-18,queue.csv,q_7063da9a79,contested_project,CA,San Bernardino County,held,missing project_name
+2026-12-18,queue.csv,q_b49852f83d,contested_project,CA,San Bernardino County,rejected,
+2026-12-18,queue.csv,q_35aba5e0e6,contested_project,CA,San Bernardino County,held,missing project_name
+2026-12-18,queue.csv,q_912f2d3263,contested_project,CA,San Bernardino County,held,missing project_name
+2026-12-18,queue.csv,q_ef7e7c7849,contested_project,NC,Union County,rejected,
+2026-12-18,queue.csv,q_2fba002d68,contested_project,WI,Town of Christiana,promoted,
+2026-12-18,queue.csv,q_55fbf5b228,case,,"Clean Energy Servs. CES LLC v. GE Vernova Intl., LLC",rejected,
+2026-12-18,queue.csv,q_3627a19b29,case,,Washington Metrorail Safety Commission v. Washington Metropolitan Area Transit Authority,rejected,
+2026-12-18,queue.csv,q_22020f6076,case,,Climate Sols. v. State,rejected,
+2026-12-18,queue.csv,q_ca2bcf3f32,case,,"In re Application of Moraine Wind, L.L.C.",rejected,
+2026-12-18,queue.csv,q_098a7442c3,case,,"Save Long Beach Island, Inc. v. U.S. Department of Commerce",rejected,
+2026-12-18,queue.csv,q_71120a2f59,case,,Advanced Energy United v. FERC,rejected,
+2026-12-18,queue.csv,q_27b95cdc48,case,,"Save Long Beach Island, Inc. v. U.S. Department of Commerce",rejected,
+2026-12-18,queue.csv,q_e79aab0e24,case,,ALTA WIND I OWNER LESSOR C v. United States,rejected,
+2026-12-18,queue.csv,q_442c1650b1,contested_project,NY,Town of Copake,rejected,
+2026-12-18,queue.csv,q_db4eb4562d,contested_project,ME,Haynesville,promoted,
+2026-12-18,queue.csv,q_4b6da80413,contested_project,,,rejected,
+2026-12-18,queue.csv,q_1b9cd3bcef,contested_project,,Laramie Range Wind Project,rejected,
+2026-12-18,queue.csv,q_180ca11e33,contested_project,LA,Iberville Parish,promoted,
+2026-12-18,queue.csv,q_6be967e4ec,contested_project,NY,Town of Florida,held,missing project_name
+2026-12-18,queue.csv,q_49783e35de,contested_project,MO,Cass County,held,missing project_name
+2026-12-18,queue.csv,q_ead7ad3a81,contested_project,WA,San Juan County,promoted,
+2026-12-18,queue.csv,q_9e20acf42c,contested_project,CA,San Diego County,promoted,
+2026-12-18,queue.csv,q_e5558c01ac,contested_project,,,rejected,
+2026-12-18,queue.csv,q_31b5c7edf0,contested_project,NY,Jefferson County,promoted,
+2026-12-18,queue.csv,q_8504658e55,contested_project,,,rejected,
+2026-12-18,queue.csv,q_2b525547c8,contested_project,,,rejected,
+2026-12-18,queue.csv,q_9cf71a5d26,contested_project,NY,Herkimer County,promoted,
+2026-12-18,queue.csv,q_78d44d853b,contested_project,IL,Peoria County,promoted,
+2026-12-18,queue.csv,q_ba179987a7,contested_project,,,rejected,
+2026-12-18,queue.csv,q_cc66335f05,case,WY,"Wyoming Board of Land Commissioners v. Stephens Land and Livestock, LLC and Michael Stephens",held,"access is snippet (only search-index text was seen); the source has to be opened or archived first, then set access to opened or archived"
+2026-12-18,queue.csv,q_3ec3dbfb7c,case,MS,Hinds County,held,"access is snippet (only search-index text was seen); the source has to be opened or archived first, then set access to opened or archived"
+2026-12-18,queue.csv,q_0220bcbb79,contested_project,IL,Montgomery County,held,missing description
+2026-12-18,queue.csv,q_204a6428d2,contested_project,IN,Vigo County,promoted,

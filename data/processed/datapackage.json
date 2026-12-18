@@ -43,7 +43,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Local and state laws that constrain renewable deployment, one row per technology of one instrument.",
-      "rows": 3377,
+      "rows": 3376,
       "schema": {
         "fields": [
           {
@@ -785,7 +785,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Project-level opposition, one row per technology of one project, with the plant the project matches in the federal inventories.",
-      "rows": 583,
+      "rows": 599,
       "schema": {
         "fields": [
           {
@@ -1815,7 +1815,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Plain-English county briefs: one row per headline bullet or section line, each citing the published records it rests on (scripts/county_briefs.py).",
-      "rows": 38,
+      "rows": 37,
       "schema": {
         "fields": [
           {
@@ -1896,7 +1896,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "One row per cited source document, with its Internet Archive snapshot.",
-      "rows": 99,
+      "rows": 116,
       "schema": {
         "fields": [
           {
@@ -2137,6 +2137,186 @@
           "title": "Moratorium Nation (mjbommar/moratorium-data-2026)",
           "path": "https://github.com/mjbommar/moratorium-data-2026",
           "license": "CC-BY-4.0"
+        },
+        {
+          "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
+          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
+          "license": "see each evidence URL"
+        }
+      ]
+    },
+    {
+      "name": "opposition-groups",
+      "path": "opposition_groups.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Opposition groups named in the records, one row per group, with when it was first and last on record, how many counties and states it appears in, and its public links (scripts/opposition_groups.py). Groups named on data center records come from the data-centers repository's opposition records.",
+      "rows": 795,
+      "schema": {
+        "fields": [
+          {
+            "name": "group_id",
+            "type": "string",
+            "description": "Stable id of one opposition group (grp_ and a hash of its name key)."
+          },
+          {
+            "name": "group_name",
+            "type": "string",
+            "description": "The group's name as the records give it."
+          },
+          {
+            "name": "group_type",
+            "type": "string",
+            "description": "The kind of group when a record states it; empty otherwise."
+          },
+          {
+            "name": "first_recorded",
+            "type": "string",
+            "description": "Date of the first record that names the group (day, month or year, as recorded)."
+          },
+          {
+            "name": "last_recorded",
+            "type": "string",
+            "description": "Date of the latest record that names the group."
+          },
+          {
+            "name": "n_records",
+            "type": "integer",
+            "description": "Records that name the group."
+          },
+          {
+            "name": "n_counties",
+            "type": "integer",
+            "description": "Counties where a record names the group."
+          },
+          {
+            "name": "n_states",
+            "type": "integer",
+            "description": "States where a record names the group."
+          },
+          {
+            "name": "max_petition_signatures",
+            "type": "string",
+            "description": "The most signatures any record reports for the group's petitions; empty when none."
+          },
+          {
+            "name": "signatures_date",
+            "type": "string",
+            "description": "Date of the record that reports max_petition_signatures."
+          },
+          {
+            "name": "signatures_source",
+            "type": "string",
+            "description": "URL of the record that reports max_petition_signatures."
+          },
+          {
+            "name": "facebook",
+            "type": "string",
+            "description": "The group's public Facebook page or group, when a record links it."
+          },
+          {
+            "name": "website",
+            "type": "string",
+            "description": "The group's website, when a record links it."
+          },
+          {
+            "name": "instagram",
+            "type": "string",
+            "description": "The group's Instagram account, when a record links it."
+          },
+          {
+            "name": "petition_url",
+            "type": "string",
+            "description": "The group's petition, when a record links it."
+          },
+          {
+            "name": "industries",
+            "type": "string",
+            "description": "renewables, data_center or both: the kinds of development the group opposed on record."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "title": "Sabin Center for Climate Change Law, Opposition to Renewable Energy Facilities in the United States (June 2025 and September 2026 editions)",
+          "path": "https://climate.law.columbia.edu/content/opposition-renewable-energy-facilities-united-states-september-2026-edition",
+          "license": "Reuse terms not stated; cited as the compiled source of each row"
+        },
+        {
+          "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
+          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
+          "license": "see each evidence URL"
+        }
+      ]
+    },
+    {
+      "name": "opposition-groups-county",
+      "path": "opposition_groups_county.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Opposition groups by county and tier, one row per county, group and tier: 1 named on a record in the county, 2 opposed the same developer elsewhere, 3 active in a bordering county, 4 opposed another kind of development (data centers) in the county (scripts/opposition_groups.py). known_from is the date the group first entered that tier.",
+      "rows": 6311,
+      "schema": {
+        "fields": [
+          {
+            "name": "fips",
+            "type": "integer",
+            "description": "Five-digit county FIPS code."
+          },
+          {
+            "name": "group_id",
+            "type": "string",
+            "description": "Stable id of one opposition group (grp_ and a hash of its name key)."
+          },
+          {
+            "name": "group_name",
+            "type": "string",
+            "description": "The group's name as the records give it."
+          },
+          {
+            "name": "tier",
+            "type": "integer",
+            "description": "1 named on a record in the county; 2 opposed the same developer elsewhere; 3 active in a bordering county; 4 opposed another kind of development in the county."
+          },
+          {
+            "name": "tier_label",
+            "type": "string",
+            "description": "The tier in words: Same county, Same company, Next door or Other development."
+          },
+          {
+            "name": "basis",
+            "type": "string",
+            "description": "What put the group in the tier: the project, the company or the neighboring county."
+          },
+          {
+            "name": "matched_on",
+            "type": "string",
+            "description": "For tier 2, the developer name the match rests on; empty otherwise."
+          },
+          {
+            "name": "known_from",
+            "type": "string",
+            "description": "Date of the first record that put the group in this tier for this county."
+          },
+          {
+            "name": "known_from_source",
+            "type": "string",
+            "description": "URL of that record."
+          },
+          {
+            "name": "industry",
+            "type": "string",
+            "description": "renewables or data_center: the kind of record behind the row."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "title": "Sabin Center for Climate Change Law, Opposition to Renewable Energy Facilities in the United States (June 2025 and September 2026 editions)",
+          "path": "https://climate.law.columbia.edu/content/opposition-renewable-energy-facilities-united-states-september-2026-edition",
+          "license": "Reuse terms not stated; cited as the compiled source of each row"
         },
         {
           "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",

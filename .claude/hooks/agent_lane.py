@@ -107,7 +107,8 @@ PROSE_FILES = {"README.md"}
 LOOK_SCRIPTS = {"review_packets.py", "review_lint.py", "verification_batch.py", "examination_batch.py"}
 # The blind lane runs only what reads no review file: checking its own packet.
 BLIND_SCRIPTS = {"review_packets.py": {"check"}, "development_scout.py": {"check"},
-                 "queue_matches.py": {"check"}, "project_discovery.py": {"check"}}
+                 "queue_matches.py": {"check"}, "project_discovery.py": {"check"},
+                 "project_dates.py": {"check"}}
 # Scripts allowed only with a flag (all lanes): the flag keeps them from writing
 # or from reading what the lane may not read. site_profile.py still records the
 # county and date in data/review/profile_requests.csv, as every profile does.
@@ -119,7 +120,8 @@ FLAGGED_SCRIPTS = {"site_profile.py": "--no-local", "promote_reviewed.py": "--dr
 SUBCOMMAND_SCRIPTS = {"precommit_gates.py": {"emdash", "private", "nodecheck", "--selftest"},
                       "development_scout.py": {"card", "check", "reconcile"},
                       "queue_matches.py": {"card", "check", "reconcile"},
-                      "project_discovery.py": {"batch", "card", "check", "reconcile"}}
+                      "project_discovery.py": {"batch", "card", "check", "reconcile"},
+                      "project_dates.py": {"batch", "card", "check", "reconcile"}}
 
 GIT_LOOK = {
     "status", "diff", "log", "show", "ls-files", "ls-tree", "rev-parse", "merge-base", "blame",

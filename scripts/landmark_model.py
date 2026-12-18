@@ -56,6 +56,7 @@ from common import PROCESSED_DIR, REVIEW_DIR, ROOT, read_csv, write_csv
 
 REGISTRATION = ROOT / "config" / "landmark_registration.json"
 MATCHES = ROOT / "data" / "reference" / "queue_matches.csv"
+DATES = ROOT / "data" / "reference" / "project_dates.csv"
 COVARIATES = ROOT / "data" / "reference" / "county_covariates.csv"
 ACTIVITY = PROCESSED_DIR / "opposition_group_activity.csv"
 ACTIONS = REVIEW_DIR / "organizing_actions.csv"
@@ -100,19 +101,28 @@ def _f(v) -> float | None:
     return x if math.isfinite(x) else None
 
 
-def anchors(projects, matches) -> list[dict]:
+def anchors(projects, matches, dates=None) -> list[dict]:
     """Every decided project with its announcement and decision dates (None
-    when missing)."""
+    when missing). With data/reference/project_dates.csv (amendment
+    2026-12-18), its proposal and decision dates are used, a month date
+    floored to the 1st; without it, the original anchor."""
     strong = {_s(m.get("source_record_id")): m for m in matches if _s(m.get("match")) == "strong"}
+    by_id = {_s(d.get("id")): d for d in (dates or [])}
     out = []
     for p in projects:
         o = _s(p.get("outcome"))
         if o not in (POS, NEG):
             continue
         m = strong.get(_s(p.get("source_record_id")))
-        out.append({"project": p, "match": m, "outcome": o,
-                    "announced": day(m.get("first_request_date")) if m else None,
-                    "decided": day(p.get("resolution_date"))})
+        d = by_id.get(_s(p.get("id")))
+        if d is not None:
+            announced, decided = floor_date(d.get("proposed_date")), floor_date(d.get("decision_date"))
+            if _s(d.get("flag")) and "decision before proposal" in d["flag"]:
+                announced = decided = None
+        else:
+            announced = day(m.get("first_request_date")) if m else None
+            decided = day(p.get("resolution_date"))
+        out.append({"project": p, "match": m, "outcome": o, "announced": announced, "decided": decided})
     return out
 
 
@@ -246,14 +256,17 @@ def _index(rows, key, date_key, read_only=False):
     return out
 
 
-def run(projects=None, matches=None, covariates=None, activity=None, actions=None, write=True) -> dict:
+def run(projects=None, matches=None, covariates=None, activity=None, actions=None, write=True,
+        dates=None) -> dict:
     reg = json.loads(REGISTRATION.read_text(encoding="utf-8"))
+    if projects is None and dates is None and DATES.exists():
+        dates = read_csv(DATES)
     projects = read_csv(PROCESSED_DIR / "contested_projects.csv") if projects is None else projects
     matches = read_csv(MATCHES) if matches is None else matches
     covariates = read_csv(COVARIATES) if covariates is None else covariates
     activity = read_csv(ACTIVITY) if activity is None else activity
     actions = read_csv(ACTIONS) if actions is None else actions
-    rows = anchors(projects, matches)
+    rows = anchors(projects, matches, dates)
     feas = feasibility(rows, reg)
     decision, announce = worklists(rows)
     names = [i["name"] for i in reg["inputs_at_announcement"] + reg["inputs_in_window"]]

@@ -78,6 +78,16 @@
       "reason": "Contested projects matched by name to their Queued Up requests, with the requests' dates; a match never changes an outcome (docs/predictive_foundation_design.md, step 3)."
     },
     "data/reference/queue_matches_report.md": {"layer": "derived", "writers": ["scripts/queue_matches.py"]},
+    "data/reference/project_dates.csv": {
+      "layer": "derived", "writers": ["scripts/project_dates.py"],
+      "reason": "Each contested project's proposal date (the earliest of its first Queued Up request and an agreed reading) and decision date (the published resolution date, else an agreed reading), at month or day precision, so project models read only conditions known when a project was proposed (docs/project_dates.md, R3). Internal."
+    },
+    "data/reference/project_dates_report.md": {"layer": "derived", "writers": ["scripts/project_dates.py"]},
+    "data/reference/project_universe.csv": {
+      "layer": "derived", "writers": ["scripts/project_universe.py"],
+      "reason": "Every Queued Up request with a county, every EIA-860M plant no request stands for, and every contested project matched to neither, with the contested ones marked, so project models see the projects that went through without a recorded fight (docs/project_universe.md, R3). Internal."
+    },
+    "data/reference/project_universe_report.md": {"layer": "derived", "writers": ["scripts/project_universe.py"]},
     "data/model/county_restriction_scores.csv": {
       "layer": "derived", "writers": ["scripts/county_restriction_model.py"],
       "reason": "Internal Renewable Headwind Model output (county part) under config/county_model_registration.json; no page, report or headline figure reads it."
@@ -339,6 +349,8 @@
     "data/review/facility_matches.csv": {"layer": "derived", "writers": ["scripts/build_seed_outputs.py"]},
     "data/review/development_worklist.csv": {"layer": "derived", "writers": ["scripts/development_scout.py"], "reason": "Development candidates no inventory or queue placed and nobody has resolved, ranked for the development-reader (docs/development_scout.md)."},
     "data/review/development_resolutions.csv": {"layer": "review", "writers": [], "hand_edited": true, "reason": "Agreed development readings (development-reader plus blind-reviewer, written by the record-editor): whether a candidate is a new development, a plant or queue request already known, or not a development."},
+    "data/review/project_date_worklist.csv": {"layer": "derived", "writers": ["scripts/project_dates.py"], "reason": "Contested projects still missing a proposal date or, when decided, a decision date, decided projects first, for the outcome-reader and blind-reviewer (docs/project_dates.md)."},
+    "data/review/project_date_resolutions.csv": {"layer": "review", "writers": ["scripts/project_dates.py"], "reason": "Agreed project date readings (outcome-reader plus blind-reviewer; project_dates.py apply writes only the parts both agree on): when a contested project was proposed and when its outcome was decided, each with the document it was read in (docs/project_dates.md)."},
     "data/review/queue_match_worklist.csv": {"layer": "derived", "writers": ["scripts/queue_matches.py"], "reason": "Possible queue matches, and strong ones that contradict the published outcome, that no agreed reading has settled, ranked for the queue-match-reader (docs/VERIFICATION_ROUTINE.md, section 5e)."},
     "data/review/project_discovery_resolutions.csv": {"layer": "review", "writers": ["scripts/project_discovery.py"], "reason": "Agreed project discovery readings (project-reader plus blind-reviewer; project_discovery.py apply writes only what both agree on): whether a project an open dataset names was contested and new to the record (docs/project_discovery.md)."},
     "data/review/queue_match_resolutions.csv": {"layer": "review", "writers": [], "hand_edited": true, "reason": "Agreed queue-match readings (queue-match-reader plus blind-reviewer, written by the record-editor): which of a contested project's candidate Queued Up requests are the project, read in a document. scripts/queue_matches.py uses the agreed requests and drops the ones ruled out."},
@@ -376,6 +388,7 @@
     "docs/surfaces.md": {"layer": "derived", "writers": ["scripts/surface_audit.py"]}
   },
   "crossings": {
+    "scripts/project_dates.py": "Appends a project date reading both readers agreed on (review) and builds the dates, report and worklist from the published records (derived).",
     "scripts/county_briefs.py": "Appends a confirmed brief (review) and publishes the briefs that still match their records (derived).",
     "scripts/parse.py": "Records what it parsed (raw) and queues what it found (review).",
     "scripts/development_scout.py": "Stores the development candidates it fetched (raw) and ranks the unresolved ones for a reader (derived worklist).",

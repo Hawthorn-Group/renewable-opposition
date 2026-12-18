@@ -57,3 +57,16 @@ def test_parse_available_rejects_non_200_captures():
         "available": True, "status": "404", "timestamp": "20250101120000", "url": "http://x"}}})
     assert source_archive.parse_available(body) is None
     assert source_archive.parse_available("<html>") is None
+
+
+def test_cited_urls_reads_evidence_columns_beside_sources(tmp_path):
+    """Ordinance, minutes and ruling links in the record files are archived
+    too; *_archived_url columns are not (they are already copies)."""
+    (tmp_path / "sources.csv").write_text("source_id,url\ns1,https://a.org/x\n", encoding="utf-8")
+    (tmp_path / "restrictions.csv").write_text(
+        "id,source_url,ordinance_url,primary_source_archived_url,notes\n"
+        "r1,https://a.org/x,https://c.gov/ord.pdf#p3,https://web.archive.org/web/1/https://c.gov/m,"
+        "https://not-a-url-column.org\n", encoding="utf-8")
+    (tmp_path / "cases.csv").write_text("id,case_source_url\nk1,https://court.gov/1\n", encoding="utf-8")
+    assert source_archive.cited_urls(str(tmp_path / "sources.csv")) == [
+        "https://a.org/x", "https://c.gov/ord.pdf", "https://court.gov/1"]

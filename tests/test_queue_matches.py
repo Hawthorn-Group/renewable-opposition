@@ -104,3 +104,15 @@ def test_reconcile_writes_only_when_both_readings_agree():
     assert row is None and differ
     row, differ = qm.reconcile(d, _packet("agent:queue-match-reader-1 (z)", ["miso:2"], kind="review"), "x")
     assert row is None and "same agent" in differ[0]
+
+
+def test_an_unnamed_request_in_the_county_is_only_ever_a_possible_match():
+    unnamed = request("miso:9", "", county="19001", mw="98")
+    by_state = {"IA": [unnamed]}
+    found = qm.candidates(project("Lone Tree Wind"), by_state, unnamed_max=3)
+    assert [r["queue_project_id"] for r, _ in found["possible"]] == ["miso:9"] and not found["strong"]
+    assert not qm.candidates(project("Lone Tree Wind"), by_state, unnamed_max=0)["possible"]
+    assert not qm.candidates(project("Lone Tree Wind", mw="400"), by_state, unnamed_max=3)["possible"]
+    named = {"IA": [unnamed, request("miso:1", "Lone Tree Wind")]}
+    assert [r["queue_project_id"] for r, _ in qm.candidates(project("Lone Tree Wind"), named, 3)["strong"]] == ["miso:1"]
+    assert not qm.candidates(project("Lone Tree Wind"), named, 3)["possible"]

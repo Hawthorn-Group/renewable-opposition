@@ -38,5 +38,9 @@
   "never_inputs": "anything that records the outcome itself (a withdrawal, a denial, an approval, a court ruling on the decision), and litigation, whose date is not recorded",
   "estimator": "L2 logistic regression, C = 1.0, inputs standardized within each training fold; missing values filled with the training fold's median",
   "validation": "repeated stratified 5-fold cross-validation, 10 repeats, seed 20261208",
-  "amendments": []
+  "amendments": [
+    {"date": "2026-12-18", "asked_by": "Price, 2026-12-18: 'the most important thing is now finishing R3' (a proposal date and a decision date for every contested project).",
+     "change": "announced_date and decision_date are read from data/reference/project_dates.csv (scripts/project_dates.py): announced_date is the project's proposal date, the earliest of its first agreed Queued Up request and a document both readings agreed on; decision_date is the published resolution_date, else a decision date both readings agreed on. A month date is floored to the 1st. A project whose decision date falls before its proposal date is left out. Windows, floors, inputs, estimator and selection are unchanged.",
+     "reason": "Queue requests dated only 122 of 583 projects. The proposal date the reading adds is an earlier or equal bound on when the project was public, so inputs read at announced_date + W still come only from before the decision. No window had been fit when this was written."}
+  ]
 }

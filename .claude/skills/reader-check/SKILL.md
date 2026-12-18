@@ -1,6 +1,6 @@
 ---
 name: reader-check
-description: Reader check (plain logic). Use after the humanizer pass and before the brevity check on any text a client or the public reads (portal pages and section strings, county briefs, emails and alert wording, analyst notes, chart captions, client reports and briefs), and when Price asks whether a page "makes sense", "reads clearly" or "would a client get this". A fresh reviewer reads the text as a busy non-expert executive, flags every place the logic or meaning trips them, and proposes a rewrite for each; the session applies them under the humanizer's guards.
+description: Reader check (plain logic). Use after the humanizer passes and the writing-clearly-and-concisely pass, and before the brevity check on any text a client or the public reads (portal pages and section strings, county briefs, emails and alert wording, analyst notes, chart captions, client reports and briefs), and when Price asks whether a page "makes sense", "reads clearly" or "would a client get this". A fresh reviewer reads the text as a busy non-expert executive, flags every place the logic or meaning trips them, and proposes a rewrite for each; the session applies them under the humanizer's guards.
 ---
 
 # Reader check (plain logic)
@@ -12,12 +12,12 @@ way is worse and what it means, is each term defined, and does each section
 answer "so what?". Price asked for it on 2026-12-03 ("where people can
 understand the text on the page easier").
 
-Order for every covered text: **`price-humanizer` (Price's own humanizer skill), then reader check, then brevity.**
+Order for every covered text: **`price-humanizer` (Price's own humanizer skill), then `humanizer:humanizer`, then `writing-clearly-and-concisely` (Price, 2026-12-18), then reader check, then brevity.**
 The reader check may add a few words (a definition, a direction); brevity runs
 after it and trims what is left.
 
-The same skill is in hawthorn-portal, data-centers and weekly-reports. Keep the
-three copies the same.
+The same skill is in every Hawthorn Intelligence repository. Keep the copies
+the same.
 
 ## Covered
 

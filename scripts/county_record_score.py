@@ -61,6 +61,9 @@ Reads   data/processed/restrictions.csv, contested_projects.csv, county_summary.
         data/reference/facilities.csv
         data/model/county_restriction_scores.csv (has_severe, queue run)
         config/county_record_score.json
+        config/headwind_gap.json and data/model/county_restriction_metrics.json
+        (scripts/headwind_gap.py: headwind_drivers, the profile inputs that
+        pull the Headwind score toward its band)
 Writes  data/model/county_record_scores.csv   one row per county
         data/model/county_record_report.md    the rubric's results
         data/model/county_record_weights.csv  the rubric's weights, one row each
@@ -84,6 +87,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import PROCESSED_DIR, REVIEW_DIR, ROOT, read_csv, write_csv  # noqa: E402
+import headwind_gap  # noqa: E402
 
 CONFIG_PATH = ROOT / "config" / "county_record_score.json"
 BAND_PATH = ROOT / "config" / "headwind_band.json"
@@ -112,7 +116,7 @@ FIELDS = [
     "organized_action",
     "approval_credit", "top_instrument", "instruments", "verified_instruments", "projects_blocked",
     "projects_advanced", "plants_built", "profile_score", "profile_decile", "profile_points", "profile_cap",
-    "headwind_band",
+    "headwind_band", "headwind_drivers",
 ]
 
 
@@ -917,6 +921,10 @@ def main() -> int:
     band_cfg = json.loads(BAND_PATH.read_text(encoding="utf-8"))
     for r in rows:
         r["headwind_band"] = headwind_band(r.get("profile_decile"), band_cfg)
+    gap_cfg = headwind_gap.load_config()
+    if f"{gap_cfg['label']}__{gap_cfg['run']}" != PROFILE_COLUMN:
+        raise SystemExit("config/headwind_gap.json names a model other than the profile column")
+    headwind_gap.annotate(rows, gap_cfg)
     write_csv(SCORES_PATH, rows, FIELDS)
     REPORT_PATH.write_text(report(rows, cfg, reference_sizes(read_csv(FACILITIES_PATH), cfg)), encoding="utf-8")
     write_csv(WEIGHTS_PATH, weights(cfg), WEIGHT_FIELDS)

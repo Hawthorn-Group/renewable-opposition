@@ -115,6 +115,11 @@ BUILD = [
     # every outcome a review changes, not only the monthly fetch.
     ("queue_matches", ["scripts/queue_matches.py"],
      "contested projects matched to their Queued Up requests", True),
+    # After the matches: a project's proposal date can come from its requests.
+    ("project_dates", ["scripts/project_dates.py"],
+     "each contested project's proposal and decision dates, with the reading worklist (internal)", True),
+    ("project_universe", ["scripts/project_universe.py"],
+     "every queue request and plant beside the contested projects (internal)", True),
     ("county_briefs", ["scripts/county_briefs.py", "publish"],
      "reviewed county briefs that still match their records into data/processed/county_briefs.json", True),
     ("codebook", ["scripts/codebook.py"], "docs/codebook.md from the rules' own constants", False),

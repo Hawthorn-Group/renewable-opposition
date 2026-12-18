@@ -120,6 +120,14 @@ in `.claude/agents/queue-match-reader.md`, sections "Verdicts" and "Finding
 and reading it". Copy `candidate_ids` from the card. Run
 `python scripts/queue_matches.py check <packet>` and fix every error.
 
+Queue `project_date` (a card from `python scripts/project_dates.py card <id>`;
+it holds the contested project as published, the dates it needs and any queue
+dates already known, never a reading): find and read the documents yourself
+and write a packet in the card's `expect` shape, with your own
+`proposed_date`, `decision_status` and `decision_date` under
+`docs/project_dates.md`, "Reading rules". Run `python scripts/project_dates.py
+check <packet>` and fix every error.
+
 Queues `lead` and `case`: the card holds the lead's or candidate's own columns
 and the source URL. Write your own triage (on topic, placed, the values the
 source states) or your own court-record reading (case name, court, level,
@@ -161,7 +169,9 @@ claimed values (`claim`) and its sources, without the drafter's notes.
   where a rule applies); that it states no cause, motive or forecast and no
   term in `card.refused`; that outcome words are the ladder's; that a fact not
   `verified` is not written as checked; and, where the card has a
-  `township_sentence`, that township rules are placed as it says. Write the
+  `township_sentence`, that township rules are placed as it says; where it
+  has `county_zoning`, a claim may rest on its `sentence` (a fact a drafter
+  and a blind reviewer already read) and must keep who says it. Write the
   packet in `expect`'s shape: one `items` entry per claim,
   `{where, supported, problem}`, and `verdict` `confirmed` only when every
   item is supported. Leaving out a fact is not a fault unless the headline
