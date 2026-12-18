@@ -116,6 +116,9 @@ PLACE_INDEX = ROOT / "data" / "place_county_index.json"
 # Published rows that need a county FIPS and have none; one row per record.
 FIPS_MISSES = REVIEW_DIR / "fips_misses.csv"
 FIPS_MISS_FIELDS = ["entity", "id", "instrument_id", "state", "county_name", "reason", "county_fips_all"]
+# Instruments enacted and since ended (scripts/ended_restrictions.py), built
+# beside the restrictions seed and published apart, in ended_restrictions.csv.
+ENDED_SEED = SEED_DIR / "ended_restrictions_seed.csv"
 # Cases carry no county of their own; a page places a case at its project.
 FIPS_ENTITIES = ("restrictions", "contested_projects")
 # Profiled counties with no restriction and no "checked, nothing found" row
@@ -247,14 +250,22 @@ def validate(entity: str, filename: str, rows: list[dict]) -> list[str]:
     return errors
 
 
-def build_entity(entity: str, filename: str,
-                 fips_lookup: dict[str, str] | None = None) -> tuple[list[dict] | None, list[str]]:
+def build_entity(entity: str, filename: str, fips_lookup: dict[str, str] | None = None,
+                 ended: list[dict] | None = None) -> tuple[list[dict] | None, list[str]]:
+    """Rows to publish and validation errors. For restrictions, when `ended`
+    is a list, the rows of ENDED_SEED are built beside the seed (so the same
+    resolutions reach them) and every instrument no longer in force, theirs
+    and any a status reading found lifted or expired, is moved there."""
     src = SEED_DIR / filename
     if not src.exists():
         print(f"Skipping missing {src.relative_to(SEED_DIR.parent.parent)}")
         return None, []
     rows = [normalize_row(r) for r in read_csv(src)]
     errors = validate(entity, filename, rows)
+    if ended is not None and ENDED_SEED.exists():
+        extra = [normalize_row(r) for r in read_csv(ENDED_SEED)]
+        errors += validate(entity, ENDED_SEED.name, extra)
+        rows += extra
     seen: dict[str, int] = {}
     for i, row in enumerate(rows, start=2):
         # A promoted review-queue row keeps the id it was first published
@@ -268,6 +279,10 @@ def build_entity(entity: str, filename: str,
         if row.get("source_url"):
             row["source_id"] = source_id_for(row["source_url"])
         classify.stamp(entity, row)
+    if ended is not None:
+        # An ended row never stands in for an instrument still published.
+        live = {r.get("instrument_id") for r in rows if not r.get("ended_status")}
+        rows = [r for r in rows if not (r.get("ended_status") and r.get("instrument_id") in live)]
     # Reviewer evidence, then re-derive: a resolution changes the outcome or
     # adds a primary source, which changes evidence_level.
     if entity == "contested_projects":
@@ -282,10 +297,19 @@ def build_entity(entity: str, filename: str,
     if entity == "restrictions":
         # A status reading that found the instrument lifted or expired: it is
         # recorded in status_resolutions.csv and no longer published.
+        # An ended-seed row (ended_status) is never published as in force.
         gone = {r.get("instrument_id") for r in rows if r.get("status") in resolutions.NOT_IN_FORCE}
         if gone:
+            out = [r for r in rows if r.get("instrument_id") in gone]
             rows = [r for r in rows if r.get("instrument_id") not in gone]
-            print(f"Status resolutions: {len(gone)} instrument(s) lifted or expired, not published")
+            read = {r.get("instrument_id") for r in out if not r.get("ended_status")}
+            print(f"Status resolutions: {len(read)} instrument(s) lifted or expired, not published")
+            if ended is not None:
+                for r in out:
+                    r["ended_status"] = r.get("ended_status") or r.get("status")
+                if fips_lookup is not None:
+                    stamp_fips(entity, out, fips_lookup)
+                ended.extend(out)
     if fips_lookup is not None and entity in FIPS_ENTITIES:
         stamp_fips(entity, rows, fips_lookup)
     return rows, errors
@@ -356,13 +380,16 @@ def main() -> int:
     datasets: dict[str, list[dict]] = {}
     errors: list[str] = []
     fips_lookup = load_fips_lookup()
+    ended: list[dict] = []
     for entity, filename in ENTITIES.items():
-        rows, errs = build_entity(entity, filename, fips_lookup)
+        rows, errs = build_entity(entity, filename, fips_lookup,
+                                  ended=ended if entity == "restrictions" else None)
         errors.extend(errs)
         if rows is not None:
             datasets[entity] = rows
     # Reviewer counties go last, over whatever classify.county_fips_all found.
-    errors += resolutions.apply_place_overrides(datasets, geo.known, withdrawn=resolutions.withdrawn_ids())
+    placed = {**datasets, "restrictions": datasets.get("restrictions", []) + ended}
+    errors += resolutions.apply_place_overrides(placed, geo.known, withdrawn=resolutions.withdrawn_ids())
     states = fips_states(fips_lookup)
     all_checks = negative_checks.load()
     errors += negative_checks.validate(all_checks, geo.known, states.get)
@@ -440,6 +467,12 @@ def main() -> int:
         write_csv(PROCESSED_DIR / f"{entity}.csv", rows, preferred)
         write_json(PROCESSED_DIR / f"{entity}.json", json_records(rows, archive), compact=True)
         print(f"Wrote data/processed/{entity}.csv/.json ({len(rows)} records)")
+    ended.sort(key=lambda r: r["id"])
+    preferred = ["id"] + [k for k in ended[0] if k != "id"] if ended else ["id"]
+    write_csv(PROCESSED_DIR / "ended_restrictions.csv", ended, preferred)
+    write_json(PROCESSED_DIR / "ended_restrictions.json", json_records(ended, archive), compact=True)
+    print(f"Wrote data/processed/ended_restrictions.csv/.json ({len(ended)} records, "
+          f"{len({r.get('instrument_id') for r in ended})} instruments no longer in force)")
 
     standards = siting_standards.build(fips_lookup, load_place_index())
     write_csv(PROCESSED_DIR / "siting_standards.csv", standards, siting_standards.OUT_FIELDS)

@@ -40,6 +40,10 @@ SOURCES = {
 RESOURCES = {
     "restrictions": ("Local and state laws that constrain renewable deployment, one row per technology "
                      "of one instrument.", ["sabin", "moratorium_nation", "nrel", "review"]),
+    "ended_restrictions": ("Local restrictions that were enacted and no longer apply (lifted, expired, replaced or "
+                           "rescinded), one row per technology of one instrument, scored as they stood while in "
+                           "force. Not counted as in force anywhere; the Renewable Headwind Model's labels read "
+                           "them to date a county's first severe rule.", ["sabin", "moratorium_nation", "review"]),
     "contested_projects": ("Project-level opposition, one row per technology of one project, with the "
                            "plant the project matches in the federal inventories.",
                            ["sabin", "review", "facilities"]),
@@ -166,6 +170,8 @@ DESCRIPTIONS = {
     "extensions": "Temporary instruments: how many extensions the record describes (distinct dates on which one "
                   "was made, at least 1 when the status is extended). A floor, not a full history.",
     "last_extended_on": "The latest date on which the record says the instrument was extended or renewed.",
+    "ended_status": ("ended_restrictions only: how the instrument stopped applying, in its source's word "
+                     "(expired, lifted, replaced or rescinded; a status reading's lifted or expired)."),
     "months_in_force": "Months from the enactment date to the build date, or to ends_on when that has passed.",
     "drafting": "Temporary instruments: active when the record says the government is drafting or studying the "
                 "rules the pause waits for, adopted when it says they were adopted.",

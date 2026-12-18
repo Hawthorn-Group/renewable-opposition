@@ -49,7 +49,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import PROCESSED_DIR, REVIEW_DIR, read_csv  # noqa: E402
-from county_labels import SEVERE, counties_of, year_of  # noqa: E402
+from county_labels import SEVERE, counties_of, label_restrictions, year_of  # noqa: E402
 
 RESTRICTION_WORKLIST = REVIEW_DIR / "restriction_worklist.csv"
 OUTCOME_WORKLIST = REVIEW_DIR / "outcome_worklist.csv"
@@ -226,7 +226,8 @@ def main(argv=None) -> int:
     today = date.fromisoformat(x.today) if x.today else date.today()
     work = read_csv(RESTRICTION_WORKLIST)
     statuses = status_rows(read_csv(RESTRICTIONS), work, read_csv(STATUS_RESOLUTIONS)) if x.statuses else []
-    dates = date_rows(read_csv(RESTRICTIONS), work, read_csv(DATE_RESOLUTIONS)) if x.dates else []
+    # Ended instruments too: the Headwind labels date them (county_labels.label_restrictions).
+    dates = date_rows(label_restrictions(), work, read_csv(DATE_RESOLUTIONS)) if x.dates else []
     batch = pick(work, read_csv(OUTCOME_WORKLIST), read_csv(LOG), today,
                  x.restrictions, x.outcomes, statuses, x.statuses, dates, x.dates)
     if x.csv:
