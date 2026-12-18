@@ -172,7 +172,7 @@
     "data/cost/cost_brief.md": {"layer": "derived", "writers": ["scripts/cost_cfo.py"]},
     "data/model/county_labels.csv": {
       "layer": "derived", "writers": ["scripts/county_labels.py"],
-      "reason": "Labels for the Renewable Headwind Model's county part, as config/county_model_registration.json defines them, from data/processed/restrictions.csv."
+      "reason": "Labels for the Renewable Headwind Model's county part, as config/county_model_registration.json defines them, from data/processed/restrictions.csv and ended_restrictions.csv."
     },
 
     "data/county_fips_lookup.json": {
@@ -233,6 +233,10 @@
     "data/review/promotion_trail.csv": {
       "layer": "derived", "writers": ["scripts/promote_reviewed.py"],
       "reason": "Append-only record of promotion decisions, new or changed ones only (scripts/promotion_trail.py, after pricephillips/data-center-map). Never published; committed by build-data.yml."
+    },
+    "data/seed/ended_restrictions_seed.csv": {
+      "layer": "seed", "writers": ["scripts/ended_restrictions.py"],
+      "reason": "Severe local instruments enacted and no longer in force (Sabin entries held back as expired or lifted, Moratorium Nation instruments expired, replaced or rescinded). build_seed_outputs.py publishes them apart, in ended_restrictions.csv, never as in force."
     },
     "data/seed/restrictions_seed.csv": {
       "layer": "seed",

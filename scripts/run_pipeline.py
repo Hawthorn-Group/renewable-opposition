@@ -44,6 +44,8 @@ REFRESH = [
     ("extract_sabin_edition", ["scripts/extract_sabin_edition.py"], "Sabin extraction and reconciliation", False),
     ("sabin_crosswalk", ["scripts/sabin_crosswalk.py"], "2025 ids onto the current edition", False),
     ("build_sabin_seeds", ["scripts/build_sabin_seeds.py"], "Sabin rows of the seeds", False),
+    ("ended_restrictions", ["scripts/ended_restrictions.py"],
+     "instruments enacted and since ended (Sabin, Moratorium Nation) into ended_restrictions_seed.csv", False),
     ("fetch_nrel_ordinances", ["scripts/fetch_nrel_ordinances.py"], "NREL spreadsheets (schema guard)", False),
     ("nrel_ordinances", ["scripts/nrel_ordinances.py"], "NREL restrictions (after the Sabin build)", False),
     ("fetch_county_covariates", ["scripts/fetch_county_covariates.py"],

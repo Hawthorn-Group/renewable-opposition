@@ -282,6 +282,10 @@ RESTRICTION_STATUS = {
     "unknown": "unknown", "": "unknown",
 }
 EXCLUDED_STATUS = {"lifted", "cancelled", "expired"}
+# Excluded rows that were once in force: scripts/ended_restrictions.py keeps
+# them, scored as they stood while in force, for the Headwind labels. A
+# cancelled entry never took effect.
+ENDED_STATUS = {"lifted", "expired"}
 
 RESTRICTION_FIELDS = [
     "state", "technology", "restriction_type", "severity_score", "description",
@@ -640,7 +644,12 @@ def moratorium_nation_index(existing: list[dict]) -> dict[tuple[str, str], str]:
     return index
 
 
-def build_restrictions(records: list[dict], mn_index: dict) -> tuple[list[dict], list[dict], list[dict]]:
+def build_restrictions(records: list[dict], mn_index: dict,
+                       ended: list[dict] | None = None) -> tuple[list[dict], list[dict], list[dict]]:
+    """(seed rows, review rows, case candidates). When `ended` is a list, an
+    entry the source marks lifted or expired is also built, scored as it
+    stood while in force, and appended there with its status (never to the
+    seed); the other return values are the same either way."""
     seed, review, candidates = [], [], []
     for r in records:
         section = r["extraction_source_section"]
@@ -679,10 +688,14 @@ def build_restrictions(records: list[dict], mn_index: dict) -> tuple[list[dict],
             hold("mechanism loosens local siting (preemption), not a restriction")
             continue
         status_raw = r["status"].strip()
+        ended_status = ""
         if status_raw in EXCLUDED_STATUS:
             hold(f"status {status_raw}: no longer in force")
-            continue
-        status = RESTRICTION_STATUS.get(status_raw)
+            if ended is None or status_raw not in ENDED_STATUS:
+                continue
+            ended_status, status = status_raw, "active"
+        else:
+            status = RESTRICTION_STATUS.get(status_raw)
         if status is None:
             raise SystemExit(f"{rid}: unmapped restriction status {status_raw!r}")
 
@@ -725,13 +738,13 @@ def build_restrictions(records: list[dict], mn_index: dict) -> tuple[list[dict],
             row_notes = list(notes)
             if mn_id:
                 row_notes.append(f"{what} also lists a moratorium here ({mn_id.removeprefix('queue:')})")
-            seed.append({
+            (ended if ended_status else seed).append({
                 "state": st,
                 "technology": tech,
                 "restriction_type": driving_type(tech_types, basis),
                 "severity_score": severity,
                 "description": DESCRIPTION_OVERRIDES.get(rid, r["short_description"]).strip(),
-                "status": status,
+                "status": ended_status or status,
                 "jurisdiction": jurisdiction,
                 "jurisdiction_type": jurisdiction_type,
                 "date_enacted_iso": "",
@@ -746,7 +759,7 @@ def build_restrictions(records: list[dict], mn_index: dict) -> tuple[list[dict],
                 "source_county_fips": source_county(r),
             })
 
-        if r["has_litigation"].strip() == "yes":
+        if r["has_litigation"].strip() == "yes" and not ended_status:
             candidates.append({
                 "state": st,
                 "project_name": f"{jurisdiction} {restriction_type}".strip(),

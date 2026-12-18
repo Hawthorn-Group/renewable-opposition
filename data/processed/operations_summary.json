@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "note": "Every number counts rows another module wrote; check it against the file named in the key.",
  "headline": {
   "restriction_instruments": 3129,
@@ -104,7 +104,7 @@
    }
   },
   "adjacency": {
-   "rows": 256
+   "rows": 253
   },
   "fips_misses": {
    "rows": 62,
@@ -208,7 +208,7 @@
   "case_candidates_promoted": 40
  },
  "history": {
-  "snapshot_rows": 261,
+  "snapshot_rows": 262,
   "snapshot_files": 5,
   "headline_history_rows": 33,
   "headline_first_change": "2026-09-29",
