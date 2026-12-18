@@ -15646,7 +15646,7 @@ q:iso-ne:929,queue_request,iso-ne:929,,GDC Saco Solar,ME,23031,solar,20,2019-10-
 q:iso-ne:946,queue_request,iso-ne:946,,Solar,ME,23031,solar,18.4,2019-12-27,withdrawn,2020-04-01,,,,
 c:con_1dfcd20b4c,contested_only,,,Scandia Wind,MI,,wind,,,,,,,con_1dfcd20b4c,blocked_confirmed
 c:con_5b0b98fcde,contested_only,,,Kenowa Ridge Wind Farm,MI,,wind,,,,,,,con_5b0b98fcde,blocked_confirmed
-c:con_c297174ce5,contested_only,,,Huron Wind Energy Center,MI,,wind,150,,,,,,con_c297174ce5,blocked_confirmed
+c:con_c297174ce5,contested_only,,,Huron Wind Energy Center,MI,,wind,150,2016-08,,,,,con_c297174ce5,blocked_confirmed
 eia:64097:operating,plant,,64097,Electric City Solar,MI,18087,solar,15,,operating,,,2020,,
 q:miso:j2611,queue_request,miso:j2611,,,MI,26001,solar,215,2022-09-14,active,,,,,
 q:miso:j3451,queue_request,miso:j3451,,,MI,26001,solar,120,2024-04-05,active,,,,,
@@ -16016,7 +16016,7 @@ q:miso:j1492,queue_request,miso:j1492,,,MI,26081,battery_storage,150,2020-06-12,
 q:miso:j1980,queue_request,miso:j1980,,,MI,26081,battery_storage,50,2021-08-23,withdrawn,2025-10-27,,,,
 q:miso:j3446,queue_request,miso:j3446,,,MI,26081,battery_storage,200,2024-04-04,withdrawn,2025-09-12,,,,
 q:miso:j3635,queue_request,miso:j3635,,,MI,26081,battery_storage,200,2024-04-15,withdrawn,2025-09-30,,,,
-c:con_80e6d4a4a8,contested_only,,,Goodland Township Solar Project,MI,26087,solar,100,,,,,,con_80e6d4a4a8,blocked_confirmed
+c:con_80e6d4a4a8,contested_only,,,Goodland Township Solar Project,MI,26087,solar,100,2022-05-14,,,,,con_80e6d4a4a8,blocked_confirmed
 eia:60346:operating,plant,,60346,Demille Solar Farm,MI,26087,solar,28.4,,operating,,,2017,,
 eia:60347:operating,plant,,60347,Turrill Solar Farm,MI,26087,solar,19.6,,operating,,,2017,,
 q:miso:j1661,queue_request,miso:j1661,,,MI,26087,solar,200,2020-06-24,withdrawn,2021-02-23,,,,
@@ -16250,7 +16250,7 @@ q:miso:j3816,queue_request,miso:j3816,,,MI,26145,battery_storage,100,2024-04-17,
 q:miso:j3835,queue_request,miso:j3835,,,MI,26145,solar,130,2024-07-18,active,,,,,
 q:miso:j3843,queue_request,miso:j3843,,,MI,26145,solar,300,2024-11-21,active,,,,,
 q:miso:j4054,queue_request,miso:j4054,,,MI,26145,wind,146,2025-09-18,active,,,,,
-c:con_40013b21d0,contested_only,,,Portside Solar,MI,26147,solar,,,,,,,con_40013b21d0,advanced_confirmed
+c:con_40013b21d0,contested_only,,,Portside Solar,MI,26147,solar,,2023-09-11,,,,,con_40013b21d0,advanced_confirmed
 eia:60019:operating,plant,,60019,Greenwood Solar Farm,MI,26147,solar,1.4,,operating,,,2016,,
 eia:66745:operating,plant,,66745,Lake Iris Solar Project,MI,26147,solar,100,,operating,,,2026,,
 q:miso:j1331,queue_request,miso:j1331,,,MI,26147,solar,100,2019-04-29,active,,,,,
@@ -16819,7 +16819,7 @@ q:miso:g778,queue_request,miso:g778,,,MN,27051,wind,5.9,2007-03-29,withdrawn,201
 q:miso:g817,queue_request,miso:g817,,,MN,27051,wind,5.9,2007-07-16,withdrawn,2015-09-23,,,,
 q:miso:g818,queue_request,miso:g818,,,MN,27051,wind,20,2007-07-16,withdrawn,2015-11-09,,,,
 q:miso:j1038,queue_request,miso:j1038,,,MN,27051,solar,32.5,2018-03-12,withdrawn,2020-03-25,,,,
-c:con_e63a57b045,contested_only,,,Minnetrista Solar Farm,MN,27053,solar,,,,,,,con_e63a57b045,blocked_confirmed
+c:con_e63a57b045,contested_only,,,Minnetrista Solar Farm,MN,27053,solar,,2020-09-28,,,,,con_e63a57b045,blocked_confirmed
 eia:59709:operating,plant,,59709,St. Paul Intl Airport Red & Blue Parking,MN,27053,solar,3.2,,operating,,,2015,,
 eia:61453:operating,plant,,61453,B.R. Corcoran CSG,MN,27053,solar,5,,operating,,,2017,,
 eia:61971:operating,plant,,61971,Corcoran CSG,MN,27053,solar,5,,operating,,,2019,,
@@ -17745,7 +17745,7 @@ q:miso:j548,queue_request,miso:j548,,,MN,27173,solar,150,2016-03-14,withdrawn,20
 q:miso:j623,queue_request,miso:j623,,,MN,27173,solar,20,2016-05-09,withdrawn,2017-07-21,,,,
 q:miso:j624,queue_request,miso:j624,,,MN,27173,solar,80,2016-05-09,withdrawn,2017-07-21,,,,
 eia:61505:operating,plant,,61505,Huneke I CSG,MN,55093,solar,1,,operating,,,2018,,
-c:con_087a407786,contested_only,,,Grain Belt Express Tiger Connector Expansion,MO,,transmission,,,,,,,con_087a407786,advanced_confirmed
+c:con_087a407786,contested_only,,,Grain Belt Express Tiger Connector Expansion,MO,,transmission,,2022-07-12,,,,,con_087a407786,advanced_confirmed
 q:miso:g578,queue_request,miso:g578,,,MO,29001,wind,300,2005-12-20,withdrawn,2008-09-30,,,,
 q:miso:j1182,queue_request,miso:j1182,,,MO,29001,solar,250,2018-03-12,operational,,2024-11-15,,,
 q:miso:j2142,queue_request,miso:j2142,,,MO,29001,battery_storage;solar,150,2021-11-03,active,,,,,
@@ -19151,7 +19151,7 @@ eia:59113:operating,plant,,59113,Yanceyville Farm 2 LLC,NC,37033,solar,5,,operat
 eia:60240:operating,plant,,60240,"Yanceyville Farm 3, LLC",NC,37033,solar,4.9,,operating,,,2015,,
 eia:64367:operating,plant,,64367,"Zuma Solar, LLC",NC,37033,solar,3,,operating,,,2020,,
 q:duke:10586,queue_request,duke:10586,,,NC,37033,solar,70.1,2016-09-21,withdrawn,,,,,
-c:con_94e4b48dcf,contested_only,,,Blackburn Solar Project,NC,37035,solar,58,,,,,,con_94e4b48dcf,blocked_confirmed
+c:con_94e4b48dcf,contested_only,,,Blackburn Solar Project,NC,37035,solar,58,2021-04-08,,,,,con_94e4b48dcf,blocked_confirmed
 eia:57994:operating,plant,,57994,Apple Data Center PV,NC,37035,solar,21,,operating,,,2013,,
 eia:58315:operating,plant,,58315,Arndt Farm,NC,37035,solar,5,,operating,,,2012,,
 eia:58348:operating,plant,,58348,Two Lines Farm,NC,37035,solar,5,,operating,,,2013,,
@@ -20085,8 +20085,8 @@ q:duke:956180,queue_request,duke:956180,,,NC,37157,battery_storage,99,2024-06-20
 q:duke:956294,queue_request,duke:956294,,,NC,37157,battery_storage,115,2024-06-19,active,,,,,
 q:duke:977888,queue_request,duke:977888,,,NC,37157,solar,4.99,2025-06-30,active,,,,,
 q:pjm:af1-312,queue_request,pjm:af1-312,,,NC,37157,battery_storage;solar,150,2019-09-30,withdrawn,2019-10-28,,,,
-c:con_8067b81c27,contested_only,,,China Grove Solar Project,NC,37159,solar,65,,,,,,con_8067b81c27,blocked_confirmed
-c:con_cf9c913b8e,contested_only,,,Birdseye Renewable Energy,NC,37159,solar,575/600,,,,,,con_cf9c913b8e,blocked_confirmed
+c:con_8067b81c27,contested_only,,,China Grove Solar Project,NC,37159,solar,65,2019-09-04,,,,,con_8067b81c27,blocked_confirmed
+c:con_cf9c913b8e,contested_only,,,Birdseye Renewable Energy,NC,37159,solar,575/600,2021-03-15,,,,,con_cf9c913b8e,blocked_confirmed
 eia:58668:operating,plant,,58668,Rockwell Solar LLC,NC,37159,solar,3.5,,operating,,,2014,,
 eia:58735:operating,plant,,58735,Buddy Solar,NC,37159,solar,4,,operating,,,2015,,
 eia:59111:operating,plant,,59111,West Salisbury Farm LLC,NC,37159,solar,5,,operating,,,2015,,
@@ -20366,7 +20366,7 @@ q:duke:4894,queue_request,duke:4894,,,NC,37195,solar,40,2013-09-16,operational,,
 q:duke:918065,queue_request,duke:918065,,,NC,37195,solar,70,2023-09-29,withdrawn,,,,,
 q:duke:921117,queue_request,duke:921117,,,NC,37195,solar,75,2023-09-29,withdrawn,,,,,
 q:duke:963468,queue_request,duke:963468,,,NC,37195,solar,80,2024-09-30,active,,,,,
-c:con_1952c61a99,contested_only,,,Shady Grove Solar Farm,NC,37197,solar,22,,,,,,con_1952c61a99,advanced_confirmed
+c:con_1952c61a99,contested_only,,,Shady Grove Solar Farm,NC,37197,solar,22,2020-09-14,,,,,con_1952c61a99,advanced_confirmed
 eia:59101:canceled_or_postponed,plant,,59101,Dobbins Mill Farm,NC,37197,solar,5,,canceled_or_postponed,,,,,
 eia:59566:operating,plant,,59566,Ashley Solar Farm,NC,37197,solar,4,,operating,,,2015,,
 eia:59587:operating,plant,,59587,Yadkin 601 Farm,NC,37197,solar,3,,operating,,,2015,,
@@ -20422,7 +20422,7 @@ q:spp:gen-2016-151,queue_request,spp:gen-2016-151,,,ND,38013,wind,202,2016-11-30
 q:spp:gen-2016-152,queue_request,spp:gen-2016-152,,,ND,38013,wind,102,2016-11-30,withdrawn,2019-01-17,,,,
 q:spp:gen-2022-sr1,queue_request,spp:gen-2022-sr1,,,ND,38013,battery_storage,104.4,2022-03-02,withdrawn,2022-11-03,,,,
 q:spp:gen-2023-sr4,queue_request,spp:gen-2023-sr4,,,ND,38013,battery_storage,170,2022-12-15,active,,,,,
-c:con_1d4ceab3f3,contested_only,,,Burleigh-Emmons Wind Farm,ND,38015,wind,,,,,,,con_1d4ceab3f3,blocked_confirmed
+c:con_1d4ceab3f3,contested_only,,,Burleigh-Emmons Wind Farm,ND,38015,wind,,2018-04,,,,,con_1d4ceab3f3,blocked_confirmed
 q:miso:g860,queue_request,miso:g860,,,ND,38015,wind,900,2007-09-14,withdrawn,2010-04-01,,,,
 q:miso:g861,queue_request,miso:g861,,,ND,38015,wind,960,2007-09-14,withdrawn,2011-05-04,,,,
 q:miso:j178,queue_request,miso:j178,,,ND,38015,wind,99.6,2010-11-15,withdrawn,2012-02-07,,,,
@@ -21127,7 +21127,7 @@ q:spp:gen-2018-060,queue_request,spp:gen-2018-060,,,NE,31181,wind,50,2018-05-29,
 q:spp:gen-2022-046,queue_request,spp:gen-2022-046,,,NE,31181,battery_storage,150,2022-06-23,withdrawn,2023-11-06,2025-12-31,,,
 c:con_2279efb258,contested_only,,,K-Junction Solar,NE,31185,solar,310,,,,,,con_2279efb258,pending
 q:spp:gen-2006-038n015,queue_request,spp:gen-2006-038n015,,,NE,31185,wind,100,2006-10-26,withdrawn,,,,,
-c:con_e41021df0e,contested_only,,,Wild Meadows Wind Farm,NH,,wind,75.9,,,,,,con_e41021df0e,blocked_confirmed
+c:con_e41021df0e,contested_only,,,Wild Meadows Wind Farm,NH,,wind,75.9,2013-12,,,,,con_e41021df0e,blocked_confirmed
 q:iso-ne:1504,queue_request,iso-ne:1504,,Solar,NH,33001,solar,10,2024-03-13,withdrawn,2024-03-20,,,,
 q:iso-ne:785,queue_request,iso-ne:785,,Tilton Heights Energy Center,NH,33001,solar,19.9,2018-09-26,withdrawn,2024-11-27,,,,
 q:iso-ne:1036,queue_request,iso-ne:1036,,Solar plus battery storage,NH,33003,battery_storage;solar,85,2020-07-20,withdrawn,2020-08-27,,,,
@@ -21210,7 +21210,7 @@ q:iso-ne:799,queue_request,iso-ne:799,,Solar,NH,33019,solar,10,2018-11-16,withdr
 q:iso-ne:868,queue_request,iso-ne:868,,Nellie Solar,NH,33019,solar,15,2019-04-10,withdrawn,2024-10-18,,,,
 q:iso-ne:878,queue_request,iso-ne:878,,Solar,NH,33019,solar,19.8,2019-04-15,withdrawn,2019-05-01,,,,
 q:iso-ne:980,queue_request,iso-ne:980,,Solar addition,NH,33019,solar,10,2020-03-26,withdrawn,2021-03-05,,,,
-c:con_23b3856e4c,contested_only,,,New York Bight Offshore Wind Area,NJ,,wind,,,,,,,con_23b3856e4c,advanced_confirmed
+c:con_23b3856e4c,contested_only,,,New York Bight Offshore Wind Area,NJ,,wind,,2018-04-11,,,,,con_23b3856e4c,advanced_confirmed
 eia:57863:retired,plant,,57863,McKee City Solar Phase 2,NJ,34001,solar,2.4,,retired,,,2025,,
 eia:57864:operating,plant,,57864,Stockton Athletic Center,NJ,34001,solar,1.3,,operating,,,2009,,
 eia:58798:operating,plant,,58798,"AC Criminal Courts Complex SPE2, LLC",NJ,34001,solar,1.3,,operating,,,2012,,
@@ -21908,7 +21908,7 @@ q:pjm:x2-089,queue_request,pjm:x2-089,,Summit Associates Solar,NJ,34023,solar,2,
 q:pjm:x2-094,queue_request,pjm:x2-094,,,NJ,34023,solar,3,2011-07-29,withdrawn,2012-01-12,,,,
 q:pjm:z2-056,queue_request,pjm:z2-056,,,NJ,34023,solar,0.5,2014-03-31,operational,,2016-08-04,,,
 q:pjm:z2-109,queue_request,pjm:z2-109,,Gateway Energy Center,NJ,34023,battery_storage,20,2014-04-30,withdrawn,2019-03-21,,,,
-c:con_cab65a420e,contested_only,,,NJ Solar 2000,NJ,34025,solar,,,,,,,con_cab65a420e,blocked_confirmed
+c:con_cab65a420e,contested_only,,,NJ Solar 2000,NJ,34025,solar,,2022-09-14,,,,,con_cab65a420e,blocked_confirmed
 eia:57799:operating,plant,,57799,"ISH Solar Central, LLC",NJ,34025,solar,1.4,,operating,,,2011,,
 eia:57951:operating,plant,,57951,Shore Point Solar,NJ,34025,solar,1,,operating,,,2011,,
 eia:58536:operating,plant,,58536,Cornerstone Power Holmdel LLC,NJ,34025,solar,3,,operating,,,2013,,
@@ -22155,7 +22155,7 @@ q:pjm:x2-100,queue_request,pjm:x2-100,,,NJ,34033,wind,14.4,2011-07-29,withdrawn,
 q:pjm:x2-101,queue_request,pjm:x2-101,,,NJ,34033,wind,18,2011-07-29,withdrawn,2012-01-18,,,,
 q:pjm:x3-016,queue_request,pjm:x3-016,,,NJ,34033,solar,10,2011-08-23,withdrawn,2012-03-13,,,,
 q:pjm:x3-017,queue_request,pjm:x3-017,,,NJ,34033,solar,2,2011-08-29,withdrawn,2012-03-14,,,,
-c:con_2058e38b6e,contested_only,,,Bedminster Solar Project,NJ,34035,solar,,,,,,,con_2058e38b6e,blocked_confirmed
+c:con_2058e38b6e,contested_only,,,Bedminster Solar Project,NJ,34035,solar,,2013-10-03,,,,,con_2058e38b6e,blocked_confirmed
 eia:58402:operating,plant,,58402,Solar Star New Jersey NJ LLC,NJ,34035,solar,1.5,,operating,,,2012,,
 eia:58896:operating,plant,,58896,Patriots Stadium,NJ,34035,solar,1,,operating,,,2013,,
 eia:59055:operating,plant,,59055,Rariton OMP,NJ,34035,solar,1.7,,operating,,,2012,,
@@ -23119,7 +23119,7 @@ q:pnm:sgi-pnm-2021-60,queue_request,pnm:sgi-pnm-2021-60,,,NM,35061,solar,4.95,20
 q:pnm:sgi-pnm-2022-24,queue_request,pnm:sgi-pnm-2022-24,,,NM,35061,solar,4.2,2022-02-24,withdrawn,2022-07-01,,,,
 q:pnm:sgi-pnm-2022-27,queue_request,pnm:sgi-pnm-2022-27,,,NM,35061,solar,5,2022-05-02,withdrawn,2022-08-31,,,,
 q:pnm:sgi-pnm-2022-28,queue_request,pnm:sgi-pnm-2022-28,,,NM,35061,solar,5,2022-05-02,withdrawn,2022-08-31,,,,
-c:con_5b701c8ea7,contested_only,,,Greenlink West Transmission Project,NV,,transmission,4000,,,,,,con_5b701c8ea7,advanced_confirmed
+c:con_5b701c8ea7,contested_only,,,Greenlink West Transmission Project,NV,,transmission,4000,2022-05-01,,,,,con_5b701c8ea7,advanced_confirmed
 c:con_ae2b8c443f,contested_only,,,Pyramid Lake Pumped Storage Project,NV,,battery_storage,2000,,,,,,con_ae2b8c443f,pending
 c:con_57c65794e7,contested_only,,,Dixie Valley Geothermal Project,NV,32001,geothermal,60 MW (two 30-MW plants),,,,,,con_57c65794e7,pending
 eia:50765:operating,plant,,50765,Stillwater Facility,NV,32001,geothermal;solar,69.2,,operating,,,2009,,
@@ -23145,7 +23145,7 @@ q:nve:company-qo,queue_request,nve:company-qo,,,NV,32001,solar,20,2023-10-11,wit
 q:nve:company-qx,queue_request,nve:company-qx,,,NV,32001,battery_storage;solar,240,2024-03-28,active,,,,,
 q:nve:company-qy,queue_request,nve:company-qy,,,NV,32001,battery_storage;solar,500,2024-03-28,withdrawn,,,,,
 c:con_36206c20c8,contested_only,,,Rough Hat Clark Solar Project,NV,32003,solar,,,,,,,con_36206c20c8,pending
-c:con_37a3a8f59f,contested_only,,,Bajle Born Solar Project,NV,32003,solar,850 MW,,,,,,con_37a3a8f59f,blocked_confirmed
+c:con_37a3a8f59f,contested_only,,,Bajle Born Solar Project,NV,32003,solar,850 MW,2020-10-13,,,,,con_37a3a8f59f,blocked_confirmed
 c:con_52e9891bae,contested_only,,,Crescent Peak Wind Project,NV,32003,wind,500,2015-11-16,,,,,con_52e9891bae,blocked_confirmed
 c:con_c4c440d3b4,contested_only,,,Battle Born Solar,NV,32003,solar,850,,,,,,con_c4c440d3b4,blocked_unverified
 c:con_cc2bf1270e,contested_only,,,Kulning Wind Energy Project,NV,32003,wind,,,,,,,con_cc2bf1270e,pending
