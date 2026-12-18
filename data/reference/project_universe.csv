@@ -2036,9 +2036,9 @@ q:caiso:836,queue_request,caiso:836,,AREVA SOLAR AZ I,AZ,04027,solar,150,2011-03
 q:caiso:841,queue_request,caiso:841,,HYDER SOLAR ENERGY PROJECT,AZ,04027,solar,250,2011-03-31,withdrawn,2012-03-30,,,,
 q:caiso:940,queue_request,caiso:940,,PALMAS C5,AZ,04027,solar,238,2012-04-02,withdrawn,2012-06-15,,,,
 c:con_db31bc839d,contested_only,,,Altamont Pass Wind Resource Area First-Generation Wind Farms,CA,,wind,,,,,,,con_db31bc839d,advanced_confirmed
-c:con_b8b2bb4b41,contested_only,,,Halus Power Wind Turbine,CA,06001,wind,,,,,,,con_b8b2bb4b41,blocked_unverified
+c:con_b8b2bb4b41,contested_only,,,Halus Power Wind Turbine,CA,06001,wind,,2012-02-28,,,,,con_b8b2bb4b41,blocked_unverified
 c:con_d111e97df9,contested_only,,,Grant Line Solar Project,CA,06001,solar,2,,,,,,con_d111e97df9,pending
-c:con_e0eca2525a,contested_only,,,SunWalker Solar Project,CA,06001,solar,,,,,,,con_e0eca2525a,blocked_unverified
+c:con_e0eca2525a,contested_only,,,SunWalker Solar Project,CA,06001,solar,,2016-04-20,,,,,con_e0eca2525a,blocked_unverified
 eia:10581:retired,plant,,10581,Altamont Power LLC,CA,06001,wind,28.7,,retired,,,2004,,
 eia:50534:retired,plant,,50534,Santa Clara (85C),CA,06001,wind,18,,retired,,,2016,,
 eia:50712:retired,plant,,50712,Altamont Pass Windplant,CA,06001,wind,332.5,,retired,,,2015,,
@@ -2525,7 +2525,7 @@ eia:59978:operating,plant,,59978,"Adapture CA2, LLC",CA,06021,solar,1.5,,operati
 q:caiso:1844,queue_request,caiso:1844,,KANOA SOLAR,CA,06021,battery_storage;solar,319.797,2021-04-15,withdrawn,2024-11-26,,,,
 q:caiso:642,queue_request,caiso:642,,THUNDERHILL SOLAR POWER,CA,06021,solar,20,2010-07-30,withdrawn,2012-07-09,,,,
 q:caiso:773,queue_request,caiso:773,,THUNDERHILL SOLAR POWER UNIT 2,CA,06021,solar,18,2011-03-31,withdrawn,2012-04-17,,,,
-c:con_7ed568f048,contested_only,,,Terra-Gen Wind Project,CA,06023,wind,,,,,,,con_7ed568f048,blocked_unverified
+c:con_7ed568f048,contested_only,,,Terra-Gen Wind Project,CA,06023,wind,,2018-05,,,,,con_7ed568f048,blocked_unverified
 c:con_a4b18d7090,contested_only,,,Humboldt Wind Energy Area,CA,06023,wind,,,,,,,con_a4b18d7090,pending
 eia:64766:operating,plant,,64766,Redwood Coast Airport Microgrid,CA,06023,battery_storage;solar,4.4,,operating,,,2021,,
 eia:67288:operating,plant,,67288,Foster Clean Power A,CA,06023,battery_storage;solar,4.3,,operating,,,2025,,
@@ -4440,10 +4440,10 @@ q:caiso:54595,queue_request,caiso:54595,,Foothills,CA,06069,battery_storage;sola
 q:caiso:829,queue_request,caiso:829,,PV2 PANOCHE VALLEY SOLAR (AKA SGE PANOCHE VALLEY SOLAR),CA,06069,solar,140,2011-03-31,operational,,2018-11-26,,con_3f85f07642,advanced_confirmed
 c:con_0c57b822fa,contested_only,,,Silurian Valley Solar Development,CA,06071,solar,200,,,,,,con_0c57b822fa,pending
 c:con_57b6ac5154,contested_only,,,Black Lava Butte Wind Project,CA,06071,wind,,,,,,,con_57b6ac5154,needs_review
-c:con_781a588a97,contested_only,,,Resurgence Solar I & II Power Facility,CA,06071,solar;battery_storage,,,,,,,con_781a588a97,advanced_unverified
+c:con_781a588a97,contested_only,,,Resurgence Solar I & II Power Facility,CA,06071,solar;battery_storage,,2021-03-09,,,,,con_781a588a97,advanced_unverified
 c:con_9d2d4d4faa,contested_only,,,E-Group Solar,CA,06071,solar,50,,,,,,con_9d2d4d4faa,pending
-c:con_afd750e368,contested_only,,,BMT Minneola Solar Project,CA,06071,solar,,,,,,,con_afd750e368,advanced_unverified
-c:con_cd831d7a6b,contested_only,,,Joshua Tree Solar Farm,CA,06071,solar,,,,,,,con_cd831d7a6b,advanced_unverified
+c:con_afd750e368,contested_only,,,BMT Minneola Solar Project,CA,06071,solar,,2023-05-26,,,,,con_afd750e368,advanced_unverified
+c:con_cd831d7a6b,contested_only,,,Joshua Tree Solar Farm,CA,06071,solar,,2014-11,,,,,con_cd831d7a6b,advanced_unverified
 eia:10437:operating,plant,,10437,Sunray 2,CA,06071,solar,20,,operating,,,2017,,
 eia:10437:retired,plant,,10437,Sunray 2,CA,06071,solar,13.8,,retired,,,2015,,
 eia:10438:operating,plant,,10438,Sunray 3,CA,06071,solar,13.8,,operating,,,2017,,
@@ -4800,7 +4800,7 @@ q:ladwp:q72,queue_request,ladwp:q72,,,CA,06071,battery_storage;solar,400,2019-07
 q:ladwp:q84,queue_request,ladwp:q84,,,CA,06071,battery_storage,500,2021-10-18,active,,,,,
 q:ladwp:q92,queue_request,ladwp:q92,,,CA,06071,battery_storage;solar,1650,2022-06-20,active,,,,,
 q:wapa-dsw:2019-g42,queue_request,wapa-dsw:2019-g42,,,CA,06071,battery_storage;solar,160,2019-06-27,active,,,,,
-c:con_19e82c26b0,contested_only,,,"Shu’luuk Wind Project, a/k/a Kumeyaay II",CA,06073,wind,250,,,,,,con_19e82c26b0,blocked_unverified
+c:con_19e82c26b0,contested_only,,,"Shu’luuk Wind Project, a/k/a Kumeyaay II",CA,06073,wind,250,2011-05-20,,,,,con_19e82c26b0,blocked_unverified
 c:con_3e3b105008,contested_only,,,Boulder Brush Project,CA,06073,transmission,,,,,,,con_3e3b105008,pending
 eia:50061:operating,plant,,50061,San Diego State University,CA,06073,solar,0.8,,operating,,,2009,,
 eia:55510:operating,plant,,55510,Border Hybrid Energy Center,CA,06073,battery_storage,54.1,,operating,,,2025,,
@@ -5347,7 +5347,7 @@ q:caiso:734,queue_request,caiso:734,,MONTEZUMA WETLANDS,CA,06095,wind,250,2011-0
 q:caiso:830,queue_request,caiso:830,,SOLANO SOLAR,CA,06095,solar,80,2011-03-31,withdrawn,2012-03-26,,,,
 q:caiso:928,queue_request,caiso:928,,DELTA SOLANO WIND,CA,06095,wind,175,2012-04-02,withdrawn,2014-10-31,,,,
 q:caiso:956,queue_request,caiso:956,,BENICIA WIND,CA,06095,wind,65,2013-04-30,withdrawn,2014-02-25,,,,
-c:con_a08f37750a,contested_only,,,Fort Ross Pumped Storage Project,CA,06097,battery_storage,,,,,,,con_a08f37750a,blocked_unverified
+c:con_a08f37750a,contested_only,,,Fort Ross Pumped Storage Project,CA,06097,battery_storage,,2022-09-27,,,,,con_a08f37750a,blocked_unverified
 eia:58889:operating,plant,,58889,ASTI,CA,06097,solar,1.2,,operating,,,2009,,
 eia:58949:operating,plant,,58949,Cloverdale Solar I,CA,06097,solar,1.5,,operating,,,2014,,
 eia:60813:operating,plant,,60813,Cloverdale Solar Center,CA,06097,solar,1,,operating,,,2019,,
@@ -6616,7 +6616,7 @@ q:pjm:t187,queue_request,pjm:t187,,,DE,10003,battery_storage,20,2008-01-31,withd
 q:pjm:u1-096,queue_request,pjm:u1-096,,,DE,10003,battery_storage,20,2008-04-29,withdrawn,2008-08-26,,,,
 q:pjm:v4-003,queue_request,pjm:v4-003,,,DE,10003,battery_storage,14,2009-11-09,withdrawn,2010-05-17,,,,
 q:pjm:w3-086,queue_request,pjm:w3-086,,,DE,10003,solar,10,2010-10-18,withdrawn,2011-08-16,,,,
-c:con_0f3c1beb52,contested_only,,,Frankford Solar,DE,10005,solar,,,,,,,con_0f3c1beb52,blocked_unverified
+c:con_0f3c1beb52,contested_only,,,Frankford Solar,DE,10005,solar,,2023-01,,,,,con_0f3c1beb52,blocked_unverified
 c:con_0fec93e3ad,contested_only,,,Skipjack Wind Farm Interconnection Facility in Fenwick State Park,DE,10005,wind,,2019-10-03,,,,,con_0fec93e3ad,blocked_confirmed
 c:con_540a4e1574,contested_only,,,US Wind Substation Project,DE,10005,wind,250+,,,,,,con_540a4e1574,pending
 eia:57176:operating,plant,,57176,University of Delaware Wind Turbine,DE,10005,wind,2,,operating,,,2010,con_074d1ff07c,advanced_confirmed
@@ -8928,7 +8928,7 @@ q:miso:s1051,queue_request,miso:s1051,,Surplus; Old Gold,IA,19195,battery_storag
 eia:56252:operating,plant,,56252,Century,IA,19197,wind,201.2,,operating,,,2005,,
 q:miso:j939,queue_request,miso:j939,,,IA,19197,wind,38,2017-06-16,withdrawn,2018-10-12,,,,
 q:miso:r59,queue_request,miso:r59,,,IA,19197,wind,28,2009-04-08,withdrawn,2017-01-10,,,,
-c:con_01c7bb138b,contested_only,,,Powers Butte Energy Center Solar Project,ID,,solar,250,,,,,,con_01c7bb138b,blocked_unverified
+c:con_01c7bb138b,contested_only,,,Powers Butte Energy Center Solar Project,ID,,solar,250,2024-04-11,,,,,con_01c7bb138b,blocked_unverified
 eia:60010:operating,plant,,60010,Orchard Ranch Solar,ID,16001,solar,20,,operating,,,2017,,
 eia:67549:operating,plant,,67549,Kuna BESS,ID,16001,battery_storage,150,,operating,,,2025,,
 eia:68487:operating,plant,,68487,Pleasant Valley Solar 2 Project,ID,16001,solar,125,,operating,,,2026,,
@@ -11815,7 +11815,7 @@ q:miso:j3997,queue_request,miso:j3997,,,IN,18125,solar,200,2025-05-01,withdrawn,
 q:miso:r1011,queue_request,miso:r1011,,Replace 250MW of the existing Petersburg coal unit with PV and DC-coupled battery storage; Petersburg 2,IN,18125,battery_storage;solar,250,2021-10-04,active,,,,,
 q:miso:s1022,queue_request,miso:s1022,,Surplus; Petersburg,IN,18125,solar,3,2022-05-02,active,,,,,
 q:miso:s1112,queue_request,miso:s1112,,,IN,18125,battery_storage,130,2025-08-11,active,,,,,
-c:con_64db4c3f35,contested_only,,,Malden Solar,IN,18127,solar,200,,,,,,con_64db4c3f35,blocked_unverified
+c:con_64db4c3f35,contested_only,,,Malden Solar,IN,18127,solar,200,2023-02-10,,,,,con_64db4c3f35,blocked_unverified
 eia:58797:operating,plant,,58797,"Valparaiso Solar, LLC",IN,18127,solar,1,,operating,,,2012,,
 eia:60046:operating,plant,,60046,Portage Solar,IN,18127,solar,1.5,,operating,,,2012,,
 q:miso:e0039,queue_request,miso:e0039,,Malden BESS,IN,18127,battery_storage,630.42,2025-08-13,active,,,,,
@@ -11859,7 +11859,7 @@ q:pjm:ah1-302,queue_request,pjm:ah1-302,,,IN,18131,battery_storage,75,2025-02-25
 q:pjm:ah1-482,queue_request,pjm:ah1-482,,,IN,18131,battery_storage,78,2025-02-25,active,,,,,
 q:pjm:ah1-709,queue_request,pjm:ah1-709,,,IN,18131,battery_storage,80,,withdrawn,2025-05-02,,,,
 q:pjm:ah2-233,queue_request,pjm:ah2-233,,,IN,18131,battery_storage,100,2022-03-09,active,,,,,
-c:con_6207202382,contested_only,,,Cold Spring Solar Farm,IN,18133,solar,200,,,,,,con_6207202382,blocked_unverified
+c:con_6207202382,contested_only,,,Cold Spring Solar Farm,IN,18133,solar,200,2022-12-20,,,,,con_6207202382,blocked_unverified
 q:miso:j1548,queue_request,miso:j1548,,,IN,18133,solar,200,2020-06-18,withdrawn,2020-12-18,,,,
 q:miso:j1563,queue_request,miso:j1563,,,IN,18133,solar,200,2020-06-18,withdrawn,2024-09-03,,,,
 q:miso:j3143,queue_request,miso:j3143,,,IN,18133,solar,50,2022-09-13,withdrawn,2025-10-27,,,,
@@ -11908,7 +11908,7 @@ q:pjm:v4-033,queue_request,pjm:v4-033,,,IN,18135,wind,299.2,2009-12-11,withdrawn
 q:miso:j2255,queue_request,miso:j2255,,,IN,18137,battery_storage,100,2021-08-06,withdrawn,2024-10-08,,,,
 q:miso:j2442,queue_request,miso:j2442,,,IN,18137,solar,84,2022-09-15,withdrawn,2025-10-27,,,,
 q:miso:j2581,queue_request,miso:j2581,,,IN,18137,battery_storage,250,2022-09-15,active,,,,,
-c:con_0c5f041cf4,contested_only,,,Flat Rock Wind Project,IN,18139,wind,,,,,,,con_0c5f041cf4,blocked_unverified
+c:con_0c5f041cf4,contested_only,,,Flat Rock Wind Project,IN,18139,wind,,2015-03-30,,,,,con_0c5f041cf4,blocked_unverified
 eia:65031:operating,plant,,65031,Bellflower Solar 1,IN,18139,solar,152.5,,operating,,,2023,,
 q:miso:h014,queue_request,miso:h014,,,IN,18139,wind,300,2008-04-30,withdrawn,2008-11-18,,,,
 q:miso:j1318,queue_request,miso:j1318,,,IN,18139,solar,25,2019-04-29,withdrawn,2021-08-05,,,,
@@ -12019,7 +12019,7 @@ q:miso:j2450,queue_request,miso:j2450,,,IN,18157,battery_storage,100,2022-09-15,
 q:miso:j2509,queue_request,miso:j2509,,,IN,18157,wind,200,2022-09-15,active,,,,,
 q:pjm:ag1-555,queue_request,pjm:ag1-555,,Rainbow Trout,IN,18157,battery_storage;solar,120,2020-09-30,active,,,,,
 q:pjm:y2-084,queue_request,pjm:y2-084,,,IN,18157,battery_storage,64,2012-10-30,withdrawn,2014-03-14,,,,
-c:con_bf0fc6e993,contested_only,,,Prairie Breeze Wind Farm,IN,18159,wind,150,,,,,,con_bf0fc6e993,blocked_unverified
+c:con_bf0fc6e993,contested_only,,,Prairie Breeze Wind Farm,IN,18159,wind,150,2013-03-20,,,,,con_bf0fc6e993,blocked_unverified
 eia:62305:operating,plant,,62305,Tipton Solar Park,IN,18159,solar,5.3,,operating,,,2019,,
 eia:66937:operating,plant,,66937,IMPA Tipton 2 Solar Park,IN,18159,solar,2.7,,operating,,,2025,,
 q:miso:g923,queue_request,miso:g923,,,IN,18159,wind,200,2007-12-03,withdrawn,2009-05-19,,,,
@@ -26803,7 +26803,7 @@ q:pjm:ab1-158,queue_request,pjm:ab1-158,,,OH,39127,solar,10,2015-10-30,withdrawn
 q:pjm:ab1-174,queue_request,pjm:ab1-174,,Thornville 12kV,OH,39127,solar,10,2015-10-30,withdrawn,2018-02-07,,,,
 q:pjm:ah2-169,queue_request,pjm:ah2-169,,,OH,39127,solar,80,2022-03-08,active,,,,,
 q:pjm:ah2-174,queue_request,pjm:ah2-174,,,OH,39127,battery_storage;solar,2,2022-03-09,withdrawn,2024-01-03,,,,
-c:con_1cad258a1f,contested_only,,,Chipmunk Solar,OH,39129,solar,400,,,,,,con_1cad258a1f,blocked_confirmed
+c:con_1cad258a1f,contested_only,,,Chipmunk Solar,OH,39129,solar,400,2021-11-19,,,,,con_1cad258a1f,blocked_confirmed
 eia:69028:operating,plant,,69028,Buckeye Solar,OH,39129,solar,100,,operating,,,2025,,
 eia:69029:operating,plant,,69029,Pickaway Solar,OH,39129,solar,100,,operating,,,2025,,
 q:pjm:aa1-118,queue_request,pjm:aa1-118,,,OH,39129,battery_storage,20,2014-10-31,withdrawn,2015-05-15,,,,
@@ -27470,7 +27470,7 @@ q:spp:gen-2020-020,queue_request,spp:gen-2020-020,,,OK,40089,battery_storage;sol
 q:spp:gen-2021-063,queue_request,spp:gen-2021-063,,,OK,40089,battery_storage;solar,155,2021-04-28,active,,,,,
 q:spp:gen-2022-090,queue_request,spp:gen-2022-090,,,OK,40089,solar,150,2022-11-15,withdrawn,2025-03-25,,,,
 q:spp:gen-2022-091,queue_request,spp:gen-2022-091,,,OK,40089,battery_storage,150,2022-11-15,withdrawn,2025-03-06,,,,
-c:con_7166906c9b,contested_only,,,Canadian River Wind Project,OK,40091,wind,300,,,,,,con_7166906c9b,blocked_confirmed
+c:con_7166906c9b,contested_only,,,Canadian River Wind Project,OK,40091,wind,300,2024-09,,,,,con_7166906c9b,blocked_confirmed
 q:spp:gen-2022-074,queue_request,spp:gen-2022-074,,,OK,40091,wind,220.86,2022-09-06,withdrawn,2025-03-06,2025-10-31,,,
 q:spp:gen-2023-022,queue_request,spp:gen-2023-022,,,OK,40091,wind,250,2023-10-02,withdrawn,2025-08-25,,,,
 q:spp:gen-2023-041,queue_request,spp:gen-2023-041,,,OK,40091,solar,190,2023-10-02,withdrawn,2023-11-27,,,,
@@ -27795,7 +27795,7 @@ q:spp:gen-2024-075,queue_request,spp:gen-2024-075,,,OK,40153,solar,300,2024-10-3
 q:spp:gen-2024-308,queue_request,spp:gen-2024-308,,,OK,40153,battery_storage;wind,199,2025-03-01,active,,,,,
 q:spp:gen-2024-313,queue_request,spp:gen-2024-313,,,OK,40153,solar,300,2025-03-01,withdrawn,2025-12-05,,,,
 q:spp:gen-2024-314,queue_request,spp:gen-2024-314,,,OK,40153,solar,199,2025-03-01,withdrawn,2025-12-05,,,,
-c:con_a8e3b7177a,contested_only,,,Boardman-to-Hemingway Transmission Line,OR,,transmission,2000,,,,,,con_a8e3b7177a,advanced_confirmed
+c:con_a8e3b7177a,contested_only,,,Boardman-to-Hemingway Transmission Line,OR,,transmission,2000,2007-12-19,,,,,con_a8e3b7177a,advanced_confirmed
 q:ip:193,queue_request,ip:193,,,OR,41001,wind,2,2007-03-22,withdrawn,,,,,
 q:ip:197,queue_request,ip:197,,,OR,41001,wind,10,2007-07-16,withdrawn,,,,,
 q:ip:198,queue_request,ip:198,,,OR,41001,wind,10,2007-07-16,withdrawn,,,,,
@@ -39100,7 +39100,7 @@ q:pjm:ah2-209,queue_request,pjm:ah2-209,,,WV,54039,battery_storage;solar,95,2022
 q:pjm:ah2-278,queue_request,pjm:ah2-278,,,WV,54039,battery_storage,100,2022-03-10,withdrawn,2025-10-20,,,,
 eia:66900:operating,plant,,66900,Rivesville Solar,WV,54049,solar,5.5,,operating,,,2024,,
 q:pjm:ah2-039,queue_request,pjm:ah2-039,,,WV,54049,solar,5.5,2021-11-13,active,,,,,
-c:con_75a0e114c2,contested_only,,,Tyr Energy Solar Project,WV,54053,solar,100,,,,,,con_75a0e114c2,advanced_confirmed
+c:con_75a0e114c2,contested_only,,,Tyr Energy Solar Project,WV,54053,solar,100,2023-08-18,,,,,con_75a0e114c2,advanced_confirmed
 q:pjm:ad1-051,queue_request,pjm:ad1-051,,,WV,54053,solar,30,2017-08-07,withdrawn,2018-06-04,,,,
 q:pjm:af2-291,queue_request,pjm:af2-291,,New Haven Solar,WV,54053,solar,100,2020-03-28,active,,,,,
 q:pjm:ag1-162,queue_request,pjm:ag1-162,,,WV,54053,solar,27.4,2020-09-14,withdrawn,2023-09-14,,,,
