@@ -493,8 +493,8 @@ q:miso:j3567,queue_request,miso:j3567,,,AR,05013,battery_storage,200,2024-04-18,
 q:miso:j3711,queue_request,miso:j3711,,,AR,05013,solar,400,2024-04-16,withdrawn,2025-12-23,,,,
 eia:66589:operating,plant,,66589,Berryville School District Solar,AR,05015,solar,1,,operating,,,2018,,
 eia:67514:operating,plant,,67514,City of Green Forest (Carroll),AR,05015,solar,1.2,,operating,,,2022,,
-eia:68319:operating,plant,,68319,Nimbus Wind Farm,AR,05015,wind,183,,operating,,,2026,con_21e7d9c759,advanced_confirmed
-q:miso:j1437,queue_request,miso:j1437,,,AR,05015,wind,180,2019-04-29,active,,,,,
+eia:68319:operating,plant,,68319,Nimbus Wind Farm,AR,05015,wind,183,,operating,,,2026,,
+q:miso:j1437,queue_request,miso:j1437,,,AR,05015,wind,180,2019-04-29,active,,,,con_21e7d9c759,advanced_confirmed
 q:miso:j899,queue_request,miso:j899,,,AR,05015,wind,180,2017-06-16,withdrawn,2019-03-25,,,,
 q:miso:j2143,queue_request,miso:j2143,,,AR,05017,solar,250,2021-10-15,active,,,,,
 q:miso:j2451,queue_request,miso:j2451,,,AR,05017,solar,200,2022-09-15,withdrawn,2025-07-31,,,,
@@ -12586,10 +12586,9 @@ q:spp:gen-2016-170,queue_request,spp:gen-2016-170,,,KS,20131,wind,100,2016-11-21
 q:spp:gen-2016-174,queue_request,spp:gen-2016-174,,,KS,20131,wind,302,2016-11-30,operational,,2020-11-18,,,
 q:spp:gen-2016-176,queue_request,spp:gen-2016-176,,,KS,20131,wind,302,2016-12-15,operational,,2021-12-06,,,
 q:spp:gen-2018-120,queue_request,spp:gen-2018-120,,,KS,20131,wind,200,2018-11-21,withdrawn,2022-12-01,,,,
-eia:62481:operating,plant,,62481,Neosho Ridge Wind Energy Center,KS,20133,wind,301,,operating,,,2021,con_caf052ae6c,advanced_unverified
 eia:68726:operating,plant,,68726,Urbana-Heartland,KS,20133,solar,1,,operating,,,2021,,
 eia:69036:operating,plant,,69036,Chanute Solar,KS,20133,solar,6,,operating,,,2026,,
-q:spp:gen-2017-009,queue_request,spp:gen-2017-009,,,KS,20133,wind,302,2017-04-14,operational,,2021-05-01,,,
+q:spp:gen-2017-009,queue_request,spp:gen-2017-009,,,KS,20133,wind,302,2017-04-14,operational,,2021-05-01,,con_caf052ae6c,advanced_unverified
 q:spp:gen-2007-064,queue_request,spp:gen-2007-064,,,KS,20135,wind,150,2007-12-28,withdrawn,,,,,
 q:spp:gen-2009-008,queue_request,spp:gen-2009-008,,,KS,20135,wind,198.69,2009-03-10,operational,,2015-12-01,,,
 q:spp:gen-2012-011,queue_request,spp:gen-2012-011,,,KS,20135,wind,200,2012-03-29,withdrawn,2014-08-13,,,,
@@ -15883,7 +15882,6 @@ q:miso:s1010,queue_request,miso:s1010,,Surplus; Gratiot Solar,MI,26057,solar,50,
 q:miso:s1011,queue_request,miso:s1011,,Surplus; Polaris Solar,MI,26057,solar,100,2021-10-15,withdrawn,,,,,
 q:miso:s1020,queue_request,miso:s1020,,Surplus; Polaris Solar,MI,26057,solar,100,2022-04-25,active,,,,,
 q:miso:s1021,queue_request,miso:s1021,,Surplus; Pine River Solar,MI,26057,solar,80,2022-04-25,active,,,,,
-eia:63686:operating,plant,,63686,Crescent Wind Park,MI,26059,wind,150,,operating,,,2021,con_967e24d307,advanced_unverified
 eia:64499:operating,plant,,64499,"Bullhead Solar, LLC",MI,26059,solar,2,,operating,,,2021,,
 eia:67677:operating,plant,,67677,Heartwood Solar,MI,26059,solar,150,,operating,,,2026,,
 q:miso:g766,queue_request,miso:g766,,,MI,26059,wind,300,2007-03-19,withdrawn,2009-02-18,,,,
@@ -15896,7 +15894,7 @@ q:miso:j2119,queue_request,miso:j2119,,,MI,26059,battery_storage;solar,50,2022-0
 q:miso:j2283,queue_request,miso:j2283,,,MI,26059,wind,16.1,2021-11-19,active,,,,,
 q:miso:j2812,queue_request,miso:j2812,,,MI,26059,solar,140,2022-09-14,active,,,,,
 q:miso:j3722,queue_request,miso:j3722,,,MI,26059,solar,150,2024-03-27,active,,,,,
-q:miso:j538,queue_request,miso:j538,,,MI,26059,wind,150,2015-11-16,operational,,2020-10-01,,,
+q:miso:j538,queue_request,miso:j538,,,MI,26059,wind,150,2015-11-16,operational,,2020-10-01,,con_967e24d307,advanced_unverified
 q:miso:j846,queue_request,miso:j846,,,MI,26059,solar,140,2017-06-16,withdrawn,2019-01-09,,,,
 q:miso:g799,queue_request,miso:g799,,,MI,26061,wind,120,2007-05-14,withdrawn,2008-06-02,,,,
 q:miso:j1244,queue_request,miso:j1244,,,MI,26061,wind,38.4,2019-04-29,withdrawn,2022-03-08,,,,
@@ -17363,7 +17361,6 @@ q:miso:j4072,queue_request,miso:j4072,,,MN,27127,battery_storage,500,2025-10-06,
 q:miso:j4151,queue_request,miso:j4151,,,MN,27127,solar,225,2025-10-06,active,,,,,
 q:miso:j4152,queue_request,miso:j4152,,,MN,27127,solar,250,2025-10-06,active,,,,,
 q:miso:j901,queue_request,miso:j901,,,MN,27127,wind,200,2017-06-16,withdrawn,2021-05-26,,,,
-c:con_a70a73ed1c,contested_only,,,Gopher State Solar Project,MN,27129,solar,200,,,,,,con_a70a73ed1c,advanced_confirmed
 eia:61058:operating,plant,,61058,Kramer Solar CSG,MN,27129,solar,3,,operating,,,2017,,
 eia:61506:operating,plant,,61506,Krause CSG,MN,27129,solar,1,,operating,,,2018,,
 eia:61689:operating,plant,,61689,Grimm Community Solar,MN,27129,solar,1,,operating,,,2018,,
@@ -17392,7 +17389,7 @@ q:miso:h065,queue_request,miso:h065,,,MN,27129,wind,40,2008-06-16,withdrawn,2012
 q:miso:h070,queue_request,miso:h070,,,MN,27129,wind,85,2008-06-17,withdrawn,2011-01-05,,,,
 q:miso:j1568,queue_request,miso:j1568,,,MN,27129,solar,100,2020-06-23,withdrawn,2021-01-05,,,,
 q:miso:j1645,queue_request,miso:j1645,,,MN,27129,solar,80,2020-06-24,withdrawn,2020-12-23,,,,
-q:miso:j1846,queue_request,miso:j1846,,,MN,27129,battery_storage;solar,200,2021-07-22,active,,,,,
+q:miso:j1846,queue_request,miso:j1846,,,MN,27129,battery_storage;solar,200,2021-07-22,active,,,,con_a70a73ed1c,advanced_confirmed
 q:miso:j2087,queue_request,miso:j2087,,,MN,27129,solar,125,2025-08-19,active,,,,,
 q:miso:j322,queue_request,miso:j322,,,MN,27129,solar,40,2014-01-13,withdrawn,2014-09-12,,,,
 q:miso:j3259,queue_request,miso:j3259,,,MN,27129,battery_storage,250,2024-04-17,withdrawn,2025-09-30,,,,
@@ -20423,9 +20420,8 @@ q:miso:j755,queue_request,miso:j755,,,ND,38011,wind,200.1,2016-11-14,withdrawn,2
 q:spp:gen-2017-010,queue_request,spp:gen-2017-010,,,ND,38011,wind,200.1,2017-04-14,operational,,2025-12-18,,,
 q:spp:gen-2020-006,queue_request,spp:gen-2020-006,,,ND,38011,solar,250,2020-04-23,withdrawn,2024-03-11,,,,
 q:spp:gen-2022-078,queue_request,spp:gen-2022-078,,,ND,38011,solar,180,2022-09-21,withdrawn,2023-11-06,,,,
-eia:61100:operating,plant,,61100,"Burke Wind, LLC",ND,38013,wind,199.4,,operating,,,2020,con_df1c48a5f9,advanced_confirmed
 eia:69809:under_construction,plant,,69809,Northern Divide Energy Storage,ND,38013,battery_storage,100,,under_construction,,,2026,,
-q:spp:gen-2016-151,queue_request,spp:gen-2016-151,,,ND,38013,wind,202,2016-11-30,operational,,2020-12-22,,,
+q:spp:gen-2016-151,queue_request,spp:gen-2016-151,,,ND,38013,wind,202,2016-11-30,operational,,2020-12-22,,con_df1c48a5f9,advanced_confirmed
 q:spp:gen-2016-152,queue_request,spp:gen-2016-152,,,ND,38013,wind,102,2016-11-30,withdrawn,2019-01-17,,,,
 q:spp:gen-2022-sr1,queue_request,spp:gen-2022-sr1,,,ND,38013,battery_storage,104.4,2022-03-02,withdrawn,2022-11-03,,,,
 q:spp:gen-2023-sr4,queue_request,spp:gen-2023-sr4,,,ND,38013,battery_storage,170,2022-12-15,active,,,,,
@@ -20600,11 +20596,10 @@ q:miso:h084,queue_request,miso:h084,,,ND,38055,wind,200,2008-07-03,withdrawn,201
 q:mpc:mpc02600,queue_request,mpc:mpc02600,,,ND,38055,wind,400,2012-12-10,withdrawn,,,,,
 q:spp:gen-2023-031,queue_request,spp:gen-2023-031,,,ND,38055,solar,200,2023-10-02,withdrawn,2024-03-21,,,,
 q:spp:gen-2025-gr3,queue_request,spp:gen-2025-gr3,,,ND,38055,wind,0.03,2025-10-06,active,,,,,
-eia:60066:canceled_or_postponed,plant,,60066,"Garrison Butte Wind, LLC",ND,38057,wind,150,,canceled_or_postponed,,,,con_0f6655ef17,blocked_confirmed
 q:miso:j081,queue_request,miso:j081,,,ND,38057,wind,200,2009-10-05,withdrawn,2011-09-19,,,,
 q:miso:j082,queue_request,miso:j082,,,ND,38057,wind,100,2009-10-05,withdrawn,2011-09-19,,,,
 q:miso:j090,queue_request,miso:j090,,,ND,38057,wind,200,2009-10-08,withdrawn,2012-08-23,,,,
-q:miso:j1187,queue_request,miso:j1187,,,ND,38057,wind,151.8,2018-03-12,withdrawn,2021-03-09,,,,
+q:miso:j1187,queue_request,miso:j1187,,,ND,38057,wind,151.8,2018-03-12,withdrawn,2021-03-09,,,con_0f6655ef17,blocked_confirmed
 q:miso:j2665,queue_request,miso:j2665,,,ND,38057,battery_storage;solar,347,2022-09-15,withdrawn,2025-07-29,,,,
 q:miso:j2772,queue_request,miso:j2772,,,ND,38057,battery_storage;solar,200,2022-09-15,withdrawn,2025-10-27,,,,
 q:miso:j2883,queue_request,miso:j2883,,,ND,38057,battery_storage;solar,347,2022-09-15,withdrawn,2025-10-27,,,,
@@ -24481,7 +24476,6 @@ q:nyiso:975,queue_request,nyiso:975,,Webb BESS,NY,36043,battery_storage,20,2020-
 q:nyiso:c24-112,queue_request,nyiso:c24-112,,NY48 - Diamond Solar,NY,36043,solar,60,2024-08-29,withdrawn,,,,,
 q:nyiso:c24-188,queue_request,nyiso:c24-188,,Wheelhouse Solar Energy Center,NY,36043,battery_storage;solar,350,2024-09-18,withdrawn,,,,,
 q:nyiso:c24-347,queue_request,nyiso:c24-347,,Little Falls Solar,NY,36043,solar,78,2024-10-14,withdrawn,,,,,
-c:con_d633396f06,contested_only,,,Galloo Island Wind Project,NY,36045,wind,108,,,,,,con_d633396f06,blocked_confirmed
 eia:60819:operating,plant,,60819,Jefferson-Lewis BOCES Solar,NY,36045,solar,2,,operating,,,2017,,
 eia:61579:operating,plant,,61579,St. Lawrence University - Sutton,NY,36045,solar,2,,operating,,,2018,,
 eia:63058:operating,plant,,63058,Mereand CSG,NY,36045,solar,2,,operating,,,2018,,
@@ -25263,7 +25257,7 @@ q:nyiso:1502,queue_request,nyiso:1502,,Oswego Solar,NY,36075,solar,24.9,2023-01-
 q:nyiso:1544,queue_request,nyiso:1544,,Sage Creek Solar,NY,36075,solar,250,2023-03-30,withdrawn,2023-07-31,,,,
 q:nyiso:1651,queue_request,nyiso:1651,,Independence BESS,NY,36075,battery_storage,200,2023-12-14,withdrawn,,,,,
 q:nyiso:314,queue_request,nyiso:314,,Oswego,NY,36075,battery_storage,1000,2008-10-07,withdrawn,2009-06-24,,,,
-q:nyiso:468,queue_request,nyiso:468,,Galloo Island Wind,NY,36075,wind,110.4,2014-12-30,withdrawn,2021-02-28,,,,
+q:nyiso:468,queue_request,nyiso:468,,Galloo Island Wind,NY,36075,wind,110.4,2014-12-30,withdrawn,2021-02-28,,,con_d633396f06,blocked_confirmed
 q:nyiso:901,queue_request,nyiso:901,,Lacona Solar,NY,36075,solar,20,2019-08-16,withdrawn,2021-12-31,,,,
 q:nyiso:943,queue_request,nyiso:943,,Sithe Independence BESS,NY,36075,battery_storage,20,2019-11-08,withdrawn,2020-03-31,,,,
 q:nyiso:c24-106,queue_request,nyiso:c24-106,,Granby Storage,NY,36075,battery_storage,150,2024-08-28,withdrawn,,,,,
