@@ -94,6 +94,17 @@ def township_rule(state: str, zoning: dict | None = None) -> dict:
     return {k: t[k] for k in ("role", "basis", "confidence") if t.get(k)}
 
 
+def county_zoning(fips: str, zoning: dict | None = None) -> dict:
+    """The county's own zoning status, where config/county_zoning_authority.json
+    records one that a drafter and a blind reviewer both read (verdict
+    confirmed); {} otherwise."""
+    zoning = zoning if zoning is not None else json.loads(ZONING.read_text(encoding="utf-8"))
+    c = (zoning.get("counties") or {}).get(fips) or {}
+    if c.get("verdict") != "confirmed":
+        return {}
+    return {k: c[k] for k in ("county_zoning", "statement", "sentence", "source_url", "related_state_policy") if c.get(k)}
+
+
 def _values(r: dict, fields: list[str]) -> dict:
     return {k: r[k] for k in fields if r.get(k)}
 
@@ -143,6 +154,9 @@ def facts(d: site_profile.Data, fips: str, cfg: dict | None = None, zoning: dict
              "sections": {s["id"]: {"title": s["title"], "facts": by_kind.get(s["facts"], [])}
                           for s in cfg["sections"]},
              "rules": {"township": township_rule(st, zoning)}}
+    cz = county_zoning(fips, zoning)
+    if cz:
+        sheet["rules"]["county_zoning"] = cz
     sheet["made_by"] = {"script": "scripts/county_briefs.py", "config_version": cfg.get("version"),
                         "commit": _commit()}
     sheet["digest"] = brief_core.facts_digest(sheet)
@@ -165,6 +179,7 @@ def card(sheet: dict, cfg: dict | None = None) -> dict:
     return {"fips": sheet["fips"], "county": sheet["county"], "state": sheet["state"],
             "facts_digest": sheet["digest"], "style": cfg["style"], "refused": cfg["refused"],
             "township_sentence": wording.format(state=site_profile.STATE_NAMES.get(sheet["state"], sheet["state"])),
+            "county_zoning": sheet["rules"].get("county_zoning") or {},
             "limits": {"headline": [brief_core.HEADLINE_MIN, brief_core.HEADLINE_MAX],
                        "section_sentences": brief_core.SECTION_MAX_SENTENCES, "words": brief_core.MAX_WORDS},
             "sheet": sheet}

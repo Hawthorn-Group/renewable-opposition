@@ -18,7 +18,8 @@ and source; nothing else is.
 
 - The card: the JSON `python scripts/county_briefs.py card --fips <fips>`
   prints, in your prompt or at a path. It holds `sheet` (the facts by
-  section), `facts_digest`, `style`, `refused`, `township_sentence` and
+  section), `facts_digest`, `style`, `refused`, `township_sentence`,
+  `county_zoning` and
   `limits`.
 - Your signature, for example `agent:brief-drafter-1 (Claude Code, 2026-11-24)`.
 - The packet path, usually `.packets/<run>/brief/<fips>.draft.json`.
@@ -52,6 +53,10 @@ and source; nothing else is.
   `township_sentence` in the restrictions line, adjusted only to fit the
   sentence. A township's rule applies in that township, not county-wide; say
   where each rule applies.
+- County zoning: when `county_zoning` has a `sentence`, use it in the state
+  siting law line and in the headline bullet about who decides siting,
+  adjusted only to fit, and cite `related_state_policy` there. It says who
+  states it; keep that. Add no date from its `statement`.
 - Nothing from a local contact, a report outside the sheet, or your own
   knowledge, even when you know it to be true.
 

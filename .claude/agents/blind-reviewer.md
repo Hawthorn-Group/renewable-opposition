@@ -161,7 +161,9 @@ claimed values (`claim`) and its sources, without the drafter's notes.
   where a rule applies); that it states no cause, motive or forecast and no
   term in `card.refused`; that outcome words are the ladder's; that a fact not
   `verified` is not written as checked; and, where the card has a
-  `township_sentence`, that township rules are placed as it says. Write the
+  `township_sentence`, that township rules are placed as it says; where it
+  has `county_zoning`, a claim may rest on its `sentence` (a fact a drafter
+  and a blind reviewer already read) and must keep who says it. Write the
   packet in `expect`'s shape: one `items` entry per claim,
   `{where, supported, problem}`, and `verdict` `confirmed` only when every
   item is supported. Leaving out a fact is not a fault unless the headline
