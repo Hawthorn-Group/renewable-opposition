@@ -418,6 +418,367 @@
       "json_path": "restrictions.json"
     },
     {
+      "name": "ended-restrictions",
+      "path": "ended_restrictions.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Local restrictions that were enacted and no longer apply (lifted, expired, replaced or rescinded), one row per technology of one instrument, scored as they stood while in force. Not counted as in force anywhere; the Renewable Headwind Model's labels read them to date a county's first severe rule.",
+      "rows": 200,
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "Stable record id; never renumbered between builds."
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "Two-letter state code."
+          },
+          {
+            "name": "technology",
+            "type": "string",
+            "description": "solar, wind, battery_storage, transmission, hydro or geothermal; one per row (restrictions, siting standards) or a semicolon list (projects, policies)."
+          },
+          {
+            "name": "restriction_type",
+            "type": "string",
+            "description": "The mechanism that drives the score (driving_type): ban, moratorium, ban_or_moratorium, setback, height_limit, noise_limit, size_cap, zoning_restriction, siting_standard, other."
+          },
+          {
+            "name": "severity_score",
+            "type": "integer",
+            "description": "1 mild friction, 2 material burden, 3 likely de facto ban, 4 moratorium or ban (restrictions); 4 blocked to 1 advanced (contested projects)."
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "description": "What the source says the record is, in one or two sentences, as the source wrote it."
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Restrictions: active, extended, pending or unknown. Projects: the source's status label, which the outcome ladder maps (build_sabin_seeds.OUTCOME). Plants: operating, under_construction, planned or canceled_or_postponed, as EIA-860M reports it."
+          },
+          {
+            "name": "jurisdiction",
+            "type": "string",
+            "description": "The government that adopted the instrument, as the source names it."
+          },
+          {
+            "name": "jurisdiction_type",
+            "type": "string",
+            "description": "County, Parish, Borough, Town, City, Township, State and the like, as the source gives it."
+          },
+          {
+            "name": "date_enacted_iso",
+            "type": "string",
+            "description": "Adoption date, YYYY, YYYY-MM or YYYY-MM-DD, when the source gives one."
+          },
+          {
+            "name": "date_text",
+            "type": "string",
+            "description": "The source's own wording of the date(s), kept when it does not reduce to one ISO date."
+          },
+          {
+            "name": "mechanisms",
+            "type": "string",
+            "description": "Every mechanism the instrument uses, comma-separated, in the MECHANISM_TYPE vocabulary."
+          },
+          {
+            "name": "severity_basis",
+            "type": "string",
+            "description": "The rule that set severity_score."
+          },
+          {
+            "name": "long_description",
+            "type": "string",
+            "description": "The source's fuller account, or a queue row's mechanism values."
+          },
+          {
+            "name": "moratorium_id",
+            "type": "string",
+            "description": "Moratorium Nation's identifier for the instrument."
+          },
+          {
+            "name": "source_record_id",
+            "type": "string",
+            "description": "The Sabin Center record the row comes from (REC- for the 2025 edition, S26R-/S26P- for 2026); a case's source_record_id names the project or restriction it concerns."
+          },
+          {
+            "name": "source",
+            "type": "string",
+            "description": "The dataset or document the row was built from, as a label."
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "The source document's address. Required on every row."
+          },
+          {
+            "name": "notes",
+            "type": "string",
+            "description": "Provenance notes: how the row was promoted or corrected."
+          },
+          {
+            "name": "sabin_edition",
+            "type": "string",
+            "description": "Which Sabin edition the row comes from: 2026-09 or 2025-06."
+          },
+          {
+            "name": "edition_status",
+            "type": "string",
+            "description": "How the 2025 row fared in the 2026 edition: carried, missing or ambiguous (data/review/sabin_edition_crosswalk.csv)."
+          },
+          {
+            "name": "pinned_id",
+            "type": "string",
+            "description": "The published id a promoted or rebuilt row keeps, so a correction never renumbers it."
+          },
+          {
+            "name": "source_county_fips",
+            "type": "integer",
+            "description": "A county code the source itself gives (NREL), used only when nothing else places the row."
+          },
+          {
+            "name": "current_end_date_iso",
+            "type": "string",
+            "description": "The date a moratorium runs to, as the source gives it; the currency rule reads it."
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Coordinates the source gives, checked against the state's bounding box."
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Coordinates the source gives, checked against the state's bounding box."
+          },
+          {
+            "name": "needs_verification",
+            "type": "string",
+            "description": "Moratorium Nation's [VERIFY] flag: yes when the source itself asks for a check."
+          },
+          {
+            "name": "sectors",
+            "type": "string",
+            "description": "Moratorium Nation's sectors list; data_center in it makes the scope multi_sector_data_centers."
+          },
+          {
+            "name": "legal_basis",
+            "type": "string",
+            "description": "The ordinance, resolution or statute the source cites."
+          },
+          {
+            "name": "ended_status",
+            "type": "string",
+            "description": "ended_restrictions only: how the instrument stopped applying, in its source's word (expired, lifted, replaced or rescinded; a status reading's lifted or expired)."
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Hash of the normalized source URL; joins sources.csv."
+          },
+          {
+            "name": "instrument_id",
+            "type": "string",
+            "description": "One ordinance, moratorium, project or case. Count these, not rows."
+          },
+          {
+            "name": "scope",
+            "type": "string",
+            "description": "renewables_only, or multi_sector_data_centers when the instrument also covers data centers."
+          },
+          {
+            "name": "currency",
+            "type": "string",
+            "description": "in_force, lapsed_unconfirmed (the instrument's own end date has passed with no confirmed extension), pending or unknown (no status); derived from the source's dates, not its status word."
+          },
+          {
+            "name": "status_as_of",
+            "type": "string",
+            "description": "The latest date the status is known to have held: an 'as of' date in the text, the enactment date or a reviewer's check."
+          },
+          {
+            "name": "term",
+            "type": "string",
+            "description": "Moratoria and bans only: temporary (a pause), permanent (a ban that describes no pause) or unclear (the source does not say which), read from the record (scripts/moratorium_terms.py)."
+          },
+          {
+            "name": "ends_on",
+            "type": "string",
+            "description": "Temporary instruments: the date the pause runs to, from current_end_date_iso or the record's text."
+          },
+          {
+            "name": "ends_on_basis",
+            "type": "string",
+            "description": "Where ends_on comes from: record (current_end_date_iso), text (parsed from the record) or term (a stated term, such as a one-year moratorium, counted from the enactment date)."
+          },
+          {
+            "name": "extensions",
+            "type": "integer",
+            "description": "Temporary instruments: how many extensions the record describes (distinct dates on which one was made, at least 1 when the status is extended). A floor, not a full history."
+          },
+          {
+            "name": "last_extended_on",
+            "type": "string",
+            "description": "The latest date on which the record says the instrument was extended or renewed."
+          },
+          {
+            "name": "months_in_force",
+            "type": "number",
+            "description": "Months from the enactment date to the build date, or to ends_on when that has passed."
+          },
+          {
+            "name": "drafting",
+            "type": "string",
+            "description": "Temporary instruments: active when the record says the government is drafting or studying the rules the pause waits for, adopted when it says they were adopted."
+          },
+          {
+            "name": "drafting_note",
+            "type": "string",
+            "description": "The sentence of the record that the drafting value rests on."
+          },
+          {
+            "name": "evidence_level",
+            "type": "string",
+            "description": "Best evidence behind the row: primary_source, confirmed, court_record, compiled_record, compiled_flagged, report_citation."
+          },
+          {
+            "name": "verification",
+            "type": "string",
+            "description": "verified (the instrument, minutes, a read news article or a court record backs it), located (primary source found, not yet read) or unverified."
+          },
+          {
+            "name": "county_fips",
+            "type": "integer",
+            "description": "The one county a county-level record covers; the county the map paints."
+          },
+          {
+            "name": "county_fips_all",
+            "type": "integer",
+            "description": "Every county the record touches, semicolon-separated."
+          },
+          {
+            "name": "county_fips_method",
+            "type": "string",
+            "description": "How county_fips_all was found: name, names, point, place, place_text, override."
+          },
+          {
+            "name": "primary_source_verdict",
+            "type": "string",
+            "description": "confirmed or contradicts: what the reviewer found when reading the primary source."
+          },
+          {
+            "name": "queue_id",
+            "type": "string",
+            "description": "The review-queue row a promoted record came from."
+          },
+          {
+            "name": "source_kind",
+            "type": "string",
+            "description": "What source_url is: instrument, minutes, official_copy, court_record, news, tracker or other."
+          },
+          {
+            "name": "primary_source_access",
+            "type": "string",
+            "description": "How the primary source was seen: opened, archived or snippet."
+          },
+          {
+            "name": "primary_source_url",
+            "type": "string",
+            "description": "The instrument or its minutes, from a reviewer's restriction_sources.csv row."
+          },
+          {
+            "name": "nrel_id",
+            "type": "string",
+            "description": "NREL's identifier for the ordinance (technology and FIPS code)."
+          },
+          {
+            "name": "ordinance_url",
+            "type": "string",
+            "description": "The ordinance text NREL links to."
+          },
+          {
+            "name": "nrel_jurisdiction_type",
+            "type": "string",
+            "description": "NREL's own jurisdiction type for the ordinance."
+          },
+          {
+            "name": "conflicts_with",
+            "type": "string",
+            "description": "Another source's instrument for the same jurisdiction and technology whose values disagree."
+          },
+          {
+            "name": "primary_source_archived_url",
+            "type": "string",
+            "description": "The Internet Archive copy the reviewer read, when access is archived."
+          },
+          {
+            "name": "status_checked_on",
+            "type": "string",
+            "description": "The date two reviewers settled the instrument's status from its code, the instrument or the minutes that acted on it (data/review/status_resolutions.csv); blank when no status reading has been made."
+          },
+          {
+            "name": "status_evidence_url",
+            "type": "string",
+            "description": "The document the status reading rests on; blank when no status reading has been made."
+          },
+          {
+            "name": "status_note",
+            "type": "string",
+            "description": "The agreed status reading's note: what the code or minutes say about the instrument today."
+          },
+          {
+            "name": "primary_source_checked_on",
+            "type": "string",
+            "description": "The date the reviewer checked the primary source."
+          },
+          {
+            "name": "date_checked_on",
+            "type": "string",
+            "description": "The date two reviewers dated an instrument the source left undated, from the instrument or the minutes that adopted it (data/review/date_resolutions.csv); blank otherwise."
+          },
+          {
+            "name": "date_evidence_url",
+            "type": "string",
+            "description": "The document an agreed enactment date rests on; blank when the date came from the source."
+          },
+          {
+            "name": "placement_url",
+            "type": "string",
+            "description": "The document a reviewer's place override rests on (data/review/place_overrides.csv)."
+          },
+          {
+            "name": "placement_access",
+            "type": "string",
+            "description": "How that document was seen: opened, archived or snippet."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "title": "Sabin Center for Climate Change Law, Opposition to Renewable Energy Facilities in the United States (June 2025 and September 2026 editions)",
+          "path": "https://climate.law.columbia.edu/content/opposition-renewable-energy-facilities-united-states-september-2026-edition",
+          "license": "Reuse terms not stated; cited as the compiled source of each row"
+        },
+        {
+          "title": "Moratorium Nation (mjbommar/moratorium-data-2026)",
+          "path": "https://github.com/mjbommar/moratorium-data-2026",
+          "license": "CC-BY-4.0"
+        },
+        {
+          "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
+          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
+          "license": "see each evidence URL"
+        }
+      ],
+      "json_path": "ended_restrictions.json"
+    },
+    {
       "name": "contested-projects",
       "path": "contested_projects.csv",
       "format": "csv",

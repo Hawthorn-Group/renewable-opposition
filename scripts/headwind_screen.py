@@ -242,7 +242,7 @@ def main() -> int:
     s2 = spec["stage_two"]
     confirm = max(s2["test_years"]) + 1
     pool = list(crm.POOL)
-    p = hf.panel(read_csv(crm.COVARIATES_PATH), read_csv(crm.RESTRICTIONS_PATH),
+    p = hf.panel(read_csv(crm.COVARIATES_PATH), hf.county_labels.label_restrictions(),
                  range(s2["first_train_year"], confirm + 1), pool)
     p, usable, dropped = augment(p, data, names, sc["min_coverage"])
     labels = {n: (catalog or {}).get(n, {}).get("label", "") for n in usable}

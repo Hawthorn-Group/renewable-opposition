@@ -10,12 +10,12 @@ Written by `scripts/county_restriction_model.py` under `config/county_model_regi
 
 | Label | Run | Counties | Positives | Selected variables | C | Median AUC (p10 to p90) | State-grouped AUC | Brier skill | ECE | Gate |
 |---|---|---:|---:|---|---:|---|---:|---:|---:|---|
-| `new_severe_2022_2025` | facilities | 2763 | 223 | `log_income`, `pct_bachelors_plus`, `log1p_wind_mw`, `neighbor_severe_share`, `state_severe_share`, `in_income_pc`, `in_pop_growth_5y`, `in_hpi_growth_5y`, `in_poverty_pct`, `in_employment`, `in_utilities_est_share`, `in_ag_support_est_share`, `in_local_govts` | 0.3 | 0.7336 (0.6935 to 0.79) | 0.7264 | 0.0561 | 0.002 | PROMOTE |
-| `new_severe_2022_2025` | queue | 2763 | 223 | `log_income`, `log1p_queue_mw`, `state_severe_share`, `in_income_pc`, `in_pop_growth_5y`, `in_hpi_growth_5y`, `in_poverty_pct`, `in_utilities_est_share`, `in_local_govts` | 0.3 | 0.7493 (0.723 to 0.7927) | 0.7416 | 0.0673 | 0.0035 | PROMOTE |
-| `has_severe` | facilities | 3144 | 655 | `log_population`, `log_density`, `pct_bachelors_plus`, `margin`, `log1p_wind_mw`, `neighbor_severe_share`, `state_severe_share`, `in_income_pc`, `in_hpi_growth_5y`, `in_poverty_pct`, `in_employment`, `in_utilities_est_share`, `in_ag_support_est_share`, `in_local_govts` | 0.1 | 0.8068 (0.784 to 0.8217) | 0.8022 | 0.232 | 0.0108 | PROMOTE |
-| `has_severe` | queue | 3144 | 655 | `log_population`, `log_density`, `pct_bachelors_plus`, `margin`, `log1p_wind_mw`, `neighbor_severe_share`, `log1p_queue_mw`, `state_severe_share`, `in_income_pc`, `in_hpi_growth_5y`, `in_poverty_pct`, `in_employment`, `in_utilities_est_share`, `in_ag_support_est_share`, `in_local_govts` | 0.1 | 0.8054 (0.7873 to 0.8233) | 0.8041 | 0.2362 | 0.0124 | PROMOTE |
-| `has_severity_4` | facilities | 3144 | 415 | `log1p_solar_mw`, `log1p_wind_mw`, `neighbor_severe_share`, `state_severe_share`, `in_income_pc`, `in_pop_growth_5y`, `in_hpi_growth_5y`, `in_poverty_pct`, `in_median_hh_income_yr`, `in_employment`, `in_construction_est_share`, `in_utilities_est_share`, `in_local_govts` | 1.0 | 0.8068 (0.7826 to 0.8439) | 0.8061 | 0.1936 | 0.0051 | PROMOTE |
-| `has_severity_4` | queue | 3144 | 415 | `neighbor_severe_share`, `log1p_queue_mw`, `state_severe_share`, `in_income_pc`, `in_pop_growth_5y`, `in_hpi_growth_5y`, `in_poverty_pct`, `in_median_hh_income_yr`, `in_employment`, `in_construction_est_share`, `in_utilities_est_share`, `in_local_govts` | 1.0 | 0.8066 (0.7932 to 0.8468) | 0.8099 | 0.2006 | 0.0047 | PROMOTE |
+| `new_severe_2022_2025` | facilities | 2766 | 248 | `log_density`, `pct_bachelors_plus`, `log1p_wind_mw`, `state_severe_share`, `in_income_pc`, `in_pop_growth_5y`, `in_hpi_growth_5y`, `in_poverty_pct`, `in_median_hh_income_yr`, `in_employment`, `in_utilities_est_share`, `in_local_govts` | 1.0 | 0.7273 (0.6993 to 0.7888) | 0.7108 | 0.0575 | 0.0008 | PROMOTE |
+| `new_severe_2022_2025` | queue | 2766 | 248 | `log1p_queue_mw`, `state_severe_share`, `in_income_pc`, `in_pop_growth_5y`, `in_hpi_growth_5y`, `in_poverty_pct`, `in_employment`, `in_construction_est_share`, `in_utilities_est_share`, `in_local_govts` | 1.0 | 0.738 (0.7033 to 0.793) | 0.7274 | 0.0654 | 0.0021 | PROMOTE |
+| `has_severe` | facilities | 3144 | 677 | `log_population`, `log_density`, `log_income`, `log1p_solar_mw`, `log1p_wind_mw`, `neighbor_severe_share`, `state_severe_share`, `in_income_pc`, `in_poverty_pct`, `in_construction_est_share`, `in_utilities_est_share`, `in_ag_support_est_share`, `in_local_govts` | 0.3 | 0.7958 (0.7796 to 0.8154) | 0.7951 | 0.2215 | 0.0072 | PROMOTE |
+| `has_severe` | queue | 3144 | 677 | `log_population`, `log_density`, `log_income`, `margin`, `log1p_wind_mw`, `neighbor_severe_share`, `log1p_queue_mw`, `state_severe_share`, `in_income_pc`, `in_hpi_growth_5y`, `in_poverty_pct`, `in_construction_est_share`, `in_utilities_est_share`, `in_ag_support_est_share`, `in_local_govts` | 0.3 | 0.7977 (0.7813 to 0.8225) | 0.7985 | 0.2254 | 0.0043 | PROMOTE |
+| `has_severity_4` | facilities | 3144 | 455 | `log_population`, `log1p_solar_mw`, `log1p_wind_mw`, `neighbor_severe_share`, `state_severe_share`, `in_income_pc`, `in_pop_growth_5y`, `in_hpi_growth_5y`, `in_poverty_pct`, `in_employment`, `in_construction_est_share`, `in_utilities_est_share`, `in_local_govts` | 0.03 | 0.7974 (0.7743 to 0.8186) | 0.7956 | 0.1897 | 0.0036 | PROMOTE |
+| `has_severity_4` | queue | 3144 | 455 | `log_population`, `log_density`, `neighbor_severe_share`, `log1p_queue_mw`, `state_severe_share`, `in_income_pc`, `in_pop_growth_5y`, `in_hpi_growth_5y`, `in_poverty_pct`, `in_employment`, `in_construction_est_share`, `in_utilities_est_share`, `in_local_govts` | 0.1 | 0.8014 (0.7827 to 0.825) | 0.8001 | 0.1948 | 0.0024 | PROMOTE |
 
 ## Coefficients (standardized variables)
 
@@ -25,138 +25,139 @@ Full-sample fit, with the range over the 25 cross-validation folds. Every select
 
 | Variable | Coefficient | Fold min | Fold max |
 |---|---:|---:|---:|
-| `in_poverty_pct` | -0.61 | -0.7875 | -0.3494 |
-| `in_local_govts` | 0.4057 | 0.3488 | 0.4873 |
-| `in_utilities_est_share` | -0.3608 | -0.5119 | -0.2225 |
-| `log_income` | 0.2443 | 0.151 | 0.3557 |
-| `in_income_pc` | -0.2117 | -0.3578 | -0.0558 |
-| `in_pop_growth_5y` | -0.2068 | -0.3572 | -0.092 |
-| `pct_bachelors_plus` | -0.1951 | -0.3234 | -0.0738 |
-| `in_employment` | 0.1915 | 0.1164 | 0.2761 |
-| `log1p_wind_mw` | 0.1304 | 0.0569 | 0.1939 |
-| `state_severe_share` | 0.1245 | 0.0565 | 0.1957 |
-| `in_hpi_growth_5y` | 0.1223 | 0.0306 | 0.1862 |
-| `neighbor_severe_share` | 0.0944 | 0.0035 | 0.1911 |
-| `in_ag_support_est_share` | -0.0892 | -0.173 | -0.0009 |
+| `in_poverty_pct` | -0.6436 | -0.878 | -0.4243 |
+| `in_local_govts` | 0.354 | 0.272 | 0.4389 |
+| `in_income_pc` | -0.325 | -0.4217 | -0.2593 |
+| `in_employment` | 0.3226 | 0.1724 | 0.5077 |
+| `in_median_hh_income_yr` | 0.2985 | 0.1288 | 0.4906 |
+| `in_pop_growth_5y` | -0.2858 | -0.3543 | -0.2125 |
+| `in_utilities_est_share` | -0.193 | -0.4254 | -0.093 |
+| `state_severe_share` | 0.1929 | 0.1346 | 0.2423 |
+| `in_hpi_growth_5y` | 0.1888 | 0.1318 | 0.2934 |
+| `pct_bachelors_plus` | -0.1472 | -0.267 | -0.0371 |
+| `log1p_wind_mw` | 0.1471 | 0.0807 | 0.1998 |
+| `log_density` | -0.1333 | -0.264 | -0.0034 |
 
 **`new_severe_2022_2025`, queue run**
 
 | Variable | Coefficient | Fold min | Fold max |
 |---|---:|---:|---:|
-| `in_poverty_pct` | -0.6411 | -0.8116 | -0.3896 |
-| `in_local_govts` | 0.4249 | 0.3709 | 0.5125 |
-| `log1p_queue_mw` | 0.3894 | 0.3089 | 0.4927 |
-| `in_utilities_est_share` | -0.384 | -0.5327 | -0.2509 |
-| `in_income_pc` | -0.2818 | -0.3716 | -0.1596 |
-| `in_pop_growth_5y` | -0.2023 | -0.3365 | -0.0924 |
-| `log_income` | 0.1863 | 0.0338 | 0.3664 |
-| `state_severe_share` | 0.1575 | 0.1114 | 0.2095 |
-| `in_hpi_growth_5y` | 0.1364 | 0.0545 | 0.2044 |
+| `in_poverty_pct` | -0.804 | -0.9906 | -0.6379 |
+| `log1p_queue_mw` | 0.3529 | 0.2508 | 0.4546 |
+| `in_local_govts` | 0.3278 | 0.251 | 0.4141 |
+| `in_pop_growth_5y` | -0.316 | -0.3893 | -0.2353 |
+| `in_income_pc` | -0.2866 | -0.3487 | -0.2213 |
+| `in_utilities_est_share` | -0.1815 | -0.406 | -0.0888 |
+| `in_hpi_growth_5y` | 0.1791 | 0.1095 | 0.2825 |
+| `in_employment` | 0.1761 | 0.1045 | 0.2417 |
+| `state_severe_share` | 0.1614 | 0.0893 | 0.2079 |
+| `in_construction_est_share` | 0.106 | 0.0158 | 0.2165 |
 
 **`has_severe`, facilities run**
 
 | Variable | Coefficient | Fold min | Fold max |
 |---|---:|---:|---:|
-| `state_severe_share` | 0.5981 | 0.547 | 0.6621 |
-| `in_poverty_pct` | -0.4231 | -0.4895 | -0.3534 |
-| `log_population` | 0.3791 | 0.1975 | 0.5059 |
-| `neighbor_severe_share` | 0.3199 | 0.2789 | 0.3759 |
-| `log_density` | -0.301 | -0.3447 | -0.2144 |
-| `in_local_govts` | 0.1804 | 0.1244 | 0.287 |
-| `in_employment` | 0.1387 | 0.0442 | 0.2626 |
-| `pct_bachelors_plus` | -0.1322 | -0.2128 | -0.0589 |
-| `in_utilities_est_share` | -0.127 | -0.2235 | -0.0721 |
-| `log1p_wind_mw` | 0.1193 | 0.0742 | 0.1588 |
-| `in_income_pc` | -0.1077 | -0.181 | -0.0309 |
-| `in_ag_support_est_share` | -0.1041 | -0.1672 | -0.0291 |
-| `margin` | 0.0846 | 0.0172 | 0.1617 |
-| `in_hpi_growth_5y` | 0.0777 | 0.0018 | 0.1209 |
+| `state_severe_share` | 0.6124 | 0.5312 | 0.6876 |
+| `log_population` | 0.5421 | 0.3913 | 0.6578 |
+| `in_poverty_pct` | -0.4335 | -0.5128 | -0.3505 |
+| `neighbor_severe_share` | 0.303 | 0.2453 | 0.3717 |
+| `log_density` | -0.2839 | -0.361 | -0.1617 |
+| `in_local_govts` | 0.1793 | 0.1237 | 0.2418 |
+| `log_income` | -0.1492 | -0.2145 | -0.0386 |
+| `log1p_wind_mw` | 0.1163 | 0.0581 | 0.1464 |
+| `in_income_pc` | -0.1095 | -0.184 | -0.0332 |
+| `in_ag_support_est_share` | -0.0799 | -0.1755 | -0.0126 |
+| `in_construction_est_share` | 0.0792 | 0.0303 | 0.1259 |
+| `log1p_solar_mw` | 0.068 | 0.0075 | 0.1382 |
+| `in_utilities_est_share` | -0.0613 | -0.2087 | -0.0038 |
 
 **`has_severe`, queue run**
 
 | Variable | Coefficient | Fold min | Fold max |
 |---|---:|---:|---:|
-| `state_severe_share` | 0.6 | 0.5521 | 0.6661 |
-| `in_poverty_pct` | -0.4279 | -0.4919 | -0.3579 |
-| `neighbor_severe_share` | 0.3037 | 0.2622 | 0.3548 |
-| `log_population` | 0.278 | 0.0968 | 0.3938 |
-| `log_density` | -0.2435 | -0.2851 | -0.1524 |
-| `log1p_queue_mw` | 0.2282 | 0.1697 | 0.2853 |
-| `in_local_govts` | 0.1716 | 0.1162 | 0.278 |
-| `in_utilities_est_share` | -0.1474 | -0.2505 | -0.0923 |
-| `in_employment` | 0.1127 | 0.0068 | 0.2286 |
-| `in_income_pc` | -0.1066 | -0.1748 | -0.028 |
-| `in_hpi_growth_5y` | 0.1047 | 0.0239 | 0.1487 |
-| `in_ag_support_est_share` | -0.1019 | -0.1668 | -0.0269 |
-| `margin` | 0.0995 | 0.0316 | 0.18 |
-| `pct_bachelors_plus` | -0.0976 | -0.1715 | -0.0288 |
-| `log1p_wind_mw` | 0.068 | 0.0275 | 0.1057 |
+| `state_severe_share` | 0.6124 | 0.5338 | 0.7016 |
+| `in_poverty_pct` | -0.4838 | -0.5605 | -0.3894 |
+| `log_population` | 0.4272 | 0.2916 | 0.5306 |
+| `neighbor_severe_share` | 0.2791 | 0.2097 | 0.3438 |
+| `log1p_queue_mw` | 0.2643 | 0.2106 | 0.3208 |
+| `log_density` | -0.2352 | -0.326 | -0.1022 |
+| `log_income` | -0.1722 | -0.2334 | -0.055 |
+| `in_local_govts` | 0.1596 | 0.105 | 0.2254 |
+| `in_income_pc` | -0.1085 | -0.1914 | -0.0365 |
+| `in_hpi_growth_5y` | 0.0985 | 0.0362 | 0.1502 |
+| `in_ag_support_est_share` | -0.0904 | -0.1882 | -0.0161 |
+| `margin` | 0.0887 | 0.0309 | 0.1693 |
+| `in_utilities_est_share` | -0.0779 | -0.2291 | -0.0198 |
+| `in_construction_est_share` | 0.0716 | 0.0144 | 0.1188 |
+| `log1p_wind_mw` | 0.067 | 0.0146 | 0.0949 |
 
 **`has_severity_4`, facilities run**
 
 | Variable | Coefficient | Fold min | Fold max |
 |---|---:|---:|---:|
-| `state_severe_share` | 0.4951 | 0.4117 | 0.576 |
-| `in_poverty_pct` | -0.4793 | -0.6697 | -0.3895 |
-| `in_employment` | 0.4234 | 0.3471 | 0.5237 |
-| `in_utilities_est_share` | -0.412 | -0.5727 | -0.2687 |
-| `in_local_govts` | 0.3022 | 0.2354 | 0.3601 |
-| `neighbor_severe_share` | 0.2522 | 0.1827 | 0.3272 |
-| `in_median_hh_income_yr` | -0.2205 | -0.3966 | -0.0626 |
-| `in_income_pc` | -0.2149 | -0.3285 | -0.1252 |
-| `in_construction_est_share` | 0.1613 | 0.0285 | 0.2381 |
-| `in_pop_growth_5y` | -0.1196 | -0.2398 | -0.0336 |
-| `log1p_wind_mw` | 0.1037 | 0.0372 | 0.155 |
-| `log1p_solar_mw` | 0.1015 | 0.0433 | 0.1673 |
-| `in_hpi_growth_5y` | 0.0936 | 0.0113 | 0.172 |
+| `state_severe_share` | 0.4601 | 0.4024 | 0.503 |
+| `in_local_govts` | 0.2945 | 0.2301 | 0.386 |
+| `neighbor_severe_share` | 0.259 | 0.2246 | 0.3082 |
+| `in_poverty_pct` | -0.2099 | -0.2485 | -0.145 |
+| `log_population` | 0.1751 | 0.1108 | 0.2054 |
+| `in_income_pc` | -0.1739 | -0.2557 | -0.1119 |
+| `in_employment` | 0.1659 | 0.1154 | 0.2265 |
+| `in_construction_est_share` | 0.1242 | 0.0522 | 0.1835 |
+| `in_utilities_est_share` | -0.1156 | -0.2452 | -0.0363 |
+| `log1p_solar_mw` | 0.1041 | 0.0388 | 0.1472 |
+| `in_pop_growth_5y` | -0.0928 | -0.1849 | -0.0298 |
+| `log1p_wind_mw` | 0.0852 | 0.0304 | 0.1254 |
+| `in_hpi_growth_5y` | 0.0698 | 0.019 | 0.1259 |
 
 **`has_severity_4`, queue run**
 
 | Variable | Coefficient | Fold min | Fold max |
 |---|---:|---:|---:|
-| `in_poverty_pct` | -0.5156 | -0.6927 | -0.4202 |
-| `state_severe_share` | 0.5102 | 0.4264 | 0.5872 |
-| `in_utilities_est_share` | -0.4367 | -0.5841 | -0.3033 |
-| `in_employment` | 0.3957 | 0.3011 | 0.4761 |
-| `log1p_queue_mw` | 0.3187 | 0.2348 | 0.4039 |
-| `in_local_govts` | 0.2695 | 0.2054 | 0.3331 |
-| `in_median_hh_income_yr` | -0.247 | -0.4103 | -0.0986 |
-| `neighbor_severe_share` | 0.2396 | 0.171 | 0.3138 |
-| `in_income_pc` | -0.1792 | -0.3049 | -0.1046 |
-| `in_construction_est_share` | 0.161 | 0.0259 | 0.2396 |
-| `in_hpi_growth_5y` | 0.142 | 0.0519 | 0.2245 |
-| `in_pop_growth_5y` | -0.136 | -0.2469 | -0.054 |
+| `state_severe_share` | 0.5059 | 0.4386 | 0.5653 |
+| `log1p_queue_mw` | 0.2871 | 0.1635 | 0.3677 |
+| `in_poverty_pct` | -0.283 | -0.3677 | -0.1962 |
+| `in_local_govts` | 0.2606 | 0.1863 | 0.3743 |
+| `neighbor_severe_share` | 0.2382 | 0.1852 | 0.3002 |
+| `in_employment` | 0.2179 | 0.1273 | 0.3324 |
+| `in_income_pc` | -0.213 | -0.3434 | -0.1375 |
+| `log_population` | 0.2124 | 0.153 | 0.2926 |
+| `in_utilities_est_share` | -0.1728 | -0.3875 | -0.0753 |
+| `in_pop_growth_5y` | -0.1282 | -0.2589 | -0.0558 |
+| `in_construction_est_share` | 0.124 | 0.0421 | 0.2077 |
+| `in_hpi_growth_5y` | 0.1223 | 0.0599 | 0.1895 |
+| `log_density` | -0.1111 | -0.1953 | -0.0368 |
 
 ## Diagnostics
 
 | Label | Run | Stability cost | Recalibration slope before, after | Moran's I on residual (p) |
 |---|---|---:|---|---|
-| `new_severe_2022_2025` | facilities | 0.0009 | 0.9252, 0.9811 | 0.0439 (0.001) |
-| `new_severe_2022_2025` | queue | 0.0 | 0.9667, 0.9811 | 0.0391 (0.001) |
-| `has_severe` | facilities | 0.0001 | 0.9985, 0.9991 | -0.0467 (1.0) |
-| `has_severe` | queue | 0.0004 | 0.996, 0.999 | -0.0452 (1.0) |
-| `has_severity_4` | facilities | 0.0 | 0.9669, 0.995 | -0.0081 (0.761) |
-| `has_severity_4` | queue | 0.0007 | 0.9714, 0.9954 | -0.0099 (0.808) |
+| `new_severe_2022_2025` | facilities | 0.0 | 0.9227, 0.9934 | 0.0438 (0.001) |
+| `new_severe_2022_2025` | queue | 0.0 | 0.9397, 0.9951 | 0.0416 (0.001) |
+| `has_severe` | facilities | 0.0006 | 0.9783, 0.9963 | -0.0452 (1.0) |
+| `has_severe` | queue | 0.0 | 0.9741, 0.9959 | -0.0422 (1.0) |
+| `has_severity_4` | facilities | 0.0003 | 1.03, 0.9968 | -0.0101 (0.817) |
+| `has_severity_4` | queue | 0.0005 | 0.9897, 0.9966 | -0.0082 (0.776) |
 
 A Moran's I well above zero means the errors cluster in space: neighbouring counties are mis-scored together, so the model misses something regional, such as state law or a regional campaign. The snapshot labels' negative values come from `neighbor_severe_share`, which there is built from the same labels the model predicts, so the neighbours' outcomes are already in the score; the primary label's variable uses only restrictions before 2022 and does not have this.
 
 ## Primary label checks, facilities run
 
-- **NREL-only labels** (2899 counties, 66 positive): median AUC 0.7292; sign changes: `in_income_pc`, `in_pop_growth_5y`, `in_hpi_growth_5y`, `in_employment`, `in_ag_support_est_share`; Spearman with the all-source score 0.8276. The registered reading applies: the all-source result partly reflects where sources looked.
-- **Without positives that rest only on an NREL year** (2721 counties, 181 positive): median AUC 0.7396; sign changes: none.
-- **Held-back 2026** (2540 counties still without a severe restriction at the end of 2025, 51 enacted one in 2026): AUC 0.7309. 2026 is a partial year; restrictions enacted in it are still being recorded.
+- **NREL-only labels** (2912 counties, 68 positive): median AUC 0.7159; sign changes: `in_pop_growth_5y`, `in_hpi_growth_5y`; Spearman with the all-source score 0.8255. The registered reading applies: the all-source result partly reflects where sources looked.
+- **Without positives that rest only on an NREL year** (2726 counties, 208 positive): median AUC 0.7332; sign changes: none.
+- **Held-back 2026** (2518 counties still without a severe restriction at the end of 2025, 51 enacted one in 2026): AUC 0.7199. 2026 is a partial year; restrictions enacted in it are still being recorded.
 
 ## Primary label checks, queue run
 
-- **NREL-only labels** (2899 counties, 66 positive): median AUC 0.7374; sign changes: `log_income`, `in_income_pc`, `in_hpi_growth_5y`; Spearman with the all-source score 0.9048. The registered reading applies: the all-source result partly reflects where sources looked.
-- **Without positives that rest only on an NREL year** (2721 counties, 181 positive): median AUC 0.761; sign changes: none.
-- **Held-back 2026** (2540 counties still without a severe restriction at the end of 2025, 51 enacted one in 2026): AUC 0.7077. 2026 is a partial year; restrictions enacted in it are still being recorded.
+- **NREL-only labels** (2912 counties, 68 positive): median AUC 0.7299; sign changes: `in_employment`; Spearman with the all-source score 0.8553. The registered reading applies: the all-source result partly reflects where sources looked.
+- **Without positives that rest only on an NREL year** (2726 counties, 208 positive): median AUC 0.7547; sign changes: none.
+- **Held-back 2026** (2518 counties still without a severe restriction at the end of 2025, 51 enacted one in 2026): AUC 0.7059. 2026 is a partial year; restrictions enacted in it are still being recorded.
 
 ## Registration amendments
 
 - 2026-10-16 (after the first fit): log1p_solar_mw and log1p_wind_mw as of 2021: a retired plant counts when it retired after 2021, not when its year is 2021 or earlier. For a retired plant, facilities.csv's year is EIA's retirement year, not its operating year, so the registered wording counted plants already closed by the cut (104) and missed plants still running then (80). Found while checking the first fit; 184 plants, 2.5 GW in all. The snapshot definition (operating or retired, any year) is unchanged.
 - 2026-11-20 (after the first fit): Adds ten variables to the pool, in both runs: state_severe_share (the share of the other counties in the same state with a severe restriction dated before 2022) and the nine plug-in inputs configured in config/headwind_inputs.json (BEA per capita income and five-year population change, the FHFA five-year house price change, the SAIPE poverty rate and median household income, and the County Business Patterns employment and construction, utilities and agriculture support establishment shares), each read for 2021 for the primary label and for its latest year for the snapshot labels. Every configured input enters, not a chosen few; the selection rule, the folds and the gate are unchanged. Plug-in variables are named in_<id> and read through scripts/headwind_inputs.py. Price, 2026-11-20: keep improving the model's algorithm and inputs. The residual Moran's I of 0.10 (p 0.001) showed errors clustered by region, which a state-level share addresses, and the inputs are the first county measures that can be read as of 2021 rather than from the 2020 to 2024 ACS. Before the pool was settled, an exploratory run added candidates one at a time and printed the held-back 2026 AUC beside the cross-validated result, so the 2026 check is no longer wholly unseen; the report says so.
 - 2026-11-21 (after the first fit): Adds in_local_govts to the pool, in both runs: the log of the general purpose local governments in the county (incorporated places and town or township governments), counted from data/census_governments_2024.csv by scripts/build_headwind_local_govts.py and read as a static plug-in input. Price, 2026-11-20: try the data center model's variables. About 150 county variables from data-centers (data/county_features_expanded.csv) were each added on their own to the selected primary model of the amendment of 2026-11-20. Four kept their sign on every fold and added at least 0.01 AUC in both runs and some AUC on 2026: cropland share, local governments, incorporated places and the non-Hispanic white share. The best of ten shuffled screens of the same variables gained at most 0.005. Local governments is the one built here: the source is already in this repository and any of these governments can enact a rule the labels count. Incorporated places is part of the same count. Cropland share needs a USDA NASS key this repository does not have yet. The white share is left out: a score sold to clients does not rank counties by race.
+- 2026-12-18 (after the first fit): The labels and the dated severe rules behind every Headwind variable and yearly backtest also read data/processed/ended_restrictions.csv: severe local instruments that were enacted and are no longer in force (lifted, expired, replaced or rescinded), each scored as it stood while in force by its source's own severity rule. scripts/ended_restrictions.py builds them from the Sabin Center entries build_sabin_seeds.py holds back as expired or lifted and the Moratorium Nation instruments fetch_moratorium_nation.py leaves out as expired, replaced or rescinded; scripts/build_seed_outputs.py adds every instrument a status reading found lifted or expired. county_labels.label_restrictions() is the one reading. restrictions.csv is unchanged, the pool, the selection rule, the folds and the gate are unchanged. The labels ask when a county first enacted a severe rule, but read only rules in force today, so a county whose moratorium has ended was labelled as never having restricted, and its yearly backtest event was missing (Linn County, IA, whose 2022 to 2023 solar moratorium the Sabin Center lists as expired, is the case Price raised on 2026-12-18). 155 ended instruments were added; five undated ones that kept a county out of the at-risk frame were dated from primary records by a drafter and an independent second reader (data/review/date_resolutions.csv). has_severe rose from 655 to 677 counties and new_severe_2022_2025 from 223 to 248. Every Headwind score moves once. No record score weight changed.
 
 ## Not built
 
