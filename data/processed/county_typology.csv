@@ -846,7 +846,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 19107,IA,Keokuk,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,2,hybrid,yes,9924,17.13
 19109,IA,Kossuth,yes,severe_rules_in_force,2,1,1,0,0,1,0,solar,,0,0,0,0,1,,7,2,hybrid,yes,14516,14.92
 19111,IA,Lee,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,0,0,0,0,1,,6,2,hybrid,yes,32893,63.56
-19113,IA,Linn,yes,rules_in_force,2,1,0,0,0,1,0,solar;battery_storage,2023,2,0,2,0,2,,6,1,hybrid,yes,230004,320.78
+19113,IA,Linn,yes,rules_in_force,3,3,0,0,0,0,0,solar;wind;battery_storage,2024,2,0,2,0,2,,6,1,hybrid,yes,230004,320.78
 19115,IA,Louisa,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,2,hybrid,yes,10678,26.58
 19117,IA,Lucas,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,5,1,hybrid,yes,8716,20.24
 19119,IA,Lyon,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,0,0,0,0,1,,6,2,hybrid,yes,12162,20.7
@@ -1398,7 +1398,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 27161,MN,Waseca,yes,rules_in_force,2,1,0,0,0,1,0,solar,,0,0,0,0,2,,6,3,hybrid,yes,18885,44.61
 27163,MN,Washington,yes,rules_in_force,1,1,0,0,0,0,0,solar,,0,0,0,0,0,,7,3,hybrid,yes,276238,717.96
 27165,MN,Watonwan,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,0,0,0,0,1,,5,1,hybrid,yes,11205,25.76
-27167,MN,Wilkin,yes,severe_rules_in_force,2,1,1,0,0,1,0,wind,,0,0,0,0,1,,5,2,hybrid,yes,6371,8.48
+27167,MN,Wilkin,yes,severe_rules_in_force,1,1,1,0,0,0,0,wind,,0,0,0,0,1,,5,2,hybrid,yes,6371,8.48
 27169,MN,Winona,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,0,0,0,0,1,,7,3,hybrid,yes,49779,79.49
 27171,MN,Wright,yes,rules_in_force,1,1,0,0,0,0,0,solar,,0,0,0,0,2,,6,2,hybrid,yes,148269,224.26
 27173,MN,Yellow Medicine,yes,severe_rules_in_force,2,1,1,0,0,1,0,wind,,0,0,0,0,1,,7,1,hybrid,yes,9451,12.45

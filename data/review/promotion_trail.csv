@@ -137,3 +137,5 @@ decided_on,file,key,entity_type,state,place,action,reason
 2026-12-17,queue.csv,q_eb8b593007,contested_project,NH,Berlin,promoted,
 2026-12-17,queue.csv,q_4a10aea1d1,contested_project,OK,Kingfisher County,promoted,
 2026-12-17,queue.csv,q_4a59b97cf3,contested_project,UT,San Juan County,promoted,
+2026-12-18,queue.csv,q_67a202417a,restriction,IA,Linn County,promoted,
+2026-12-18,queue.csv,q_e3bc652e64,restriction,IA,Linn County,promoted,

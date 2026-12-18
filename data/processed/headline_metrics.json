@@ -1,40 +1,40 @@
 {
   "restrictions": {
-    "rows": 3377,
+    "rows": 3376,
     "instruments": 3204,
     "by_scope": {
       "renewables_only": {
         "instruments": 3129,
-        "severe_instruments": 1190,
+        "severe_instruments": 1189,
         "states": 51,
         "by_status": {
-          "active": 889,
+          "active": 891,
           "extended": 48,
           "pending": 7,
-          "unknown": 2185
+          "unknown": 2183
         },
         "by_technology": {
           "battery_storage": 118,
           "solar": 1573,
-          "wind": 1573
+          "wind": 1572
         },
         "by_evidence_level": {
-          "compiled_flagged": 2071,
+          "compiled_flagged": 2070,
           "compiled_record": 51,
-          "primary_source": 288,
+          "primary_source": 289,
           "report_citation": 719
         },
         "by_verification": {
-          "unverified": 2841,
-          "verified": 288
+          "unverified": 2840,
+          "verified": 289
         },
         "by_currency": {
-          "in_force": 905,
+          "in_force": 907,
           "lapsed_unconfirmed": 32,
           "pending": 7,
-          "unknown": 2185
+          "unknown": 2183
         },
-        "severe_where_state_limits_local": 818
+        "severe_where_state_limits_local": 817
       },
       "multi_sector_data_centers": {
         "instruments": 75,
@@ -85,11 +85,11 @@
         }
       },
       "NREL": {
-        "instruments": 2228,
-        "severe_instruments": 558,
+        "instruments": 2226,
+        "severe_instruments": 557,
         "by_verification": {
-          "unverified": 2059,
-          "verified": 169
+          "unverified": 2058,
+          "verified": 168
         }
       },
       "Moratorium Nation": {
@@ -101,17 +101,17 @@
         }
       },
       "review queue": {
-        "instruments": 56,
+        "instruments": 58,
         "severe_instruments": 25,
         "by_verification": {
           "unverified": 4,
-          "verified": 52
+          "verified": 54
         }
       }
     },
     "by_verification": {
-      "unverified": 2903,
-      "verified": 301
+      "unverified": 2902,
+      "verified": 302
     }
   },
   "contested_projects": {
@@ -247,8 +247,8 @@
       "wind": 12297
     },
     "by_verification": {
-      "unverified": 23668,
-      "verified": 110
+      "unverified": 23643,
+      "verified": 135
     },
     "restricting_rows": 7317
   },
