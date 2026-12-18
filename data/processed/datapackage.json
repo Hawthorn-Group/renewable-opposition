@@ -785,7 +785,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Project-level opposition, one row per technology of one project, with the plant the project matches in the federal inventories.",
-      "rows": 583,
+      "rows": 599,
       "schema": {
         "fields": [
           {
@@ -1815,7 +1815,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Plain-English county briefs: one row per headline bullet or section line, each citing the published records it rests on (scripts/county_briefs.py).",
-      "rows": 29,
+      "rows": 37,
       "schema": {
         "fields": [
           {
@@ -1896,7 +1896,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "One row per cited source document, with its Internet Archive snapshot.",
-      "rows": 100,
+      "rows": 116,
       "schema": {
         "fields": [
           {

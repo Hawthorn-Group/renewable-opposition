@@ -1,7 +1,7 @@
 name: Archive cited sources
 
-# Gives every URL in data/processed/sources.csv a durable Internet Archive
-# snapshot: a CDX lookup for an existing 200 capture, and a Save Page Now
+# Gives every URL in data/processed/sources.csv, and every evidence link in
+# the record files beside it, a durable Internet Archive snapshot: a CDX lookup for an existing 200 capture, and a Save Page Now
 # request for any URL without one (scripts/source_archive.py). Ported from
 # pricephillips/data-center-map .github/workflows/source-archive.yml
 # (docs/PASSOFF_2026-09-29_tooling_from_data_center_map.md, B2).
@@ -13,7 +13,9 @@ name: Archive cited sources
 # happen here. archive.org is not reachable from Claude sessions.
 #
 # Keys are optional. Without IA_S3_ACCESS_KEY / IA_S3_SECRET_KEY the job runs
-# at the anonymous Save Page Now rate, which is plenty for ~30 URLs.
+# at the anonymous Save Page Now rate. That rate suited the first ~30 URLs;
+# with the evidence links (about 2,700 on 2026-12-18) the keys clear the
+# backlog several times faster.
 
 on:
   workflow_dispatch:
@@ -85,6 +87,28 @@ jobs:
           # shellcheck disable=SC2086 # ARGS holds several flags; splitting is intended
           python scripts/source_archive.py $ARGS
 
+      # Saved before the rebuild: on 2026-11-30 and 2026-12-14 the rebuild
+      # failed on a data check unrelated to the archive (a county FIPS
+      # coverage floor), and the job ended before its commit step, so that
+      # week's archive batch was lost. The rebuild below only joins the
+      # archived URLs into data/processed/; build-data.yml's next run does the
+      # same, so a failed rebuild now costs nothing but a day's delay.
+      - name: Commit archive batch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/source_archive.csv data/source_archive_manifest.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Source archive batch (Internet Archive CDX / Save Page Now)"
+          for i in 1 2 3; do
+            git push origin HEAD:"$GITHUB_REF_NAME" && exit 0
+            echo "Push rejected (attempt $i); rebasing on the latest branch"
+            git fetch --no-tags origin "$GITHUB_REF_NAME"
+            git rebase "origin/$GITHUB_REF_NAME" || { git rebase --abort; echo "::error::rebase conflict"; exit 1; }
+            sleep $((i * 5))
+          done
+          echo "::error::push failed after 3 attempts"; exit 1
+
       - name: Rebuild processed data with archived URLs
         run: |
           python scripts/build_seed_outputs.py
@@ -103,13 +127,11 @@ jobs:
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Commit archive state
+      - name: Commit rebuilt data
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/source_archive.csv data/source_archive_manifest.json data/processed/ data/snapshots/manifest.csv data/review/outcome_worklist.csv data/review/restriction_worklist.csv
+          git add data/processed/ data/snapshots/manifest.csv data/review/outcome_worklist.csv data/review/restriction_worklist.csv
           git diff --cached --quiet && exit 0
-          git commit -m "Source archive snapshots (Internet Archive CDX / Save Page Now)"
+          git commit -m "Rebuild processed data with archived source URLs"
           # Same retry as build-data.yml: rebase this run's own commit and push;
           # never force-push.
           for i in 1 2 3; do

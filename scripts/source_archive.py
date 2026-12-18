@@ -9,9 +9,11 @@ imported.
 
 Ordinance pages and county minutes move. A client asking in a year for the
 source behind a record gets a 404 unless a copy exists somewhere that does not
-move. This job reads every URL in data/processed/sources.csv, asks the
-Internet Archive's CDX API whether a good snapshot already exists, asks Save
-Page Now to capture the ones that have none, and records the outcome in
+move. This job reads every URL in data/processed/sources.csv and every
+evidence link (ordinance, minutes, ruling, statute) in the record files beside
+it (EVIDENCE_FILES), asks the Internet Archive's CDX API whether a good
+snapshot already exists, asks Save Page Now to capture the ones that have
+none, and records the outcome in
 data/source_archive.csv. build_seed_outputs.py joins the archived URL back
 into sources.csv/.json and each record's `sources` links, so the dashboard
 can offer the archived copy beside the live one. It runs weekly with a capped
@@ -118,18 +120,44 @@ def clean_url(u: str) -> str:
     return u.split("#")[0]
 
 
-def cited_urls(feed_csv: str = FEED_CSV) -> list[str]:
-    """Every URL in sources.csv's url column, exact form, fragment removed."""
-    if not os.path.exists(feed_csv):
-        raise FileNotFoundError(feed_csv)
-    seen = set()
-    with open(feed_csv, newline="", encoding="utf-8-sig") as fh:
+# The published record files whose evidence links are archived too, read from
+# the directory that holds sources.csv. sources.csv lists only each record's
+# source_url (about 100 distinct pages); the documents a reader most needs to
+# outlive a site redesign are the ordinances, minutes, rulings and statutes in
+# these columns (about 2,700 distinct pages on 2026-12-18). Every column that
+# ends in _url is read except the *_archived_url ones, so a new evidence column
+# is archived without a change here.
+EVIDENCE_FILES = ("restrictions.csv", "contested_projects.csv", "cases.csv",
+                  "state_policies.csv")
+
+
+def _urls_in(path: str, cols) -> set[str]:
+    found = set()
+    with open(path, newline="", encoding="utf-8-sig") as fh:
         for r in csv.DictReader(fh):
-            for f in ("url",):
+            for f in (cols(r) if callable(cols) else cols):
                 for m in URL_RE.findall(r.get(f) or ""):
                     u = clean_url(m)
                     if u:
-                        seen.add(u)
+                        found.add(u)
+    return found
+
+
+def _evidence_cols(row: dict) -> list[str]:
+    return [c for c in row if c.endswith("_url") and not c.endswith("_archived_url")]
+
+
+def cited_urls(feed_csv: str = FEED_CSV) -> list[str]:
+    """Every URL in sources.csv's url column and in the evidence columns of the
+    record files beside it (EVIDENCE_FILES), exact form, fragment removed."""
+    if not os.path.exists(feed_csv):
+        raise FileNotFoundError(feed_csv)
+    seen = _urls_in(feed_csv, ("url",))
+    here = os.path.dirname(os.path.abspath(feed_csv))
+    for name in EVIDENCE_FILES:
+        path = os.path.join(here, name)
+        if os.path.exists(path):
+            seen |= _urls_in(path, _evidence_cols)
     return sorted(seen)
 
 

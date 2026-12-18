@@ -130,6 +130,23 @@ def test_the_township_rule_comes_from_the_zoning_survey():
     assert county_briefs.township_rule("KY", zoning) == {}
 
 
+def test_a_county_zoning_status_reaches_the_card_only_when_confirmed():
+    entry = {"county_zoning": "none", "statement": "S says so.", "sentence": "X has no county zoning.",
+             "source_url": "https://example.gov/a.pdf", "related_state_policy": "KY-local_preemption-1"}
+    zoning = {"counties": {"21181": {**entry, "verdict": "confirmed", "drafted_by": "a", "reviewed_by": "b"},
+                           "21001": {**entry, "verdict": "contradicts"}}}
+    assert county_briefs.county_zoning("21181", zoning) == entry
+    assert county_briefs.county_zoning("21001", zoning) == {}
+    assert county_briefs.county_zoning("21003", zoning) == {}
+    real = json.loads(county_briefs.ZONING.read_text(encoding="utf-8"))["counties"]
+    for fips, c in real.items():
+        if fips.startswith("_"):
+            continue
+        assert c["source_url"].startswith("https://") and c["access"] == "opened"
+        assert c["drafted_by"] != c["reviewed_by"]
+        assert not any(ch.isdigit() for ch in c["sentence"])
+
+
 def test_the_blind_card_carries_no_drafter_view(cfg, sheet):
     draft, _ = _packets(sheet)
     card = county_briefs.blind(draft, sheet, cfg)
