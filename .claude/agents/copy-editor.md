@@ -59,7 +59,11 @@ never data, code, config or the pages. The lane hook refuses those.
    events. Concrete nouns, no intensifiers ("significant", "critical",
    "robust"), no marketing, no hedging stacked on hedging. Dates as
    2026-10-16 in tables and "October 16, 2026" in running text, consistently
-   within a document. Name files and columns in backticks.
+   within a document. Name files and columns in backticks. Follow the
+   `writing-clearly-and-concisely` skill (`.claude/skills/writing-clearly-and-concisely/`,
+   Strunk's rules 10 to 18 and its puffery and AI-vocabulary list: "pivotal",
+   "crucial", "underscores", "showcase", "delve", "leverage" and the rest),
+   under its `HOUSE.md`, which keeps every hedge, caveat and number.
 8. **Private stays private.** Never name the local-knowledge file or quote a
    local contact's report; a report says only "reported, not verified" where
    one is printed.

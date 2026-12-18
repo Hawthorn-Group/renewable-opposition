@@ -170,8 +170,9 @@ this section redrafts the counties whose records changed.
    --fips <fips> > .packets/<run>/brief/<fips>.card.json`. Start one
    `brief-drafter` per county, in parallel, with the card and the signature
    `agent:brief-drafter-N`. Each writes `.packets/<run>/brief/<fips>.draft.json`.
-3. Run the `price-humanizer` pass (CLAUDE.md, Written text) on each draft's `text`
-   fields, keeping every number, name and fact id, and save the draft.
+3. Run the `price-humanizer`, `humanizer:humanizer` and
+   `writing-clearly-and-concisely` passes, in that order (CLAUDE.md, Written
+   text), on each draft's `text` fields, keeping every number, name and fact id, and save the draft.
 4. Write the blind card: `python scripts/county_briefs.py blind --draft
    .packets/<run>/brief/<fips>.draft.json`. Start a `blind-reviewer` on it with
    the signature `agent:blind-reviewer-N` (a different number from the

@@ -23,7 +23,8 @@ How a brief is made (docs/VERIFICATION_ROUTINE.md, county briefs):
      sheet, its digest, the house wording and the township sentence.
   4. The drafter writes the brief; the brief-reviewer agent, given the card
      and the brief's text but not the drafter's notes, checks each sentence
-     against the facts it cites; the session runs the price-humanizer pass and
+     against the facts it cites; the session runs the price-humanizer,
+     humanizer:humanizer and writing-clearly-and-concisely passes and
      appends the brief to data/review/county_briefs.jsonl.
   5. `publish` (run by the build) checks every brief against the county's
      current fact sheet and writes the ones that pass, newest per county, to
