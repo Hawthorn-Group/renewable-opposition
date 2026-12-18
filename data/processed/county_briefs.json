@@ -79,85 +79,6 @@
    }
   },
   {
-   "as_of": "2026-12-15",
-   "facts_digest": "fe019c4af42b8c627b2378c554fcc07fae05cb92b3a081c2784e3d5c9ad95588",
-   "fips": "19113",
-   "format": "county_brief",
-   "format_version": 1,
-   "headline": [
-    {
-     "facts": [
-      "queue:q_82dfad9133"
-     ],
-     "text": "Linn County's solar and battery storage siting rules, adopted September 20, 2023 in its Unified Development Code, are in force. They set solar equipment 300 feet from dwellings and battery storage 500 feet from off-site occupied structures unless waived, with noise limits of 55 dBA by day and 50 dBA by night."
-    },
-    {
-     "facts": [
-      "IA-siting_authority-1",
-      "IA-local_preemption-1"
-     ],
-     "text": "Under Iowa law, a plant of 25 MW or more needs a certificate from the Iowa Utilities Commission, and once one issues, no county may require a further permit for construction. A wind project with less than 25 MW on each gathering line needs no certificate and falls under county zoning."
-    },
-    {
-     "facts": [
-      "con_9df550d5b2",
-      "case_15bb824675"
-     ],
-     "text": "Coggon Solar, a 100 MW project on 640 acres, advanced and is under construction, and the Iowa Court of Appeals ruled for its developer in Robinson v. Linn County Board of Supervisors."
-    },
-    {
-     "facts": [
-      "con_e2cc59f0e7"
-     ],
-     "text": "The Duane Arnold Solar Projects advanced and are operating. Palo-area residents filed a lawsuit in 2022 against the Linn County Board of Supervisors' rezoning for the projects."
-    },
-    {
-     "facts": [
-      "nrel:wind:19113"
-     ],
-     "text": "An NREL compilation lists a Linn County wind siting ordinance (Unverified lead) with a 55 dBA noise limit and a setback of 2 times tip height from non-participating property lines."
-    }
-   ],
-   "made_by": {
-    "commit": "fe3d279",
-    "config_version": "2026-11-24",
-    "drafted_on": "2026-12-15",
-    "drafter": "agent:brief-drafter-1 (Claude Code, 2026-12-15)",
-    "reviewed_on": "2026-12-15",
-    "reviewer": "agent:blind-reviewer-24 (Claude Code, 2026-12-15)"
-   },
-   "product": "renewables",
-   "sections": {
-    "renewable_cases": {
-     "facts": [
-      "case_15bb824675"
-     ],
-     "text": "The Iowa Court of Appeals ruled for the developer of Coggon Solar in Robinson v. Linn County Board of Supervisors."
-    },
-    "renewable_projects": {
-     "facts": [
-      "con_9df550d5b2",
-      "con_e2cc59f0e7"
-     ],
-     "text": "Two contested solar projects are on record. Coggon Solar, 100 MW on 640 acres, advanced, and the Duane Arnold Solar Projects advanced after a 2022 resident lawsuit over their rezoning."
-    },
-    "renewables": {
-     "facts": [
-      "queue:q_82dfad9133",
-      "nrel:wind:19113"
-     ],
-     "text": "Linn County's solar and battery storage siting rules are in force, with setbacks from dwellings, streams, property lines and occupied structures, noise limits and a Renewable Energy overlay rezoning. A Linn County wind siting ordinance (Unverified lead) compiled by NREL is also on record."
-    },
-    "state_rules": {
-     "facts": [
-      "IA-siting_authority-1",
-      "IA-local_preemption-1"
-     ],
-     "text": "The Iowa Utilities Commission certifies plants of 25 MW or more, and its certificate overrides county and city permits for construction. Wind projects with less than 25 MW on each gathering line need no certificate and fall under county zoning."
-    }
-   }
-  },
-  {
    "as_of": "2026-11-23",
    "facts_digest": "fe0ebb86f47f9a33130e5f36f7b8f1b637e748c9d8e471f0950137592e7e680a",
    "fips": "20021",
@@ -391,5 +312,13 @@
    }
   }
  ],
- "held": {}
+ "held": {
+  "19113": [
+   "stale: the fact sheet changed after the brief was drafted",
+   "headline 1: the number 500 is in no fact it cites",
+   "headline 5: cites facts not in the sheet: nrel:wind:19113",
+   "headline 5: cites no fact",
+   "section renewables: cites facts from elsewhere or not in the sheet: nrel:wind:19113"
+  ]
+ }
 }

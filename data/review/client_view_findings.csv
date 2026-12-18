@@ -823,10 +823,10 @@ county_fips,state,county,check,route,instrument_id,detail
 36013,NY,Chautauqua,BAN_OR_PAUSE_UNCLEAR,restriction,sabin:REC-0293,Chautauqua County (wind): the source files it as 'ban or moratorium' without saying which
 36013,NY,Chautauqua,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0293,"Chautauqua County (wind): severity 4 in force, not yet read against its source"
 36013,NY,Chautauqua,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5749,"Town of Portland (wind): severity 3 in force, not yet read against its source"
-36013,NY,Chautauqua,PAUSE_NO_START_DATE,restriction,nrel:wind:3601321116,"Dunkirk Town (wind): no enactment date, so its time in force is unknown"
-36013,NY,Chautauqua,PAUSE_NO_START_DATE,restriction,nrel:wind:3601379950,"Westfield Town (wind): no enactment date, so its time in force is unknown"
 36013,NY,Chautauqua,PAST_END_DATE,status,queue:q_ab4ac2634d,"Ellery (solar): runs to 2026-12-09 (term); nothing on record says whether it was extended, replaced or lapsed"
 36013,NY,Chautauqua,PAST_END_DATE,status,queue:q_75733d297b,"Ellery (wind): runs to 2026-12-09 (term); nothing on record says whether it was extended, replaced or lapsed"
+36013,NY,Chautauqua,PAUSE_NO_START_DATE,restriction,nrel:wind:3601321116,"Dunkirk Town (wind): no enactment date, so its time in force is unknown"
+36013,NY,Chautauqua,PAUSE_NO_START_DATE,restriction,nrel:wind:3601379950,"Westfield Town (wind): no enactment date, so its time in force is unknown"
 36015,NY,Chemung,PAST_END_DATE,status,mn:ny-southport-2025,"Southport (battery_storage;solar): runs to 2026-04-14 (text); nothing on record says whether it was extended, replaced or lapsed"
 36015,NY,Chemung,PAUSE_EXTENSIONS_UNKNOWN,status,mn:ny-southport-2025,"Southport (battery_storage;solar): marked extended, with no extension date on record"
 36015,NY,Chemung,PAUSE_NO_START_DATE,restriction,sabin:S26R-5743,"Ashland (wind): no enactment date, so its time in force is unknown"
@@ -1281,7 +1281,7 @@ county_fips,state,county,check,route,instrument_id,detail
 42033,PA,Clearfield,PAUSE_NO_START_DATE,restriction,sabin:S26R-5555,"Curwensville (solar): no enactment date, so its time in force is unknown"
 42033,PA,Clearfield,BAN_OR_PAUSE_UNCLEAR,restriction,sabin:S26R-5555,Curwensville (solar): the source files it as 'ban or moratorium' without saying which
 42033,PA,Clearfield,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5555,"Curwensville (solar): severity 4 in force, not yet read against its source"
-42041,PA,Cumberland,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 27.94, national rank 233 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+42041,PA,Cumberland,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 27.95, national rank 233 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 42043,PA,Dauphin,PAUSE_NO_START_DATE,restriction,sabin:S26R-5553,"Conewago (solar): no enactment date, so its time in force is unknown"
 42043,PA,Dauphin,BAN_OR_PAUSE_UNCLEAR,restriction,sabin:S26R-5553,Conewago (solar): the source files it as 'ban or moratorium' without saying which
 42043,PA,Dauphin,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5553,"Conewago (solar): severity 4 in force, not yet read against its source"
@@ -1310,9 +1310,9 @@ county_fips,state,county,check,route,instrument_id,detail
 42077,PA,Lehigh,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5548,"Coopersburg (solar;wind): severity 4 in force, not yet read against its source"
 42077,PA,Lehigh,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5546,"Macungie (wind): severity 3 in force, not yet read against its source"
 42077,PA,Lehigh,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5545,"Upper Saucon (wind): severity 3 in force, not yet read against its source"
-42079,PA,Luzerne,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 31.69, national rank 153 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+42079,PA,Luzerne,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 31.7, national rank 153 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 42091,PA,Montgomery,UNVERIFIED_IN_HEADLINE,restriction,nrel:wind:4209179008,"Upper Dublin Township (wind): severity 3 in force, not yet read against its source"
-42095,PA,Northampton,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 27.94, national rank 233 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+42095,PA,Northampton,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 27.95, national rank 233 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 42097,PA,Northumberland,PAUSE_NO_START_DATE,restriction,sabin:REC-0379,"Ralpho Township (solar): no enactment date, so its time in force is unknown"
 42097,PA,Northumberland,BAN_OR_PAUSE_UNCLEAR,restriction,sabin:REC-0379,Ralpho Township (solar): the source files it as 'ban or moratorium' without saying which
 42097,PA,Northumberland,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0379,"Ralpho Township (solar): severity 4 in force, not yet read against its source"
@@ -1336,7 +1336,7 @@ county_fips,state,county,check,route,instrument_id,detail
 42121,PA,Venango,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5537,"Cherrytree (solar): severity 4 in force, not yet read against its source"
 42125,PA,Washington,PAUSE_NO_START_DATE,restriction,nrel:wind:4212512704,"Charleroi Borough (wind): no enactment date, so its time in force is unknown"
 42125,PA,Washington,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 30.0, national rank 174 of 3144) with no severe instrument in force; a reader will ask what puts it there"
-42127,PA,Wayne,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 25.92, national rank 279 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+42127,PA,Wayne,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 25.93, national rank 275 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 42129,PA,Westmoreland,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 26.82, national rank 261 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 42133,PA,York,PAUSE_NO_START_DATE,restriction,nrel:wind:4213337488,"Jackson Township (wind): no enactment date, so its time in force is unknown"
 42133,PA,York,UNVERIFIED_IN_HEADLINE,restriction,nrel:wind:4213350328,"Monaghan Township (wind): severity 3 in force, not yet read against its source"
