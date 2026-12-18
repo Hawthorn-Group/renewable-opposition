@@ -333,7 +333,7 @@ def main() -> int:
     cands = candidates(spec, champion, headwind_inputs.configured())
     names = [*champion, *cands]
     years = range(s2["first_train_year"], max(s2["test_years"]) + 2)
-    p = hf.panel(read_csv(crm.COVARIATES_PATH), read_csv(crm.RESTRICTIONS_PATH), years, names)
+    p = hf.panel(read_csv(crm.COVARIATES_PATH), hf.county_labels.label_restrictions(), years, names)
     out = run(p, names, champion, cands, spec)
     JSON_PATH.write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8")
     REPORT_PATH.write_text(report(out), encoding="utf-8")

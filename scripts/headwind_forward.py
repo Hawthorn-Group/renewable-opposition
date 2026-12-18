@@ -314,7 +314,7 @@ def main() -> int:
     s2 = spec["stage_two"]
     covariates = read_csv(crm.COVARIATES_PATH)
     years = range(s2["first_train_year"], max(s2["test_years"]) + 1)
-    p = panel(covariates, read_csv(crm.RESTRICTIONS_PATH), years, crm.POOL)
+    p = panel(covariates, county_labels.label_restrictions(), years, crm.POOL)
     out = run(p, spec, crm.POOL)
     JSON_PATH.write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8")
     REPORT_PATH.write_text(report(out), encoding="utf-8")

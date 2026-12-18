@@ -174,7 +174,7 @@ def severe_by_county(before: int | None) -> set[str]:
     """Counties with a severe restriction (dated before `before`, or any)."""
     import county_labels
     out = set()
-    for r in read_csv(RESTRICTIONS_PATH):
+    for r in county_labels.label_restrictions():
         if r.get("severity_score") not in county_labels.SEVERE:
             continue
         y = county_labels.year_of(r)
