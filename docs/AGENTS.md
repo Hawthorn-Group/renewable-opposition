@@ -206,6 +206,12 @@ the `record-editor` appends the agreed date to `date_resolutions.csv`. The
 next build lays it on the instrument's undated rows and never replaces a date
 the source gave.
 
+**Project dates** (`/date-projects`, `docs/project_dates.md`): an
+`outcome-reader` reads when a contested project was proposed and when its
+outcome was decided, from a `project_dates.py card`; a `blind-reviewer` reads
+the same card; `project_dates.py apply` writes the parts both agree on to
+`project_date_resolutions.csv`.
+
 **Triage** (`/triage-leads`): `lead-triager` drafts decisions for a batch. A
 lead it read and filled gets a `blind-reviewer` triage from
 `blind-row lead`; agreement makes it `confirmed`, disagreement

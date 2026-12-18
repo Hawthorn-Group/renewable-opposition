@@ -102,6 +102,7 @@ FILES = {
     "data/review/development_resolutions.csv": (("signal_id",), ("reviewer", "checked_on")),
     "data/review/queue_match_resolutions.csv": (("key",), ("reviewer", "checked_on")),
     "data/review/project_discovery_resolutions.csv": (("candidate_id",), ("reviewer", "checked_on")),
+    "data/review/project_date_resolutions.csv": (("key", "checked_on"), ("reviewer", "checked_on")),
     "data/review/outcome_resolutions.csv": (("source_record_id",), ("reviewer",)),
     "data/review/place_overrides.csv": (("instrument_id",), ("reviewer", "checked_on")),
     "data/review/nrel_sample_review.csv": (("standard_id",), ("reviewer", "checked_on")),
