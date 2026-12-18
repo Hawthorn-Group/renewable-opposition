@@ -1688,3 +1688,43 @@ date,queue,key,outcome,note
 2026-12-18,project_date,con_867fdcd0cd,written,proposed 2024-07-15; decision blocked 2024-08-19; signed agent:outcome-reader-74 + agent:blind-reviewer-74.
 2026-12-18,project_date,con_fcb19037cd,written,proposed 2024-07-16; decision blocked 2024-08-21; signed agent:outcome-reader-74 + agent:blind-reviewer-74.
 2026-12-18,project_date,con_13e0c303ee,nothing_found,"both readings must have read a document; signed agent:outcome-reader-74 (Claude Code, 2026-12-18) + agent:blind-reviewer-74 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_1eda9ada27,not_read,"both readings must have read a document; signed agent:outcome-reader-80 (Claude Code, 2026-12-18) + agent:blind-reviewer-80 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_cc198cca55,not_read,"both readings must have read a document; signed agent:outcome-reader-80 (Claude Code, 2026-12-18) + agent:blind-reviewer-80 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_e209500208,not_read,"both readings must have read a document; signed agent:outcome-reader-80 (Claude Code, 2026-12-18) + agent:blind-reviewer-80 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_cabcbf063f,disputed,"proposed_date: draft 2021-08-05, review none; decision_status: draft advanced, review restricted; signed agent:outcome-reader-80 (Claude Code, 2026-12-18) + agent:blind-reviewer-80 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_51e3f16106,written,proposed 2025-09-30; decision blocked 2025-10-10; signed agent:outcome-reader-80 + agent:blind-reviewer-80.
+2026-12-18,project_date,con_270a2a4d5c,written,proposed 2023-04-18; decision blocked 2023-06-19; signed agent:outcome-reader-80 + agent:blind-reviewer-80.
+2026-12-18,project_date,con_bfb2ebe123,written,proposed 2017-07-26; decision blocked 2018-07-27; signed agent:outcome-reader-80 + agent:blind-reviewer-80.
+2026-12-18,project_date,con_3100e56dc7,written,proposed 2012-06-29; decision advanced 2012-10-04; signed agent:outcome-reader-80 + agent:blind-reviewer-80.
+2026-12-18,project_date,con_dd617d6622,disputed,"proposed_date: draft 2019-11-27, review 2022-02-23; decision_date: draft 2025-07, review 2025-05-12; signed agent:outcome-reader-81 (Claude Code, 2026-12-18) + agent:blind-reviewer-81 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_12da44ef51,written,"proposed 2023-04; not agreed: decision_status: draft pending, review blocked; signed agent:outcome-reader-81 + agent:blind-reviewer-81."
+2026-12-18,project_date,con_8b6e54c844,written,"proposed 2021-04-15; not agreed: decision_status: draft pending, review blocked; signed agent:outcome-reader-81 + agent:blind-reviewer-81."
+2026-12-18,project_date,con_48df461c97,not_read,"both readings must have read a document; signed agent:outcome-reader-81 (Claude Code, 2026-12-18) + agent:blind-reviewer-81 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_901327d338,nothing_found,"both readings must have read a document; signed agent:outcome-reader-81 (Claude Code, 2026-12-18) + agent:blind-reviewer-81 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_28067d96ce,written,proposed 2024-10-10; decision blocked 2025-06-03; signed agent:outcome-reader-81 + agent:blind-reviewer-81.
+2026-12-18,project_date,con_1fbf422cc5,written,proposed 2024-11-19; decision blocked 2025-03-11; signed agent:outcome-reader-81 + agent:blind-reviewer-81.
+2026-12-18,project_date,con_3e0f8bb68f,not_read,"both readings must have read a document; signed agent:outcome-reader-81 (Claude Code, 2026-12-18) + agent:blind-reviewer-81 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_0ce698e51e,written,"proposed 2019-05-16; not agreed: decision_status: draft pending, review blocked; signed agent:outcome-reader-82 + agent:blind-reviewer-82."
+2026-12-18,project_date,con_e261469cb2,nothing_found,"both readings must have read a document; signed agent:outcome-reader-82 (Claude Code, 2026-12-18) + agent:blind-reviewer-82 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_85c41e7cdf,nothing_found,"both readings must have read a document; signed agent:outcome-reader-82 (Claude Code, 2026-12-18) + agent:blind-reviewer-82 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_86fcc0dbaf,nothing_found,"both readings must have read a document; signed agent:outcome-reader-82 (Claude Code, 2026-12-18) + agent:blind-reviewer-82 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_eee779acf9,not_read,"both readings must have read a document; signed agent:outcome-reader-82 (Claude Code, 2026-12-18) + agent:blind-reviewer-82 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_cc5572e483,not_read,"both readings must have read a document; signed agent:outcome-reader-82 (Claude Code, 2026-12-18) + agent:blind-reviewer-82 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_e3b53404d6,written,"proposed 2024-01-18; not agreed: decision_status: draft pending, review blocked; signed agent:outcome-reader-82 + agent:blind-reviewer-82."
+2026-12-18,project_date,con_3a306e5ee0,written,"decision blocked 2024-02-20; not agreed: proposed_date: draft 2020-04-09, review 2023-03-16; signed agent:outcome-reader-82 + agent:blind-reviewer-82."
+2026-12-18,project_date,con_17a09f31e1,written,"proposed 2023-11; not agreed: decision_status: draft pending, review blocked; signed agent:outcome-reader-83 + agent:blind-reviewer-83."
+2026-12-18,project_date,con_f4b8101a83,written,proposed 2024-05-24; decision blocked 2024-07; signed agent:outcome-reader-83 + agent:blind-reviewer-83.
+2026-12-18,project_date,con_1263c96f66,written,proposed 2021-09-27; decision blocked 2022-08-01; signed agent:outcome-reader-83 + agent:blind-reviewer-83.
+2026-12-18,project_date,con_990e598019,written,proposed 2022-08-12; decision blocked 2023-12; signed agent:outcome-reader-83 + agent:blind-reviewer-83.
+2026-12-18,project_date,con_483fe58e01,not_read,"both readings must have read a document; signed agent:outcome-reader-83 (Claude Code, 2026-12-18) + agent:blind-reviewer-83 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_00e5418481,not_read,"both readings must have read a document; signed agent:outcome-reader-83 (Claude Code, 2026-12-18) + agent:blind-reviewer-83 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_7e90ee6e12,written,"decision advanced 2019-12-10; not agreed: proposed_date: draft none, review 2017-11; signed agent:outcome-reader-83 + agent:blind-reviewer-83."
+2026-12-18,project_date,con_2630b3cf37,written,"decision advanced 2020-01-07; not agreed: proposed_date: draft none, review 2019-02-26; signed agent:outcome-reader-83 + agent:blind-reviewer-83."
+2026-12-18,project_date,con_94c8e21fac,written,"decision advanced 2026-09-16; not agreed: proposed_date: draft none, review 2022-01-06; signed agent:outcome-reader-84 + agent:blind-reviewer-84."
+2026-12-18,project_date,con_be43533cdb,disputed,"proposed_date: draft none, review 2020-06-17; decision_date: draft 2026-03-05, review 2021-02-25; signed agent:outcome-reader-84 (Claude Code, 2026-12-18) + agent:blind-reviewer-84 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_b0dc065663,written,decision advanced 2015-07-21; signed agent:outcome-reader-84 + agent:blind-reviewer-84.
+2026-12-18,project_date,con_cef4cac718,disputed,"decision_date: draft 2017-12, review 2017-05-22; signed agent:outcome-reader-84 (Claude Code, 2026-12-18) + agent:blind-reviewer-84 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_e49ec280b8,disputed,"decision_status: draft blocked, review pending; signed agent:outcome-reader-84 (Claude Code, 2026-12-18) + agent:blind-reviewer-84 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_caf052ae6c,not_read,"both readings must have read a document; signed agent:outcome-reader-84 (Claude Code, 2026-12-18) + agent:blind-reviewer-84 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_d22367e571,not_read,"both readings must have read a document; signed agent:outcome-reader-84 (Claude Code, 2026-12-18) + agent:blind-reviewer-84 (Claude Code, 2026-12-18)."
+2026-12-18,project_date,con_98fac8819a,not_read,"both readings must have read a document; signed agent:outcome-reader-84 (Claude Code, 2026-12-18) + agent:blind-reviewer-84 (Claude Code, 2026-12-18)."
