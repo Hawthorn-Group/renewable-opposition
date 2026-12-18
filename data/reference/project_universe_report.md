@@ -6,7 +6,7 @@ Written by `scripts/project_universe.py`. Do not edit by hand. Method: `docs/pro
 - Contested projects matched to the interconnection queue (strong match): 132 of 599 (22%).
 - Contested projects matched to an EIA plant only: 76 of 599 (13%).
 - Contested projects matched to neither (their own row): 391 of 599 (65%).
-- Rows with a proposal date: 29286.
+- Rows with a proposal date: 29302.
 
 | Kind | Status | Rows | Marked contested |
 |---|---|---:|---:|

@@ -11705,7 +11705,7 @@ q:miso:j2343,queue_request,miso:j2343,,,IN,18097,battery_storage,130,2022-09-14,
 q:miso:j2473,queue_request,miso:j2473,,,IN,18097,battery_storage,150,2022-09-15,active,,,,,
 q:miso:j3709,queue_request,miso:j3709,,,IN,18097,battery_storage,47,2024-04-17,withdrawn,2025-12-23,,,,
 q:miso:j401,queue_request,miso:j401,,,IN,18097,battery_storage,20,2014-11-10,operational,,2016-01-15,,,
-c:con_164001b851,contested_only,,,Tamarack Solar Energy Center,IN,18099,solar,150,,,,,,con_164001b851,blocked_unverified
+c:con_164001b851,contested_only,,,Tamarack Solar Energy Center,IN,18099,solar,150,2024-04-03,,,,,con_164001b851,blocked_unverified
 eia:65086:operating,plant,,65086,Bremen,IN,18099,solar,6.8,,operating,,,2022,,
 q:miso:j1273,queue_request,miso:j1273,,,IN,18099,solar,100,2019-04-29,withdrawn,2019-11-05,,,,
 q:miso:j156,queue_request,miso:j156,,,IN,18099,wind,185.6,2010-06-28,withdrawn,2015-01-08,,,,
@@ -12208,7 +12208,7 @@ q:spp:gen-2011-044,queue_request,spp:gen-2011-044,,,KS,20007,wind,150,2011-09-28
 q:spp:gen-2012-023,queue_request,spp:gen-2012-023,,,KS,20007,wind,115,2012-09-27,withdrawn,2014-08-04,,,,
 q:spp:gen-2017-018,queue_request,spp:gen-2017-018,,,KS,20007,solar,189,2017-05-30,active,,2025-04-30,,,
 q:spp:gen-2018-108,queue_request,spp:gen-2018-108,,,KS,20007,battery_storage,95,2018-11-21,active,,,,,
-c:con_972beb73c8,contested_only,,,Acciona Barton County Solar Project,KS,20009,solar,300,,,,,,con_972beb73c8,blocked_unverified
+c:con_972beb73c8,contested_only,,,Acciona Barton County Solar Project,KS,20009,solar,300,2023-01,,,,,con_972beb73c8,blocked_unverified
 q:spp:gen-2009-009,queue_request,spp:gen-2009-009,,,KS,20009,wind,150,2009-03-10,withdrawn,,,,,
 q:spp:gen-2009-010,queue_request,spp:gen-2009-010,,,KS,20009,wind,199.5,2009-03-10,withdrawn,,,,,
 q:spp:gen-2018-116,queue_request,spp:gen-2018-116,,,KS,20009,solar,150,2018-11-20,withdrawn,2025-02-06,,,,
@@ -15682,7 +15682,7 @@ q:miso:j3648,queue_request,miso:j3648,,,MI,26013,battery_storage;solar,120,2024-
 q:miso:j711,queue_request,miso:j711,,,MI,26013,wind,130,2016-09-09,withdrawn,2018-12-10,,,,
 q:miso:j879,queue_request,miso:j879,,,MI,26013,wind,70,2017-06-16,withdrawn,2018-05-11,,,,
 q:miso:j2129,queue_request,miso:j2129,,,MI,26015,battery_storage;solar,150,2021-08-26,active,2023-09-06,,,,
-c:con_0fb5b6ffc9,contested_only,,,Beaver Township Wind Farm,MI,26017,wind,,,,,,,con_0fb5b6ffc9,blocked_unverified
+c:con_0fb5b6ffc9,contested_only,,,Beaver Township Wind Farm,MI,26017,wind,,2017-09-07,,,,,con_0fb5b6ffc9,blocked_unverified
 q:miso:j052,queue_request,miso:j052,,,MI,26017,wind,100,2009-07-10,operational,,2011-09-01,,,
 q:miso:j1909,queue_request,miso:j1909,,,MI,26017,solar,200,2021-08-24,withdrawn,2023-09-06,,,,
 q:miso:j1910,queue_request,miso:j1910,,,MI,26017,solar,200,2021-08-24,withdrawn,2023-09-06,,,,
@@ -16061,7 +16061,7 @@ q:miso:j4126,queue_request,miso:j4126,,,MI,26091,wind,112,2025-09-16,active,,,,,
 q:miso:j875,queue_request,miso:j875,,,MI,26091,solar,150,2017-06-16,active,,,,,
 q:miso:j996,queue_request,miso:j996,,,MI,26091,solar,80,2018-03-12,active,,,,,
 q:miso:s1066,queue_request,miso:s1066,,Surplus; J875,MI,26091,battery_storage,150,2024-10-07,active,,,,,
-c:con_5d3358ac47,contested_only,,,Iosco Solar,MI,26093,solar,,,,,,,con_5d3358ac47,blocked_unverified
+c:con_5d3358ac47,contested_only,,,Iosco Solar,MI,26093,solar,,2025-01-12,,,,,con_5d3358ac47,blocked_unverified
 q:miso:j1911,queue_request,miso:j1911,,,MI,26093,solar,200,2021-08-22,withdrawn,2023-09-06,,,,
 q:miso:j1917,queue_request,miso:j1917,,,MI,26093,solar,165,2021-08-19,active,,,,,
 q:miso:j1925,queue_request,miso:j1925,,,MI,26093,solar,100,2021-08-17,withdrawn,2023-09-06,,,,
@@ -20969,7 +20969,7 @@ q:spp:gen-2007-011n05,queue_request,spp:gen-2007-011n05,,,NE,31103,wind,10,2007-
 eia:56106:operating,plant,,56106,Kimball Wind,NE,31105,wind,30,,operating,,,2018,,
 eia:56106:retired,plant,,56106,Kimball Wind,NE,31105,wind,10.5,,retired,,,2017,,
 q:spp:gen-2022-032,queue_request,spp:gen-2022-032,,,NE,31105,solar,155,2022-06-22,withdrawn,2023-06-23,,,,
-c:con_8c9b540b29,contested_only,,,Bluestem Energy Solutions’ Knox County Solar Project,NE,31107,solar,,,,,,,con_8c9b540b29,blocked_unverified
+c:con_8c9b540b29,contested_only,,,Bluestem Energy Solutions’ Knox County Solar Project,NE,31107,solar,,2024-08-13,,,,,con_8c9b540b29,blocked_unverified
 c:con_e76a2c3d7a,contested_only,,,North Fork Wind,NE,31107,wind,600,,,,,,con_e76a2c3d7a,pending
 eia:57278:operating,plant,,57278,Crofton Bluffs Wind LLC,NE,31107,wind,40,,operating,,,2012,,
 q:spp:gen-2006-020n,queue_request,spp:gen-2006-020n,,,NE,31107,wind,42,2006-06-20,operational,,2009-01-01,,,
@@ -23942,7 +23942,7 @@ q:nyiso:868,queue_request,nyiso:868,,Cayuga Solar LLC,NY,36011,solar,19.9,2019-0
 q:nyiso:883,queue_request,nyiso:883,,Garnet Energy Center,NY,36011,solar,200,2019-06-11,active,,,,con_8c355c079d,pending
 q:nyiso:c24-053,queue_request,nyiso:c24-053,,Agricola Wind,NY,36011,wind,97,2024-08-01,withdrawn,,,,,
 q:nyiso:c24-348,queue_request,nyiso:c24-348,,Harvest Hills Solar,NY,36011,solar,200,2024-10-14,withdrawn,,,,,
-c:con_1e5a124f87,contested_only,,,Williams Street Solar,NY,36013,solar,3.75,,,,,,con_1e5a124f87,blocked_unverified
+c:con_1e5a124f87,contested_only,,,Williams Street Solar,NY,36013,solar,3.75,2021-05-03,,,,,con_1e5a124f87,blocked_unverified
 c:con_d8953793d3,contested_only,,,EWT Portland Community Wind,NY,36013,wind,7,,,,,,con_d8953793d3,needs_review
 eia:60453:operating,plant,,60453,"Cummins, Inc",NY,36013,solar,1.8,,operating,,,2015,,
 eia:64692:operating,plant,,64692,Fredonia Solar LLC,NY,36013,solar,1.1,,operating,,,2021,,
@@ -24660,7 +24660,7 @@ q:nyiso:929,queue_request,nyiso:929,,Morris Ridge Battery Storage,NY,36051,batte
 q:nyiso:932,queue_request,nyiso:932,,Hatchery Solar,NY,36051,solar,20,2019-10-29,active,,,,,
 q:nyiso:947,queue_request,nyiso:947,,Livonia BESS,NY,36051,battery_storage,11.3,2019-11-16,withdrawn,2022-10-31,,,,
 q:nyiso:964,queue_request,nyiso:964,,Berry Place Storage,NY,36051,battery_storage,10,2019-12-20,withdrawn,2020-01-31,,,,
-c:con_a3635ad1f8,contested_only,,,Oneida groSolar Project,NY,36053,solar,2.8,,,,,,con_a3635ad1f8,advanced_unverified
+c:con_a3635ad1f8,contested_only,,,Oneida groSolar Project,NY,36053,solar,2.8,2015-01-06,,,,,con_a3635ad1f8,advanced_unverified
 eia:55769:operating,plant,,55769,Madison Windpower LLC,NY,36053,wind,11.5,,operating,,,2000,,
 eia:61592:canceled_or_postponed,plant,,61592,Cody Road Wind Farm,NY,36053,wind,4.8,,canceled_or_postponed,,,,,
 eia:61592:under_construction,plant,,61592,Cody Road Wind Farm,NY,36053,wind,7.2,,under_construction,,,2029,,
@@ -24753,7 +24753,7 @@ q:nyiso:993,queue_request,nyiso:993,,Empire Energy Storage,NY,36055,battery_stor
 q:nyiso:c24-072,queue_request,nyiso:c24-072,,Eastwater Energy Storage,NY,36055,battery_storage,100,2024-08-02,active,,,,,
 q:nyiso:c24-133,queue_request,nyiso:c24-133,,Janes Road Energy Storage,NY,36055,battery_storage,100,2024-09-06,withdrawn,,,,,
 q:nyiso:c24-219,queue_request,nyiso:c24-219,,Krenzer,NY,36055,solar,150,2024-09-20,withdrawn,,,,,
-c:con_2f4f9809ca,contested_only,,,"Florida Wind 1, LLC Wind Turbine Project",NY,36057,wind,4.5,,,,,,con_2f4f9809ca,blocked_unverified
+c:con_2f4f9809ca,contested_only,,,"Florida Wind 1, LLC Wind Turbine Project",NY,36057,wind,4.5,2022-01-14,,,,,con_2f4f9809ca,blocked_unverified
 eia:61904:operating,plant,,61904,Amsterdam North,NY,36057,solar,2,,operating,,,2018,,
 eia:61905:operating,plant,,61905,Amsterdam South,NY,36057,solar,2,,operating,,,2018,,
 eia:62303:operating,plant,,62303,Mattas Farms,NY,36057,solar,2,,operating,,,2018,,
@@ -24925,8 +24925,8 @@ q:nyiso:c24-129,queue_request,nyiso:c24-129,,Buffalo Road Energy Storage,NY,3606
 q:nyiso:c24-303,queue_request,nyiso:c24-303,,NY Niagara Falls 5800 Niagara Falls Blvd Storage,NY,36063,battery_storage,161,2024-09-30,withdrawn,,,,,
 q:nyiso:c24-326,queue_request,nyiso:c24-326,,Lockport Storage,NY,36063,battery_storage,180,2024-10-08,active,,,,,
 q:nyiso:c24-364,queue_request,nyiso:c24-364,,Erie Canal BESS,NY,36063,battery_storage,230,2024-10-15,active,,,,,
-c:con_3f8dd95320,contested_only,,,Chapman Road Community Solar,NY,36065,solar,5,,,,,,con_3f8dd95320,blocked_unverified
-c:con_839308d89f,contested_only,,,Roberts Road Solar,NY,36065,solar,7,,,,,,con_839308d89f,blocked_unverified
+c:con_3f8dd95320,contested_only,,,Chapman Road Community Solar,NY,36065,solar,5,2025-01-16,,,,,con_3f8dd95320,blocked_unverified
+c:con_839308d89f,contested_only,,,Roberts Road Solar,NY,36065,solar,7,2024-06-05,,,,,con_839308d89f,blocked_unverified
 eia:60114:operating,plant,,60114,Oneida County- DPW,NY,36065,solar,1.5,,operating,,,2017,,
 eia:60455:operating,plant,,60455,Oneida - South,NY,36065,solar,1.9,,operating,,,2015,,
 eia:60456:operating,plant,,60456,Oneida - West,NY,36065,solar,1.9,,operating,,,2015,,
@@ -26680,7 +26680,7 @@ q:pjm:ai2-328,queue_request,pjm:ai2-328,,,OH,39097,solar,100,2023-03-02,active,,
 q:pjm:ai2-329,queue_request,pjm:ai2-329,,,OH,39097,solar,100,2023-03-02,active,,,,,
 q:pjm:ai2-330,queue_request,pjm:ai2-330,,,OH,39097,solar,83.5,2023-03-02,active,,,,,
 q:pjm:ai2-337,queue_request,pjm:ai2-337,,,OH,39097,solar,30,2023-03-02,active,,,,,
-c:con_69e2d35b18,contested_only,,,Alpin Sun Solar Project,OH,39099,solar,150,,,,,,con_69e2d35b18,blocked_unverified
+c:con_69e2d35b18,contested_only,,,Alpin Sun Solar Project,OH,39099,solar,150,2023-09-18,,,,,con_69e2d35b18,blocked_unverified
 eia:68307:canceled_or_postponed,plant,,68307,Matador Solar,OH,39099,battery_storage;solar,300,,canceled_or_postponed,,,,,
 q:pjm:ag2-591,queue_request,pjm:ag2-591,,,OH,39099,solar,61,2021-03-31,withdrawn,2024-12-18,,,,
 q:pjm:ah1-639,queue_request,pjm:ah1-639,,,OH,39099,battery_storage;solar,150,2021-09-13,withdrawn,2024-12-18,,,,
@@ -27026,7 +27026,7 @@ q:pjm:ah1-339,queue_request,pjm:ah1-339,,,OH,39175,solar,80,2025-02-18,withdrawn
 q:pjm:x1-033,queue_request,pjm:x1-033,,,OH,39175,solar,12,2011-03-17,withdrawn,2012-11-27,,,,
 q:pjm:y1-030,queue_request,pjm:y1-030,,,OH,39175,wind,100,2012-02-29,withdrawn,2015-02-18,,,,
 c:con_7f792fc53f,contested_only,,,Cimarron Link Transmission Line Project,OK,,transmission,"1,900",,,,,,con_7f792fc53f,pending
-c:con_ecf576530f,contested_only,,,Wind Catcher Energy Connection Project,OK,,wind;transmission,2000,,,,,,con_ecf576530f,blocked_unverified
+c:con_ecf576530f,contested_only,,,Wind Catcher Energy Connection Project,OK,,wind;transmission,2000,2017-07-26,,,,,con_ecf576530f,blocked_unverified
 q:spp:gen-2016-128,queue_request,spp:gen-2016-128,,,OK,40003,wind,176,2016-11-30,active,,,,,
 q:spp:gen-2019-015,queue_request,spp:gen-2019-015,,,OK,40005,solar,72.6,2019-04-24,withdrawn,2020-05-22,,,,
 q:spp:gen-2023-069,queue_request,spp:gen-2023-069,,,OK,40005,battery_storage;solar,100,2023-10-02,active,,,,,
@@ -29190,7 +29190,7 @@ q:pge:24-254,queue_request,pge:24-254,,,OR,41067,battery_storage,200,2024-05-24,
 q:pge:24-256,queue_request,pge:24-256,,,OR,41067,battery_storage,200,2024-05-24,withdrawn,,,,,
 q:bpa:g0422,queue_request,bpa:g0422,,,OR,41069,wind,100,2010-04-09,withdrawn,,,,,
 q:bpa:g0427,queue_request,bpa:g0427,,,OR,41069,wind,300,2010-04-30,withdrawn,,,,,
-c:con_eea10efc3b,contested_only,,,Yamhill Creek Solar Project,OR,41071,solar,,,,,,,con_eea10efc3b,blocked_unverified
+c:con_eea10efc3b,contested_only,,,Yamhill Creek Solar Project,OR,41071,solar,,2018-01-11,,,,,con_eea10efc3b,blocked_unverified
 eia:57372:operating,plant,,57372,Bellevue Solar Project,OR,41071,solar,1.6,,operating,,,2011,,
 eia:57652:operating,plant,,57652,Yamhill Solar LLC,OR,41071,solar,1,,operating,,,2011,,
 eia:61338:operating,plant,,61338,Mill Creek Solar (OR),OR,41071,solar,2.2,,operating,,,2017,,
@@ -30023,7 +30023,7 @@ eia:69087:operating,plant,,69087,Allentown - Ruppsville,PA,42077,solar,2.8,,oper
 eia:69719:operating,plant,,69719,Upper Macungie CSG 1 LLC,PA,42077,solar,2.8,,operating,,,2025,,
 q:pjm:af2-281,queue_request,pjm:af2-281,,LH-Decatur,PA,42077,battery_storage;solar,3,2020-03-27,withdrawn,2024-04-25,,,,
 q:pjm:ag1-157,queue_request,pjm:ag1-157,,,PA,42077,solar,7.37,2020-09-11,withdrawn,2023-09-13,,,,
-c:con_fcb19037cd,contested_only,,,Susquehanna Solar’s Nanticoke Solar Project,PA,42079,solar,,,,,,,con_fcb19037cd,blocked_unverified
+c:con_fcb19037cd,contested_only,,,Susquehanna Solar’s Nanticoke Solar Project,PA,42079,solar,,2024-07-16,,,,,con_fcb19037cd,blocked_unverified
 eia:57465:operating,plant,,57465,Romark PA Solar,PA,42079,solar,1.8,,operating,,,2011,,
 eia:70564:under_construction,plant,,70564,Salem Route 11 Solar LLC,PA,42079,solar,3,,under_construction,,,2027,,
 q:pjm:ab1-182,queue_request,pjm:ab1-182,,Bear Creek Energy Storage Facility,PA,42079,battery_storage,20,2015-10-30,withdrawn,2024-07-25,,,,
@@ -30122,7 +30122,7 @@ q:pjm:ai2-063,queue_request,pjm:ai2-063,,,PA,42083,solar,82.48,2023-02-23,active
 q:pjm:u3-012,queue_request,pjm:u3-012,,,PA,42083,wind,85,2008-08-28,withdrawn,2009-03-09,,,,
 q:pjm:u3-013,queue_request,pjm:u3-013,,,PA,42083,wind,125,2008-08-28,withdrawn,2009-03-09,,,,
 q:pjm:y1-028,queue_request,pjm:y1-028,,,PA,42083,wind,125,2012-02-29,withdrawn,2012-10-19,,,,
-c:con_eba86a4a92,contested_only,,,Sunrise Diamond Road Solar Project,PA,42085,solar,,,,,,,con_eba86a4a92,blocked_unverified
+c:con_eba86a4a92,contested_only,,,Sunrise Diamond Road Solar Project,PA,42085,solar,,2024-07-19,,,,,con_eba86a4a92,blocked_unverified
 q:pjm:ab1-114,queue_request,pjm:ab1-114,,,PA,42085,battery_storage,12.5,2015-10-28,withdrawn,2017-03-02,,,,
 q:pjm:ad2-120,queue_request,pjm:ad2-120,,,PA,42085,solar,120,2018-03-22,withdrawn,2019-06-19,,,,
 q:pjm:ad2-217,queue_request,pjm:ad2-217,,,PA,42085,battery_storage,8.8,2018-03-30,withdrawn,2018-04-04,,,,
@@ -30272,7 +30272,7 @@ q:pjm:ab1-074,queue_request,pjm:ab1-074,,,PA,42101,battery_storage,20,2015-09-17
 q:pjm:u2-029,queue_request,pjm:u2-029,,,PA,42101,solar,1.3,2008-06-05,withdrawn,2012-03-07,,,,
 q:pjm:w4-085,queue_request,pjm:w4-085,,,PA,42101,battery_storage,2,2011-01-31,withdrawn,2014-06-17,,,,
 q:pjm:x4-045,queue_request,pjm:x4-045,,,PA,42101,battery_storage,0.5,2012-01-31,withdrawn,2013-04-29,,,,
-c:con_867fdcd0cd,contested_only,,,Susquehanna Solar’s Lehman Township Project,PA,42103,solar,,,,,,,con_867fdcd0cd,blocked_unverified
+c:con_867fdcd0cd,contested_only,,,Susquehanna Solar’s Lehman Township Project,PA,42103,solar,,2024-07-15,,,,,con_867fdcd0cd,blocked_unverified
 q:pjm:ag2-280,queue_request,pjm:ag2-280,,,PA,42103,solar,10,2021-03-23,withdrawn,2023-09-07,,,,
 eia:60551:operating,plant,,60551,Big Level Wind,PA,42105,wind,90,,operating,,,2019,,
 eia:67876:operating,plant,,67876,Potter Solar,PA,42105,solar,35,,operating,,,2026,,
