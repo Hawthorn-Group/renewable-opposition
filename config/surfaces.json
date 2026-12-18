@@ -32,6 +32,8 @@
   "downloads": {
     "_what": "Published for people and other programs to fetch; no page loads them.",
     "data/processed/restrictions.csv": "the restrictions table; the JSON twin feeds map-audit",
+    "data/processed/ended_restrictions.csv": "restrictions enacted and no longer in force; scripts/county_labels.py reads it for the Headwind labels, and the data package lists it",
+    "data/processed/ended_restrictions.json": "the same, as JSON, for downstream users of the data package",
     "data/processed/contested_projects.csv": "the contested projects table",
     "data/processed/cases.csv": "the cases table",
     "data/processed/siting_standards.csv": "NREL ordinance features; the Parquet copy feeds the SQL console",
