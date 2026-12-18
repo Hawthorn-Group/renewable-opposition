@@ -61,6 +61,9 @@ Reads   data/processed/restrictions.csv, contested_projects.csv, county_summary.
         data/reference/facilities.csv
         data/model/county_restriction_scores.csv (has_severe, queue run)
         config/county_record_score.json
+        config/headwind_gap.json and data/model/county_restriction_metrics.json
+        (scripts/headwind_gap.py: headwind_drivers, the profile inputs that
+        pull the Headwind score toward its band)
 Writes  data/model/county_record_scores.csv   one row per county
         data/model/county_record_report.md    the rubric's results
         data/model/county_record_weights.csv  the rubric's weights, one row each
@@ -113,7 +116,7 @@ FIELDS = [
     "organized_action",
     "approval_credit", "top_instrument", "instruments", "verified_instruments", "projects_blocked",
     "projects_advanced", "plants_built", "profile_score", "profile_decile", "profile_points", "profile_cap",
-    "headwind_band", "headwind_gap",
+    "headwind_band", "headwind_drivers",
 ]
 
 

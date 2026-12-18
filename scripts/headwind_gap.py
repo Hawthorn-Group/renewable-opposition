@@ -1,8 +1,9 @@
-"""Why the Renewable Headwind Score and the county record disagree.
+"""What drives a county's Renewable Headwind band.
 
-When a county's record tier and its Headwind band point opposite ways (strict
-rules but a profile unlike restricting counties, or few rules but a profile
-like them), name the two or three profile inputs that pull the score that way.
+For a county in the lower or higher band, name the two or three profile
+inputs that pull its score that way. The portal uses them to say why the
+score and the county record disagree when they do (strict rules but a
+profile unlike restricting counties, or few rules but a profile like them).
 Everything it weighs is in config/headwind_gap.json.
 
 An input's pull is its full-fit coefficient in the scored model
@@ -13,7 +14,7 @@ profile only.
 
 Reads   config/headwind_gap.json, data/model/county_restriction_metrics.json,
         data/reference/county_covariates.csv (through county_restriction_model)
-Writes  nothing; county_record_score.py writes the headwind_gap column
+Writes  nothing; county_record_score.py writes the headwind_drivers column
 """
 from __future__ import annotations
 
@@ -63,12 +64,12 @@ def phrase(cfg: dict, var: str, z: float, raw: float) -> str:
     return ph["high"] if z > 0 else ph["low"]
 
 
-def gap_for(tier: str, band: str, county_pulls, cfg: dict) -> str:
-    """The inputs behind a disagreement, joined by SEP, or blank."""
-    gap = next((g for g in cfg["gaps"] if tier in g["tiers"] and band == g["band"]), None)
-    if gap is None or not county_pulls:
+def drivers(band: str, county_pulls, cfg: dict) -> str:
+    """The inputs that pull the score toward its band, joined by SEP, or blank."""
+    way = cfg["bands"].get(band)
+    if way is None or not county_pulls:
         return ""
-    sign = -1 if gap["pull"] == "down" else 1
+    sign = -1 if way == "down" else 1
     picked = sorted((t for t in county_pulls if sign * t[2] >= cfg["min_pull"]), key=lambda t: -sign * t[2])
     out = []
     for var, z, _, raw in picked:
@@ -81,8 +82,8 @@ def gap_for(tier: str, band: str, county_pulls, cfg: dict) -> str:
 
 
 def annotate(rows: list[dict], cfg: dict | None = None, by_fips: dict | None = None) -> None:
-    """Set headwind_gap on every record score row."""
+    """Set headwind_drivers on every record score row."""
     cfg = cfg or load_config()
     by_fips = pulls(cfg) if by_fips is None else by_fips
     for r in rows:
-        r["headwind_gap"] = gap_for(r.get("tier", ""), r.get("headwind_band", ""), by_fips.get(r["county_fips"]), cfg)
+        r["headwind_drivers"] = drivers(r.get("headwind_band", ""), by_fips.get(r["county_fips"]), cfg)

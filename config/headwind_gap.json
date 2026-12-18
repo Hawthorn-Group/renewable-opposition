@@ -1,7 +1,7 @@
 {
   "_comment": [
-    "Why the Renewable Headwind Score and the county record disagree (Price, 2026-12-18): when a county's record tier and its Headwind band point opposite ways, scripts/headwind_gap.py names the two or three profile inputs that pull the score that way, and scripts/county_record_score.py writes them, joined by '; ', as headwind_gap in data/model/county_record_scores.csv. Blank when the two agree.",
-    "An input's pull is its coefficient in the scored model (data/model/county_restriction_metrics.json, the label and run below, which must be the record score's profile column) times the county's standardized value, as the model's own scaler standardizes it over every county. The inputs named are the largest pulls in the direction of the gap, at least min_pull each.",
+    "What drives a county's Renewable Headwind band (Price, 2026-12-18, after Jared found Linn IA in decile 10 and Nicholas KY in decile 1 against their records): scripts/headwind_gap.py names the two or three profile inputs that pull the score toward the county's band, and scripts/county_record_score.py writes them, joined by '; ', as headwind_drivers in data/model/county_record_scores.csv. The portal shows them in one line, framed as the gap when the record tier and the band point opposite ways. Bands with no direction (typical) get none.",
+    "An input's pull is its full-fit coefficient in the scored model (data/model/county_restriction_metrics.json, the label and run below, which must be the record score's profile column) times the county's standardized value, as the model's own scaler standardizes it over every county. The inputs named are the largest pulls in the band's direction, at least min_pull each.",
     "phrases: what each input says about the county in plain words, by the side of the U.S. mean its value falls on (low or high), and zero when its raw value is 0 and a zero reads differently. A pool variable with no phrase is never named.",
     "The score reads the county's profile, never its own rules: these phrases describe the profile only, and nothing here says one thing caused another."
   ],
@@ -10,32 +10,94 @@
   "run": "queue",
   "max_inputs": 3,
   "min_pull": 0.05,
-  "gaps": [
-    {"tiers": ["closed", "severe"], "band": "lower", "pull": "down"},
-    {"tiers": ["open", "regulated"], "band": "higher", "pull": "up"}
-  ],
+  "bands": {
+    "lower": "down",
+    "higher": "up"
+  },
   "phrases": {
-    "log_population": {"low": "a small population", "high": "a large population"},
-    "log_density": {"low": "few people per square mile", "high": "many people per square mile"},
-    "log_income": {"low": "a low median household income", "high": "a high median household income"},
-    "pct_bachelors_plus": {"low": "few college graduates", "high": "many college graduates"},
-    "margin": {"low": "a strongly Republican presidential vote", "high": "a strongly Democratic presidential vote"},
-    "log1p_solar_mw": {"zero": "no solar plants built", "low": "little solar built", "high": "a lot of solar built"},
-    "log1p_wind_mw": {"zero": "no wind farms built", "low": "little wind built", "high": "a lot of wind built"},
-    "neighbor_severe_share": {"zero": "no neighboring county with severe rules", "low": "few neighboring counties with severe rules",
-                              "high": "many neighboring counties with severe rules"},
-    "log1p_queue_mw": {"zero": "no grid connection requests", "low": "few grid connection requests",
-                       "high": "many grid connection requests"},
-    "state_severe_share": {"low": "few counties in its state with severe rules", "high": "many counties in its state with severe rules"},
-    "in_income_pc": {"low": "low income per person", "high": "high income per person"},
-    "in_pop_growth_5y": {"low": "slow population growth", "high": "fast population growth"},
-    "in_hpi_growth_5y": {"low": "slow growth in home prices", "high": "fast growth in home prices"},
-    "in_poverty_pct": {"low": "a low poverty rate", "high": "a high poverty rate"},
-    "in_median_hh_income_yr": {"low": "a low median household income", "high": "a high median household income"},
-    "in_employment": {"low": "few jobs", "high": "many jobs"},
-    "in_construction_est_share": {"low": "few construction firms", "high": "many construction firms"},
-    "in_utilities_est_share": {"low": "few utility businesses", "high": "many utility businesses"},
-    "in_ag_support_est_share": {"low": "few farm service businesses", "high": "many farm service businesses"},
-    "in_local_govts": {"low": "few local governments", "high": "many local governments"}
+    "log_population": {
+      "low": "a small population",
+      "high": "a large population"
+    },
+    "log_density": {
+      "low": "few people per square mile",
+      "high": "many people per square mile"
+    },
+    "log_income": {
+      "low": "a low median household income",
+      "high": "a high median household income"
+    },
+    "pct_bachelors_plus": {
+      "low": "few college graduates",
+      "high": "many college graduates"
+    },
+    "margin": {
+      "low": "a more Republican presidential vote",
+      "high": "a more Democratic presidential vote"
+    },
+    "log1p_solar_mw": {
+      "zero": "no solar plants built",
+      "low": "little solar built",
+      "high": "a lot of solar built"
+    },
+    "log1p_wind_mw": {
+      "zero": "no wind farms built",
+      "low": "little wind built",
+      "high": "a lot of wind built"
+    },
+    "neighbor_severe_share": {
+      "zero": "no neighboring county with severe rules",
+      "low": "few neighboring counties with severe rules",
+      "high": "many neighboring counties with severe rules"
+    },
+    "log1p_queue_mw": {
+      "zero": "no grid connection requests",
+      "low": "few grid connection requests",
+      "high": "many grid connection requests"
+    },
+    "state_severe_share": {
+      "low": "few counties in its state with severe rules",
+      "high": "many counties in its state with severe rules"
+    },
+    "in_income_pc": {
+      "low": "low income per person",
+      "high": "high income per person"
+    },
+    "in_pop_growth_5y": {
+      "low": "slow population growth",
+      "high": "fast population growth"
+    },
+    "in_hpi_growth_5y": {
+      "low": "slow growth in home prices",
+      "high": "fast growth in home prices"
+    },
+    "in_poverty_pct": {
+      "low": "a low poverty rate",
+      "high": "a high poverty rate"
+    },
+    "in_median_hh_income_yr": {
+      "low": "a low median household income",
+      "high": "a high median household income"
+    },
+    "in_employment": {
+      "low": "few jobs",
+      "high": "many jobs"
+    },
+    "in_construction_est_share": {
+      "low": "few construction firms",
+      "high": "many construction firms"
+    },
+    "in_utilities_est_share": {
+      "low": "few utility businesses",
+      "high": "many utility businesses"
+    },
+    "in_ag_support_est_share": {
+      "low": "few farm service businesses",
+      "high": "many farm service businesses"
+    },
+    "in_local_govts": {
+      "low": "few local governments",
+      "high": "many local governments"
+    }
   }
 }
