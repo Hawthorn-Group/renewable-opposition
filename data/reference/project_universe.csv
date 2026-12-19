@@ -23142,7 +23142,6 @@ q:nve:company-ob,queue_request,nve:company-ob,,,NV,32001,battery_storage;solar,2
 q:nve:company-qo,queue_request,nve:company-qo,,,NV,32001,solar,20,2023-10-11,withdrawn,,,,,
 q:nve:company-qx,queue_request,nve:company-qx,,,NV,32001,battery_storage;solar,240,2024-03-28,active,,,,,
 q:nve:company-qy,queue_request,nve:company-qy,,,NV,32001,battery_storage;solar,500,2024-03-28,withdrawn,,,,,
-c:con_36206c20c8,contested_only,,,Rough Hat Clark Solar Project,NV,32003,solar,,,,,,,con_36206c20c8,pending
 c:con_37a3a8f59f,contested_only,,,Bajle Born Solar Project,NV,32003,solar,850 MW,2020-10-13,,,,,con_37a3a8f59f,blocked_confirmed
 c:con_52e9891bae,contested_only,,,Crescent Peak Wind Project,NV,32003,wind,500,2015-11-16,,,,,con_52e9891bae,blocked_confirmed
 c:con_c4c440d3b4,contested_only,,,Battle Born Solar,NV,32003,solar,850,,,,,,con_c4c440d3b4,blocked_unverified
@@ -23205,7 +23204,7 @@ q:caiso:1655,queue_request,caiso:1655,,BONANZA PEAK SOLAR FARM,NV,32003,battery_
 q:caiso:1795,queue_request,caiso:1795,,ARIDA 3 SOLAR FARM,NV,32003,battery_storage;solar,900,2020-04-15,active,,,,,
 q:caiso:1796,queue_request,caiso:1796,,DELAMAR ENERGY STORAGE,NV,32003,battery_storage,256.29,2020-04-15,active,,,,,
 q:caiso:1797,queue_request,caiso:1797,,BONANZA SOLAR 2,NV,32003,battery_storage;solar,450,2020-04-15,withdrawn,2021-04-26,,,,
-q:caiso:1799,queue_request,caiso:1799,,ROUGH HAT 2,NV,32003,battery_storage;solar,407.6,2020-04-15,active,,,,,
+q:caiso:1799,queue_request,caiso:1799,,ROUGH HAT 2,NV,32003,battery_storage;solar,407.6,2020-04-15,active,,,,con_36206c20c8,pending
 q:caiso:1800,queue_request,caiso:1800,,PURPLE SAGE ENERGY CENTER,NV,32003,battery_storage;solar,817.44,2020-04-15,active,,,,,
 q:caiso:205,queue_request,caiso:205,,EL DORADO SOLAR GENERATING STATION PROJECT,NV,32003,solar,5,2007-04-20,withdrawn,2014-01-03,,,,
 q:caiso:2140,queue_request,caiso:2140,,STERLING,NV,32003,battery_storage;solar,500,2021-04-15,active,,,,,
@@ -33772,12 +33771,11 @@ eia:8063:operating,plant,,8063,DeCordova Steam Electric Station,TX,48221,battery
 q:ercot:25inr0231,queue_request,ercot:25inr0231,,Apache Hill BESS,TX,48221,battery_storage,201.15,2022-11-07,active,,,,,
 q:ercot:27inr0285,queue_request,ercot:27inr0285,,Rain Lily Storage 1,TX,48221,battery_storage,105.6,2025-02-25,active,,,,,
 q:ercot:27inr0288,queue_request,ercot:27inr0288,,Rain Lily Solar 1,TX,48221,battery_storage;solar,147.76,2025-02-25,active,,,,,
-c:con_6e35810a34,contested_only,,,Hopkins Energy LLC’s Solar Project,TX,48223,solar,,,,,,,con_6e35810a34,pending
 eia:66688:operating,plant,,66688,"Bright Arrow Solar, LLC",TX,48223,battery_storage;solar,403.6,,operating,,,2025,,
 eia:68513:operating,plant,,68513,"Cartwheel 1 - Storage, LLC",TX,48223,battery_storage,300,,operating,,,2025,,
 q:ercot:19inr0093,queue_request,ercot:19inr0093,,Solemio,TX,48223,solar,81.4,2017-06-22,withdrawn,2022-01-06,,,,
 q:ercot:20inr0203,queue_request,ercot:20inr0203,,Pine Forest Solar,TX,48223,solar,301.51,2018-10-04,active,,,,,
-q:ercot:20inr0210,queue_request,ercot:20inr0210,,Hopkins Solar,TX,48223,solar,253.08,2018-11-19,operational,,2024-05-02,,,
+q:ercot:20inr0210,queue_request,ercot:20inr0210,,Hopkins Solar,TX,48223,solar,253.08,2018-11-19,operational,,2024-05-02,,con_6e35810a34,pending
 q:ercot:21inr0367,queue_request,ercot:21inr0367,,Solterra_canceled Solar,TX,48223,solar,120,,suspended,,,,,
 q:ercot:22inr0242,queue_request,ercot:22inr0242,,Bright Arrow Solar,TX,48223,solar,305.07,2020-02-11,operational,,2023-11-27,,,
 q:ercot:22inr0409,queue_request,ercot:22inr0409,,Stampede Solar,TX,48223,solar,256.34,2020-11-04,operational,,2025-11-20,,,
@@ -36590,7 +36588,6 @@ q:pjm:af2-382,queue_request,pjm:af2-382,,Buchanan County Solar,VA,51027,solar,75
 q:pjm:ah1-568,queue_request,pjm:ah1-568,,,VA,51027,battery_storage,80,2021-09-10,withdrawn,2024-12-18,,,,
 q:pjm:ah2-277,queue_request,pjm:ah2-277,,,VA,51027,battery_storage;solar,60,2022-03-10,withdrawn,2025-10-20,,,,
 q:pjm:ai2-343,queue_request,pjm:ai2-343,,,VA,51027,solar,15.25,2023-03-02,active,,,,,
-c:con_4ca2b3bf61,contested_only,,,Mountain Pine Arvonia I and II,VA,51029,solar,80,2023-10-23,,,,,con_4ca2b3bf61,pending
 eia:64015:operating,plant,,64015,"Energix Buckingham, LLC",VA,51029,solar,20,,operating,,,2021,,
 q:pjm:ab2-045,queue_request,pjm:ab2-045,,,VA,51029,solar,19.8,2016-02-29,operational,,2017-11-30,,,
 q:pjm:ac2-071,queue_request,pjm:ac2-071,,Buckingham IIK,VA,51029,solar,20,2017-02-27,withdrawn,2021-01-22,,,,
@@ -36607,7 +36604,7 @@ q:pjm:ag2-393,queue_request,pjm:ag2-393,,,VA,51029,solar,3,2021-03-30,withdrawn,
 q:pjm:ag2-572,queue_request,pjm:ag2-572,,,VA,51029,solar,50,2021-03-31,withdrawn,2023-10-09,,,,
 q:pjm:ag2-573,queue_request,pjm:ag2-573,,,VA,51029,battery_storage,30,2021-03-31,withdrawn,2023-10-09,,,,
 q:pjm:ah1-336,queue_request,pjm:ah1-336,,,VA,51029,solar,56,2021-09-10,withdrawn,2024-12-18,,,,
-q:pjm:ah1-546,queue_request,pjm:ah1-546,,,VA,51029,solar,65,2025-02-27,active,,,,,
+q:pjm:ah1-546,queue_request,pjm:ah1-546,,,VA,51029,solar,65,2025-02-27,active,,,,con_4ca2b3bf61,pending
 q:pjm:ah2-057,queue_request,pjm:ah2-057,,,VA,51029,solar,29.9,2021-12-23,active,,,,,
 q:pjm:ai1-015,queue_request,pjm:ai1-015,,,VA,51029,solar,320,2022-04-01,withdrawn,2022-05-24,,,,
 q:pjm:ai2-026,queue_request,pjm:ai2-026,,,VA,51029,solar,100,2022-12-22,withdrawn,2024-09-18,,,,
@@ -36685,7 +36682,6 @@ q:pjm:ah1-042,queue_request,pjm:ah1-042,,"Stony Run Solar Project, LLC",VA,51036
 q:pjm:ah1-288,queue_request,pjm:ah1-288,,,VA,51036,battery_storage,43.2,2021-09-09,withdrawn,2024-12-18,,,,
 q:pjm:ai1-013,queue_request,pjm:ai1-013,,,VA,51036,battery_storage,200,2022-04-01,active,,,,,
 q:pjm:ai2-338,queue_request,pjm:ai2-338,,,VA,51036,solar,29.15,2023-03-02,active,,,,,
-c:con_b27d14c49d,contested_only,,,Randolph Solar Project,VA,51037,solar,800,2021-06-18,,,,,con_b27d14c49d,pending
 eia:66121:operating,plant,,66121,"HCE Red House Solar, LLC",VA,51037,solar,5,,operating,,,2025,,
 eia:67139:operating,plant,,67139,Prince Edward CSG LLC,VA,51037,solar,4,,operating,,,2024,,
 q:pjm:ac1-036,queue_request,pjm:ac1-036,,Twittys Creek Solar,VA,51037,solar,13.75,2016-08-22,operational,,2020-12-08,,,
@@ -36977,7 +36973,7 @@ q:pjm:ad2-043,queue_request,pjm:ad2-043,,,VA,51083,solar,65.5,2018-01-29,withdra
 q:pjm:ad2-202,queue_request,pjm:ad2-202,,Foxhound Solar,VA,51083,solar,18.8,2018-03-31,operational,,2024-04-24,,,
 q:pjm:af1-058,queue_request,pjm:af1-058,,Watlington Solar,VA,51083,solar,20,2019-08-01,operational,,2023-03-08,,,
 q:pjm:af1-310,queue_request,pjm:af1-310,,,VA,51083,solar,300,2019-09-30,withdrawn,2019-11-05,,,,
-q:pjm:af2-042,queue_request,pjm:af2-042,,Randolph Solar,VA,51083,solar,500,2019-12-09,active,,,,,
+q:pjm:af2-042,queue_request,pjm:af2-042,,Randolph Solar,VA,51083,solar,500,2019-12-09,active,,,,con_b27d14c49d,pending
 q:pjm:af2-297,queue_request,pjm:af2-297,,Sedge Hill Solar,VA,51083,solar,80,2020-03-28,withdrawn,2025-11-03,,,,
 q:pjm:af2-373,queue_request,pjm:af2-373,,,VA,51083,solar,14.25,2020-03-31,withdrawn,2020-08-26,,,,
 q:pjm:ag1-093,queue_request,pjm:ag1-093,,,VA,51083,battery_storage;solar,120,2020-07-31,withdrawn,2021-03-04,,,,
