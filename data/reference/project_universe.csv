@@ -2036,7 +2036,7 @@ q:caiso:836,queue_request,caiso:836,,AREVA SOLAR AZ I,AZ,04027,solar,150,2011-03
 q:caiso:841,queue_request,caiso:841,,HYDER SOLAR ENERGY PROJECT,AZ,04027,solar,250,2011-03-31,withdrawn,2012-03-30,,,,
 q:caiso:940,queue_request,caiso:940,,PALMAS C5,AZ,04027,solar,238,2012-04-02,withdrawn,2012-06-15,,,,
 c:con_db31bc839d,contested_only,,,Altamont Pass Wind Resource Area First-Generation Wind Farms,CA,,wind,,,,,,,con_db31bc839d,advanced_confirmed
-c:con_b8b2bb4b41,contested_only,,,Halus Power Wind Turbine,CA,06001,wind,,2012-02-28,,,,,con_b8b2bb4b41,blocked_unverified
+c:con_b8b2bb4b41,contested_only,,,Halus Power Wind Turbine,CA,06001,wind,,2012-02-28,,,,,con_b8b2bb4b41,blocked_confirmed
 c:con_d111e97df9,contested_only,,,Grant Line Solar Project,CA,06001,solar,2,2021-06,,,,,con_d111e97df9,pending
 c:con_e0eca2525a,contested_only,,,SunWalker Solar Project,CA,06001,solar,,2016-04-20,,,,,con_e0eca2525a,blocked_unverified
 eia:10581:retired,plant,,10581,Altamont Power LLC,CA,06001,wind,28.7,,retired,,,2004,,
@@ -11266,7 +11266,7 @@ q:miso:j3016,queue_request,miso:j3016,,,IN,18017,battery_storage;solar,150,2022-
 q:miso:j992,queue_request,miso:j992,,,IN,18017,solar,200,2018-03-12,active,,,,,
 q:miso:s1102,queue_request,miso:s1102,,Surplus; J992,IN,18017,battery_storage,200,2025-06-16,active,,,,,
 q:pjm:x1-020,queue_request,pjm:x1-020,,,IN,18017,wind,1500,2011-02-28,withdrawn,2018-07-25,,,,
-c:con_1b472147af,contested_only,,,BrightNight Solar Project,IN,18019,solar,,,,,,,con_1b472147af,blocked_unverified
+c:con_1b472147af,contested_only,,,BrightNight Solar Project,IN,18019,solar,,,,,,,con_1b472147af,pending
 eia:59986:operating,plant,,59986,Henryville Solar RES,IN,18019,solar,1.1,,operating,,,2016,,
 eia:62862:operating,plant,,62862,Nabb Battery Energy Storage System,IN,18019,battery_storage,5,,operating,,,2020,,
 q:lge-ku:lge-gis-2021-008,queue_request,lge-ku:lge-gis-2021-008,,,IN,18019,battery_storage;solar,500,2021-03-22,suspended,,,,,
@@ -11859,7 +11859,7 @@ q:pjm:ah1-302,queue_request,pjm:ah1-302,,,IN,18131,battery_storage,75,2025-02-25
 q:pjm:ah1-482,queue_request,pjm:ah1-482,,,IN,18131,battery_storage,78,2025-02-25,active,,,,,
 q:pjm:ah1-709,queue_request,pjm:ah1-709,,,IN,18131,battery_storage,80,,withdrawn,2025-05-02,,,,
 q:pjm:ah2-233,queue_request,pjm:ah2-233,,,IN,18131,battery_storage,100,2022-03-09,active,,,,,
-c:con_6207202382,contested_only,,,Cold Spring Solar Farm,IN,18133,solar,200,2022-12-20,,,,,con_6207202382,blocked_unverified
+c:con_6207202382,contested_only,,,Cold Spring Solar Farm,IN,18133,solar,200,2022-12-20,,,,,con_6207202382,blocked_confirmed
 q:miso:j1548,queue_request,miso:j1548,,,IN,18133,solar,200,2020-06-18,withdrawn,2020-12-18,,,,
 q:miso:j1563,queue_request,miso:j1563,,,IN,18133,solar,200,2020-06-18,withdrawn,2024-09-03,,,,
 q:miso:j3143,queue_request,miso:j3143,,,IN,18133,solar,50,2022-09-13,withdrawn,2025-10-27,,,,
@@ -15484,7 +15484,7 @@ q:iso-ne:931,queue_request,iso-ne:931,,Roxbury Solar,ME,23017,solar,55,2019-10-2
 q:iso-ne:950,queue_request,iso-ne:950,,Solar,ME,23017,solar,17,2020-01-20,withdrawn,2022-08-23,,,,
 eia:54134:operating,plant,,54134,Great Lakes Hydro America - ME,ME,23019,battery_storage,20,,operating,,,2020,,
 eia:56990:operating,plant,,56990,Rollins Wind Project,ME,23019,wind,60,,operating,,,2011,,
-eia:57088:canceled_or_postponed,plant,,57088,Bowers Wind Project,ME,23019,wind,48,,canceled_or_postponed,,,,con_a482f89fc0,blocked_unverified
+eia:57088:canceled_or_postponed,plant,,57088,Bowers Wind Project,ME,23019,wind,48,,canceled_or_postponed,,,,con_a482f89fc0,blocked_confirmed
 eia:64704:operating,plant,,64704,Lincoln ME 1,ME,23019,solar,4.9,,operating,,,2024,,
 eia:65858:operating,plant,,65858,Dynamic Corinth (CSG),ME,23019,solar,5,,operating,,,2022,,
 eia:66961:operating,plant,,66961,ME Novel Lighthouse - Penobscot CSG,ME,23019,solar,3,,operating,,,2024,,
@@ -21143,7 +21143,7 @@ q:iso-ne:628,queue_request,iso-ne:628,,Solar,NH,33005,solar,30,2017-03-07,withdr
 q:iso-ne:727,queue_request,iso-ne:727,,Chariot Solar,NH,33005,solar,49.5,2018-04-10,withdrawn,2025-01-13,,,,
 q:iso-ne:754,queue_request,iso-ne:754,,Solar,NH,33005,solar,30,2018-04-25,withdrawn,2021-10-31,,,,
 q:iso-ne:801,queue_request,iso-ne:801,,Solar,NH,33005,solar,14,2018-11-30,withdrawn,2019-02-15,,,,
-eia:59070:operating,plant,,59070,Jericho Power,NH,33007,wind,14.3,,operating,,,2016,con_bd52357a27,advanced_unverified
+eia:59070:operating,plant,,59070,Jericho Power,NH,33007,wind,14.3,,operating,,,2016,,
 q:iso-ne:1034,queue_request,iso-ne:1034,,Solar,NH,33007,solar,60,2020-06-29,withdrawn,2021-04-30,,,,
 q:iso-ne:1035,queue_request,iso-ne:1035,,Solar,NH,33007,solar,60,2020-06-29,withdrawn,2020-09-22,,,,
 q:iso-ne:1103,queue_request,iso-ne:1103,,Berlin Energy Uprate and Battery Addition,NH,33007,battery_storage,15,2021-03-10,operational,,,,,
@@ -21155,7 +21155,7 @@ q:iso-ne:176,queue_request,iso-ne:176,,Wind,NH,33007,wind,145.5,2006-10-20,withd
 q:iso-ne:200,queue_request,iso-ne:200,,Wind Project,NH,33007,wind,34,2007-02-21,withdrawn,2013-08-07,,,,
 q:iso-ne:280,queue_request,iso-ne:280,,Wind,NH,33007,wind,180,2008-10-02,withdrawn,2010-09-24,,,,
 q:iso-ne:392,queue_request,iso-ne:392,,Wind,NH,33007,wind,2.7,2012-03-28,withdrawn,2012-07-11,,,,
-q:iso-ne:415,queue_request,iso-ne:415,,Jericho Wind,NH,33007,wind,8.55,2013-04-12,operational,,,,,
+q:iso-ne:415,queue_request,iso-ne:415,,Jericho Wind,NH,33007,wind,8.55,2013-04-12,operational,,,,con_bd52357a27,advanced_unverified
 q:iso-ne:416,queue_request,iso-ne:416,,Wind,NH,33007,wind,18,2013-04-23,withdrawn,2013-07-17,,,,
 q:iso-ne:437,queue_request,iso-ne:437,,Jericho Wind expansion,NH,33007,wind,3.5,2014-02-10,operational,,,,,
 q:iso-ne:685,queue_request,iso-ne:685,,Solar,NH,33007,solar,20,2017-10-20,withdrawn,2019-11-26,,,,
@@ -37846,7 +37846,7 @@ q:iso-ne:311,queue_request,iso-ne:311,,Kingdom Community Wind,VT,50019,wind,61.5
 q:iso-ne:367,queue_request,iso-ne:367,,Kingdom Community Wind Increase (see Q311),VT,50019,wind,3.075,2011-05-26,operational,,,,,
 q:iso-ne:536,queue_request,iso-ne:536,,Wind,VT,50019,wind,4.98,2015-02-27,withdrawn,2015-12-10,,,,
 q:iso-ne:562,queue_request,iso-ne:562,,Solar,VT,50019,solar,20,2015-08-27,withdrawn,2017-05-24,,,,
-c:con_1263c96f66,contested_only,,,Grandpa’s Knob Wind Project,VT,50021,wind,1.5,2021-09-27,,,,,con_1263c96f66,blocked_unverified
+c:con_1263c96f66,contested_only,,,Grandpa’s Knob Wind Project,VT,50021,wind,1.5,2021-09-27,,,,,con_1263c96f66,blocked_confirmed
 c:con_4a69fe368b,contested_only,,,Babcock Solar Farm,VT,50021,solar,2.2,,,,,,con_4a69fe368b,pending
 eia:59476:operating,plant,,59476,Clarendon Solar Farm,VT,50021,solar,2,,operating,,,2014,,
 eia:59682:operating,plant,,59682,Main Street Solar Project,VT,50021,solar,1.5,,operating,,,2014,,
