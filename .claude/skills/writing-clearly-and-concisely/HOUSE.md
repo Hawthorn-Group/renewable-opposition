@@ -35,7 +35,7 @@ the house rule wins:
   restriction is in force" stays as it is.
 - Numbers, dates, URLs, quotes from sources, defined terms, outcome codes and
   their display labels stay exactly as they are. The text guard
-  (`scripts/text_guard.py` in data-centers, or the `diff` in CLAUDE.md) must
+  (`scripts/text_guard.py` in data-centers, or the `diff` in the `written-text` skill) must
   print nothing after the pass.
 - Nothing new: no new claims, opinions, first person or causal wording.
 - Oxford commas (Strunk's rule 2 agrees), no em dashes, no semicolons or
