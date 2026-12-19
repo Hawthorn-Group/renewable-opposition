@@ -6413,12 +6413,12 @@ q:tsgt:gi-cs-2025-29,queue_request,tsgt:gi-cs-2025-29,,,CO,08125,battery_storage
 q:tsgt:gi-tc-2024-09,queue_request,tsgt:gi-tc-2024-09,,,CO,08125,solar,199,2023-05-26,active,,,,,
 q:tsgt:gi-tc-2024-12,queue_request,tsgt:gi-tc-2024-12,,,CO,08125,wind,170,2024-05-21,active,,,,,
 c:con_12fe3b9b18,contested_only,,,Connecticut Wind Colebrook Project,CT,,wind,10,2010-10-08,,,,,con_12fe3b9b18,pending
-c:con_5ce9f5edfc,contested_only,,,Nod Road Solar,CT,,solar,4.65,,,,,,con_5ce9f5edfc,pending
+c:con_5ce9f5edfc,contested_only,,,Nod Road Solar,CT,,solar,4.65,2025-07-09,,,,,con_5ce9f5edfc,pending
 c:con_6ed1a05d09,contested_only,,,Ellington Airport Solar Project,CT,,solar,4,2023-08-23,,,,,con_6ed1a05d09,advanced_confirmed
 c:con_b4dc027582,contested_only,,,Denslow Hill Road Solar Project,CT,,solar,1.5,2024-04-12,,,,,con_b4dc027582,blocked_confirmed
 c:con_be43533cdb,contested_only,,,Gravel Pit Solar Project,CT,,solar,150,2019-06-12,,,,,con_be43533cdb,advanced_unverified
 c:con_c53c33eb15,contested_only,,,Fairfield to Congress Railroad Transmission Line,CT,,transmission,,2022-10-20,,,,,con_c53c33eb15,blocked_confirmed
-c:con_cf806f591c,contested_only,,,Tobacco Valley Solar Farm,CT,,solar,26,,,,,,con_cf806f591c,pending
+c:con_cf806f591c,contested_only,,,Tobacco Valley Solar Farm,CT,,solar,26,2017-05-01,,,,,con_cf806f591c,pending
 c:con_f1fc80a098,contested_only,,,TRITEC America’s Carter Street Solar Project,CT,,solar,.999,2023-11-05,,,,,con_f1fc80a098,blocked_confirmed
 eia:58554:operating,plant,,58554,"Somers Solar Center, LLC",CT,09110,solar,5,,operating,,,2013,,
 eia:59788:operating,plant,,59788,"Advance Stores Company, Inc",CT,09110,solar,1,,operating,,,2014,,
@@ -6618,7 +6618,7 @@ q:pjm:v4-003,queue_request,pjm:v4-003,,,DE,10003,battery_storage,14,2009-11-09,w
 q:pjm:w3-086,queue_request,pjm:w3-086,,,DE,10003,solar,10,2010-10-18,withdrawn,2011-08-16,,,,
 c:con_0f3c1beb52,contested_only,,,Frankford Solar,DE,10005,solar,,2023-01,,,,,con_0f3c1beb52,blocked_unverified
 c:con_0fec93e3ad,contested_only,,,Skipjack Wind Farm Interconnection Facility in Fenwick State Park,DE,10005,wind,,2019-10-03,,,,,con_0fec93e3ad,blocked_confirmed
-c:con_540a4e1574,contested_only,,,US Wind Substation Project,DE,10005,wind,250+,,,,,,con_540a4e1574,pending
+c:con_540a4e1574,contested_only,,,US Wind Substation Project,DE,10005,wind,250+,2024-06-26,,,,,con_540a4e1574,pending
 eia:57176:operating,plant,,57176,University of Delaware Wind Turbine,DE,10005,wind,2,,operating,,,2010,con_074d1ff07c,advanced_confirmed
 eia:57772:operating,plant,,57772,Perdue Bridgeville Photovoltaic,DE,10005,solar,1.3,,operating,,,2011,,
 eia:58473:operating,plant,,58473,Bruce A Henry Solar Farm,DE,10005,solar,4,,operating,,,2013,,
@@ -8301,7 +8301,7 @@ eia:63900:operating,plant,,63900,AES Waikoloa Solar Hybrid,HI,15001,battery_stor
 eia:68605:operating,plant,,68605,Mauna Loa Macadamia Nut,HI,15001,battery_storage;solar,1.3,,operating,,,2021,,
 eia:69795:planned,plant,,69795,Keamuku,HI,15001,battery_storage;solar,172,,planned,,,2030,,
 eia:7769:retired,plant,,7769,Lalamilo Windfarm,HI,15001,wind,2.2,,retired,,,2010,,
-c:con_6a28910852,contested_only,,,Kahuku Pua Makani Wind Project,HI,15003,wind,24,,,,,,con_6a28910852,pending
+c:con_6a28910852,contested_only,,,Kahuku Pua Makani Wind Project,HI,15003,wind,24,2013-11-05,,,,,con_6a28910852,pending
 eia:57087:operating,plant,,57087,Kahuku Wind Power LLC,HI,15003,wind,30,,operating,,,2011,,
 eia:57087:retired,plant,,57087,Kahuku Wind Power LLC,HI,15003,battery_storage,15,,retired,,,2013,,
 eia:57242:operating,plant,,57242,Mililani South Solar Farm,HI,15003,battery_storage;solar,78,,operating,,,2022,,
@@ -8358,8 +8358,8 @@ eia:64256:operating,plant,,64256,AES Maui Kuihelani Solar Hybrid,HI,15009,batter
 eia:69738:operating,plant,,69738,BRE - Ritz Carlton Kapalua,HI,15009,solar,1.5,,operating,,,2025,,
 eia:69743:planned,plant,,69743,Kuihelani Phase 2,HI,15009,solar,40,,planned,,,2028,,
 eia:792:operating,plant,,792,Palaau Power Hybrid,HI,15009,battery_storage,2,,operating,,,2017,,
-c:con_a08570ca0a,contested_only,,,Silver Creek Wind Farm,IA,,wind,400,,,,,,con_a08570ca0a,pending
-c:con_c3a789b368,contested_only,,,Mason Wind Project,IA,,wind,6,,,,,,con_c3a789b368,pending
+c:con_a08570ca0a,contested_only,,,Silver Creek Wind Farm,IA,,wind,400,2022-01-26,,,,,con_a08570ca0a,pending
+c:con_c3a789b368,contested_only,,,Mason Wind Project,IA,,wind,6,2015-08-25,,,,,con_c3a789b368,pending
 eia:57631:operating,plant,,57631,Wolverine,IA,19001,wind,1.5,,operating,,,2010,,
 eia:57632:operating,plant,,57632,Bulldog,IA,19001,wind,1.5,,operating,,,2010,,
 eia:57875:operating,plant,,57875,Morning Light Wind Farm,IA,19001,wind,110.9,,operating,,,2012,,
@@ -8529,7 +8529,7 @@ q:miso:j1435,queue_request,miso:j1435,,,IA,19061,battery_storage,100,2019-04-29,
 q:miso:j3159,queue_request,miso:j3159,,,IA,19061,battery_storage,100,2022-09-14,active,,,,,
 q:miso:j3757,queue_request,miso:j3757,,,IA,19061,battery_storage,100,2024-04-18,withdrawn,2025-03-13,,,,
 q:miso:j990,queue_request,miso:j990,,,IA,19061,solar,150,2018-03-12,withdrawn,2019-02-15,,,,
-c:con_a2bdfa9563,contested_only,,,Red Rock Wind Energy Center,IA,19063,wind,300,,,,,,con_a2bdfa9563,pending
+c:con_a2bdfa9563,contested_only,,,Red Rock Wind Energy Center,IA,19063,wind,300,2023-09-25,,,,,con_a2bdfa9563,pending
 eia:57257:operating,plant,,57257,Iowa Lakes Community College Wind Farm,IA,19063,wind,1.7,,operating,,,2005,,
 q:miso:g552,queue_request,miso:g552,,,IA,19063,wind,50,2005-09-28,withdrawn,2010-04-06,,,,
 q:miso:g614,queue_request,miso:g614,,,IA,19063,wind,200,2006-03-24,withdrawn,2013-03-20,,,,
@@ -8900,7 +8900,7 @@ q:miso:j495,queue_request,miso:j495,,,IA,19189,wind,200,2015-11-12,operational,,
 eia:58407:operating,plant,,58407,Luther College Wind Project,IA,19191,wind,1.6,,operating,,,2011,,
 eia:64375:operating,plant,,64375,Decorah Battery,IA,19191,battery_storage,2.5,,operating,,,2021,,
 eia:67795:operating,plant,,67795,DPC Madison,IA,19191,solar,1.5,,operating,,,2019,,
-c:con_b36104b40d,contested_only,,,Siouxland Wind Farm,IA,19193,wind,,,,,,,con_b36104b40d,pending
+c:con_b36104b40d,contested_only,,,Siouxland Wind Farm,IA,19193,wind,,2021-12,,,,,con_b36104b40d,pending
 eia:65393:operating,plant,,65393,Neal Energy Center Solar,IA,19193,solar,4,,operating,,,2022,,
 q:miso:j2352,queue_request,miso:j2352,,,IA,19193,wind,118,2022-09-15,withdrawn,2025-10-07,,,,
 q:miso:j253,queue_request,miso:j253,,,IA,19193,wind,48.3,2012-09-10,withdrawn,2015-01-06,,,,
@@ -9436,8 +9436,8 @@ eia:66330:operating,plant,,66330,Weiser BESS,ID,16087,battery_storage,3,,operati
 q:ip:628,queue_request,ip:628,,,ID,16087,battery_storage,4,2021-11-10,withdrawn,,,,,
 q:ip:741,queue_request,ip:741,,,ID,16087,solar,120,2023-10-30,withdrawn,,,,,
 q:ip:790,queue_request,ip:790,,,ID,16087,solar,122,2025-04-15,active,,,,,
-c:con_3b25daf340,contested_only,,,Grain Belt Express,IL,,transmission,,,,,,,con_3b25daf340,pending
-c:con_bf8c2e3e89,contested_only,,,Shawnee Energy,IL,,solar,350,,,,,,con_bf8c2e3e89,pending
+c:con_3b25daf340,contested_only,,,Grain Belt Express,IL,,transmission,,2015-04-10,,,,,con_3b25daf340,pending
+c:con_bf8c2e3e89,contested_only,,,Shawnee Energy,IL,,solar,350,2026-02-24,,,,,con_bf8c2e3e89,pending
 eia:64629:operating,plant,,64629,JM Huber at Quincy,IL,17001,solar,1.5,,operating,,,2021,,
 eia:69217:operating,plant,,69217,Thoroman,IL,17001,solar,2.5,,operating,,,2026,,
 eia:69957:operating,plant,,69957,Illinois PV Adams 1A,IL,17001,solar,2,,operating,,,2025,,
@@ -9481,7 +9481,7 @@ q:pjm:t99,queue_request,pjm:t99,,,IL,17007,wind,100,2007-10-29,withdrawn,2016-09
 eia:57767:operating,plant,,57767,Brown County Wind Turbine,IL,17009,wind,1.5,,operating,,,2011,,
 q:miso:j983,queue_request,miso:j983,,,IL,17009,wind,100,2018-03-12,withdrawn,2018-11-01,,,,
 q:miso:j995,queue_request,miso:j995,,,IL,17009,solar,100,2018-03-12,withdrawn,2020-01-06,,,,
-c:con_9a34d226e7,contested_only,,,Princeton Technology Park Solar Array,IL,17011,solar,,,,,,,con_9a34d226e7,pending
+c:con_9a34d226e7,contested_only,,,Princeton Technology Park Solar Array,IL,17011,solar,,2023-01-10,,,,,con_9a34d226e7,pending
 eia:56297:operating,plant,,56297,Crescent Ridge,IL,17011,wind,53,,operating,,,2005,,
 eia:56408:operating,plant,,56408,Agriwind,IL,17011,wind,8.4,,operating,,,2007,,
 eia:56653:canceled_or_postponed,plant,,56653,Crescent Ridge II Wind Energy Project,IL,17011,wind,57.8,,canceled_or_postponed,,,,,
@@ -9724,7 +9724,7 @@ q:miso:j2660,queue_request,miso:j2660,,,IL,17035,battery_storage,150,2022-09-15,
 q:miso:j2662,queue_request,miso:j2662,,,IL,17035,solar,250,2022-09-15,active,,,,,
 q:miso:s1052,queue_request,miso:s1052,,Surplus; Shelby,IL,17035,solar,150,2024-06-14,active,,,,,
 q:miso:s1057,queue_request,miso:s1057,,Surplus; Glacier Moraine,IL,17035,solar,360,2024-07-15,active,,,,,
-c:con_1d4bec677d,contested_only,,,Amp Solar’s Pratt Road Solar Garden,IL,17037,solar,5,,,,,,con_1d4bec677d,pending
+c:con_1d4bec677d,contested_only,,,Amp Solar’s Pratt Road Solar Garden,IL,17037,solar,5,2023-05-01,,,,,con_1d4bec677d,pending
 eia:57325:operating,plant,,57325,FPL Energy Illinois Wind LLC Hybrid,IL,17037,battery_storage;wind,237.5,,operating,,,2009,,
 eia:63621:operating,plant,,63621,USS Sycamore Solar (CSG),IL,17037,solar,2,,operating,,,2022,,
 eia:63949:operating,plant,,63949,Cortland,IL,17037,solar,2,,operating,,,2021,,
@@ -10657,7 +10657,7 @@ q:pjm:o68,queue_request,pjm:o68,,,IL,17141,wind,100,2005-07-31,withdrawn,2011-11
 q:pjm:r54,queue_request,pjm:r54,,,IL,17141,wind,100,2006-12-11,withdrawn,2011-06-10,,,,
 q:pjm:r55,queue_request,pjm:r55,,,IL,17141,wind,100,2006-12-11,withdrawn,2011-06-10,,,,
 q:pjm:r65,queue_request,pjm:r65,,,IL,17141,wind,100,2007-01-12,withdrawn,2010-01-28,,,,
-c:con_ba2cd0310f,contested_only,,,Four Creeks Wind,IL,17143,wind,,,,,,,con_ba2cd0310f,pending
+c:con_ba2cd0310f,contested_only,,,Four Creeks Wind,IL,17143,wind,,2026-03-12,,,,,con_ba2cd0310f,pending
 eia:63656:operating,plant,,63656,CED Peoria Solar,IL,17143,solar,2,,operating,,,2021,,
 eia:63790:operating,plant,,63790,Illinois PV Fulton 1 CSG,IL,17143,solar,2,,operating,,,2020,,
 eia:65415:operating,plant,,65415,"SCS Galena 012589 Peoria, LLC",IL,17143,solar,2,,operating,,,2021,,
@@ -11496,7 +11496,7 @@ q:pjm:af2-211,queue_request,pjm:af2-211,,,IN,18065,solar,100,2020-03-25,withdraw
 q:pjm:ah1-484,queue_request,pjm:ah1-484,,,IN,18065,solar,115,2021-09-11,withdrawn,2024-12-18,,,,
 q:pjm:w4-004,queue_request,pjm:w4-004,,Flat Rock-WF-1,IN,18065,wind,90,2010-11-10,withdrawn,2018-10-22,,,,
 q:pjm:w4-008,queue_request,pjm:w4-008,,Flat Rock - WF-1,IN,18065,wind,90,2010-11-22,withdrawn,2018-10-22,,,,
-c:con_9d6786ee8a,contested_only,,,Emerald Green Solar Farm,IN,18067,solar,200,,,,,,con_9d6786ee8a,pending
+c:con_9d6786ee8a,contested_only,,,Emerald Green Solar Farm,IN,18067,solar,200,2020-08,,,,,con_9d6786ee8a,pending
 eia:60864:operating,plant,,60864,"Kokomo Solar 1, LLC",IN,18067,solar,5.4,,operating,,,2016,,
 q:miso:j076,queue_request,miso:j076,,,IN,18067,wind,151.2,2009-10-05,withdrawn,2011-03-03,,,,
 q:miso:j1381,queue_request,miso:j1381,,,IN,18067,solar,200,2019-04-29,active,,,,,
@@ -12242,7 +12242,7 @@ q:spp:gen-2023-052,queue_request,spp:gen-2023-052,,,KS,20015,battery_storage;sol
 q:spp:gen-2023-073,queue_request,spp:gen-2023-073,,,KS,20015,battery_storage,250,2023-10-02,withdrawn,2025-08-25,,,,
 q:spp:gen-2024-330,queue_request,spp:gen-2024-330,,,KS,20015,battery_storage,225,2025-03-01,active,,,,,
 eia:68690:operating,plant,,68690,Caney Valley,KS,20019,solar,1,,operating,,,2023,,
-c:con_b6d7252c8a,contested_only,,,Rainbow Springs Solar,KS,20021,solar,,,,,,,con_b6d7252c8a,pending
+c:con_b6d7252c8a,contested_only,,,Rainbow Springs Solar,KS,20021,solar,,2025-07-07,,,,,con_b6d7252c8a,pending
 q:spp:gen-2020-079,queue_request,spp:gen-2020-079,,,KS,20021,battery_storage;solar,225,2020-04-30,active,,,,,
 q:spp:gen-2023-004,queue_request,spp:gen-2023-004,,,KS,20021,battery_storage;solar,200,2023-07-26,withdrawn,2023-12-29,,,,
 q:spp:gen-2023-191,queue_request,spp:gen-2023-191,,,KS,20021,battery_storage,74,2023-10-02,withdrawn,2024-03-22,,,,
@@ -12304,7 +12304,7 @@ eia:68716:operating,plant,,68716,Solomon-DS&O,KS,20041,solar,1,,operating,,,2023
 q:spp:gen-2015-069,queue_request,spp:gen-2015-069,,,KS,20041,wind,300,2015-09-21,operational,,2018-12-17,,,
 q:spp:gen-2017-120,queue_request,spp:gen-2017-120,,,KS,20041,wind,260,2017-11-17,active,,,,,
 q:spp:gen-2018-013,queue_request,spp:gen-2018-013,,,KS,20041,wind,74.1,2018-04-27,active,,,,,
-c:con_11f2b2ffd3,contested_only,,,Kansas Sky Energy Center Solar Project,KS,20045,solar,159,,,,,,con_11f2b2ffd3,pending
+c:con_11f2b2ffd3,contested_only,,,Kansas Sky Energy Center Solar Project,KS,20045,solar,159,2023-04-11,,,,,con_11f2b2ffd3,pending
 eia:66884:operating,plant,,66884,FreeState Stull Solar I,KS,20045,solar,1.3,,operating,,,2023,,
 q:spp:gen-2013-043,queue_request,spp:gen-2013-043,,,KS,20045,wind,100,2013-12-20,withdrawn,2014-02-11,,,,
 q:spp:gen-2014-050,queue_request,spp:gen-2014-050,,,KS,20045,wind,100,2014-09-29,withdrawn,2015-03-02,,,,
@@ -12638,7 +12638,7 @@ q:spp:gen-2024-257,queue_request,spp:gen-2024-257,,,KS,20151,solar,220,2025-03-0
 q:spp:gen-2024-272,queue_request,spp:gen-2024-272,,,KS,20151,battery_storage;solar,199,2025-03-01,active,,,,,
 q:spp:gen-2007-012,queue_request,spp:gen-2007-012,,,KS,20153,wind,300,2007-03-20,withdrawn,,,,,
 q:spp:gen-2009-022,queue_request,spp:gen-2009-022,,,KS,20153,wind,467.5,2009-06-02,withdrawn,,,,,
-c:con_0f04975fc1,contested_only,,,Pretty Prairie Wind Farm,KS,20155,wind,220,,,,,,con_0f04975fc1,needs_review
+c:con_0f04975fc1,contested_only,,,Pretty Prairie Wind Farm,KS,20155,wind,220,2018-11-27,,,,,con_0f04975fc1,needs_review
 eia:60956:operating,plant,,60956,Westar Cities Solar,KS,20155,solar,1,,operating,,,2017,,
 eia:68696:operating,plant,,68696,"Huntsville-Ark Valley, KS",KS,20155,solar,1,,operating,,,2021,,
 q:spp:gen-2008-096,queue_request,spp:gen-2008-096,,,KS,20155,wind,100,2008-08-22,withdrawn,,,,,
@@ -12919,7 +12919,7 @@ q:miso:j3559,queue_request,miso:j3559,,,KY,21091,battery_storage,250,2024-04-18,
 q:miso:j3726,queue_request,miso:j3726,,,KY,21091,battery_storage,200,2024-03-18,withdrawn,2025-12-23,,,,
 q:miso:s1083,queue_request,miso:s1083,,Surplus; J1638,KY,21091,battery_storage,100,2025-01-14,active,,,,,
 c:con_688bb69672,contested_only,,,Hardin Solar LLC,KY,21093,solar,,2021-07-29,,,,,con_688bb69672,blocked_confirmed
-c:con_c4b18e3d55,contested_only,,,Stonefield Solar Project,KY,21093,solar,,,,,,,con_c4b18e3d55,pending
+c:con_c4b18e3d55,contested_only,,,Stonefield Solar Project,KY,21093,solar,,2022-01-07,,,,,con_c4b18e3d55,pending
 q:lge-ku:lge-gis-2019-029,queue_request,lge-ku:lge-gis-2019-029,,,KY,21093,solar,100,2019-11-08,withdrawn,,,,,
 q:lge-ku:lge-gis-2019-030,queue_request,lge-ku:lge-gis-2019-030,,,KY,21093,solar,100,2019-11-08,withdrawn,,,,,
 q:lge-ku:lge-gis-2021-009,queue_request,lge-ku:lge-gis-2021-009,,,KY,21093,battery_storage;solar,200,2021-03-22,suspended,,,,,
@@ -13610,9 +13610,9 @@ q:miso:j3625,queue_request,miso:j3625,,,LA,22127,battery_storage;solar,82,2024-0
 eia:68028:planned,plant,,68028,Delta Solar Plant,LA,28011,solar,80,,planned,,,2027,,
 eia:60867:operating,plant,,60867,Kearsarge Southwick LLC,MA,09110,solar,3.3,,operating,,,2015,,
 eia:62992:operating,plant,,62992,Goose Pond Solar,MA,09110,solar,4,,operating,,,2020,,
-c:con_13940fdba9,contested_only,,,"New England Wind 2, formerly known as Commonwealth Wind Project and Park City Wind",MA,25001,wind,800,,,,,,con_13940fdba9,pending
-c:con_462ed76d80,contested_only,,,New England Wind 1 Transmission,MA,25001,transmission,,,,,,,con_462ed76d80,pending
-c:con_5107a9a22e,contested_only,,,Cape Cod Solar,MA,25001,solar,13.5,,,,,,con_5107a9a22e,pending
+c:con_13940fdba9,contested_only,,,"New England Wind 2, formerly known as Commonwealth Wind Project and Park City Wind",MA,25001,wind,800,2020-07,,,,,con_13940fdba9,pending
+c:con_462ed76d80,contested_only,,,New England Wind 1 Transmission,MA,25001,transmission,,2020-05-28,,,,,con_462ed76d80,pending
+c:con_5107a9a22e,contested_only,,,Cape Cod Solar,MA,25001,solar,13.5,2021-03,,,,,con_5107a9a22e,pending
 c:con_5cff270095,contested_only,,,Falmouth Wind,MA,25001,wind,,,,,,,con_5cff270095,blocked_confirmed
 c:con_8f4491971e,contested_only,,,"SouthCoast Wind, f/k/a Mayflower Wind, Falmouth Connection",MA,25001,wind,2400,,,,,,con_8f4491971e,pending
 c:con_db91d6c999,contested_only,,,Cape Wind,MA,25001,wind,454,2001-11,,,,,con_db91d6c999,blocked_confirmed
@@ -13664,7 +13664,7 @@ q:iso-ne:687,queue_request,iso-ne:687,,Energy Storage,MA,25001,battery_storage,1
 q:iso-ne:723,queue_request,iso-ne:723,,Battery Storage,MA,25001,battery_storage,142.8,2018-03-01,withdrawn,2019-03-27,,,,
 q:iso-ne:998,queue_request,iso-ne:998,,Eversource Group @ Falmouth 993,MA,25001,battery_storage;solar,7.99,2020-04-09,withdrawn,2025-06-13,,,,
 c:con_4d5f0855f7,contested_only,,,West Hill Turbines,MA,25003,wind,,,,,,,con_4d5f0855f7,needs_review
-c:con_6dbd2b0516,contested_only,,,Van Deusenville Solar Project,MA,25003,solar,3.5,,,,,,con_6dbd2b0516,pending
+c:con_6dbd2b0516,contested_only,,,Van Deusenville Solar Project,MA,25003,solar,3.5,2025-11-17,,,,,con_6dbd2b0516,pending
 eia:57676:operating,plant,,57676,Silver Lake Solar Photovoltaic Facility,MA,25003,solar,1.5,,operating,,,2010,,
 eia:57721:operating,plant,,57721,Berkshire Wind Power Project,MA,25003,wind,19.6,,operating,,,2011,,
 eia:58624:operating,plant,,58624,Berkshire 1,MA,25003,solar,1.8,,operating,,,2011,,
@@ -13882,8 +13882,8 @@ q:iso-ne:1555,queue_request,iso-ne:1555,,Battery Storage,MA,25009,battery_storag
 q:iso-ne:1557,queue_request,iso-ne:1557,,Battery Storage,MA,25009,battery_storage,225,2024-06-06,active,,,,,
 q:iso-ne:1601,queue_request,iso-ne:1601,,BESS,MA,25009,battery_storage,4.99,2025-01-14,withdrawn,2025-06-13,,,,
 q:iso-ne:847,queue_request,iso-ne:847,,Battery Storage,MA,25009,battery_storage,150,2019-03-19,withdrawn,2020-03-06,,,,
-c:con_0fde70e391,contested_only,,,Northfield Solar Project,MA,25011,solar,,,,,,,con_0fde70e391,pending
-c:con_f2e9977093,contested_only,,,Shutesbury Solar Project,MA,25011,solar,6.2,,,,,,con_f2e9977093,pending
+c:con_0fde70e391,contested_only,,,Northfield Solar Project,MA,25011,solar,,2020-11,,,,,con_0fde70e391,pending
+c:con_f2e9977093,contested_only,,,Shutesbury Solar Project,MA,25011,solar,6.2,2015-07-27,,,,,con_f2e9977093,pending
 eia:58210:operating,plant,,58210,NFM Solar Power LLC,MA,25011,solar,1.9,,operating,,,2012,,
 eia:58411:operating,plant,,58411,Orange PV,MA,25011,solar,2,,operating,,,2013,,
 eia:58702:operating,plant,,58702,Axio Green LLC,MA,25011,solar,1.8,,operating,,,2012,,
@@ -14030,7 +14030,7 @@ q:iso-ne:865,queue_request,iso-ne:865,,West Hampden 139 substation - NG Western 
 q:iso-ne:867,queue_request,iso-ne:867,,Wilbraham substation - NG Western MA Area Cluster Study,MA,25013,solar,4,2019-03-21,operational,,,,,
 q:iso-ne:989,queue_request,iso-ne:989,,Eversource Group Study @ Blandford,MA,25013,solar,12.48,2020-04-09,withdrawn,2025-06-13,,,,
 c:con_c2099c575a,contested_only,,,ASD Shutesbury MA Solar LLC,MA,25015,solar,11,,,,,,con_c2099c575a,blocked_confirmed
-c:con_db343251b7,contested_only,,,Amherst Capped Landfill Solar,MA,25015,solar,2.4,,,,,,con_db343251b7,needs_review
+c:con_db343251b7,contested_only,,,Amherst Capped Landfill Solar,MA,25015,solar,2.4,2011-04,,,,,con_db343251b7,needs_review
 eia:58272:operating,plant,,58272,Easthampton Landfill-City of Easthampton,MA,25015,solar,1.9,,operating,,,2012,,
 eia:59484:operating,plant,,59484,"Hadley Solar NG, LLC",MA,25015,solar,2.7,,operating,,,2014,,
 eia:60056:operating,plant,,60056,"Syncarpha Palmer, LLC",MA,25015,solar,4.8,,operating,,,2015,,
@@ -14310,7 +14310,7 @@ q:iso-ne:1037,queue_request,iso-ne:1037,,Battery Storage,MA,25025,battery_storag
 q:iso-ne:1115,queue_request,iso-ne:1115,,Hecate Energy Eastern Ave Energy Center,MA,25025,battery_storage,250,2021-04-08,active,,,,,
 q:iso-ne:1148,queue_request,iso-ne:1148,,Lite Brite Battery Storage,MA,25025,battery_storage,305.624,2021-07-13,active,,,,,
 q:iso-ne:1159,queue_request,iso-ne:1159,,Battery Storage,MA,25025,battery_storage,276,2021-08-27,withdrawn,2023-08-18,,,,
-c:con_64b3fc4b29,contested_only,,,Petersham Solar,MA,25027,solar,4.3,,,,,,con_64b3fc4b29,pending
+c:con_64b3fc4b29,contested_only,,,Petersham Solar,MA,25027,solar,4.3,2021-06-03,,,,,con_64b3fc4b29,pending
 eia:57270:operating,plant,,57270,NEDC Solar Site,MA,25027,solar,1,,operating,,,2010,,
 eia:57934:operating,plant,,57934,Douglas Solar,MA,25027,solar,2,,operating,,,2012,,
 eia:57941:operating,plant,,57941,Town of Uxbridge MA at Commerce Dr,MA,25027,solar,1.8,,operating,,,2012,,
