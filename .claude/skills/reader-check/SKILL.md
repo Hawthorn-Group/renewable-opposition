@@ -56,7 +56,7 @@ Text a script fills at run time is checked at its template, branch by branch
    claim), do not invent it: fix the code so the fact is shown when the bundle
    has it, or list it for Price.
 5. **Run the guards and the next checks.** The number, URL and outcome-code
-   diff from CLAUDE.md (Written text) must print nothing. Then the brevity
+   diff from the `written-text` skill must print nothing. Then the brevity
    check and the repository's usual gates (the copy gate in hawthorn-portal,
    Vale and `leak_audit.py --tier blocking` in data-centers). A test that
    asserts the old wording is updated in the same change.

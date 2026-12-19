@@ -11,7 +11,7 @@ Write every message for an intelligent reader who has little context. The same r
 - Use a paragraph of flowing prose where ideas connect. Keep bullets for lists of separate items.
 - Be concise. Leave out details the reader does not need unless they ask, but keep the key context.
 
-The other writing rules still apply to the text they cover, and they win where they differ: the humanizer pass (below), the house style in `.claude/agents/copy-editor.md` and the review rules in `docs/AGENT_REVIEW.md`. Client-facing and public copy keeps its own rules, which already ask for plain language.
+The other writing rules still apply to the text they cover, and they win where they differ: the written-text passes (Written text, below), the house style in `.claude/agents/copy-editor.md` and the review rules in `docs/AGENT_REVIEW.md`. Client-facing and public copy keeps its own rules, which already ask for plain language.
 
 ## Modularity and replicability
 
@@ -23,40 +23,15 @@ Design every change to keep two properties of the platform, without being asked.
 - When a change cannot follow its kind's path, say why in one sentence in the pull request body.
 - When a change adds a new kind of part or a building block a client could use, the tab needs a row: open a hawthorn-portal pull request that edits `DESIGN_PARTS`, `DESIGN_BLOCKS` or `DESIGN_EXAMPLES` in `web/public/js/admin.js`, or, when the session cannot reach hawthorn-portal, say in this pull request's body which row the tab needs. One more instance of a kind already listed (one more source, one more variable) needs no row.
 
-## Written text: the humanizer pass
+## Written text
 
-Every piece of prose a session writes that a client, Price or the public could read gets a humanizer pass before it is sent, committed or published: invoke the `price-humanizer` skill (`/price-humanizer`), Price's own humanizer on it. The same rule is in every Hawthorn Intelligence repository. It covers:
+Every piece of prose a client, Price or the public could read goes through the `written-text` skill (`.claude/skills/written-text/SKILL.md`, the same in every Hawthorn Intelligence repository) before it is sent, committed or published: `price-humanizer`, `humanizer:humanizer`, `writing-clearly-and-concisely`, the reader check, then the brevity check, under guards that keep every number, URL, hedge and outcome code. Price set these passes (2026-12-01 to 2026-12-18) because clients rely on the text and he wants it in his own voice. If a skill is missing in the session, tell Price in one line.
 
-- Reports: client reports, case studies, location reports, briefs, scorecards, updates, and written reports for Price.
-- End-of-pass reports: the closing reply that ends a pass or a session's work (files changed, commands, PR links, decisions for Price).
-- Pull request bodies and commit messages.
-- Client-facing and public copy: page text, email templates and subjects, alert wording, analyst notes, chart titles and captions, and READMEs and docs that someone outside Hawthorn could read. In this repository: `README.md`, `docs/` pages and the county-check pass notes in `docs/county_checks/`, briefs under `deliverables/`, the page strings in `index.html`, `dashboard.html`, `renewable-opposition-map.html`, `map-audit.html`, `national-dashboard.html` and `national-dashboard.js`, and the county report wording in `config/county_report.json`.
-- Free-text fields a reader sees in hand-drafted data rows (summaries, descriptions, notes), including rows a helper agent drafted. Helper agents cannot run skills, so the session that commits the rows runs the pass.
+In this repository the client-facing and public text is `README.md`, `docs/` pages and the county-check pass notes in `docs/county_checks/`, briefs under `deliverables/`, the page strings in `index.html`, `dashboard.html`, `renewable-opposition-map.html`, `map-audit.html`, `national-dashboard.html` and `national-dashboard.js`, and the county report wording in `config/county_report.json`. The house style in `.claude/agents/copy-editor.md` and the review rules in `docs/AGENT_REVIEW.md` win over the passes: run the passes on a draft first, then hand it to `copy-editor` as usual. The gates after the passes are Vale (`.vale.ini`, with the Hawthorn and Brevity styles) and the em-dash pre-commit hook.
 
-The pass changes wording only:
+## Checks
 
-- Prose only. Leave tables, headings, quoted text (a client's own framework or rubric wording, quotes from sources), numbers, dates, FIPS codes, outcome codes and their display labels, defined labels and term names, and URLs untouched. In code, templates and config, change only the human-readable strings; tags, keys, ids and placeholders (`{{ name }}`, `${x}`, `%s`) stay exactly as they are.
-- Nothing new. No new claims, opinions, first person or flourishes, and nothing causal. Keep the text's own register (plain third person in client reports) and every defined-term parenthetical. The house style in `.claude/agents/copy-editor.md` and the review rules in `docs/AGENT_REVIEW.md` win over the pass: run the pass on a draft first, then hand it to `copy-editor` as usual.
-- New and changed text only. The pass is not a sweep of text already in the repository.
-- The skill's Enrich pass (its step 4) is off here: the pass adds no context, so "Nothing new" above holds. When the pricephillips/humanizer scripts are not in the session (the usual case in a cloud session), skip the skill's measuring step, say so in one line, and carry on without asking.
-- Check that no number, URL or outcome code changed. Before the pass, copy the text to the scratchpad as `before.md` (for strings in a file, copy the file); after it, run this on the pair, with `report.md` standing for the edited text or file. It must print nothing, and anything it prints goes back as it was:
-  `diff <(grep -oE 'https?://[^ )>]+|[0-9]+([.,][0-9]+)*|advanced_confirmed|restricted_conditional|blocked_confirmed|pending' before.md | sort) <(grep -oE 'https?://[^ )>]+|[0-9]+([.,][0-9]+)*|advanced_confirmed|restricted_conditional|blocked_confirmed|pending' report.md | sort)`
-
-By kind:
-
-- End-of-pass reports: write the draft to the scratchpad as `report.md`, run the pass and the check, then send the result as the reply. Commands, code blocks, file paths and PR links stay exactly as written.
-- Pull request bodies: write the body to the scratchpad as `report.md`, run the pass and the check, then open the pull request from that file (`gh api repos/{owner}/{repo}/pulls -f head=<branch> -f base=main -f title="<title>" -F body=@report.md`, or paste the file's text into the GitHub tool's body). The same goes for a body edited later.
-- Commit messages: write the message to the scratchpad as `report.md`, run the pass and the check, then commit with `git commit -F report.md`. Keep the subject line short, and keep the trailer lines (`Co-Authored-By:`, `Claude-Session:`) exactly as written.
-- Page copy, templates and data text: run the pass on the changed strings before the commit, then the repository's usual checks. If a test asserts the old wording, update the test in the same change.
-- Client reports: then run the wording checks on the humanized text (Vale and the em-dash pre-commit hook), and build any Word or PDF file from it.
-
-Two more passes (Price, 2026-12-18): after `price-humanizer`, the same text gets the `humanizer:humanizer` skill (`/humanizer:humanizer`, which removes the signs of AI writing) and then the `writing-clearly-and-concisely` skill (`.claude/skills/writing-clearly-and-concisely/`: Strunk's rules and its puffery and AI-vocabulary list, MIT, pinned in its `UPSTREAM.md`). No text goes on the portal without both. The order is `price-humanizer`, `humanizer:humanizer`, `writing-clearly-and-concisely`, the reader check, then the brevity check. Both run under this section's guards (wording only, nothing new, every hedge and caveat kept, and the number, URL and outcome-code diff prints nothing), and the skill's `HOUSE.md` lists where its rules give way to the house rules. If either skill is missing in the session, tell Price in one line.
-
-Reader check (Price, 2026-12-03): after the humanizer pass and before the brevity check, client-facing and public text and reports get the `reader-check` skill (`.claude/skills/reader-check/SKILL.md`, the same in every Hawthorn Intelligence repository). Its `plain-reader` agent reads the text cold as a busy non-expert executive and flags every place the logic trips that reader: a sentence that does not follow, a comparison that is false at 0 or a tie, a number with no direction or meaning, an undefined term, a section with no "so what", a contradiction or jargon. Each finding comes with a rewrite that adds no new fact. The session applies them under the humanizer's guards (the number, URL and outcome-code diff must still print nothing). Strings on this repository's public pages are checked as the reader sees them, with each template's 0, 1, tie and missing variants written out. In this repository the gates after it are Vale, the em-dash pre-commit hook and the `copy-editor` agent. It needs no API key and runs inside the session only.
-
-Brevity check (Price, 2026-12-01): after the humanizer pass and the reader check, client-facing prose also passes the Vale Brevity style (`styles/Brevity/`; its README lists each rule and license). `.vale.ini` runs it with the Hawthorn style on the files it covers. A wordy phrase, a redundant pair or filler is a warning; a sentence over 35 words is a suggestion. Fix a hit by cutting words, never by dropping a caveat, a hedge, a source, a date or a number.
-
-Not covered: text a script writes at run time (humanize the template it is filled from instead), helper agent reports, other chat replies (answers, status lines, questions; Communicating clearly, above, still covers both), code itself (identifiers, developer comments), and data values that are not prose. If the skill is not available in the session, tell Price in one line; never skip it silently.
+A change is finished when `scripts/check.sh` passes. It runs the blocking checks of `.github/workflows/validate.yml` in the same order (ruff, the tests, the seed build, the layer, variable and surface audits, inline script syntax, gate selftests and Vale when it is installed). Run it before the push.
 
 ## Security review
 
