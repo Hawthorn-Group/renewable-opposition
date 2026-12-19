@@ -1987,3 +1987,43 @@ date,queue,key,outcome,note
 2026-12-19,project_date,con_8f0bd40d9a,not_read,"both readings must have read a document; signed agent:outcome-reader-132 (Claude Code, 2026-12-19) + agent:blind-reviewer-132 (Claude Code, 2026-12-19)."
 2026-12-19,project_date,con_98fac8819a,written,decision blocked 2019-08-28; signed agent:outcome-reader-132 + agent:blind-reviewer-132.
 2026-12-19,project_date,con_aa78d6d78a,written,proposed 2020-10-26; decision advanced 2022-11-28; signed agent:outcome-reader-132 + agent:blind-reviewer-132.
+2026-12-19,queue_match,S26P-4371,written,different_project
+2026-12-19,queue_match,S26P-4200,nothing_found,"No document ties the Alpin Sun project to PJM request AH1-639 or rules it out. The Vindicator (2023-09-27 and 2023-11-10, both opened) says Texas comp"
+2026-12-19,queue_match,S26P-4207,nothing_found,No document read names the PJM queue number of Chipmunk Solar. PJM's own feasibility study for AE2-149 (opened) describes a 400 MW solar and storage f
+2026-12-19,queue_match,S26P-4215,nothing_found,"No document ties Apex Clean Energy's 300 MW Honey Creek Wind to PJM requests V1-010 or W3-014, or rules them out. PJM's own studies for V1-010 (300 MW"
+2026-12-19,queue_match,S26P-4386,nothing_found,No document read names the PJM queue number of Richwood Solar. PJM's own feasibility study for AG1-218 (opened) describes a 250 MW solar facility in U
+2026-12-19,queue_match,REC-0361,nothing_found,No document ties TransAlta's Canadian River Wind Project to SPP request GEN-2023-022 or rules it out. TransAlta's notice of intent to the Oklahoma Cor
+2026-12-19,queue_match,REC-0363,nothing_found,"No document names the developer of AEC request GI-55, so it is left unsettled. Enel Green Power's release (2015-07-16, opened) says the 150 MW Osage W"
+2026-12-19,queue_match,S26P-4387,written,same_project spp:gen-2017-141
+2026-12-19,queue_match,REC-0375,nothing_found,No document read ties BPA request G0304 to the Steens Mountain wind project or rules it out. BPA's own interconnection queue spreadsheet (Interconnect
+2026-12-19,queue_match,REC-0383,written,same_project pjm:ac1-048;pjm:ac2-053;pjm:ae1-006
+2026-12-19,queue_match,S26P-4266,nothing_found,"No document read names the requester of ISO-NE request 777, so it is not tied to the TurningPoint Energy project and not ruled out. ISO-NE's public in"
+2026-12-19,queue_match,S26P-4404,nothing_found,"No document read names the requester of SPP requests GEN-2023-238 or GEN-2023-239, and none gives Oneida 2 Solar a queue number or substation, so neit"
+2026-12-19,queue_match,S26P-4390,not_read,"Neither request on the card is tied to Almeda Solar, and only one is ruled out, so no verdict is given. PJM's System Impact Study for AC2-082 (April 2"
+2026-12-19,queue_match,S26P-4301,not_read,"No document about Carver Solar could be read in this session: the Smithfield Times returned 403 to every fetch, and PJM's study folders hold no report"
+2026-12-19,queue_match,S26P-4408,nothing_found,"No document read ties either PJM request to the Deltaville project or rules it out. The Southside Sentinel (2025) describes KDC Solar Deltaville LLC, "
+2026-12-19,queue_match,S26P-4374,nothing_found,"PJM's System Impact Study for AC1-162 (revised June 2018) names the interconnection customer as sPower Development Company, LLC, for a 240 MW solar fa"
+2026-12-19,queue_match,S26P-4309,nothing_found,"No document read ties Lily Pond Solar to PJM request AE1-249 or rules it out. The Virginia DEQ notice of intent (posted May 16, 2019) says the project"
+2026-12-19,queue_match,S26P-4316,written,different_project
+2026-12-19,queue_match,S26P-4325,nothing_found,"No document read ties Sunfish Solar to PJM requests AG1-502, AG2-210 or AG2-608, and none rules them out. The Virginia DEQ notice of intent (posted Ja"
+2026-12-19,queue_match,S26P-4331,written,different_project
+2026-12-19,queue_match,REC-0466,not_read,"No document read ties Badger Mountain Solar to Chelan PUD request 4 or Puget Sound Energy requests 58 or 74, and none rules them out. Two EFSEC docume"
+2026-12-19,queue_match,S26P-4349,nothing_found,"No document read names a BPA queue number for the Whistling Ridge Energy Project, so none of the three requests is settled. BPA's Record of Decision ("
+2026-12-19,queue_match,S26P-4353,nothing_found,"No document read ties the Highland Wind Farm to MISO request J177 or rules it out. A project press release (July 3, 2012, WisBusiness) gives 102.5 MW "
+2026-12-19,queue_match,S26P-4354,not_read,No document read ties the Ledge Wind Energy Center to MISO request G773 or rules it out. A RENEW Wisconsin release (March 2011) says Invenergy's appli
+2026-12-19,queue_match,REC-0474,nothing_found,"The project is the 264 MW NedPower Mount Storm wind farm in Grant County, operating since 2008. Clearway's April 2025 release (utilitydive.com press r"
+2026-12-19,queue_match,S26P-4419,nothing_found,"Searched for Lava Run with TEP's queue and read the developer's siting hearing slides, its open house boards and the Arizona Corporation Commission's "
+2026-12-19,queue_match,S26P-4418,nothing_found,"Searched for Lava Run with TEP's queue and read the developer's siting hearing slides, its open house boards and the Arizona Corporation Commission's "
+2026-12-19,queue_match,S26P-4391,written,different_project
+2026-12-19,queue_match,S26P-3895,written,same_project caiso:1421
+2026-12-19,queue_match,S26P-3904,written,different_project
+2026-12-19,queue_match,REC-0048,written,same_project pjm:ab1-057
+2026-12-19,queue_match,S26P-3942,nothing_found,"Invenergy's project page (read) describes the Red Rock Wind Energy Center as a proposed 300 MW wind facility in Emmet, Dickinson and Clay Counties, Io"
+2026-12-19,queue_match,S26P-4394,not_read,"Invenergy's project page (read) describes Red Rock as a proposed 300 MW wind facility in Emmet, Dickinson and Clay counties, Iowa, in site characteriz"
+2026-12-19,queue_match,S26P-3975,not_read,"Kokomo Tribune (2023-02-07, read) names ENGIE's Emerald Green Solar, about 1,800 acres near Greentown, but its text before the paywall gives no queue "
+2026-12-19,queue_match,S26P-3985,written,same_project pjm:af1-215;pjm:af2-132;pjm:af2-133;pjm:af2-134;pjm:ag1-302
+2026-12-19,queue_match,S26P-3997,not_read,No document read names the Chisholm Trail Solar Energy Center's queue number or point of interconnection. Search results describe Invenergy's project 
+2026-12-19,queue_match,S26P-3999,nothing_found,"Abilene Reflector-Chronicle article (September 2023, syndicated on Yahoo News) on Enel's Hope Ridge wind project in southeast Dickinson County. It sep"
+2026-12-19,queue_match,S26P-4000,written,same_project spp:gen-2021-101
+2026-12-19,queue_match,S26P-4025,written,different_project
+2026-12-19,queue_match,S26P-4412,not_read,"Maryland DNR Power Plant Research Program case summary for PSC Case 9786 (read, updated 2025-10-20): Halo Betterton LLC applied on April 4, 2025 for a"
