@@ -2027,3 +2027,47 @@ date,queue,key,outcome,note
 2026-12-19,queue_match,S26P-4000,written,same_project spp:gen-2021-101
 2026-12-19,queue_match,S26P-4025,written,different_project
 2026-12-19,queue_match,S26P-4412,not_read,"Maryland DNR Power Plant Research Program case summary for PSC Case 9786 (read, updated 2025-10-20): Halo Betterton LLC applied on April 4, 2025 for a"
+2026-12-19,queue_match,S26P-4040,written,different_project
+2026-12-19,queue_match,S26P-4041,written,different_project
+2026-12-19,queue_match,S26P-4043,not_read,"No document read ties ISO-NE request 333 to the project or rules it out. Two Bangor Daily News articles (2014-09-08 and 2015-02-25, read) describe the"
+2026-12-19,queue_match,S26P-4380,nothing_found,"No document found names MISO request J1603 with the 45th Parallel Solar project. RWE's project page (read, https://americas.rwe.com/our-energy/solar-e"
+2026-12-19,queue_match,S26P-4366,nothing_found,A FERC combined notice of filings in the Federal Register of 2026-08-28 (read) lists a METC engineering and procurement agreement for Birch Valley Sol
+2026-12-19,queue_match,S26P-4060,nothing_found,No document found names MISO request J1654 with the Confluence Solar project. Search results (not read as documents) describe Ranger Power's Confluenc
+2026-12-19,queue_match,S26P-4068,nothing_found,"No document found names MISO request J1666 with the Kalamink wind project. A Lansing State Journal story of 2022-11-04 (read, Yahoo copy) describes Ap"
+2026-12-19,queue_match,S26P-4071,not_read,No document read ties MISO request J1522 to the Lakeside Solar project or rules it out. FERC combined notices in the Federal Register (read) list a wa
+2026-12-19,queue_match,S26P-4074,nothing_found,No document found names MISO request J1043 or J3887 with Apex Clean Energy's Montcalm Wind project. Search results (not read as documents) describe th
+2026-12-19,queue_match,S26P-4397,nothing_found,"No document read ties Mustang Mile Solar to J875, J3652 or J4061. A Federal Register notice (February 10, 2026, docket ER26-1273-000, https://www.govi"
+2026-12-19,queue_match,S26P-4077,nothing_found,"No document read ties Sandstone Creek Solar to J1083 or J1178. The Michigan Court of Appeals opinion (Sandstone Creek Solar, LLC v. Twp. of Benton, 33"
+2026-12-19,queue_match,S26P-4413,not_read,"No document read ties Silver Maple Solar to J1527, J1556 or J1663. RWE's project page describes Silver Maple Solar as a 200 MW project in Zeeland and "
+2026-12-19,queue_match,S26P-4082,nothing_found,"A FERC combined notice in the Federal Register (October 30, 2024) lists MISO's filing of the generator interconnection agreement between American Tran"
+2026-12-19,queue_match,REC-0232,nothing_found,"A FERC combined notice in the Federal Register (May 5, 2022) lists MISO's filing of a facilities service agreement between Union Electric (Ameren Miss"
+2026-12-19,queue_match,REC-0225,not_read,"No document read gives the queue number of the Minkar project, so IC-1021 is neither tied nor ruled out. Federal Register notices show Alabama Power C"
+2026-12-19,queue_match,S26P-4115,nothing_found,"No document read ties Greeley Wind to GEN-2017-234 or GEN-2006-038N023 by number. A Federal Register notice (September 7, 2023, https://www.govinfo.go"
+2026-12-19,queue_match,S26P-4118,nothing_found,No document read ties Milligan 1 Wind to GEN-2015-088 by number. Federal Register notices list SPP's filing of '3356 Milligan 1 Wind LLC Generator Int
+2026-12-19,queue_match,S26P-4119,nothing_found,"No document read ties North Fork Wind to GEN-2021-007. Knox County's notice of the March 14, 2025 federal court ruling concerns the suit by North Fork"
+2026-12-19,queue_match,S26P-4439,nothing_found,"Searched for the Panama Energy Center with SPP, NPPD, Lancaster County and GEN-2022 (two web searches). KOLN (1011now.com, 2024-12-02) was opened: it "
+2026-12-19,queue_match,REC-0289,written,different_project
+2026-12-19,queue_match,S26P-4151,written,same_project caiso:1799
+2026-12-19,queue_match,S26P-4197,nothing_found,Searched for the 2017 Willow Glen Cemetery lawsuit and the SUN8 PDC (Distributed Sun) projects in the Town of Dryden. The Ithaca Times article 'What's
+2026-12-19,queue_match,S26P-4211,not_read,Farm and Dairy (2022-09-29) carries the Ohio Power Siting Board notice: Fountain Point Solar Energy LLC proposes a 280 MW solar facility in Bokescreek
+2026-12-19,queue_match,REC-0360,nothing_found,"Searched for the Cabin Creek Wind Farm with Craig County, its developer and its interconnection (two web searches). The Oklahoma Corporation Commissio"
+2026-12-19,queue_match,REC-0362,nothing_found,"Searched for the Cedar Run Wind Project with Associated Electric Cooperative, GI-96 and the Stroud 138 kV point of interconnection (two web searches)."
+2026-12-19,queue_match,REC-0371,written,different_project
+2026-12-19,queue_match,S26P-4401,not_read,The project is CVE North America's solar farm (named Weimer Solar Farm in news) on Newhouse Road in Derry Township near New Alexandria; search snippet
+2026-12-19,queue_match,S26P-4250,nothing_found,"No document ties the Iberdrola project to N51 or Z2-008. The Times News (June 8, 2016, https://www.tnonline.com/20160608/lehighton-water-authority-say"
+2026-12-19,queue_match,S26P-4263,nothing_found,"No document names the project in the queue, so neither request is settled. The Superior Court decision of December 27, 2017 (https://cases.justia.com/"
+2026-12-19,queue_match,S26P-4402,nothing_found,No document cites a Santee Cooper queue number. The SC Public Service Commission docket 2025-253-E (https://dms.psc.sc.gov/Web/Dockets/Detail/119476) 
+2026-12-19,queue_match,S26P-4285,written,same_project ercot:20inr0210
+2026-12-19,queue_match,S26P-4432,written,different_project
+2026-12-19,queue_match,S26P-4306,nothing_found,No document ties Hillandale Solar (spelled Hillendale on the card) to any candidate. The developer's site (https://strata-hillandale-front-9c1dkuzdq-k
+2026-12-19,queue_match,S26P-4313,written,same_project pjm:ah1-546
+2026-12-19,queue_match,S26P-4320,written,same_project pjm:af2-042
+2026-12-19,queue_match,S26P-4326,nothing_found,No document ties White Oak Tree Solar to AG1-550 or AH1-020. The Fluvanna County staff packet for SUP 23:01 (https://www.fluvannacounty.org/sites/defa
+2026-12-19,queue_match,REC-0467,written,different_project
+2026-12-19,queue_match,S26P-4410,nothing_found,"Read WSU's seminar page and three local news articles on Harvest Hills Wind: Steelhead Americas (Vestas), 45 turbines of 4.5 MW, up to 200 MW, which w"
+2026-12-19,queue_match,S26P-4347,not_read,"No document read ties Horse Heaven Wind Farm (Scout Clean Energy, Benton County) to BPA G0558 or rules it out. Search results say the state EIS names "
+2026-12-19,queue_match,S26P-4406,nothing_found,"Read the Wisconsin PSC case page for Fox Solar (docket 9833-CE-100): Fox Solar LLC, a NextEra Energy Resources subsidiary, 100 MWac solar plus a 50 MW"
+2026-12-19,queue_match,S26P-4355,nothing_found,"Read three accounts of Sugar River Wind: EDF Renewables, 24 turbines, 65 MW, Town of Jefferson in Green County, with a project substation at Brunkow a"
+2026-12-19,queue_match,S26P-4356,nothing_found,Read Pattern Energy's Uplands Wind fact sheets (2022 to 2025) and two Monroe Times articles. Pattern designs Uplands Wind as two 300 MW wind projects;
+2026-12-19,queue_match,S26P-4388,written,different_project
+2026-12-19,queue_match,S26P-4411,written,different_project

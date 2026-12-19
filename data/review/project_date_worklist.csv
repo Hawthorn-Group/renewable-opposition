@@ -188,24 +188,22 @@ rank,key,source_record_id,state,county,project_name,technology,outcome,needs
 187,con_c09d76bb9a,REC-0262,NV,Esmeralda County,Esmeralda Seven Solar Project,solar;battery_storage,pending,proposed
 188,con_4c988f1b42,REC-0264,NV,Washoe,Gerlach Geothermal ExploraDon Project,geothermal,pending,proposed
 189,con_cc2bf1270e,S26P-4149,NV,Clark County,Kulning Wind Energy Project,wind,pending,proposed
-190,con_36206c20c8,S26P-4151,NV,Clark County,Rough Hat Clark Solar Project,solar,pending,proposed
-191,con_b83d25379d,S26P-4153,NV,Nye County,Sawtooth Energy Center Project,solar,pending,proposed
-192,con_e69f07cf22,S26P-4161,NY,Schoharie County,Bliss Solar 1 Project,solar,pending,proposed
-193,con_1afa67e789,S26P-4172,NY,Greene County,Freepoint Solar,solar,pending,proposed
-194,con_79c3bc047b,S26P-4428,NY,Rensselaer County,Rensselaer Solar,solar,pending,proposed
-195,con_d76bd5a24d,,NY,Herkimer County,Rolling Hills Wind Project,wind,pending,proposed
-196,con_e1b20dbaab,S26P-4194,NY,Columbia County,Shepherd's Run Solar Project,solar,pending,proposed
-197,con_a4c882b5d8,S26P-4211,OH,Logan County,Fountain Point Solar Farm,solar,pending,proposed
-198,con_c12607408c,S26P-4250,PA,Carbon County,Iberdrola Energy Wind Project,wind,pending,proposed
-199,con_67c898c76b,S26P-4430,PA,Washington County,Jefferson Solar,solar,pending,proposed
-200,con_690810f7fb,S26P-4254,PA,Westmoreland County,Ninemile Run Solar,solar,pending,proposed
-201,con_a8f0c0b16e,S26P-4264,RI,Providence County,Natick Avenue Solar Farm,solar,pending,proposed
-202,con_45f2335480,S26P-4269,RI,Newport County,Revolution Wind,wind,pending,proposed
-203,con_d5c9023056,REC-0409,SD,McCook County,National Grid Renewables McCook County Solar Farm,solar,pending,proposed
-204,con_6e35810a34,S26P-4285,TX,Hopkins County,Hopkins Energy LLC’s Solar Project,solar,pending,proposed
-205,con_bca993f835,S26P-4303,VA,Halifax County,Crawford Road Solar,solar,pending,proposed
-206,con_7bd7d87dec,S26P-4306,VA,Halifax County,Hillendale Solar,solar,needs_review,proposed
-207,con_d323358d6b,S26P-4335,VT,Addison County,New Haven Solar Projects,solar,pending,proposed
-208,con_8a46926dc6,S26P-4340,VT,Addison County,Viridis Solar,solar,pending,proposed
-209,con_310792a069,S26P-4406,WI,Oconto County,Fox Solar,solar;battery_storage,pending,proposed
-210,con_a7515a6e34,S26P-4407,WI,Jefferson County; Walworth County,Whitewater Solar,solar,pending,proposed
+190,con_b83d25379d,S26P-4153,NV,Nye County,Sawtooth Energy Center Project,solar,pending,proposed
+191,con_e69f07cf22,S26P-4161,NY,Schoharie County,Bliss Solar 1 Project,solar,pending,proposed
+192,con_1afa67e789,S26P-4172,NY,Greene County,Freepoint Solar,solar,pending,proposed
+193,con_79c3bc047b,S26P-4428,NY,Rensselaer County,Rensselaer Solar,solar,pending,proposed
+194,con_d76bd5a24d,,NY,Herkimer County,Rolling Hills Wind Project,wind,pending,proposed
+195,con_e1b20dbaab,S26P-4194,NY,Columbia County,Shepherd's Run Solar Project,solar,pending,proposed
+196,con_a4c882b5d8,S26P-4211,OH,Logan County,Fountain Point Solar Farm,solar,pending,proposed
+197,con_c12607408c,S26P-4250,PA,Carbon County,Iberdrola Energy Wind Project,wind,pending,proposed
+198,con_67c898c76b,S26P-4430,PA,Washington County,Jefferson Solar,solar,pending,proposed
+199,con_690810f7fb,S26P-4254,PA,Westmoreland County,Ninemile Run Solar,solar,pending,proposed
+200,con_a8f0c0b16e,S26P-4264,RI,Providence County,Natick Avenue Solar Farm,solar,pending,proposed
+201,con_45f2335480,S26P-4269,RI,Newport County,Revolution Wind,wind,pending,proposed
+202,con_d5c9023056,REC-0409,SD,McCook County,National Grid Renewables McCook County Solar Farm,solar,pending,proposed
+203,con_bca993f835,S26P-4303,VA,Halifax County,Crawford Road Solar,solar,pending,proposed
+204,con_7bd7d87dec,S26P-4306,VA,Halifax County,Hillendale Solar,solar,needs_review,proposed
+205,con_d323358d6b,S26P-4335,VT,Addison County,New Haven Solar Projects,solar,pending,proposed
+206,con_8a46926dc6,S26P-4340,VT,Addison County,Viridis Solar,solar,pending,proposed
+207,con_310792a069,S26P-4406,WI,Oconto County,Fox Solar,solar;battery_storage,pending,proposed
+208,con_a7515a6e34,S26P-4407,WI,Jefferson County; Walworth County,Whitewater Solar,solar,pending,proposed
