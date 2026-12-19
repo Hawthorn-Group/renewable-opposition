@@ -40,192 +40,173 @@ rank,key,source_record_id,state,county,project_name,technology,outcome,needs
 39,con_dfbf01f1ad,REC-0224,MS,Hinds County,Soul City Solar,solar;battery_storage,advanced_confirmed,proposed
 40,con_7c6480609a,REC-0235,MT,Silver Bow County,Basin Creek Solar Project,solar,blocked_confirmed,proposed
 41,con_ec5c4996a1,REC-0236,MT,Sweet Grass County,Crazy Mountain Wind Project,wind,blocked_confirmed,proposed
-42,con_517224fe27,REC-0315,NC,Surry County,Bacon’s Castle Solar Farm,solar,blocked_confirmed,proposed
-43,con_adf142430e,REC-0319,NC,Pender County,Coastal Pine,solar,blocked_confirmed,proposed
-44,con_96cccfd711,REC-0321,NC,Northampton County,Woodland Solar Project,solar,blocked_confirmed,proposed
-45,con_06a622dac1,REC-0329,ND,Stark County,Brady Wind Farm,wind,advanced_confirmed,proposed
-46,con_3ecf2f1e51,REC-0332,ND,Billings County,Charlie Creek Wind Farm,wind,blocked_confirmed,proposed
-47,con_06ca25a8a8,REC-0333,ND,McLean County,Coal Creek Wind Farm,wind,blocked_confirmed,proposed
-48,con_e5e9792f4b,REC-0334,ND,McLean County,Discovery Wind Farm,wind,blocked_confirmed,proposed
-49,con_fadc9fbe4a,S26P-4120,NE,Saunders County,Platteview Solar Project,solar,advanced_confirmed,proposed
-50,con_e9675e5fe6,REC-0268,NH,Hillsborough County,Antrim Wind Project,wind,advanced_confirmed,decision
-51,con_93481acf6b,REC-0271,NH,Merrimack County,"West Portsmouth Street, Concord Solar Project",solar,blocked_confirmed,proposed
-52,con_1a4c5a893c,REC-0278,NJ,Salem County,Leading Light Wind Project,wind,blocked_confirmed,proposed
-53,con_fef5538358,REC-0282,NJ,Ocean County,Six Flags Theme Park Solar Project,solar,advanced_confirmed,proposed
-54,con_37ebc8bcf7,REC-0284,NM,Chaves County,Cenergy’s Two Community Solar Projects,solar,blocked_confirmed,proposed
-55,con_243cfbe4c2,REC-0286,NM,Chaves County,Energy Management Inc.’s Community Solar Project,solar,blocked_confirmed,proposed
-56,con_3e21ac9450,REC-0288,NM,Santa Fe County,Rancho Viejo Solar Project,solar;battery_storage,advanced_confirmed,proposed
-57,con_132305f98f,REC-0263,NV,Washoe County,Forest Hills Subdivision Wind Turbine,wind,blocked_confirmed,proposed
-58,con_6a548e3ff1,S26P-4157,NV,White Pine County,Spring Valley Wind Farm,wind,advanced_confirmed,proposed
-59,con_9e151f926a,S26P-4188,NY,Wyoming County,Orangeville Wind Farm,wind,advanced_confirmed,proposed
-60,con_18be77447d,S26P-4371,NY,Richmond County,Staten Island Battery Storage Project,battery_storage,advanced_confirmed,proposed
-61,con_2f3d272ef3,S26P-4215,OH,Crawford County,Honey Creek Wind,wind,blocked_confirmed,proposed
-62,con_c5f6fa0044,S26P-4220,OH,Hancock County,One Energy Wind,wind,blocked_confirmed,proposed
-63,con_cc2b298081,REC-0364,OK,Garfield County,Skeleton Creek Solar Project,solar;battery_storage,advanced_confirmed,proposed
-64,con_497edaf406,REC-0367,OR,Clackamas County,Beehive Solar Project,solar,advanced_confirmed,proposed
-65,con_c0061d8d93,REC-0375,OR,Harney County,Steens Wind,wind,blocked_confirmed,proposed
-66,con_49487c0c3f,REC-0386,PA,Lackawanna County,Electric City Solar Initiative,solar,blocked_confirmed,proposed
-67,con_1882b23cd4,REC-0388,PA,Lackawanna County,Greenfield Township Solar Farm,solar,blocked_confirmed,proposed
-68,con_37479ca0c8,REC-0417,TN,Shelby County,Graceland Solar Project,solar,advanced_confirmed,proposed
-69,con_67691d38f1,REC-0434,TX,Clay County,Byers Wind Project,wind,blocked_confirmed,proposed
-70,con_036f2cee6b,REC-0435,TX,Nolan County; Taylor County,Horse Hollow Wind Energy Center,wind,advanced_confirmed,decision
-71,con_19743b49ea,S26P-4289,TX,Bandera County,Rio Lago Solar,solar,advanced_confirmed,proposed
-72,con_5131424f2c,REC-0440,VT,Bennington County,"Apple Hill Solar and Willow Road Solar, f/k/a Chelsea Solar",solar,blocked_confirmed,decision
-73,con_26c5acfcd9,REC-0469,WA,Klickitat County,Goldendale Energy Storage Project,battery_storage,advanced_confirmed,proposed
-74,con_b4a9fcdfeb,S26P-4349,WA,Klickitat County,Whistling Ridge Energy Project,wind,blocked_confirmed,proposed
-75,con_058276bc0b,S26P-4351,WI,Grant County,Cardinal-Hickory Creek Transmission Line,transmission,advanced_confirmed,proposed
-76,con_16950d2943,REC-0493,WY,Converse County,Pioneer Wind Parks I and II,wind,advanced_confirmed,proposed
-77,con_e32ef81efa,S26P-3913,CO,Pueblo County,Pronghorn Solar Park,solar,blocked_unverified,proposed;decision
-78,con_2a07dab195,S26P-4378,IL,Will County,New Lenox Township Solar Project,solar,blocked_unverified,proposed;decision
-79,con_22d710f3c5,S26P-3963,IL,Logan County,Niyol Wind Farm,wind,advanced_unverified,proposed;decision
-80,con_d271b76680,S26P-3968,IL,Will County,Will County Solar Farm,solar,blocked_unverified,proposed;decision
-81,con_707f11f436,S26P-3969,IN,Jefferson County,Aypa Solar Project,solar,blocked_unverified,proposed;decision
-82,con_51ff1adc85,S26P-3982,IN,Benton County; Warren County,Jordan Creek Wind Energy Center,wind,advanced_unverified,proposed;decision
-83,con_7deb2d4a27,S26P-3998,KS,McPherson County,Eagle Rock Wind Farm,wind,blocked_unverified,proposed;decision
-84,con_8181c4099f,S26P-4001,KS,Butler County,Leon Wind,wind,blocked_unverified,proposed;decision
-85,con_1eeb3061e8,,LA,Iberville Parish,Cypress Harvest Solar,solar;battery_storage,blocked_unverified,proposed;decision
-86,con_53f001f2c6,S26P-4018,MA,Norfolk County,Convergent Energy Braintree,battery_storage,blocked_unverified,proposed;decision
-87,con_ca5bc80060,S26P-4066,MI,Delta County,Heritage Garden Wind Farm Phase I,wind,advanced_unverified,proposed;decision
-88,con_f5579282d9,S26P-4080,MI,Missaukee County,Stoney Corners Wind Farm,wind,advanced_unverified,proposed;decision
-89,con_2f72288132,S26P-4177,NY,Herkimer County,Hardscrabble Wind Power LLC,wind,advanced_unverified,proposed;decision
-90,con_cbd49ae0b3,S26P-4415,NY,Onondaga County,Kirkville Solar,solar,blocked_unverified,proposed;decision
-91,con_c976efa396,S26P-4387,OK,Wagoner County,Perisca Solar,solar,blocked_unverified,proposed;decision
-92,con_13e0c303ee,S26P-4259,PA,Wayne County,TotalEnergies’ Palmyra Township Solar Project,solar,blocked_unverified,proposed;decision
-93,con_1eda9ada27,S26P-4266,RI,Washington County,North Kingstown Solar Project,solar,blocked_unverified,proposed;decision
-94,con_cc198cca55,S26P-4268,RI,Newport County,Portsmouth High School Wind Turbine,wind,advanced_unverified,proposed;decision
-95,con_e209500208,REC-0396,SC,Horry County,Gallivants Ferry Solar Project,solar,blocked_unverified,proposed;decision
-96,con_cabcbf063f,S26P-4272,SC,McCook County,National Grid Renewables McCook County Solar Farm,solar,blocked_unverified,proposed;decision
-97,con_dd617d6622,S26P-4293,VA,Mecklenburg County,7 Bridges Solar Project,solar,blocked_unverified,proposed;decision
-98,con_48df461c97,S26P-4301,VA,Isle of Wight County,Carver Solar,solar,blocked_unverified,proposed;decision
-99,con_901327d338,S26P-4305,VA,Orange County,Cunningham Springs Solar,solar,blocked_unverified,proposed;decision
-100,con_3e0f8bb68f,S26P-4307,VA,James City County,James City County Solar Project,solar,blocked_unverified,proposed;decision
-101,con_e261469cb2,S26P-4310,VA,Mecklenburg County,Lone Oak Agrisolar Project,solar,blocked_unverified,proposed;decision
-102,con_85c41e7cdf,S26P-4312,VA,Greensville County,Monarch Solar Project,solar,blocked_unverified,proposed;decision
-103,con_86fcc0dbaf,S26P-4314,VA,Mecklenburg County,New Hope Agrisolar Project,solar,blocked_unverified,proposed;decision
-104,con_eee779acf9,S26P-4316,VA,Culpeper County,North Ridge Solar,solar,blocked_unverified,proposed;decision
-105,con_cc5572e483,S26P-4317,VA,Prince Edward County,Old Ridge Road Solar Project,solar,blocked_unverified,proposed;decision
-106,con_483fe58e01,S26P-4353,WI,St. Croix County,Highland Wind Farm,wind,blocked_unverified,proposed;decision
-107,con_00e5418481,S26P-4375,WY,Natrona County,Haystack Solar,solar;battery_storage,blocked_unverified,proposed;decision
-108,con_565506a120,S26P-4417,AZ,Pinal County,Silver King Energy Center,solar,blocked_unverified,proposed
-109,con_e0eca2525a,S26P-3907,CA,Alameda County,SunWalker Solar Project,solar,blocked_unverified,decision
-110,con_be43533cdb,S26P-4377,CT,Hartford County,Gravel Pit Solar Project,solar,advanced_unverified,decision
-111,con_0f3c1beb52,REC-0045,DE,Sussex County,Frankford Solar,solar,blocked_unverified,decision
-112,con_17d7add686,S26P-3960,IL,Douglas County,Harvest Ridge Wind Farm,wind,advanced_unverified,proposed
-113,con_0c7a6292cc,,IL,Vermilion County,Invenergy wind farm (Vermilion and Champaign counties),wind,advanced_unverified,proposed
-114,con_cef4cac718,S26P-6293,IL,Macon County,Radford’s Run Wind Farm,wind,advanced_unverified,decision
-115,con_0c5f041cf4,S26P-3976,IN,Rush County,Flat Rock Wind Project,wind,blocked_unverified,decision
-116,con_32271447c2,S26P-3979,IN,Hamilton County,Hamilton County Wind,wind,blocked_unverified,proposed
-117,con_e49ec280b8,S26P-3989,IN,DeKalb County,Sculpin Solar Project,solar,blocked_unverified,decision
-118,con_b719c5e5a7,S26P-3990,IN,Bartholomew County,Swallowtail Solar Project,solar,blocked_unverified,proposed
-119,con_164001b851,S26P-3991,IN,Marshall County,Tamarack Solar Energy Center,solar,blocked_unverified,decision
-120,con_972beb73c8,S26P-3993,KS,Barton County,Acciona Barton County Solar Project,solar,blocked_unverified,decision
-121,con_51ba4792f7,S26P-3996,KS,Osage County,Auburn Harvest Wind,wind,blocked_unverified,proposed
-122,con_caf052ae6c,S26P-4002,KS,Neosho County,Neosho Ridge Wind,wind,advanced_unverified,decision
-123,con_d22367e571,REC-0149,KY,Mercer County,Savion’s Mercer County Solar Farm,solar,blocked_unverified,decision
-124,con_98fac8819a,S26P-4038,MD,Charles County,Shugart Valley Solar Project,solar,blocked_unverified,decision
-125,con_b25d14711e,S26P-4053,ME,Aroostook County,Oakfield Wind,wind,advanced_unverified,decision
-126,con_0fb5b6ffc9,S26P-4058,MI,Bay County,Beaver Township Wind Farm,wind,blocked_unverified,decision
-127,con_ff460d299d,S26P-4070,MI,Mason County,Lake Winds Energy Park,wind,advanced_unverified,proposed
-128,con_88ccd1f8f4,S26P-4084,MI,Tuscola County,Tuscola Wind III Energy Center,wind,advanced_unverified,decision
-129,con_b869a6768d,S26P-4381,NE,Cass County,Cass County Solar,solar,blocked_unverified,proposed
-130,con_c4c440d3b4,S26P-4141,NV,Clark County,Battle Born Solar,solar,blocked_unverified,proposed
-131,con_bbd76e2b0f,S26P-4152,NV,Nye County,Rough Hat Nye County Solar Project,solar,blocked_unverified,decision
-132,con_e0fb48d805,S26P-4155,NV,Carson City,Solar Partners VII (Carson City),solar,blocked_unverified,proposed
-133,con_b238b9afce,S26P-4196,NY,Richmond County,Bulls Head Battery Storage Project,battery_storage,blocked_unverified,proposed
-134,con_a3635ad1f8,S26P-4187,NY,Madison County,Oneida groSolar Project,solar,advanced_unverified,decision
-135,con_1e5a124f87,S26P-4385,NY,Chautauqua County,Williams Street Solar,solar,blocked_unverified,decision
-136,con_ee95284fd9,S26P-4205,OH,Defiance County,Cepheus Solar,solar,blocked_unverified,proposed
-137,con_88d5b0c76d,S26P-4386,OH,Union County,Richwood Solar,solar;battery_storage,blocked_unverified,proposed
-138,con_6e199bde90,,OK,Kingfisher County,Kingfisher Wind,wind,advanced_unverified,decision
-139,con_eba86a4a92,S26P-4255,PA,Mercer County,Sunrise Diamond Road Solar Project,solar,blocked_unverified,decision
-140,con_12da44ef51,S26P-4390,VA,Fauquier County,Almeda Solar Grazing Center,solar,blocked_unverified,decision
-141,con_ec4c3d512b,S26P-4295,VA,Henry County,Axton Solar Project,solar,blocked_unverified,decision
-142,con_4f7ef7193c,S26P-4296,VA,Prince George County,Bakers Pond Solar Farm,solar,blocked_unverified,decision
-143,con_8b6e54c844,S26P-4297,VA,Fauquier County,Bealeton Solar Farm,solar,blocked_unverified,decision
-144,con_2e3bea7d8f,S26P-4298,VA,Sussex County,Blackwater Solar Project,solar,blocked_unverified,decision
-145,con_0ce698e51e,S26P-4309,VA,Dinwiddie County,Lily Pond Solar,solar,blocked_unverified,decision
-146,con_6bda829f04,S26P-4311,VA,Culpeper County,Maroon Solar,solar,blocked_unverified,decision
-147,con_e3b53404d6,S26P-4318,VA,Orange County,Orange Road Solar Farm,solar,blocked_unverified,decision
-148,con_3a306e5ee0,S26P-4319,VA,Amherst County,Piney River Solar Project,solar,blocked_unverified,proposed
-149,con_17a09f31e1,S26P-4325,VA,Orange County,Sunfish Solar,solar,blocked_unverified,decision
-150,con_6d6ae8b1d3,S26P-4409,VA,Isle of Wight County; Surry County,Sycamore Cross Solar,solar,blocked_unverified,decision
-151,con_bdcedbbcf1,REC-0006,AL,Covington County,Origis Energy Solar Farm,solar,pending,proposed
-152,con_b34cb303b8,S26P-4421,AL,Baldwin County,Stockton I and Stockton II Solar,solar,pending,proposed
-153,con_1420851eb0,S26P-3884,CA,Santa Barbara County,CADEMO Offshore Wind Project,wind,pending,proposed
-154,con_54a869efdc,S26P-3896,CA,San Luis Obispo County,Morro Bay Wind Area,wind,pending,proposed
-155,con_0c57b822fa,S26P-3904,CA,San Bernardino County,Silurian Valley Solar Development,solar,pending,proposed
-156,con_a81bac05c0,S26P-3912,CO,Montezuma County,Montezuma Solar Project,solar,pending,proposed
-157,con_8219e87432,S26P-3942,IA,Dickinson County,Red Rock Wind Energy Center,wind,pending,proposed
-158,con_8f0bd40d9a,S26P-3948,ID,Bingham County,Blue Ribbon Energy Project,wind,needs_review,proposed
-159,con_f55029c6e6,S26P-3949,ID,Bannock County,Harmon Solar Project,solar,pending,proposed
-160,con_e7f07ecd73,S26P-3952,ID,Bonneville County,Ridgeline Wind Energy Project,wind,pending,proposed
-161,con_56411945d9,S26P-4392,IL,Boone County,Belvidere Solar,solar,pending,proposed
-162,con_1b472147af,S26P-3971,IN,Clark County,BrightNight Solar Project,solar,pending,proposed
-163,con_a8e998d544,S26P-3978,IN,Spencer County,Grandview Solar Project,solar,pending,proposed
-164,con_dd3dca54fa,S26P-3981,IN,Jefferson County,Idlewild Solar Project,solar,pending,proposed
-165,con_bbc7eb8124,S26P-3985,IN,Pulaski County; Starke County,Mammoth Solar Project,solar,needs_review,proposed
-166,con_ad4a17b858,S26P-3997,KS,Sedgwick County,Chisholm Trail Solar Energy Center,solar,needs_review,proposed
-167,con_10cd18dbbd,S26P-3999,KS,Dickinson County,Hope Ridge Wind Project,wind,pending,proposed
-168,con_a4fdd1c1aa,S26P-4379,KS,Jackson County,Jeffrey Solar Project,solar,pending,proposed
-169,con_b85e18adfa,,KY,Nicholas County,South Fork Solar,solar,pending,proposed
-170,con_e2a1c5e080,S26P-4021,MA,Middlesex County,Lexington Solar Project,solar,pending,proposed
-171,con_8f4491971e,S26P-4026,MA,Barnstable County,"SouthCoast Wind, f/k/a Mayflower Wind, Falmouth Connection",wind,pending,proposed
-172,con_4d5f0855f7,S26P-4029,MA,Berkshire County,West Hill Turbines,wind,needs_review,proposed
-173,con_b26d22be76,S26P-4034,MD,Worcester County,Maryland Offshore Wind Project a/k/a MarWin a/k/a US Wind,wind,pending,proposed
-174,con_a9730b2e5d,S26P-4039,MD,Worcester County,Skipjack Wind,wind,pending,proposed
-175,con_3f841ab5bd,S26P-4063,MI,Clinton County,Fowler Farms Wind Farm,wind,needs_review,proposed
-176,con_cde6e536c4,S26P-4068,MI,Ingham County,Kalamink Wind Project,wind,needs_review,proposed
-177,con_afba391931,S26P-4071,MI,Muskegon County,Lakeside Solar Project,solar,pending,proposed
-178,con_d25c5c670b,S26P-4397,MI,Lenawee County,Mustang Mile Solar Energy,solar,pending,proposed
-179,con_fd6e551ffd,S26P-4368,MO,Clay County,Gateway Trails Solar Project,solar,pending,proposed
-180,con_bcdb34a15a,REC-0238,MT,Valley County,Valley County Wind Project,wind,pending,proposed
-181,con_21e6e0b9aa,S26P-4115,NE,Greeley County,Greeley Wind Project,wind,pending,proposed
-182,con_9a0d099b1d,S26P-4117,NE,Cherry County,Kilgore Wind Farm,wind,pending,proposed
-183,con_c195cc5c34,S26P-4121,NE,Lancaster County,Salt Creek Solar Project,solar,pending,proposed
-184,con_a3aa6db37a,REC-0269,NH,Merrimack County,Franklin Solar Project,solar,pending,proposed
-185,con_f313d60354,REC-0285,NM,Chaves County,Chaves Solar 2 LLC Community Solar Project,solar,pending,proposed
-186,con_ddfbb50c84,REC-0255,NV,Clark County,Angora Solar Project,solar,needs_review,proposed
-187,con_03ffbab77e,REC-0257,NV,Nye County,Beatty Energy Center Project,solar,pending,proposed
-188,con_0f68c74823,REC-0258,NV,Nye County,Bonnie Clare Solar Project,solar,pending,proposed
-189,con_e809c1e5b7,REC-0259,NV,Clark County,Clark County Solar Development,solar,pending,proposed
-190,con_c09d76bb9a,REC-0262,NV,Esmeralda County,Esmeralda Seven Solar Project,solar;battery_storage,pending,proposed
-191,con_4c988f1b42,REC-0264,NV,Washoe,Gerlach Geothermal ExploraDon Project,geothermal,pending,proposed
-192,con_cc2bf1270e,S26P-4149,NV,Clark County,Kulning Wind Energy Project,wind,pending,proposed
-193,con_36206c20c8,S26P-4151,NV,Clark County,Rough Hat Clark Solar Project,solar,pending,proposed
-194,con_b83d25379d,S26P-4153,NV,Nye County,Sawtooth Energy Center Project,solar,pending,proposed
-195,con_e69f07cf22,S26P-4161,NY,Schoharie County,Bliss Solar 1 Project,solar,pending,proposed
-196,con_1afa67e789,S26P-4172,NY,Greene County,Freepoint Solar,solar,pending,proposed
-197,con_aa78d6d78a,S26P-4182,NY,St. Lawrence County,Meade Road Solar Project,solar,pending,proposed
-198,con_79c3bc047b,S26P-4428,NY,Rensselaer County,Rensselaer Solar,solar,pending,proposed
-199,con_d76bd5a24d,,NY,Herkimer County,Rolling Hills Wind Project,wind,pending,proposed
-200,con_e1b20dbaab,S26P-4194,NY,Columbia County,Shepherd's Run Solar Project,solar,pending,proposed
-201,con_a4c882b5d8,S26P-4211,OH,Logan County,Fountain Point Solar Farm,solar,pending,proposed
-202,con_c12607408c,S26P-4250,PA,Carbon County,Iberdrola Energy Wind Project,wind,pending,proposed
-203,con_67c898c76b,S26P-4430,PA,Washington County,Jefferson Solar,solar,pending,proposed
-204,con_690810f7fb,S26P-4254,PA,Westmoreland County,Ninemile Run Solar,solar,pending,proposed
-205,con_a8f0c0b16e,S26P-4264,RI,Providence County,Natick Avenue Solar Farm,solar,pending,proposed
-206,con_45f2335480,S26P-4269,RI,Newport County,Revolution Wind,wind,pending,proposed
-207,con_d5c9023056,REC-0409,SD,McCook County,National Grid Renewables McCook County Solar Farm,solar,pending,proposed
-208,con_6e35810a34,S26P-4285,TX,Hopkins County,Hopkins Energy LLC’s Solar Project,solar,pending,proposed
-209,con_bca993f835,S26P-4303,VA,Halifax County,Crawford Road Solar,solar,pending,proposed
-210,con_7bd7d87dec,S26P-4306,VA,Halifax County,Hillendale Solar,solar,needs_review,proposed
-211,con_2eb2674fbc,S26P-4323,VA,Halifax County,South Boston Solar G Development,solar,pending,proposed
-212,con_d323358d6b,S26P-4335,VT,Addison County,New Haven Solar Projects,solar,pending,proposed
-213,con_8a46926dc6,S26P-4340,VT,Addison County,Viridis Solar,solar,pending,proposed
-214,con_60dc3e68f1,S26P-4410,WA,Whitman County,Harvest Hills Wind Project,wind,pending,proposed
-215,con_7563ceecc2,S26P-4346,WA,Yakima County,High Top and Ostrea Solar Project,solar,pending,proposed
-216,con_b0437702f8,S26P-4347,WA,Benton County,Horse Heaven Wind Farm,wind,pending,proposed
-217,con_e92bc6d5c8,S26P-4348,WA,Skagit County,Mount Vernon Energy Storage,battery_storage,pending,proposed
-218,con_2e46813b3e,S26P-4350,WI,Manitowoc County,Beautiful Hill Wind Farm,wind,pending,proposed
-219,con_310792a069,S26P-4406,WI,Oconto County,Fox Solar,solar;battery_storage,pending,proposed
-220,con_50a6a29320,,WI,Dane County,Koshkonong Solar,solar,needs_review,proposed
-221,con_6dbedc3b39,S26P-4434,WI,Dunn County,Muddy Creek Solar,solar,pending,proposed
-222,con_2f57e4756a,S26P-4355,WI,Green County,Sugar River Wind Project,wind,pending,proposed
-223,con_3adafeb06a,S26P-4356,WI,Grant County; Iowa County; Lafayette County,Uplands Winds,wind,pending,proposed
-224,con_2a93313d10,S26P-4357,WI,Portage County,Vista Sands Solar,solar;battery_storage,pending,proposed
-225,con_0fb65e9a84,S26P-4358,WI,Grant County,Whitetail Wind Farm,wind,pending,proposed
-226,con_a7515a6e34,S26P-4407,WI,Jefferson County; Walworth County,Whitewater Solar,solar,pending,proposed
-227,con_67b865d0e8,S26P-4388,WY,Laramie County,Laramie Range Wind Project,wind,pending,proposed
-228,con_bff147d3f9,S26P-4411,WY,Converse County,Pronghorn Wind and Solar,solar;wind,pending,proposed
-229,con_552afd0839,REC-0495,WY,Albany County,Rock Creek Gen-Tie Line,transmission,pending,proposed
-230,con_6ce5f5f31c,S26P-4435,WY,Niobrara County,Sidewinder Wind,wind,pending,proposed
+42,con_adf142430e,REC-0319,NC,Pender County,Coastal Pine,solar,blocked_confirmed,proposed
+43,con_96cccfd711,REC-0321,NC,Northampton County,Woodland Solar Project,solar,blocked_confirmed,proposed
+44,con_06a622dac1,REC-0329,ND,Stark County,Brady Wind Farm,wind,advanced_confirmed,proposed
+45,con_3ecf2f1e51,REC-0332,ND,Billings County,Charlie Creek Wind Farm,wind,blocked_confirmed,proposed
+46,con_06ca25a8a8,REC-0333,ND,McLean County,Coal Creek Wind Farm,wind,blocked_confirmed,proposed
+47,con_e5e9792f4b,REC-0334,ND,McLean County,Discovery Wind Farm,wind,blocked_confirmed,proposed
+48,con_fadc9fbe4a,S26P-4120,NE,Saunders County,Platteview Solar Project,solar,advanced_confirmed,proposed
+49,con_e9675e5fe6,REC-0268,NH,Hillsborough County,Antrim Wind Project,wind,advanced_confirmed,decision
+50,con_93481acf6b,REC-0271,NH,Merrimack County,"West Portsmouth Street, Concord Solar Project",solar,blocked_confirmed,proposed
+51,con_1a4c5a893c,REC-0278,NJ,Salem County,Leading Light Wind Project,wind,blocked_confirmed,proposed
+52,con_fef5538358,REC-0282,NJ,Ocean County,Six Flags Theme Park Solar Project,solar,advanced_confirmed,proposed
+53,con_37ebc8bcf7,REC-0284,NM,Chaves County,Cenergy’s Two Community Solar Projects,solar,blocked_confirmed,proposed
+54,con_243cfbe4c2,REC-0286,NM,Chaves County,Energy Management Inc.’s Community Solar Project,solar,blocked_confirmed,proposed
+55,con_3e21ac9450,REC-0288,NM,Santa Fe County,Rancho Viejo Solar Project,solar;battery_storage,advanced_confirmed,proposed
+56,con_132305f98f,REC-0263,NV,Washoe County,Forest Hills Subdivision Wind Turbine,wind,blocked_confirmed,proposed
+57,con_6a548e3ff1,S26P-4157,NV,White Pine County,Spring Valley Wind Farm,wind,advanced_confirmed,proposed
+58,con_9e151f926a,S26P-4188,NY,Wyoming County,Orangeville Wind Farm,wind,advanced_confirmed,proposed
+59,con_18be77447d,S26P-4371,NY,Richmond County,Staten Island Battery Storage Project,battery_storage,advanced_confirmed,proposed
+60,con_2f3d272ef3,S26P-4215,OH,Crawford County,Honey Creek Wind,wind,blocked_confirmed,proposed
+61,con_c5f6fa0044,S26P-4220,OH,Hancock County,One Energy Wind,wind,blocked_confirmed,proposed
+62,con_cc2b298081,REC-0364,OK,Garfield County,Skeleton Creek Solar Project,solar;battery_storage,advanced_confirmed,proposed
+63,con_497edaf406,REC-0367,OR,Clackamas County,Beehive Solar Project,solar,advanced_confirmed,proposed
+64,con_c0061d8d93,REC-0375,OR,Harney County,Steens Wind,wind,blocked_confirmed,proposed
+65,con_49487c0c3f,REC-0386,PA,Lackawanna County,Electric City Solar Initiative,solar,blocked_confirmed,proposed
+66,con_1882b23cd4,REC-0388,PA,Lackawanna County,Greenfield Township Solar Farm,solar,blocked_confirmed,proposed
+67,con_37479ca0c8,REC-0417,TN,Shelby County,Graceland Solar Project,solar,advanced_confirmed,proposed
+68,con_67691d38f1,REC-0434,TX,Clay County,Byers Wind Project,wind,blocked_confirmed,proposed
+69,con_036f2cee6b,REC-0435,TX,Nolan County; Taylor County,Horse Hollow Wind Energy Center,wind,advanced_confirmed,decision
+70,con_19743b49ea,S26P-4289,TX,Bandera County,Rio Lago Solar,solar,advanced_confirmed,proposed
+71,con_5131424f2c,REC-0440,VT,Bennington County,"Apple Hill Solar and Willow Road Solar, f/k/a Chelsea Solar",solar,blocked_confirmed,decision
+72,con_26c5acfcd9,REC-0469,WA,Klickitat County,Goldendale Energy Storage Project,battery_storage,advanced_confirmed,proposed
+73,con_b4a9fcdfeb,S26P-4349,WA,Klickitat County,Whistling Ridge Energy Project,wind,blocked_confirmed,proposed
+74,con_058276bc0b,S26P-4351,WI,Grant County,Cardinal-Hickory Creek Transmission Line,transmission,advanced_confirmed,proposed
+75,con_16950d2943,REC-0493,WY,Converse County,Pioneer Wind Parks I and II,wind,advanced_confirmed,proposed
+76,con_e32ef81efa,S26P-3913,CO,Pueblo County,Pronghorn Solar Park,solar,blocked_unverified,proposed;decision
+77,con_2a07dab195,S26P-4378,IL,Will County,New Lenox Township Solar Project,solar,blocked_unverified,proposed;decision
+78,con_22d710f3c5,S26P-3963,IL,Logan County,Niyol Wind Farm,wind,advanced_unverified,proposed;decision
+79,con_d271b76680,S26P-3968,IL,Will County,Will County Solar Farm,solar,blocked_unverified,proposed;decision
+80,con_707f11f436,S26P-3969,IN,Jefferson County,Aypa Solar Project,solar,blocked_unverified,proposed;decision
+81,con_51ff1adc85,S26P-3982,IN,Benton County; Warren County,Jordan Creek Wind Energy Center,wind,advanced_unverified,proposed;decision
+82,con_7deb2d4a27,S26P-3998,KS,McPherson County,Eagle Rock Wind Farm,wind,blocked_unverified,proposed;decision
+83,con_8181c4099f,S26P-4001,KS,Butler County,Leon Wind,wind,blocked_unverified,proposed;decision
+84,con_1eeb3061e8,,LA,Iberville Parish,Cypress Harvest Solar,solar;battery_storage,blocked_unverified,proposed;decision
+85,con_53f001f2c6,S26P-4018,MA,Norfolk County,Convergent Energy Braintree,battery_storage,blocked_unverified,proposed;decision
+86,con_ca5bc80060,S26P-4066,MI,Delta County,Heritage Garden Wind Farm Phase I,wind,advanced_unverified,proposed;decision
+87,con_f5579282d9,S26P-4080,MI,Missaukee County,Stoney Corners Wind Farm,wind,advanced_unverified,proposed;decision
+88,con_2f72288132,S26P-4177,NY,Herkimer County,Hardscrabble Wind Power LLC,wind,advanced_unverified,proposed;decision
+89,con_cbd49ae0b3,S26P-4415,NY,Onondaga County,Kirkville Solar,solar,blocked_unverified,proposed;decision
+90,con_c976efa396,S26P-4387,OK,Wagoner County,Perisca Solar,solar,blocked_unverified,proposed;decision
+91,con_13e0c303ee,S26P-4259,PA,Wayne County,TotalEnergies’ Palmyra Township Solar Project,solar,blocked_unverified,proposed;decision
+92,con_1eda9ada27,S26P-4266,RI,Washington County,North Kingstown Solar Project,solar,blocked_unverified,proposed;decision
+93,con_cc198cca55,S26P-4268,RI,Newport County,Portsmouth High School Wind Turbine,wind,advanced_unverified,proposed;decision
+94,con_e209500208,REC-0396,SC,Horry County,Gallivants Ferry Solar Project,solar,blocked_unverified,proposed;decision
+95,con_cabcbf063f,S26P-4272,SC,McCook County,National Grid Renewables McCook County Solar Farm,solar,blocked_unverified,proposed;decision
+96,con_dd617d6622,S26P-4293,VA,Mecklenburg County,7 Bridges Solar Project,solar,blocked_unverified,proposed;decision
+97,con_48df461c97,S26P-4301,VA,Isle of Wight County,Carver Solar,solar,blocked_unverified,proposed;decision
+98,con_901327d338,S26P-4305,VA,Orange County,Cunningham Springs Solar,solar,blocked_unverified,proposed;decision
+99,con_3e0f8bb68f,S26P-4307,VA,James City County,James City County Solar Project,solar,blocked_unverified,proposed;decision
+100,con_e261469cb2,S26P-4310,VA,Mecklenburg County,Lone Oak Agrisolar Project,solar,blocked_unverified,proposed;decision
+101,con_85c41e7cdf,S26P-4312,VA,Greensville County,Monarch Solar Project,solar,blocked_unverified,proposed;decision
+102,con_86fcc0dbaf,S26P-4314,VA,Mecklenburg County,New Hope Agrisolar Project,solar,blocked_unverified,proposed;decision
+103,con_eee779acf9,S26P-4316,VA,Culpeper County,North Ridge Solar,solar,blocked_unverified,proposed;decision
+104,con_cc5572e483,S26P-4317,VA,Prince Edward County,Old Ridge Road Solar Project,solar,blocked_unverified,proposed;decision
+105,con_483fe58e01,S26P-4353,WI,St. Croix County,Highland Wind Farm,wind,blocked_unverified,proposed;decision
+106,con_00e5418481,S26P-4375,WY,Natrona County,Haystack Solar,solar;battery_storage,blocked_unverified,proposed;decision
+107,con_565506a120,S26P-4417,AZ,Pinal County,Silver King Energy Center,solar,blocked_unverified,proposed
+108,con_e0eca2525a,S26P-3907,CA,Alameda County,SunWalker Solar Project,solar,blocked_unverified,decision
+109,con_be43533cdb,S26P-4377,CT,Hartford County,Gravel Pit Solar Project,solar,advanced_unverified,decision
+110,con_0f3c1beb52,REC-0045,DE,Sussex County,Frankford Solar,solar,blocked_unverified,decision
+111,con_17d7add686,S26P-3960,IL,Douglas County,Harvest Ridge Wind Farm,wind,advanced_unverified,proposed
+112,con_0c7a6292cc,,IL,Vermilion County,Invenergy wind farm (Vermilion and Champaign counties),wind,advanced_unverified,proposed
+113,con_cef4cac718,S26P-6293,IL,Macon County,Radford’s Run Wind Farm,wind,advanced_unverified,decision
+114,con_0c5f041cf4,S26P-3976,IN,Rush County,Flat Rock Wind Project,wind,blocked_unverified,decision
+115,con_32271447c2,S26P-3979,IN,Hamilton County,Hamilton County Wind,wind,blocked_unverified,proposed
+116,con_e49ec280b8,S26P-3989,IN,DeKalb County,Sculpin Solar Project,solar,blocked_unverified,decision
+117,con_b719c5e5a7,S26P-3990,IN,Bartholomew County,Swallowtail Solar Project,solar,blocked_unverified,proposed
+118,con_164001b851,S26P-3991,IN,Marshall County,Tamarack Solar Energy Center,solar,blocked_unverified,decision
+119,con_972beb73c8,S26P-3993,KS,Barton County,Acciona Barton County Solar Project,solar,blocked_unverified,decision
+120,con_51ba4792f7,S26P-3996,KS,Osage County,Auburn Harvest Wind,wind,blocked_unverified,proposed
+121,con_caf052ae6c,S26P-4002,KS,Neosho County,Neosho Ridge Wind,wind,advanced_unverified,decision
+122,con_d22367e571,REC-0149,KY,Mercer County,Savion’s Mercer County Solar Farm,solar,blocked_unverified,decision
+123,con_b25d14711e,S26P-4053,ME,Aroostook County,Oakfield Wind,wind,advanced_unverified,decision
+124,con_0fb5b6ffc9,S26P-4058,MI,Bay County,Beaver Township Wind Farm,wind,blocked_unverified,decision
+125,con_ff460d299d,S26P-4070,MI,Mason County,Lake Winds Energy Park,wind,advanced_unverified,proposed
+126,con_88ccd1f8f4,S26P-4084,MI,Tuscola County,Tuscola Wind III Energy Center,wind,advanced_unverified,decision
+127,con_b869a6768d,S26P-4381,NE,Cass County,Cass County Solar,solar,blocked_unverified,proposed
+128,con_c4c440d3b4,S26P-4141,NV,Clark County,Battle Born Solar,solar,blocked_unverified,proposed
+129,con_bbd76e2b0f,S26P-4152,NV,Nye County,Rough Hat Nye County Solar Project,solar,blocked_unverified,decision
+130,con_e0fb48d805,S26P-4155,NV,Carson City,Solar Partners VII (Carson City),solar,blocked_unverified,proposed
+131,con_b238b9afce,S26P-4196,NY,Richmond County,Bulls Head Battery Storage Project,battery_storage,blocked_unverified,proposed
+132,con_a3635ad1f8,S26P-4187,NY,Madison County,Oneida groSolar Project,solar,advanced_unverified,decision
+133,con_1e5a124f87,S26P-4385,NY,Chautauqua County,Williams Street Solar,solar,blocked_unverified,decision
+134,con_ee95284fd9,S26P-4205,OH,Defiance County,Cepheus Solar,solar,blocked_unverified,proposed
+135,con_88d5b0c76d,S26P-4386,OH,Union County,Richwood Solar,solar;battery_storage,blocked_unverified,proposed
+136,con_6e199bde90,,OK,Kingfisher County,Kingfisher Wind,wind,advanced_unverified,decision
+137,con_eba86a4a92,S26P-4255,PA,Mercer County,Sunrise Diamond Road Solar Project,solar,blocked_unverified,decision
+138,con_12da44ef51,S26P-4390,VA,Fauquier County,Almeda Solar Grazing Center,solar,blocked_unverified,decision
+139,con_ec4c3d512b,S26P-4295,VA,Henry County,Axton Solar Project,solar,blocked_unverified,decision
+140,con_4f7ef7193c,S26P-4296,VA,Prince George County,Bakers Pond Solar Farm,solar,blocked_unverified,decision
+141,con_8b6e54c844,S26P-4297,VA,Fauquier County,Bealeton Solar Farm,solar,blocked_unverified,decision
+142,con_2e3bea7d8f,S26P-4298,VA,Sussex County,Blackwater Solar Project,solar,blocked_unverified,decision
+143,con_0ce698e51e,S26P-4309,VA,Dinwiddie County,Lily Pond Solar,solar,blocked_unverified,decision
+144,con_6bda829f04,S26P-4311,VA,Culpeper County,Maroon Solar,solar,blocked_unverified,decision
+145,con_e3b53404d6,S26P-4318,VA,Orange County,Orange Road Solar Farm,solar,blocked_unverified,decision
+146,con_3a306e5ee0,S26P-4319,VA,Amherst County,Piney River Solar Project,solar,blocked_unverified,proposed
+147,con_17a09f31e1,S26P-4325,VA,Orange County,Sunfish Solar,solar,blocked_unverified,decision
+148,con_6d6ae8b1d3,S26P-4409,VA,Isle of Wight County; Surry County,Sycamore Cross Solar,solar,blocked_unverified,decision
+149,con_bdcedbbcf1,REC-0006,AL,Covington County,Origis Energy Solar Farm,solar,pending,proposed
+150,con_b34cb303b8,S26P-4421,AL,Baldwin County,Stockton I and Stockton II Solar,solar,pending,proposed
+151,con_1420851eb0,S26P-3884,CA,Santa Barbara County,CADEMO Offshore Wind Project,wind,pending,proposed
+152,con_54a869efdc,S26P-3896,CA,San Luis Obispo County,Morro Bay Wind Area,wind,pending,proposed
+153,con_0c57b822fa,S26P-3904,CA,San Bernardino County,Silurian Valley Solar Development,solar,pending,proposed
+154,con_a81bac05c0,S26P-3912,CO,Montezuma County,Montezuma Solar Project,solar,pending,proposed
+155,con_8219e87432,S26P-3942,IA,Dickinson County,Red Rock Wind Energy Center,wind,pending,proposed
+156,con_8f0bd40d9a,S26P-3948,ID,Bingham County,Blue Ribbon Energy Project,wind,needs_review,proposed
+157,con_f55029c6e6,S26P-3949,ID,Bannock County,Harmon Solar Project,solar,pending,proposed
+158,con_e7f07ecd73,S26P-3952,ID,Bonneville County,Ridgeline Wind Energy Project,wind,pending,proposed
+159,con_56411945d9,S26P-4392,IL,Boone County,Belvidere Solar,solar,pending,proposed
+160,con_1b472147af,S26P-3971,IN,Clark County,BrightNight Solar Project,solar,pending,proposed
+161,con_a8e998d544,S26P-3978,IN,Spencer County,Grandview Solar Project,solar,pending,proposed
+162,con_dd3dca54fa,S26P-3981,IN,Jefferson County,Idlewild Solar Project,solar,pending,proposed
+163,con_bbc7eb8124,S26P-3985,IN,Pulaski County; Starke County,Mammoth Solar Project,solar,needs_review,proposed
+164,con_ad4a17b858,S26P-3997,KS,Sedgwick County,Chisholm Trail Solar Energy Center,solar,needs_review,proposed
+165,con_10cd18dbbd,S26P-3999,KS,Dickinson County,Hope Ridge Wind Project,wind,pending,proposed
+166,con_a4fdd1c1aa,S26P-4379,KS,Jackson County,Jeffrey Solar Project,solar,pending,proposed
+167,con_b85e18adfa,,KY,Nicholas County,South Fork Solar,solar,pending,proposed
+168,con_e2a1c5e080,S26P-4021,MA,Middlesex County,Lexington Solar Project,solar,pending,proposed
+169,con_8f4491971e,S26P-4026,MA,Barnstable County,"SouthCoast Wind, f/k/a Mayflower Wind, Falmouth Connection",wind,pending,proposed
+170,con_4d5f0855f7,S26P-4029,MA,Berkshire County,West Hill Turbines,wind,needs_review,proposed
+171,con_b26d22be76,S26P-4034,MD,Worcester County,Maryland Offshore Wind Project a/k/a MarWin a/k/a US Wind,wind,pending,proposed
+172,con_a9730b2e5d,S26P-4039,MD,Worcester County,Skipjack Wind,wind,pending,proposed
+173,con_3f841ab5bd,S26P-4063,MI,Clinton County,Fowler Farms Wind Farm,wind,needs_review,proposed
+174,con_cde6e536c4,S26P-4068,MI,Ingham County,Kalamink Wind Project,wind,needs_review,proposed
+175,con_afba391931,S26P-4071,MI,Muskegon County,Lakeside Solar Project,solar,pending,proposed
+176,con_d25c5c670b,S26P-4397,MI,Lenawee County,Mustang Mile Solar Energy,solar,pending,proposed
+177,con_fd6e551ffd,S26P-4368,MO,Clay County,Gateway Trails Solar Project,solar,pending,proposed
+178,con_bcdb34a15a,REC-0238,MT,Valley County,Valley County Wind Project,wind,pending,proposed
+179,con_21e6e0b9aa,S26P-4115,NE,Greeley County,Greeley Wind Project,wind,pending,proposed
+180,con_9a0d099b1d,S26P-4117,NE,Cherry County,Kilgore Wind Farm,wind,pending,proposed
+181,con_c195cc5c34,S26P-4121,NE,Lancaster County,Salt Creek Solar Project,solar,pending,proposed
+182,con_a3aa6db37a,REC-0269,NH,Merrimack County,Franklin Solar Project,solar,pending,proposed
+183,con_f313d60354,REC-0285,NM,Chaves County,Chaves Solar 2 LLC Community Solar Project,solar,pending,proposed
+184,con_ddfbb50c84,REC-0255,NV,Clark County,Angora Solar Project,solar,needs_review,proposed
+185,con_03ffbab77e,REC-0257,NV,Nye County,Beatty Energy Center Project,solar,pending,proposed
+186,con_0f68c74823,REC-0258,NV,Nye County,Bonnie Clare Solar Project,solar,pending,proposed
+187,con_e809c1e5b7,REC-0259,NV,Clark County,Clark County Solar Development,solar,pending,proposed
+188,con_c09d76bb9a,REC-0262,NV,Esmeralda County,Esmeralda Seven Solar Project,solar;battery_storage,pending,proposed
+189,con_4c988f1b42,REC-0264,NV,Washoe,Gerlach Geothermal ExploraDon Project,geothermal,pending,proposed
+190,con_cc2bf1270e,S26P-4149,NV,Clark County,Kulning Wind Energy Project,wind,pending,proposed
+191,con_36206c20c8,S26P-4151,NV,Clark County,Rough Hat Clark Solar Project,solar,pending,proposed
+192,con_b83d25379d,S26P-4153,NV,Nye County,Sawtooth Energy Center Project,solar,pending,proposed
+193,con_e69f07cf22,S26P-4161,NY,Schoharie County,Bliss Solar 1 Project,solar,pending,proposed
+194,con_1afa67e789,S26P-4172,NY,Greene County,Freepoint Solar,solar,pending,proposed
+195,con_79c3bc047b,S26P-4428,NY,Rensselaer County,Rensselaer Solar,solar,pending,proposed
+196,con_d76bd5a24d,,NY,Herkimer County,Rolling Hills Wind Project,wind,pending,proposed
+197,con_e1b20dbaab,S26P-4194,NY,Columbia County,Shepherd's Run Solar Project,solar,pending,proposed
+198,con_a4c882b5d8,S26P-4211,OH,Logan County,Fountain Point Solar Farm,solar,pending,proposed
+199,con_c12607408c,S26P-4250,PA,Carbon County,Iberdrola Energy Wind Project,wind,pending,proposed
+200,con_67c898c76b,S26P-4430,PA,Washington County,Jefferson Solar,solar,pending,proposed
+201,con_690810f7fb,S26P-4254,PA,Westmoreland County,Ninemile Run Solar,solar,pending,proposed
+202,con_a8f0c0b16e,S26P-4264,RI,Providence County,Natick Avenue Solar Farm,solar,pending,proposed
+203,con_45f2335480,S26P-4269,RI,Newport County,Revolution Wind,wind,pending,proposed
+204,con_d5c9023056,REC-0409,SD,McCook County,National Grid Renewables McCook County Solar Farm,solar,pending,proposed
+205,con_6e35810a34,S26P-4285,TX,Hopkins County,Hopkins Energy LLC’s Solar Project,solar,pending,proposed
+206,con_bca993f835,S26P-4303,VA,Halifax County,Crawford Road Solar,solar,pending,proposed
+207,con_7bd7d87dec,S26P-4306,VA,Halifax County,Hillendale Solar,solar,needs_review,proposed
+208,con_d323358d6b,S26P-4335,VT,Addison County,New Haven Solar Projects,solar,pending,proposed
+209,con_8a46926dc6,S26P-4340,VT,Addison County,Viridis Solar,solar,pending,proposed
+210,con_310792a069,S26P-4406,WI,Oconto County,Fox Solar,solar;battery_storage,pending,proposed
+211,con_a7515a6e34,S26P-4407,WI,Jefferson County; Walworth County,Whitewater Solar,solar,pending,proposed
