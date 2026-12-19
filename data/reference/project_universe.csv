@@ -2673,7 +2673,6 @@ q:ladwp:q09,queue_request,ladwp:q09,,,CA,06027,solar,200,2009-11-03,withdrawn,20
 q:ladwp:q20,queue_request,ladwp:q20,,,CA,06027,solar,138,2011-10-03,withdrawn,2015-04-01,,,,
 q:ladwp:q34,queue_request,ladwp:q34,,,CA,06027,solar,200,2012-10-10,withdrawn,,,,,
 q:ladwp:q56,queue_request,ladwp:q56,,,CA,06027,solar,300,2016-09-26,withdrawn,2018-07-05,,,,
-c:con_aeefaf09ec,contested_only,,,Jawbone Wind Energy,CA,06029,wind,339,2010-12-16,,,,,con_aeefaf09ec,needs_review
 eia:10191:canceled_or_postponed,plant,,10191,Tehachapi Wind Resource I,CA,06029,wind,0.6,,canceled_or_postponed,,,,,
 eia:10191:operating,plant,,10191,Tehachapi Wind Resource I,CA,06029,wind,8.7,,operating,,,1984,,
 eia:10586:operating,plant,,10586,Cameron Ridge LLC,CA,06029,wind,59.6,,operating,,,1984,,
@@ -2961,7 +2960,7 @@ q:caiso:1399,queue_request,caiso:1399,,SUN BRILLIANCE,CA,06029,solar,16.35,2017-
 q:caiso:1418,queue_request,caiso:1418,,CREOSOTE,CA,06029,solar,418.95,2017-05-01,withdrawn,2018-02-22,,,,
 q:caiso:1419,queue_request,caiso:1419,,CAMINO SOLAR,CA,06029,battery_storage;solar,58.28,2017-05-01,active,,,,,
 q:caiso:1420,queue_request,caiso:1420,,CANELLA 2 SOLAR FARM,CA,06029,battery_storage;solar,400,2017-05-01,withdrawn,2018-04-16,,,,
-q:caiso:1421,queue_request,caiso:1421,,JAWBONE WIND ENERGY PROJECT,CA,06029,wind,37.4,2017-05-01,withdrawn,2019-07-08,,,,
+q:caiso:1421,queue_request,caiso:1421,,JAWBONE WIND ENERGY PROJECT,CA,06029,wind,37.4,2017-05-01,withdrawn,2019-07-08,,,con_aeefaf09ec,needs_review
 q:caiso:1422,queue_request,caiso:1422,,LONGSPUR 10,CA,06029,solar,263.84,2017-05-01,withdrawn,2017-07-14,,,,
 q:caiso:1424,queue_request,caiso:1424,,EDSAN 2,CA,06029,battery_storage;solar,553,2017-05-01,operational,,2023-11-10,,,
 q:caiso:1426,queue_request,caiso:1426,,VISION WIND,CA,06029,wind,280.5,2017-05-01,withdrawn,2019-10-31,,,,
@@ -6618,7 +6617,6 @@ q:pjm:v4-003,queue_request,pjm:v4-003,,,DE,10003,battery_storage,14,2009-11-09,w
 q:pjm:w3-086,queue_request,pjm:w3-086,,,DE,10003,solar,10,2010-10-18,withdrawn,2011-08-16,,,,
 c:con_0f3c1beb52,contested_only,,,Frankford Solar,DE,10005,solar,,2023-01,,,,,con_0f3c1beb52,blocked_unverified
 c:con_0fec93e3ad,contested_only,,,Skipjack Wind Farm Interconnection Facility in Fenwick State Park,DE,10005,wind,,2019-10-03,,,,,con_0fec93e3ad,blocked_confirmed
-c:con_540a4e1574,contested_only,,,US Wind Substation Project,DE,10005,wind,250+,2024-06-26,,,,,con_540a4e1574,pending
 eia:57176:operating,plant,,57176,University of Delaware Wind Turbine,DE,10005,wind,2,,operating,,,2010,con_074d1ff07c,advanced_confirmed
 eia:57772:operating,plant,,57772,Perdue Bridgeville Photovoltaic,DE,10005,solar,1.3,,operating,,,2011,,
 eia:58473:operating,plant,,58473,Bruce A Henry Solar Farm,DE,10005,solar,4,,operating,,,2013,,
@@ -6640,7 +6638,7 @@ eia:70573:operating,plant,,70573,SU165,DE,10005,solar,2.1,,operating,,,2025,,
 q:pjm:aa2-160,queue_request,pjm:aa2-160,,,DE,10005,solar,20,2015-04-30,withdrawn,2015-05-18,,,,
 q:pjm:aa2-176,queue_request,pjm:aa2-176,,,DE,10005,solar,80,2015-04-30,withdrawn,2015-05-21,,,,
 q:pjm:ab1-056,queue_request,pjm:ab1-056,,Maryland Offshore Wind Energy Project (MOWEP),DE,10005,wind,247.8,2015-08-31,suspended,,,,,
-q:pjm:ab1-057,queue_request,pjm:ab1-057,,,DE,10005,wind,251.8,2015-08-31,withdrawn,2018-08-16,,,,
+q:pjm:ab1-057,queue_request,pjm:ab1-057,,,DE,10005,wind,251.8,2015-08-31,withdrawn,2018-08-16,,,con_540a4e1574,pending
 q:pjm:ab1-137,queue_request,pjm:ab1-137,,Millsboro Solar,DE,10005,solar,6,2015-10-30,withdrawn,2020-12-07,,,,
 q:pjm:ab2-130,queue_request,pjm:ab2-130,,,DE,10005,solar,85,2016-04-29,withdrawn,2021-02-19,,,,
 q:pjm:ab2-187,queue_request,pjm:ab2-187,,,DE,10005,solar,80,2016-04-29,withdrawn,2016-05-20,,,,
@@ -11174,7 +11172,6 @@ q:pjm:o50,queue_request,pjm:o50,,Minonk Wind Farm,IL,17203,wind,200,2005-07-26,o
 q:pjm:o73,queue_request,pjm:o73,,,IL,17203,wind,100,2005-07-31,withdrawn,2011-11-15,,,,
 q:pjm:u1-011,queue_request,pjm:u1-011,,,IL,17203,wind,20,2008-02-07,withdrawn,2008-12-15,,,,
 q:pjm:w3-052,queue_request,pjm:w3-052,,,IL,17203,wind,200,2010-08-31,withdrawn,2012-01-31,,,,
-c:con_bbc7eb8124,contested_only,,,Mammoth Solar Project,IN,,solar,1300,,,,,,con_bbc7eb8124,needs_review
 q:pjm:ag1-225,queue_request,pjm:ag1-225,,,IN,18001,solar,346,2020-09-24,withdrawn,2024-06-21,,,,
 q:pjm:ag1-232,queue_request,pjm:ag1-232,,Magley Solar Energy Center,IN,18001,solar,135,2020-09-25,active,,,,,
 q:pjm:r03,queue_request,pjm:r03,,,IN,18001,wind,130,2006-08-25,withdrawn,2013-02-05,,,,
@@ -11849,11 +11846,11 @@ q:miso:j3119,queue_request,miso:j3119,,,IN,18131,battery_storage;solar,350,2022-
 q:miso:j3257,queue_request,miso:j3257,,,IN,18131,solar,190,2024-04-18,withdrawn,2025-09-30,,,,
 q:miso:j883,queue_request,miso:j883,,,IN,18131,wind,80,2017-06-16,withdrawn,2020-12-04,,,,
 q:pjm:ad2-132,queue_request,pjm:ad2-132,,,IN,18131,wind,200,2018-03-23,withdrawn,2019-01-10,,,,
-q:pjm:af2-132,queue_request,pjm:af2-132,,Mammoth Central Energy Center,IN,18131,solar,300,2020-03-04,active,,,,,
-q:pjm:af2-133,queue_request,pjm:af2-133,,Mammoth South Energy Center,IN,18131,solar,300,2020-03-04,active,,,,,
+q:pjm:af2-132,queue_request,pjm:af2-132,,Mammoth Central Energy Center,IN,18131,solar,300,2020-03-04,active,,,,con_bbc7eb8124,needs_review
+q:pjm:af2-133,queue_request,pjm:af2-133,,Mammoth South Energy Center,IN,18131,solar,300,2020-03-04,active,,,,con_bbc7eb8124,needs_review
 q:pjm:af2-190,queue_request,pjm:af2-190,,,IN,18131,solar,260,2020-03-22,withdrawn,2020-09-10,,,,
 q:pjm:af2-205,queue_request,pjm:af2-205,,Moss Creek Solar,IN,18131,solar,200,2020-03-25,active,,,,con_3599cbabed,pending
-q:pjm:ag1-302,queue_request,pjm:ag1-302,,Mammoth Central II Energy Center,IN,18131,solar,300,2020-09-29,active,,,,,
+q:pjm:ag1-302,queue_request,pjm:ag1-302,,Mammoth Central II Energy Center,IN,18131,solar,300,2020-09-29,active,,,,con_bbc7eb8124,needs_review
 q:pjm:ag1-349,queue_request,pjm:ag1-349,,Mayapple Solar,IN,18131,solar,260,2020-09-30,active,,,,,
 q:pjm:ah1-302,queue_request,pjm:ah1-302,,,IN,18131,battery_storage,75,2025-02-25,active,,,,,
 q:pjm:ah1-482,queue_request,pjm:ah1-482,,,IN,18131,battery_storage,78,2025-02-25,active,,,,,
@@ -11973,8 +11970,8 @@ q:miso:j2847,queue_request,miso:j2847,,,IN,18149,solar,180,2022-09-15,active,,,,
 q:miso:j2959,queue_request,miso:j2959,,,IN,18149,battery_storage;solar,200,2022-09-15,withdrawn,2025-10-27,,,,
 q:miso:j3196,queue_request,miso:j3196,,,IN,18149,solar,100,2022-09-15,withdrawn,2023-02-27,,,,
 q:miso:j3207,queue_request,miso:j3207,,,IN,18149,solar,100,2022-03-10,active,,,,,
-q:pjm:af1-215,queue_request,pjm:af1-215,,Mammoth North Solar Project,IN,18149,solar,300,2019-09-28,operational,,2024-11-08,,,
-q:pjm:af2-134,queue_request,pjm:af2-134,,Mammoth North Solar Project,IN,18149,solar,100,2020-03-07,operational,,2024-10-21,,,
+q:pjm:af1-215,queue_request,pjm:af1-215,,Mammoth North Solar Project,IN,18149,solar,300,2019-09-28,operational,,2024-11-08,,con_bbc7eb8124,needs_review
+q:pjm:af2-134,queue_request,pjm:af2-134,,Mammoth North Solar Project,IN,18149,solar,100,2020-03-07,operational,,2024-10-21,,con_bbc7eb8124,needs_review
 q:pjm:ag2-245,queue_request,pjm:ag2-245,,,IN,18149,solar,210,2025-03-04,active,,,,,
 eia:60410:operating,plant,,60410,"Sullivan Solar, LLC",IN,18153,solar,5.2,,operating,,,2016,,
 eia:68429:operating,plant,,68429,Fairbanks Solar Project,IN,18153,solar,250,,operating,,,2025,,
@@ -12304,11 +12301,10 @@ eia:68716:operating,plant,,68716,Solomon-DS&O,KS,20041,solar,1,,operating,,,2023
 q:spp:gen-2015-069,queue_request,spp:gen-2015-069,,,KS,20041,wind,300,2015-09-21,operational,,2018-12-17,,,
 q:spp:gen-2017-120,queue_request,spp:gen-2017-120,,,KS,20041,wind,260,2017-11-17,active,,,,,
 q:spp:gen-2018-013,queue_request,spp:gen-2018-013,,,KS,20041,wind,74.1,2018-04-27,active,,,,,
-c:con_11f2b2ffd3,contested_only,,,Kansas Sky Energy Center Solar Project,KS,20045,solar,159,2023-04-11,,,,,con_11f2b2ffd3,pending
 eia:66884:operating,plant,,66884,FreeState Stull Solar I,KS,20045,solar,1.3,,operating,,,2023,,
 q:spp:gen-2013-043,queue_request,spp:gen-2013-043,,,KS,20045,wind,100,2013-12-20,withdrawn,2014-02-11,,,,
 q:spp:gen-2014-050,queue_request,spp:gen-2014-050,,,KS,20045,wind,100,2014-09-29,withdrawn,2015-03-02,,,,
-q:spp:gen-2021-101,queue_request,spp:gen-2021-101,,,KS,20045,solar,159,2021-05-25,active,,,,,
+q:spp:gen-2021-101,queue_request,spp:gen-2021-101,,,KS,20045,solar,159,2021-05-25,active,,,,con_11f2b2ffd3,pending
 q:spp:gen-2021-102,queue_request,spp:gen-2021-102,,,KS,20045,battery_storage,80,2021-05-25,withdrawn,2023-07-17,2025-09-01,,,
 q:spp:gen-2023-190,queue_request,spp:gen-2023-190,,,KS,20045,battery_storage,100,2023-10-02,withdrawn,2023-11-14,,,,
 q:spp:eras-2025-019,queue_request,spp:eras-2025-019,,,KS,20047,solar,80,2025-10-02,active,,,,,
@@ -27729,11 +27725,10 @@ q:spp:gen-2024-131,queue_request,spp:gen-2024-131,,,OK,40143,wind,1100,2025-03-0
 q:spp:gen-2024-171,queue_request,spp:gen-2024-171,,,OK,40143,battery_storage,250,2025-03-01,active,,,,,
 q:spp:gen-2024-270,queue_request,spp:gen-2024-270,,,OK,40143,solar,250,2025-03-01,withdrawn,2025-09-18,,,,
 q:spp:gen-2024-318,queue_request,spp:gen-2024-318,,,OK,40143,battery_storage,199,2025-03-01,active,,,,,
-c:con_c976efa396,contested_only,,,Perisca Solar,OK,40145,solar,241,,,,,,con_c976efa396,blocked_unverified
 q:spp:gen-2017-122,queue_request,spp:gen-2017-122,,,OK,40145,wind,234,2017-11-20,withdrawn,2018-12-27,,,,
 q:spp:gen-2017-129,queue_request,spp:gen-2017-129,,,OK,40145,wind,222,2017-11-21,withdrawn,2018-12-27,,,,
 q:spp:gen-2017-140,queue_request,spp:gen-2017-140,,,OK,40145,solar,160,2017-11-22,active,,,,,
-q:spp:gen-2017-141,queue_request,spp:gen-2017-141,,,OK,40145,solar,241.7,2017-11-22,active,,,,,
+q:spp:gen-2017-141,queue_request,spp:gen-2017-141,,,OK,40145,solar,241.7,2017-11-22,active,,,,con_c976efa396,blocked_unverified
 q:spp:gen-2017-143,queue_request,spp:gen-2017-143,,,OK,40145,wind,227,2017-11-22,withdrawn,2018-12-27,,,,
 q:spp:gen-2017-170,queue_request,spp:gen-2017-170,,,OK,40145,battery_storage,52,2017-11-29,withdrawn,2018-12-27,,,,
 q:spp:gen-2017-180,queue_request,spp:gen-2017-180,,,OK,40145,solar,250,2017-11-29,withdrawn,2018-12-27,,,,
@@ -29210,11 +29205,11 @@ q:pge:24-255,queue_request,pge:24-255,,,OR,41071,battery_storage,200,2024-05-24,
 eia:70597:under_construction,plant,,70597,Abes Run Solar,PA,25005,solar,20,,under_construction,,,2026,,
 eia:69666:operating,plant,,69666,FR_Williamsport LLC,PA,42001,solar,20,,operating,,,2026,,
 q:pjm:ab2-071,queue_request,pjm:ab2-071,,,PA,42001,solar,100,2016-03-31,withdrawn,2017-05-31,,,,
-q:pjm:ac1-048,queue_request,pjm:ac1-048,,Brookview Solar I,PA,42001,solar,35,2016-08-31,withdrawn,2023-12-11,,,,
-q:pjm:ac2-053,queue_request,pjm:ac2-053,,Brookview Solar I,PA,42001,solar,20,2017-02-15,withdrawn,2023-12-11,,,,
+q:pjm:ac1-048,queue_request,pjm:ac1-048,,Brookview Solar I,PA,42001,solar,35,2016-08-31,withdrawn,2023-12-11,,,con_3ff7839c1e,blocked_confirmed
+q:pjm:ac2-053,queue_request,pjm:ac2-053,,Brookview Solar I,PA,42001,solar,20,2017-02-15,withdrawn,2023-12-11,,,con_3ff7839c1e,blocked_confirmed
 q:pjm:ad1-020,queue_request,pjm:ad1-020,,Adams Solar LLC,PA,42001,solar,80,2017-06-09,operational,,2024-03-21,,,
 q:pjm:ad2-061,queue_request,pjm:ad2-061,,,PA,42001,solar,7.4,2018-02-23,withdrawn,2018-04-25,,,,
-q:pjm:ae1-006,queue_request,pjm:ae1-006,,Brookview Solar I,PA,42001,solar,20,2018-04-23,withdrawn,2023-12-11,,,,
+q:pjm:ae1-006,queue_request,pjm:ae1-006,,Brookview Solar I,PA,42001,solar,20,2018-04-23,withdrawn,2023-12-11,,,con_3ff7839c1e,blocked_confirmed
 q:pjm:ae1-131,queue_request,pjm:ae1-131,,,PA,42001,solar,65,2018-09-20,withdrawn,2021-06-11,,,,
 q:pjm:ae1-138,queue_request,pjm:ae1-138,,,PA,42001,solar,22,2018-09-24,withdrawn,2022-03-30,,,,
 q:pjm:ae1-139,queue_request,pjm:ae1-139,,,PA,42001,solar,65,2018-09-24,withdrawn,2022-03-29,,,,
@@ -29976,7 +29971,6 @@ q:pjm:r53,queue_request,pjm:r53,,,PA,42069,wind,60,2006-12-08,withdrawn,2009-02-
 q:pjm:x2-034,queue_request,pjm:x2-034,,,PA,42069,solar,0.032,2011-06-03,withdrawn,2012-01-18,,,,
 q:pjm:z1-098,queue_request,pjm:z1-098,,Valley View Flywheel Station,PA,42069,battery_storage,20,2013-10-31,withdrawn,2015-11-06,,,,
 c:con_06d992079f,contested_only,,,Brookfield Solar Energy Center,PA,42071,solar,75,2019-11-12,,,,,con_06d992079f,blocked_confirmed
-c:con_3ff7839c1e,contested_only,,,Brookview Solar 1,PA,42071,solar,,2019-11-12,,,,,con_3ff7839c1e,blocked_confirmed
 eia:58443:operating,plant,,58443,Martin Limestone Solar Array,PA,42071,solar,1,,operating,,,2012,,
 eia:60985:operating,plant,,60985,Elizabethtown Solar,PA,42071,solar,2,,operating,,,2016,,
 eia:62686:operating,plant,,62686,"TPE Pennsylvania Solar 1, LLC",PA,42071,solar,3.6,,operating,,,2019,,
