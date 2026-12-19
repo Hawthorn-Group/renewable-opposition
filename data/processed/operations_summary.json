@@ -71,10 +71,10 @@
   "outcomes": {
    "rows": 314,
    "by_tier": {
-    "blocked_unverified": 88,
-    "advanced_unverified": 21,
     "needs_review": 24,
-    "pending": 181
+    "pending": 181,
+    "blocked_unverified": 88,
+    "advanced_unverified": 21
    },
    "overdue": 120,
    "with_decision_language": 8,
