@@ -1,26 +1,26 @@
 {
   "registered": "2026-12-09",
   "counts": {
-    "projects": 55,
-    "events": 50,
+    "projects": 69,
+    "events": 64,
     "censored": 5,
-    "blocked": 19,
-    "advanced": 31,
+    "blocked": 27,
+    "advanced": 37,
     "left_out": {
-      "no_announcement": 459,
-      "decided_no_usable_date": 3,
-      "no_activity_after_announcement": 62
+      "no_announcement": 437,
+      "decided_no_usable_date": 5,
+      "no_activity_after_announcement": 88
     }
   },
-  "km_median_days": 2450,
-  "km_median_low": 2165,
-  "km_median_high": 2830,
-  "naive_median_days": 2375,
-  "median_blocked_days": 2175,
-  "median_advanced_days": 2528,
+  "km_median_days": 2300,
+  "km_median_low": 2049,
+  "km_median_high": 2647,
+  "naive_median_days": 2278,
+  "median_blocked_days": 2165,
+  "median_advanced_days": 2468,
   "logrank": {
-    "chi2": 0.09,
-    "p": 0.7645
+    "chi2": 0.076,
+    "p": 0.783
   },
   "cox": {
     "fit": true,
@@ -33,34 +33,34 @@
     "per": "one standard deviation",
     "hazard_ratios": {
       "tech_wind": {
-        "hazard_ratio": 0.83,
-        "low": 0.632,
-        "high": 1.091
+        "hazard_ratio": 0.786,
+        "low": 0.616,
+        "high": 1.004
       },
       "tech_storage": {
-        "hazard_ratio": 1.151,
-        "low": 0.844,
-        "high": 1.57
+        "hazard_ratio": 1.089,
+        "low": 0.831,
+        "high": 1.428
       },
       "log_queue_capacity_mw": {
-        "hazard_ratio": 0.962,
-        "low": 0.763,
-        "high": 1.212
+        "hazard_ratio": 1.02,
+        "low": 0.832,
+        "high": 1.251
       },
       "log_pop_density": {
-        "hazard_ratio": 0.892,
-        "low": 0.67,
-        "high": 1.187
+        "hazard_ratio": 0.8,
+        "low": 0.606,
+        "high": 1.057
       }
     },
     "cv_concordance": {
-      "median": 0.527,
+      "median": 0.5,
       "folds": [
-        0.75,
-        0.512,
-        0.436,
-        0.622,
-        0.527
+        0.604,
+        0.621,
+        0.446,
+        0.407,
+        0.5
       ]
     }
   }

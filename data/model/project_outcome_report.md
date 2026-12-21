@@ -2,11 +2,11 @@
 
 Which recorded traits of past contested projects go with a confirmed block rather than a confirmed advance. This is an association on decided cases. It is not a forecast for any project, it says nothing about cause, and it is never multiplied into a cost. Registration: `config/project_outcome_registration.json` (registered 2026-12-08).
 
-- Projects: 197 decided (99 blocked, 98 advanced).
-- AUC over 50 folds (5-fold, 10 repeats): p10 0.447, median 0.560, p90 0.638.
-- AUC with whole states held out: 0.525.
-- Out-of-fold Brier skill against the base rate: -0.037; ECE (5 bins): 0.103.
-- Gate (data-centers' outcome model floors): **HOLD** (median AUC 0.560 < 0.7; Brier skill -0.037 < 0.05; ECE 0.103 > 0.1).
+- Projects: 241 decided (136 blocked, 105 advanced).
+- AUC over 50 folds (5-fold, 10 repeats): p10 0.518, median 0.585, p90 0.659.
+- AUC with whole states held out: 0.588.
+- Out-of-fold Brier skill against the base rate: -0.005; ECE (5 bins): 0.047.
+- Gate (data-centers' outcome model floors): **HOLD** (median AUC 0.585 < 0.7; Brier skill -0.005 < 0.05).
 
 ## Inputs, by size of association
 
@@ -14,17 +14,17 @@ Coefficients are on standardized inputs; a positive one goes with a block. Same-
 
 | Input | Median coefficient | p10 to p90 | Same-sign share |
 |---|---|---|---|
-| `capacity_missing` | +0.379 | +0.264 to +0.490 | 1.00 |
-| `tech_storage` | -0.276 | -0.374 to -0.151 | 1.00 |
-| `named_group` | -0.246 | -0.339 to -0.184 | 1.00 |
-| `log_capacity_mw` | +0.206 | +0.076 to +0.305 | 1.00 |
-| `tech_solar` | +0.140 | -0.067 to +0.297 | 0.84 |
-| `log_pop_density` | +0.079 | -0.074 to +0.175 | 0.80 |
-| `log_median_hh_income` | -0.062 | -0.205 to +0.053 | 0.78 |
-| `tech_wind` | +0.013 | -0.239 to +0.158 | 0.54 |
-| `pct_bachelors_plus` | +0.009 | -0.126 to +0.206 | 0.54 |
-| `event_year` | +0.005 | -0.094 to +0.112 | 0.54 |
-| `dem_share_2p_2020` | +0.003 | -0.165 to +0.157 | 0.50 |
+| `capacity_missing` | +0.411 | +0.318 to +0.508 | 1.00 |
+| `named_group` | -0.311 | -0.398 to -0.227 | 1.00 |
+| `tech_storage` | -0.277 | -0.380 to -0.181 | 1.00 |
+| `log_capacity_mw` | +0.246 | +0.153 to +0.326 | 1.00 |
+| `tech_solar` | +0.236 | +0.060 to +0.349 | 0.94 |
+| `tech_wind` | +0.206 | -0.009 to +0.352 | 0.88 |
+| `log_pop_density` | +0.100 | -0.025 to +0.218 | 0.84 |
+| `pct_bachelors_plus` | +0.075 | -0.042 to +0.274 | 0.76 |
+| `log_median_hh_income` | -0.044 | -0.189 to +0.057 | 0.74 |
+| `event_year` | -0.026 | -0.131 to +0.102 | 0.62 |
+| `dem_share_2p_2020` | -0.015 | -0.186 to +0.085 | 0.58 |
 
 ## Limits
 
