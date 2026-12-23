@@ -72,8 +72,9 @@ SAME_STAGE = {"operating": {"operational"}, "planned": {"active", "suspended"},
               "under_construction": {"active", "suspended", "operational"}, "canceled_or_postponed": {"withdrawn"}}
 
 
-def plant_links(plants: list[dict], requests: list[dict]) -> dict[str, str]:
-    """EIA plant id -> the queue request that stands for it: the same county
+def plant_links(plants: list[dict], requests: list[dict]) -> dict[tuple[str, str], str]:
+    """EIA plant row (plant id, status) -> the queue request that stands for
+    it. A plant has one row per status, and a request stands for one row: the same county
     and technology, a size within 20%, a matching stage (SAME_STAGE), and for
     an operating plant operating years within one. Each request is used once,
     largest plants first."""
@@ -94,7 +95,7 @@ def plant_links(plants: list[dict], requests: list[dict]) -> dict[str, str]:
                 continue
             if fm.capacity_agrees(p["capacity_mw"], r["capacity_mw"]):
                 used.add(r["queue_project_id"])
-                out[p["plant_id"]] = r["queue_project_id"]
+                out[p["plant_id"], p["status"]] = r["queue_project_id"]
                 break
     return out
 
@@ -112,6 +113,14 @@ def build(requests, plants, projects, matches, facility_matches, dates) -> list[
             for fid in f["facility_ids"].split(";"):
                 if fid.startswith("eia:"):
                     plant_owner.setdefault(fid.split(":")[1], f["id"])
+    eia = [p for p in plants if p["source"] == "eia860m" and p["county_fips"]
+           and fm.techs(p["technology"]) & {"solar", "wind", "battery_storage"}]
+    linked = plant_links(eia, requests)
+    # The request that stands for a contested plant carries its mark, so the
+    # project is one row, not a contested plant and an unmarked request.
+    for (pid, _status), q in linked.items():
+        if pid in plant_owner:
+            req_owner.setdefault(q, plant_owner[pid])
     rows = []
     for r in requests:
         if not r["county_fips"]:
@@ -123,13 +132,11 @@ def build(requests, plants, projects, matches, facility_matches, dates) -> list[
                      "proposed_date": r["request_date"], "status": r["status"], "withdrawn_date": r["withdrawn_date"],
                      "operational_date": r["operational_date"], "contested_id": cid,
                      "contested_outcome": outcome.get(cid, "")})
-    eia = [p for p in plants if p["source"] == "eia860m" and p["county_fips"]
-           and fm.techs(p["technology"]) & {"solar", "wind", "battery_storage"}]
-    linked = plant_links(eia, requests)
     for p in eia:
-        if p["plant_id"] in linked and p["plant_id"] not in plant_owner:
-            continue
         cid = plant_owner.get(p["plant_id"], "")
+        q = linked.get((p["plant_id"], p["status"]))
+        if q and (not cid or req_owner.get(q) == cid):
+            continue
         rows.append({"universe_id": f"eia:{p['plant_id']}:{p['status']}", "kind": "plant",
                      "eia_plant_id": p["plant_id"], "name": p["name"], "state": p["state"],
                      "county_fips": p["county_fips"], "technology": p["technology"], "capacity_mw": p["capacity_mw"],
@@ -164,7 +171,7 @@ def report(rows: list[dict], projects: list[dict]) -> str:
         "Written by `scripts/project_universe.py`. Do not edit by hand. Method: `docs/project_universe.md`.",
         "",
         f"- Rows: {len(rows)} ({', '.join(f'{k} {v}' for k, v in sorted(kinds.items()))}).",
-        f"- Contested projects matched to the interconnection queue (strong match): {pct(len(in_queue))}.",
+        f"- Contested projects with an interconnection request (a strong match, or the request that stands for their EIA plant): {pct(len(in_queue))}.",
         f"- Contested projects matched to an EIA plant only: {pct(len(in_plant))}.",
         f"- Contested projects matched to neither (their own row): {pct(kinds['contested_only'])}.",
         f"- Rows with a proposal date: {sum(1 for r in rows if r['proposed_date'])}.",

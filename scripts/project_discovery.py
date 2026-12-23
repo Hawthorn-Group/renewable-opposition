@@ -80,7 +80,17 @@ def tokens(name: str, stop: set[str]) -> set[str]:
 
 
 def county_name(state: str, fips: str) -> str:
+    """The county name the build looks up to place the row. The boundary file
+    gives bare names, so an independent city (county code 510 and up) is named
+    "X city", or it would read as the county of the same name beside it, and
+    Connecticut's 2024 units are planning regions, not counties."""
     n = geo.name(fips)
+    if n and fips[2:] >= "510" and not n.lower().endswith(" city"):
+        return f"{n} city"
+    if n and fips[:2] == "09":
+        return f"{n} Planning Region"
+    if fips == "11001":
+        return n
     if not n or n.lower().endswith((" city", " county", " parish", " borough", " area", " municipality")):
         return n
     return f"{n} {COUNTY_WORD.get(state, 'County')}"

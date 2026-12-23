@@ -16,7 +16,7 @@ A queue request stands for a plant when both lie in the same county, share a tec
 
 ## Marking the contested projects
 
-A contested project marks the requests of its strong queue match (`data/reference/queue_matches.csv`), or else the EIA plant of its strong plant match (`data/review/facility_matches.csv`). A contested project matched to neither keeps a row of its own.
+A contested project marks the requests of its strong queue match (`data/reference/queue_matches.csv`), or else the EIA plant of its strong plant match (`data/review/facility_matches.csv`). When a queue request stands for that plant, the request carries the mark instead, and the plant has no row. A contested project matched to neither keeps a row of its own.
 
 Two thirds of the queue's requests carry no project name, and the matcher never matched an unnamed request before 2026-12-18. Now, when no named request matches a project, up to three unnamed requests in its county that share its technology and agree on its size become possible matches (`unnamed_candidates_max` in `config/queue_matches.json`). An unnamed request is never a strong match by itself: a queue-match-reader and a blind-reviewer settle each one in a document (`docs/VERIFICATION_ROUTINE.md`, section 5e), and only an agreed reading makes it strong.
 
