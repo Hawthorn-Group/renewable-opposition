@@ -265,7 +265,9 @@ def build_entity(entity: str, filename: str, fips_lookup: dict[str, str] | None 
     if ended is not None and ENDED_SEED.exists():
         extra = [normalize_row(r) for r in read_csv(ENDED_SEED)]
         errors += validate(entity, ENDED_SEED.name, extra)
-        rows += extra
+        # An ended row never stands in for an instrument the seed still carries.
+        live = {classify.instrument_id(entity, r) for r in rows}
+        rows += [r for r in extra if classify.instrument_id(entity, r) not in live]
     seen: dict[str, int] = {}
     for i, row in enumerate(rows, start=2):
         # A promoted review-queue row keeps the id it was first published
@@ -279,10 +281,6 @@ def build_entity(entity: str, filename: str, fips_lookup: dict[str, str] | None 
         if row.get("source_url"):
             row["source_id"] = source_id_for(row["source_url"])
         classify.stamp(entity, row)
-    if ended is not None:
-        # An ended row never stands in for an instrument still published.
-        live = {r.get("instrument_id") for r in rows if not r.get("ended_status")}
-        rows = [r for r in rows if not (r.get("ended_status") and r.get("instrument_id") in live)]
     # Reviewer evidence, then re-derive: a resolution changes the outcome or
     # adds a primary source, which changes evidence_level.
     if entity == "contested_projects":
@@ -290,7 +288,13 @@ def build_entity(entity: str, filename: str, fips_lookup: dict[str, str] | None 
     elif entity == "restrictions":
         retired = resolutions.retired_instruments() | resolutions.duplicate_nrel_instruments()
         errors += resolutions.apply_restriction_sources(rows, retired=retired)
+        ended_as = {id(r): r.get("status") for r in rows if r.get("ended_status")}
         errors += resolutions.apply_status_resolutions(rows, retired=retired)
+        for r in rows:
+            # An older reading that found the instrument in force does not
+            # bring back one its source has since recorded as ended.
+            if id(r) in ended_as and r.get("status") not in resolutions.NOT_IN_FORCE:
+                r["status"] = ended_as[id(r)]
         errors += resolutions.apply_date_resolutions(rows, retired=retired)
     for row in rows:
         classify.stamp(entity, row)
