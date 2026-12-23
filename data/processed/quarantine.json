@@ -147,7 +147,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-11-12 is before 2026-12-21 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-11-12 is before 2026-12-23 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -226,7 +226,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-11-12 is before 2026-12-21 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-11-12 is before 2026-12-23 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -305,7 +305,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-11-18 is before 2026-12-21 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-11-18 is before 2026-12-23 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -384,7 +384,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-11-18 is before 2026-12-21 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-11-18 is before 2026-12-23 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -609,7 +609,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-11-30 is before 2026-12-21 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-11-30 is before 2026-12-23 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -664,7 +664,7 @@
     "ends_on_basis": "",
     "extensions": "0",
     "last_extended_on": "",
-    "months_in_force": "4.9",
+    "months_in_force": "5.0",
     "drafting": "",
     "drafting_note": "",
     "evidence_level": "compiled_record",
@@ -736,7 +736,7 @@
     "ends_on_basis": "",
     "extensions": "0",
     "last_extended_on": "",
-    "months_in_force": "4.9",
+    "months_in_force": "5.0",
     "drafting": "",
     "drafting_note": "",
     "evidence_level": "compiled_record",
@@ -1025,7 +1025,7 @@
     "ends_on_basis": "record",
     "extensions": "3",
     "last_extended_on": "2027-04-09",
-    "months_in_force": "6.1",
+    "months_in_force": "6.2",
     "drafting": "active",
     "drafting_note": "Rules: the planning department and the Metropolitan Area Planning Commission were directed by Resolution 120-2026 to review the Large-Scale SECS provisions, and the 2026-12-02 agenda staff report (file 26-1123) says staff are actively worki",
     "evidence_level": "compiled_record",
@@ -1101,7 +1101,7 @@
     "ends_on_basis": "text",
     "extensions": "0",
     "last_extended_on": "",
-    "months_in_force": "5.2",
+    "months_in_force": "5.3",
     "drafting": "",
     "drafting_note": "",
     "evidence_level": "compiled_record",
@@ -1416,7 +1416,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-11-25 is before 2026-12-21 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-11-25 is before 2026-12-23 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -1471,7 +1471,7 @@
     "ends_on_basis": "term",
     "extensions": "0",
     "last_extended_on": "",
-    "months_in_force": "5.2",
+    "months_in_force": "5.3",
     "drafting": "",
     "drafting_note": "",
     "evidence_level": "compiled_record",
@@ -1543,7 +1543,7 @@
     "ends_on_basis": "term",
     "extensions": "0",
     "last_extended_on": "",
-    "months_in_force": "5.2",
+    "months_in_force": "5.3",
     "drafting": "",
     "drafting_note": "",
     "evidence_level": "compiled_record",
@@ -1615,7 +1615,7 @@
     "ends_on_basis": "term",
     "extensions": "0",
     "last_extended_on": "",
-    "months_in_force": "5.2",
+    "months_in_force": "5.3",
     "drafting": "",
     "drafting_note": "",
     "evidence_level": "compiled_record",
@@ -1760,7 +1760,7 @@
     "ends_on_basis": "record",
     "extensions": "1",
     "last_extended_on": "",
-    "months_in_force": "12.6",
+    "months_in_force": "12.7",
     "drafting": "",
     "drafting_note": "",
     "evidence_level": "compiled_flagged",
@@ -1833,7 +1833,7 @@
     "ends_on_basis": "record",
     "extensions": "1",
     "last_extended_on": "",
-    "months_in_force": "12.6",
+    "months_in_force": "12.7",
     "drafting": "",
     "drafting_note": "",
     "evidence_level": "compiled_flagged",
@@ -2806,7 +2806,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-07-31 is before 2026-12-21 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-07-31 is before 2026-12-23 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -3980,7 +3980,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-11-05 is before 2026-12-21 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-11-05 is before 2026-12-23 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -4278,7 +4278,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-10-25 is before 2026-12-21 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-10-25 is before 2026-12-23 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -4357,7 +4357,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-11-27 is before 2026-12-21 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-11-27 is before 2026-12-23 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },

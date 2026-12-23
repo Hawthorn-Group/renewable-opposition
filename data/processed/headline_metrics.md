@@ -18,8 +18,8 @@ however many technologies it covers. Quote these, not row counts.
 | Verification: verified | 293 | 13 |
 | Verification: located | 0 | 0 |
 | Verification: unverified | 2826 | 62 |
-| Currency: in_force | 904 | 60 |
-| Currency: lapsed_unconfirmed | 30 | 7 |
+| Currency: in_force | 903 | 60 |
+| Currency: lapsed_unconfirmed | 31 | 7 |
 | Currency: pending | 7 | 8 |
 | Currency: unknown | 2178 | 0 |
 

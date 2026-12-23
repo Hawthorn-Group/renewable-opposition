@@ -1,5 +1,5 @@
 {"columns":["file","name","kind","rows","bytes"],"rows":[
-["parquet/build_info.parquet","build_info","table",14,2983],
+["parquet/build_info.parquet","build_info","table",14,2982],
 ["parquet/case_project.parquet","case_project","table",40,1654],
 ["parquet/contested_project.parquet","contested_project","table",599,191534],
 ["parquet/county.parquet","county","table",3222,17953],
@@ -20,7 +20,7 @@
 ["parquet/restriction.parquet","restriction","table",3364,334694],
 ["parquet/restriction_instrument.parquet","restriction_instrument","table",3194,91250],
 ["parquet/siting_standard.parquet","siting_standard","table",23778,571159],
-["parquet/source_document.parquet","source_document","table",116,17818],
+["parquet/source_document.parquet","source_document","table",116,18024],
 ["parquet/state.parquet","state","table",52,1123],
 ["parquet/state_policy.parquet","state_policy","table",123,28013],
 ["parquet/v_county_coverage_totals.parquet","v_county_coverage_totals","view",1,1237],

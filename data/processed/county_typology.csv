@@ -1234,7 +1234,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 25027,MA,Worcester,yes,severe_rules_in_force,35,1,1,0,1,34,1,solar,,1,0,0,1,34,,9,9,hybrid,yes,867788,574.44
 26001,MI,Alcona,yes,rules_in_force,6,1,0,0,0,5,0,solar;wind,,0,0,0,0,5,,3,1,hybrid,yes,10397,15.41
 26003,MI,Alger,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,4,2,hybrid,yes,8762,9.58
-26005,MI,Allegan,yes,moratorium_in_force,8,4,4,1,0,4,0,solar;wind;battery_storage,2026,0,0,0,0,5,,5,3,hybrid,yes,121456,147.17
+26005,MI,Allegan,yes,severe_rules_in_force,8,3,3,0,0,5,0,solar;wind,2026,0,0,0,0,5,,5,3,hybrid,yes,121456,147.17
 26007,MI,Alpena,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,3,2,hybrid,yes,28880,50.5
 26009,MI,Antrim,yes,restrictions_status_unknown,2,0,0,0,0,2,0,,,0,0,0,0,2,,4,1,hybrid,yes,24127,50.72
 26011,MI,Arenac,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,4,4,hybrid,yes,15077,41.51
