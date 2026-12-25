@@ -1,1 +1,3 @@
 run_date,lane,branch,note
+2026-12-23,county-sweep,claude/rotation-2026-12-23,"8 counties examined (CT, VT, 3 HI, 3 WY); all leads only, no restriction or negative check drafted"
+2026-12-23,lead-triage,claude/rotation-2026-12-23,"30 oldest leads read: 10 confirmed after a blind second reading, 8 held awaiting review, 11 duplicates and 1 off topic rejected"
