@@ -123,7 +123,6 @@ county_fips,state,county,trigger_instrument_id,trigger_jurisdiction,trigger_stat
 53067,WA,Thurston,mn:wa-puyallup-2026,Puyallup,WA,moratorium,active,2026-06,battery_storage,"""Thurston County"" Washington moratorium OR ordinance solar OR wind OR ""battery storage"""
 53045,WA,Mason,mn:wa-puyallup-2026,Puyallup,WA,moratorium,active,2026-06,battery_storage,"""Mason County"" Washington moratorium OR ordinance solar OR wind OR ""battery storage"""
 53041,WA,Lewis,mn:wa-puyallup-2026,Puyallup,WA,moratorium,active,2026-06,battery_storage,"""Lewis County"" Washington moratorium OR ordinance solar OR wind OR ""battery storage"""
-53035,WA,Kitsap,mn:wa-puyallup-2026,Puyallup,WA,moratorium,active,2026-06,battery_storage,"""Kitsap County"" Washington moratorium OR ordinance solar OR wind OR ""battery storage"""
 55061,WI,Kewaunee,mn:wi-door-county-2026,Door County,WI,moratorium,active,2026-05-26,battery_storage,"""Kewaunee County"" Wisconsin moratorium OR ordinance solar OR wind OR ""battery storage"""
 53061,WA,Snohomish,mn:wa-snoqualmie-2026,Snoqualmie,WA,moratorium,active,2026-05-26,battery_storage,"""Snohomish County"" Washington moratorium OR ordinance solar OR wind OR ""battery storage"""
 53007,WA,Chelan,mn:wa-snoqualmie-2026,Snoqualmie,WA,moratorium,active,2026-05-26,battery_storage,"""Chelan County"" Washington moratorium OR ordinance solar OR wind OR ""battery storage"""
