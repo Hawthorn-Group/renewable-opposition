@@ -203,3 +203,33 @@ decided_on,file,key,entity_type,state,place,action,reason
 2026-12-18,queue.csv,q_3ec3dbfb7c,case,MS,Hinds County,held,"access is snippet (only search-index text was seen); the source has to be opened or archived first, then set access to opened or archived"
 2026-12-18,queue.csv,q_0220bcbb79,contested_project,IL,Montgomery County,held,missing description
 2026-12-18,queue.csv,q_204a6428d2,contested_project,IN,Vigo County,promoted,
+2026-12-25,queue.csv,q_550d990fd7,restriction,AL,Baldwin County,held,"status '' must be one of active, extended, pending, lifted, expired; a blank status stops promotion"
+2026-12-25,queue.csv,q_437394bac3,restriction,AL,Baldwin County,held,mechanisms is blank; list every mechanism the instrument uses
+2026-12-25,queue.csv,q_b5c3b2409c,restriction,AL,Baldwin County,held,mechanisms is blank; list every mechanism the instrument uses
+2026-12-25,queue.csv,q_794becbe4e,restriction,CA,San Bernardino County,held,mechanisms is blank; list every mechanism the instrument uses
+2026-12-25,queue.csv,q_049d235674,restriction,CA,San Bernardino County,held,mechanisms is blank; list every mechanism the instrument uses
+2026-12-25,queue.csv,q_9ccbd8f209,restriction,CA,San Bernardino County,held,mechanisms is blank; list every mechanism the instrument uses
+2026-12-25,queue.csv,q_12b2e6154a,restriction,CA,San Bernardino County,rejected,
+2026-12-25,queue.csv,q_d407c44ed0,restriction,CA,San Bernardino County,rejected,
+2026-12-25,queue.csv,q_f844aebb2d,restriction,CA,San Bernardino County,awaiting_review,awaiting review by someone other than its drafter
+2026-12-25,queue.csv,q_9ca9290fd2,restriction,CA,San Bernardino County,held,mechanisms is blank; list every mechanism the instrument uses
+2026-12-25,queue.csv,q_939343ba15,restriction,CA,San Bernardino County,rejected,
+2026-12-25,queue.csv,q_9999f61756,restriction,IL,Lake County,held,mechanisms is blank; list every mechanism the instrument uses
+2026-12-25,queue.csv,q_776633f69b,restriction,IL,Lake County,held,mechanisms is blank; list every mechanism the instrument uses
+2026-12-25,queue.csv,q_b39f5cdb48,restriction,IL,Lake County,rejected,
+2026-12-25,queue.csv,q_49402e4d09,restriction,IL,Lake County,held,mechanisms is blank; list every mechanism the instrument uses
+2026-12-25,queue.csv,q_112bb556cb,restriction,IL,Lake County,rejected,
+2026-12-25,queue.csv,q_f2814fa5a3,restriction,IL,Lake County,rejected,
+2026-12-25,queue.csv,q_3bc19c0af2,restriction,IL,Lake County,rejected,
+2026-12-25,queue.csv,q_6c4599999e,restriction,IL,Lake County,rejected,
+2026-12-25,queue.csv,q_8871ed23d9,restriction,IL,Lake County,rejected,
+2026-12-25,queue.csv,q_c3ffe4ea99,restriction,IL,Lake County,rejected,
+2026-12-25,queue.csv,q_a846a68f05,restriction,IL,Lake County,rejected,
+2026-12-25,queue.csv,q_41d23768ba,restriction,,,rejected,
+2026-12-25,queue.csv,q_9e920f45a7,restriction,NY,Town of Freedom,awaiting_review,awaiting review by someone other than its drafter
+2026-12-25,queue.csv,q_ff952dad87,restriction,NY,Town of Potsdam,awaiting_review,awaiting review by someone other than its drafter
+2026-12-25,queue.csv,q_cd7eb437b8,restriction,NY,Town of Granger,awaiting_review,awaiting review by someone other than its drafter
+2026-12-25,queue.csv,q_4897f4f211,restriction,NY,Town of Germantown,awaiting_review,awaiting review by someone other than its drafter
+2026-12-25,queue.csv,q_8c31d1b2af,restriction,NY,Town of Hope,awaiting_review,awaiting review by someone other than its drafter
+2026-12-25,queue.csv,q_e5012d59cb,restriction,NY,Town of Hampton,awaiting_review,awaiting review by someone other than its drafter
+2026-12-25,queue.csv,q_207a4f83de,restriction,NY,Town of Riga,awaiting_review,awaiting review by someone other than its drafter

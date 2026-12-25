@@ -3,7 +3,6 @@ all,AL,Baldwin County,01003,01003,adopted,0,0,res_36446296c4
 all,AL,Fort Payne,0127616,01049,adopted,1,1,res_38e1be9a2f
 all,AR,Carroll County,05015,05015,adopted,0,0,res_83371d0298;res_bdff8bd6ce
 all,AR,Madison County,05087,05087,expired,0,0,res_301dbef327
-all,AZ,Apache County,04001,04001,adopted,0,0,res_80f1ebb7c9;res_88ba71d96b
 all,AZ,Coolidge City,0415500,04021,adopted,0,0,res_8d00325b8b
 all,AZ,Mohave County,04015,04015,adopted,1,0,res_6dcb5d629d
 all,CA,Butte County,06007,06007,adopted,0,0,res_3d2697c595
@@ -113,7 +112,7 @@ all,IL,Tazewell County,17179,17179,adopted,0,0,res_770f894a32
 all,IL,Utica,1709977096,17099,adopted,0,0,res_2e44b5dd8f;res_aa0244cd30
 all,IL,Vermilion County,17183,17183,adopted,0,0,res_8c28e3d4a3
 all,IN,Blackford County,18009,18009,adopted,0,0,res_6bc3727b6b;res_7d7e0f65e7
-all,IN,Boone County,18011,18011,adopted,1,0,res_2c890bb404;res_4efc8b5ddb;res_68926cd45b;res_a999b39708;res_ed803baac5;res_f1c1a99827
+all,IN,Boone County,18011,18011,expired,0,0,res_68926cd45b;res_ed803baac5;res_f1c1a99827
 all,IN,Clinton,18023,18023,adopted,0,0,res_7eba1b3b6f
 all,IN,Dearborn County,18029,18029,adopted,0,1,res_3b1b9e57c3;res_7f59df981c
 all,IN,Decatur County,18031,18031,adopted,0,0,res_521e6961da;res_9d6702d6f8
@@ -121,7 +120,7 @@ all,IN,Delaware County,18035,18035,adopted,0,0,res_409b23f822
 all,IN,Elkhart,1820728,18039,adopted,0,1,res_fb7e366860
 all,IN,Fulton County,18049,18049,adopted,0,0,res_6b9a22ee13
 all,IN,Hamilton County,18057,18057,adopted,0,0,res_27d129af33
-all,IN,Henry County,18065,18065,unknown,0,0,res_d11b77c189
+all,IN,Henry County,18065,18065,adopted,0,0,res_d11b77c189
 all,IN,Huntington County,18069,18069,adopted,1,1,res_7b36d14b7f
 all,IN,Kosciusko County,18085,18085,adopted,0,0,res_8d1fe5890b;res_d5a397855b;res_f8492fefd6
 all,IN,LaGrange County,18087,18087,expired,0,0,res_c929362241
@@ -317,7 +316,7 @@ all,NE,City of Gretna,3120260,31153,expired,0,0,res_4f400d0005
 all,NE,Colfax County,31037,31037,adopted,0,0,res_e34c1156f7
 all,NE,Cuming County,31039,31039,adopted,0,0,res_7a5d5a8d01
 all,NE,Dodge County,31053,31053,adopted,0,0,res_8e41120cfe
-all,NE,Fillmore County,31059,31059,adopted,0,0,res_e843ecae6e
+all,NE,Fillmore County,31059,31059,adopted,1,0,res_e843ecae6e
 all,NE,Furnas County,31065,31065,adopted,0,1,res_522547f218;res_d6473e9e31
 all,NE,Greeley County,31077,31077,adopted,0,0,res_21b64ad370;res_978e990261
 all,NE,Hitchcock County,31087,31087,proposed,0,1,res_357aae4988;res_af4ea77fbd;res_d1e80919ed
@@ -379,7 +378,6 @@ all,NY,East Bloomfield Town,3606921699,36069,unknown,0,0,res_98801297c2
 all,NY,Easton Town,3611522656,36115,unknown,0,0,res_3b53718f61
 all,NY,Eden,3602923415,36029,adopted,1,0,res_b9c1c9eff7
 all,NY,Elba,3603723756,36037,adopted,0,0,res_533ec0969c;res_6cf52bebf8;res_b4bc4c55f3
-all,NY,Ellery,3601323976,36013,adopted,1,0,res_3db785b1d0;res_e446c988bc
 all,NY,Essex County,36031,36031,adopted,0,0,res_c3106f7774
 all,NY,Florida,3605726308,36057,adopted,0,0,res_5344351abb;res_a400f633e0;res_d05eb227e2
 all,NY,Frankfort,3604327199,36043,proposed,0,0,res_3612f77e30;res_42692009ee;res_d0b2ef55cd
@@ -518,7 +516,6 @@ all,OH,Wyandot County,39175,39175,adopted,0,0,res_49c197a27e;res_dc546ff59a
 all,OR,City of Hillsboro,4134100,41067,adopted,1,1,res_cf0a4c6640
 all,OR,Crook County,41013,41013,proposed,0,0,res_7b8bbb9162
 all,OR,Wallowa County,41063,41063,adopted,0,0,res_e7e2b82ca0
-all,PA,Adams Township (Butler County),4201900300,42019,adopted,1,1,res_b9948e27eb
 all,PA,Bensalem Township,4201705616,42017,adopted,0,1,res_243cf763f3;res_91dd06320d
 all,PA,Bethel,4201106008,42011,adopted,0,0,res_ea07673f5e
 all,PA,Carroll,4209911416,42099,adopted,0,0,res_1f482ae3bc
@@ -626,7 +623,6 @@ all,WA,Black Diamond,5306330,53033,adopted,0,0,res_238bbaf8f5
 all,WA,Duvall,5319035,53033,adopted,0,0,res_31ac77819c
 all,WA,Enumclaw,5322045,53033,adopted,0,0,res_2b9a846f42
 all,WA,Grant County,53025,53025,adopted,0,0,res_8a5367a2b0;res_a61c658822
-all,WA,Kitsap County,53035,53035,adopted,1,0,res_faf4dafac9
 all,WA,Kittitas County,53037,53037,expired,0,0,res_dd241ab0e7
 all,WA,Lincoln County,53043,53043,adopted,0,1,res_93ca4a5f53
 all,WA,North Bend,5349485,53033,adopted,0,0,res_8a23ab8b48
@@ -682,7 +678,7 @@ battery_storage,IA,Taylor County,19173,19173,adopted,0,1,res_da8d7392d2
 battery_storage,IL,City of West Chicago,1780060,17031,adopted,0,1,res_5003f748a1
 battery_storage,IL,Lee County,17103,17103,adopted,0,0,res_c0d909e774
 battery_storage,IL,Sterling,1772546,17195,adopted,0,1,res_c71cadf8a3
-battery_storage,IN,Boone County,18011,18011,adopted,1,0,res_2c890bb404;res_ed803baac5
+battery_storage,IN,Boone County,18011,18011,expired,0,0,res_ed803baac5
 battery_storage,IN,Dearborn County,18029,18029,adopted,0,1,res_3b1b9e57c3
 battery_storage,IN,Elkhart,1820728,18039,adopted,0,1,res_fb7e366860
 battery_storage,IN,Huntington County,18069,18069,adopted,1,1,res_7b36d14b7f
@@ -714,7 +710,7 @@ battery_storage,ME,Palermo,2302756450,23027,proposed,0,0,res_0e92c565dd
 battery_storage,ME,Warren,2301380215,23013,adopted,0,1,res_8c04d9587b
 battery_storage,MI,Allendale Township,2613901360,26139,adopted,0,1,res_4a0069a5be
 battery_storage,MI,Fayette Township (Hillsdale County),2605927580,26059,proposed,0,1,res_0a3624cb01
-battery_storage,MI,Gun Plain Charter Township,2600535720,26005,adopted,0,0,res_afc4608b28
+battery_storage,MI,Gun Plain Charter Township,2600535720,26005,adopted,1,0,res_afc4608b28
 battery_storage,MI,Hillsdale Township (Hillsdale County),2605938480,26059,adopted,0,1,res_c2a43ef06b
 battery_storage,MI,Howard Charter Township (Cass County),2602739480,26027,proposed,0,1,res_573f136196
 battery_storage,MI,Huron County (solar and battery storage),26063,26063,adopted,0,0,res_56fcf2fc81
@@ -864,7 +860,6 @@ battery_storage,VA,King William County,51101,51101,adopted,0,0,res_3e4fcdffc6
 battery_storage,WA,Black Diamond,5306330,53033,adopted,0,0,res_238bbaf8f5
 battery_storage,WA,Duvall,5319035,53033,adopted,0,0,res_31ac77819c
 battery_storage,WA,Enumclaw,5322045,53033,adopted,0,0,res_2b9a846f42
-battery_storage,WA,Kitsap County,53035,53035,adopted,1,0,res_faf4dafac9
 battery_storage,WA,Lincoln County,53043,53043,adopted,0,1,res_93ca4a5f53
 battery_storage,WA,North Bend,5349485,53033,adopted,0,0,res_8a23ab8b48
 battery_storage,WA,Puyallup,5356695,53053,adopted,0,0,res_5c7bab9e31
@@ -876,7 +871,6 @@ battery_storage,WI,Door County,55029,55029,adopted,0,1,res_fbc32b9a1a
 battery_storage,WI,Monroe County,55081,55081,adopted,0,1,res_14d759540f
 battery_storage,WI,Vilas County,55125,55125,proposed,0,1,res_403ca1c405
 solar,AR,Carroll County,05015,05015,adopted,0,0,res_bdff8bd6ce
-solar,AZ,Apache County,04001,04001,adopted,0,0,res_88ba71d96b
 solar,AZ,Coolidge City,0415500,04021,adopted,0,0,res_8d00325b8b
 solar,AZ,Mohave County,04015,04015,adopted,1,0,res_6dcb5d629d
 solar,CA,Glenn County,06021,06021,adopted,0,0,res_00f526ba73
@@ -933,12 +927,12 @@ solar,IL,Robinson,1764707,17033,adopted,0,0,res_e569d3c6f0
 solar,IL,Shelby County,17173,17173,proposed,0,0,res_c30c5a7b7d
 solar,IL,Utica,1709977096,17099,adopted,0,0,res_aa0244cd30
 solar,IN,Blackford County,18009,18009,adopted,0,0,res_7d7e0f65e7
-solar,IN,Boone County,18011,18011,adopted,1,0,res_68926cd45b;res_a999b39708
+solar,IN,Boone County,18011,18011,expired,0,0,res_68926cd45b
 solar,IN,Dearborn County,18029,18029,adopted,0,1,res_7f59df981c
 solar,IN,Decatur County,18031,18031,adopted,0,0,res_9d6702d6f8
 solar,IN,Delaware County,18035,18035,adopted,0,0,res_409b23f822
 solar,IN,Hamilton County,18057,18057,adopted,0,0,res_27d129af33
-solar,IN,Henry County,18065,18065,unknown,0,0,res_d11b77c189
+solar,IN,Henry County,18065,18065,adopted,0,0,res_d11b77c189
 solar,IN,Kosciusko County,18085,18085,adopted,0,0,res_d5a397855b
 solar,IN,LaGrange County,18087,18087,expired,0,0,res_c929362241
 solar,IN,Lake County,18089,18089,adopted,0,0,res_d6ee950cf2
@@ -1056,7 +1050,7 @@ solar,ND,Harmony Township,3801735580,38017,proposed,0,1,res_3f36f4e7b6
 solar,NE,Adams County,31001,31001,adopted,0,0,res_2951e005c4
 solar,NE,Butler County,31023,31023,adopted,1,1,res_cb62666be7
 solar,NE,City of Gretna,3120260,31153,expired,0,0,res_4f400d0005
-solar,NE,Fillmore County,31059,31059,adopted,0,0,res_e843ecae6e
+solar,NE,Fillmore County,31059,31059,adopted,1,0,res_e843ecae6e
 solar,NE,Furnas County,31065,31065,adopted,0,1,res_d6473e9e31
 solar,NE,Greeley County,31077,31077,adopted,0,0,res_978e990261
 solar,NE,Hitchcock County,31087,31087,proposed,0,1,res_d1e80919ed
@@ -1085,7 +1079,6 @@ solar,NY,DeWitt,,36067,adopted,0,0,res_c78efe6872
 solar,NY,Denmark (Lewis County),3604920214,36049,adopted,0,0,res_cb60d4b791
 solar,NY,East Bloomfield Town,3606921699,36069,unknown,0,0,res_98801297c2
 solar,NY,Elba,3603723756,36037,adopted,0,0,res_6cf52bebf8
-solar,NY,Ellery,3601323976,36013,adopted,1,0,res_e446c988bc
 solar,NY,Florida,3605726308,36057,adopted,0,0,res_d05eb227e2
 solar,NY,Frankfort,3604327199,36043,proposed,0,0,res_3612f77e30
 solar,NY,Fulton County,36035,36035,adopted,0,0,res_3b570c4368
@@ -1150,7 +1143,6 @@ solar,OH,Shawnee Township,,39127,adopted,0,1,res_a4760c6fff
 solar,OH,Union County,39159,39159,adopted,0,0,res_2051901610
 solar,OH,Wyandot County,39175,39175,adopted,0,0,res_49c197a27e
 solar,OR,Crook County,41013,41013,proposed,0,0,res_7b8bbb9162
-solar,PA,Adams Township (Butler County),4201900300,42019,adopted,1,1,res_b9948e27eb
 solar,PA,Bensalem Township,4201705616,42017,adopted,0,1,res_243cf763f3
 solar,PA,Cherrytree,4212113136,42121,adopted,0,0,res_8243bd04d2
 solar,PA,Conewago,4204315640,42043,adopted,0,0,res_3d32ab266c
@@ -1201,7 +1193,6 @@ solar,WY,Sheridan County,56033,56033,adopted,0,0,res_b8af971d6a
 wind,AL,Baldwin County,01003,01003,adopted,0,0,res_36446296c4
 wind,AR,Carroll County,05015,05015,adopted,0,0,res_83371d0298
 wind,AR,Madison County,05087,05087,expired,0,0,res_301dbef327
-wind,AZ,Apache County,04001,04001,adopted,0,0,res_80f1ebb7c9
 wind,CA,Butte County,06007,06007,adopted,0,0,res_3d2697c595
 wind,CA,Del Norte,06015,06015,adopted,0,0,res_67d3f2f323
 wind,CA,El Dorado County,06017,06017,adopted,0,0,res_462f28c13d
@@ -1261,7 +1252,7 @@ wind,IL,Tazewell County,17179,17179,adopted,0,0,res_770f894a32
 wind,IL,Utica,1709977096,17099,adopted,0,0,res_2e44b5dd8f
 wind,IL,Vermilion County,17183,17183,adopted,0,0,res_8c28e3d4a3
 wind,IN,Blackford County,18009,18009,adopted,0,0,res_6bc3727b6b
-wind,IN,Boone County,18011,18011,adopted,1,0,res_4efc8b5ddb;res_f1c1a99827
+wind,IN,Boone County,18011,18011,expired,0,0,res_f1c1a99827
 wind,IN,Clinton,18023,18023,adopted,0,0,res_7eba1b3b6f
 wind,IN,Decatur County,18031,18031,adopted,0,0,res_521e6961da
 wind,IN,Fulton County,18049,18049,adopted,0,0,res_6b9a22ee13
@@ -1393,7 +1384,6 @@ wind,NY,Denning,3611120247,36111,adopted,0,0,res_da1fc9cca6
 wind,NY,Dunkirk Town,3601321116,36013,unknown,0,0,res_3d0bc74261
 wind,NY,Easton Town,3611522656,36115,unknown,0,0,res_3b53718f61
 wind,NY,Elba,3603723756,36037,adopted,0,0,res_533ec0969c
-wind,NY,Ellery,3601323976,36013,adopted,1,0,res_3db785b1d0
 wind,NY,Florida,3605726308,36057,adopted,0,0,res_a400f633e0
 wind,NY,Frankfort,3604327199,36043,proposed,0,0,res_42692009ee
 wind,NY,Fremont,3610127551,36101,adopted,0,0,res_161f205d31

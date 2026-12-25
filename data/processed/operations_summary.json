@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-25",
  "note": "Every number counts rows another module wrote; check it against the file named in the key.",
  "headline": {
-  "restriction_instruments": 3119,
-  "severe": 1183,
-  "verified": 293,
-  "lapsed_unconfirmed": 31,
-  "severe_where_state_limits_local": 811,
+  "restriction_instruments": 3109,
+  "severe": 1175,
+  "verified": 297,
+  "lapsed_unconfirmed": 28,
+  "severe_where_state_limits_local": 807,
   "projects": 599,
-  "projects_confirmed": 241,
+  "projects_confirmed": 249,
   "decided": {
    "guard_days": 90,
-   "young_excluded": 3,
+   "young_excluded": 4,
    "all": {
-    "projects": 365,
-    "blocked": 226,
-    "blocked_share": 0.619
+    "projects": 369,
+    "blocked": 227,
+    "blocked_share": 0.615
    },
    "confirmed_only": {
-    "projects": 240,
-    "blocked": 136,
+    "projects": 247,
+    "blocked": 140,
     "blocked_share": 0.567
    },
    "by_technology": {
@@ -29,9 +29,9 @@
      "blocked_share": 0.483
     },
     "solar": {
-     "projects": 192,
+     "projects": 195,
      "blocked": 133,
-     "blocked_share": 0.693
+     "blocked_share": 0.682
     },
     "transmission": {
      "projects": 8,
@@ -39,72 +39,72 @@
      "blocked_share": 0.375
     },
     "wind": {
-     "projects": 156,
-     "blocked": 83,
-     "blocked_share": 0.532
+     "projects": 157,
+     "blocked": 84,
+     "blocked_share": 0.535
     }
    }
   },
   "cases": 39,
   "county_coverage": {
    "counties": 3144,
-   "with_any_record": 1414,
-   "with_restriction": 1173,
+   "with_any_record": 1413,
+   "with_restriction": 1170,
    "with_contested_project": 464,
    "with_siting_standard": 1158,
    "with_negative_check": 1,
    "with_negative_check_and_no_record": 1,
-   "with_neither": 1729
+   "with_neither": 1730
   }
  },
  "quarantine": {
-  "rows": 305,
+  "rows": 319,
   "by_entity": {
-   "restrictions": 305
+   "restrictions": 319
   },
   "by_blocking_code": {
-   "PRIMARY_SOURCE_CONTRADICTS": 297,
+   "PRIMARY_SOURCE_CONTRADICTS": 311,
    "SCOPE_DATA_CENTER_ONLY": 8
   }
  },
  "worklists": {
   "outcomes": {
-   "rows": 314,
+   "rows": 306,
    "by_tier": {
-    "needs_review": 24,
-    "pending": 181,
-    "blocked_unverified": 88,
-    "advanced_unverified": 21
+    "blocked_unverified": 85,
+    "advanced_unverified": 21,
+    "needs_review": 22,
+    "pending": 178
    },
-   "overdue": 120,
+   "overdue": 118,
    "with_decision_language": 8,
    "with_located_url": 0
   },
   "restrictions": {
-   "rows": 2907,
+   "rows": 2894,
    "by_tier": {
-    "compiled_flagged": 2070,
-    "compiled_record": 103,
-    "report_citation": 715,
-    "primary_source": 19
+    "compiled_flagged": 2064,
+    "compiled_record": 100,
+    "report_citation": 710,
+    "primary_source": 20
    },
-   "lapsed": 38,
+   "lapsed": 34,
    "by_county_impact": {
-    "none": 2385,
-    "sole_severe": 235,
+    "none": 2376,
+    "sole_severe": 231,
     "sole_record": 287
    },
    "with_located_url": 4,
-   "flagged": 436
+   "flagged": 428
   },
   "negative_checks": {
-   "rows": 17,
+   "rows": 25,
    "by_reason": {
-    "no check on record": 17
+    "no check on record": 25
    }
   },
   "adjacency": {
-   "rows": 253
+   "rows": 246
   },
   "fips_misses": {
    "rows": 62,
@@ -116,72 +116,72 @@
   }
  },
  "promotion_trail": {
-  "decisions": 204,
+  "decisions": 234,
   "by_action": {
    "promoted": 126,
-   "rejected": 36,
-   "held": 32,
-   "awaiting_review": 9,
+   "rejected": 48,
+   "held": 42,
+   "awaiting_review": 17,
    "unpublished": 1
   },
   "by_file": {
-   "queue.csv": 156,
+   "queue.csv": 186,
    "cases_candidates.csv": 48
   },
   "first": "2026-10-13",
-  "last": "2026-12-18",
+  "last": "2026-12-25",
   "recent": [
    {
-    "date": "2026-12-18",
+    "date": "2026-12-25",
     "file": "queue.csv",
-    "action": "promoted",
-    "what": "IN Vigo County",
-    "reason": ""
+    "action": "awaiting_review",
+    "what": "NY Town of Riga",
+    "reason": "awaiting review by someone other than its drafter"
    },
    {
-    "date": "2026-12-18",
+    "date": "2026-12-25",
     "file": "queue.csv",
-    "action": "held",
-    "what": "IL Montgomery County",
-    "reason": "missing description"
+    "action": "awaiting_review",
+    "what": "NY Town of Hampton",
+    "reason": "awaiting review by someone other than its drafter"
    },
    {
-    "date": "2026-12-18",
+    "date": "2026-12-25",
     "file": "queue.csv",
-    "action": "held",
-    "what": "MS Hinds County",
-    "reason": "access is snippet (only search-index text was seen); the source has to be opened or archived first, then set access to opened or archived"
+    "action": "awaiting_review",
+    "what": "NY Town of Hope",
+    "reason": "awaiting review by someone other than its drafter"
    },
    {
-    "date": "2026-12-18",
+    "date": "2026-12-25",
     "file": "queue.csv",
-    "action": "held",
-    "what": "WY Wyoming Board of Land Commissioners v. Stephens Land and Livestock, LLC and Michael Stephens",
-    "reason": "access is snippet (only search-index text was seen); the source has to be opened or archived first, then set access to opened or archived"
+    "action": "awaiting_review",
+    "what": "NY Town of Germantown",
+    "reason": "awaiting review by someone other than its drafter"
    },
    {
-    "date": "2026-12-18",
+    "date": "2026-12-25",
     "file": "queue.csv",
-    "action": "rejected",
-    "what": "",
-    "reason": ""
+    "action": "awaiting_review",
+    "what": "NY Town of Granger",
+    "reason": "awaiting review by someone other than its drafter"
    },
    {
-    "date": "2026-12-18",
+    "date": "2026-12-25",
     "file": "queue.csv",
-    "action": "promoted",
-    "what": "IL Peoria County",
-    "reason": ""
+    "action": "awaiting_review",
+    "what": "NY Town of Potsdam",
+    "reason": "awaiting review by someone other than its drafter"
    },
    {
-    "date": "2026-12-18",
+    "date": "2026-12-25",
     "file": "queue.csv",
-    "action": "promoted",
-    "what": "NY Herkimer County",
-    "reason": ""
+    "action": "awaiting_review",
+    "what": "NY Town of Freedom",
+    "reason": "awaiting review by someone other than its drafter"
    },
    {
-    "date": "2026-12-18",
+    "date": "2026-12-25",
     "file": "queue.csv",
     "action": "rejected",
     "what": "",
@@ -192,11 +192,11 @@
  "review": {
   "queue_by_status": {
    "promoted": 85,
-   "rejected": 36,
-   "confirmed": 19,
+   "rejected": 48,
+   "confirmed": 29,
    "pending": 5,
-   "awaiting_review": 4,
-   "lead": 198
+   "awaiting_review": 12,
+   "lead": 168
   },
   "queue_by_entity": {
    "restriction": 268,
@@ -208,72 +208,72 @@
   "case_candidates_promoted": 40
  },
  "history": {
-  "snapshot_rows": 278,
+  "snapshot_rows": 282,
   "snapshot_files": 5,
-  "headline_history_rows": 35,
+  "headline_history_rows": 36,
   "headline_first_change": "2026-09-29",
-  "headline_last_change": "2026-12-19",
+  "headline_last_change": "2026-12-25",
   "latest": {
-   "restrictions": "3119",
-   "severe_restrictions": "1183",
-   "verified_restrictions": "293",
-   "multi_sector_restrictions": "75",
+   "restrictions": "3109",
+   "severe_restrictions": "1175",
+   "verified_restrictions": "297",
+   "multi_sector_restrictions": "74",
    "contested_projects": "599",
-   "confirmed_outcomes": "241",
-   "verified_projects": "278",
+   "confirmed_outcomes": "249",
+   "verified_projects": "286",
    "cases": "39",
    "siting_standard_rows": "23778",
-   "state_policies": "123",
-   "counties_with_records": "1414",
-   "counties_not_examined": "1729"
+   "state_policies": "124",
+   "counties_with_records": "1413",
+   "counties_not_examined": "1730"
   }
  },
  "source_archive": {
-  "sources": 116,
-  "archived": 63,
-  "archived_share": 0.543
+  "sources": 114,
+  "archived": 62,
+  "archived_share": 0.544
  },
  "evidence_checks": {
   "restriction_sources": {
    "Moratorium Nation": {
     "access_archived": 3,
-    "access_opened": 83,
-    "checked": 86,
-    "confirmed": 48,
-    "contradicts": 38
+    "access_opened": 86,
+    "checked": 89,
+    "confirmed": 49,
+    "contradicts": 40
    },
    "NREL": {
     "access_archived": 3,
-    "access_opened": 327,
-    "checked": 330,
-    "confirmed": 173,
-    "contradicts": 157
+    "access_opened": 333,
+    "checked": 336,
+    "confirmed": 174,
+    "contradicts": 162
    },
    "Sabin": {
     "access_archived": 5,
-    "access_opened": 91,
-    "checked": 96,
-    "confirmed": 34,
-    "contradicts": 62
+    "access_opened": 96,
+    "checked": 101,
+    "confirmed": 37,
+    "contradicts": 64
    },
    "review queue": {
     "access_opened": 5,
     "checked": 5,
-    "confirmed": 3,
-    "contradicts": 2
+    "confirmed": 1,
+    "contradicts": 4
    }
   },
   "outcome_resolutions": {
-   "rows": 254,
+   "rows": 262,
    "by_outcome": {
-    "blocked_confirmed": 132,
-    "advanced_confirmed": 102,
+    "blocked_confirmed": 136,
+    "advanced_confirmed": 106,
     "pending": 18,
     "restricted_conditional": 2
    },
    "by_access": {
     "archived": 7,
-    "opened": 247
+    "opened": 255
    }
   }
  },
@@ -306,9 +306,9 @@
    "leads_queued": 23,
    "queue_by_status": {
     "confirmed": 2,
-    "lead": 7,
+    "lead": 6,
     "promoted": 8,
-    "rejected": 6
+    "rejected": 7
    }
   },
   "legistar_renewable_matters": {
@@ -322,10 +322,10 @@
    "files_parsed": 11,
    "leads_queued": 50,
    "queue_by_status": {
-    "confirmed": 10,
-    "lead": 22,
+    "awaiting_review": 1,
+    "confirmed": 20,
     "promoted": 8,
-    "rejected": 10
+    "rejected": 21
    }
   },
   "moratorium_nation_upstream": {
@@ -366,7 +366,8 @@
    "files_parsed": 7,
    "leads_queued": 165,
    "queue_by_status": {
-    "lead": 165
+    "awaiting_review": 7,
+    "lead": 158
    }
   },
   "ny_ores_permit_applications": {

@@ -3,7 +3,7 @@
  "format": "county_brief",
  "format_version": 1,
  "product": "renewables",
- "as_of": "2026-12-21",
+ "as_of": "2026-12-23",
  "sections": [
   "renewables",
   "state_rules",
@@ -155,8 +155,8 @@
    }
   },
   {
-   "as_of": "2026-11-23",
-   "facts_digest": "fe0ebb86f47f9a33130e5f36f7b8f1b637e748c9d8e471f0950137592e7e680a",
+   "as_of": "2026-12-23",
+   "facts_digest": "f52e8e244ad9c46bad156aec780540ec918b371384c667803ebf6e33324aaaf2",
    "fips": "20021",
    "format": "county_brief",
    "format_version": 1,
@@ -165,41 +165,40 @@
      "facts": [
       "queue:q_011039b3ee"
      ],
-     "text": "Cherokee County has a moratorium in force on approving the use of county roads, resources or infrastructure for commercial wind, solar and battery storage projects, among other uses, with a ban on building them in the unincorporated county during its term. The county adopted it on December 22, 2025 and re-adopted it on June 8, 2026."
+     "text": "Cherokee County has a moratorium in force on battery storage systems and commercial wind and solar projects. It bars building them in the unincorporated county and halts approval of requests to use county roads, resources, or infrastructure for them."
     },
     {
      "facts": [
       "sabin:REC-0122"
      ],
-     "text": "A county resolution adopted October 3, 2022 regulates industrial-scale wind turbines with a 5,250-foot setback from the nearest property line, a 440-foot height limit and a 39 dBA noise limit from 10 p.m. to 7 a.m."
+     "text": "A 2022 county resolution, also in force, sets a setback of 5,250 feet from the nearest property line for industrial-scale wind turbines, a 440-foot height limit, and a noise limit of 39 dBA from 10 p.m. to 7 a.m."
     },
     {
      "facts": [
-      "KS-siting_authority-1",
-      "KS-other-1"
+      "KS-siting_authority-1"
      ],
-     "text": "Kansas leaves wind and solar siting to cities and counties through planning and zoning, and no state body sites these projects. Neither utilities nor developers may condemn land for these facilities."
+     "text": "Kansas cities and counties decide wind and solar siting through planning and zoning. No state body sites a merchant generator built after 2001 if it is outside a regulated rate base and opts out of Kansas Corporation Commission jurisdiction."
     },
     {
      "facts": [
       "con_b6d7252c8a"
      ],
-     "text": "Clearway Energy's proposed Rainbow Springs Solar project is on record as pending since December 2025."
+     "text": "Clearway Energy's proposed Rainbow Springs Solar project in the county is pending."
     },
     {
      "facts": [
       "queue:q_011039b3ee"
      ],
-     "text": "The moratorium runs through March 31, 2027."
+     "text": "The moratorium runs to March 31, 2027. The county first adopted it on December 22, 2025, and re-adopted it on June 8, 2026."
     }
    ],
    "made_by": {
-    "commit": "3bf1ef2",
+    "commit": "848adb8",
     "config_version": "2026-11-24",
-    "drafted_on": "2026-11-24",
-    "drafter": "agent:brief-drafter-1 (Claude Code, 2026-11-24)",
-    "reviewed_on": "2026-11-24",
-    "reviewer": "agent:blind-reviewer-3 (Claude Code, 2026-11-24)"
+    "drafted_on": "2026-12-24",
+    "drafter": "agent:brief-drafter-1 (Claude Code, 2026-12-24)",
+    "reviewed_on": "2026-12-24",
+    "reviewer": "agent:blind-reviewer-9 (Claude Code, 2026-12-24)"
    },
    "product": "renewables",
    "sections": {
@@ -207,21 +206,21 @@
      "facts": [
       "con_b6d7252c8a"
      ],
-     "text": "One contested project is on record: Clearway Energy's proposed Rainbow Springs Solar project, pending since December 2025."
+     "text": "One contested project is on record: Clearway Energy's proposed Rainbow Springs Solar, which is pending. The county adopted a moratorium on new large-scale energy projects in December 2025."
     },
     "renewables": {
      "facts": [
       "queue:q_011039b3ee",
       "sabin:REC-0122"
      ],
-     "text": "Two county rules are on record and in force, both checked against the instruments themselves: a moratorium on commercial renewable energy, battery storage and other uses, through March 31, 2027, and an October 3, 2022 wind resolution with a 5,250-foot setback, a 440-foot height limit and an overnight 39 dBA noise limit."
+     "text": "Two county rules are in force: a moratorium on battery storage systems and commercial wind and solar projects that runs to March 31, 2027, and wind turbine limits adopted on October 3, 2022. The moratorium's construction ban applies in the unincorporated county."
     },
     "state_rules": {
      "facts": [
       "KS-siting_authority-1",
       "KS-other-1"
      ],
-     "text": "Kansas leaves wind and solar siting to cities and counties through planning and zoning, and no state body sites these projects. State law also bars utilities and developers from condemning land for them."
+     "text": "Kansas cities and counties decide wind and solar siting through planning and zoning. Neither utilities nor developers may condemn land for wind turbines or solar generating equipment."
     }
    }
   },
