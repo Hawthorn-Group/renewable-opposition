@@ -623,6 +623,7 @@ all,WA,Black Diamond,5306330,53033,adopted,0,0,res_238bbaf8f5
 all,WA,Duvall,5319035,53033,adopted,0,0,res_31ac77819c
 all,WA,Enumclaw,5322045,53033,adopted,0,0,res_2b9a846f42
 all,WA,Grant County,53025,53025,adopted,0,0,res_8a5367a2b0;res_a61c658822
+all,WA,Kitsap County,53035,53035,adopted,0,0,res_faf4dafac9
 all,WA,Kittitas County,53037,53037,expired,0,0,res_dd241ab0e7
 all,WA,Lincoln County,53043,53043,adopted,0,1,res_93ca4a5f53
 all,WA,North Bend,5349485,53033,adopted,0,0,res_8a23ab8b48
@@ -860,6 +861,7 @@ battery_storage,VA,King William County,51101,51101,adopted,0,0,res_3e4fcdffc6
 battery_storage,WA,Black Diamond,5306330,53033,adopted,0,0,res_238bbaf8f5
 battery_storage,WA,Duvall,5319035,53033,adopted,0,0,res_31ac77819c
 battery_storage,WA,Enumclaw,5322045,53033,adopted,0,0,res_2b9a846f42
+battery_storage,WA,Kitsap County,53035,53035,adopted,0,0,res_faf4dafac9
 battery_storage,WA,Lincoln County,53043,53043,adopted,0,1,res_93ca4a5f53
 battery_storage,WA,North Bend,5349485,53033,adopted,0,0,res_8a23ab8b48
 battery_storage,WA,Puyallup,5356695,53053,adopted,0,0,res_5c7bab9e31

@@ -1,5 +1,5 @@
 technology,state,jurisdictions,adopted,expired,proposed,not_adopted,unknown,lapsed_unconfirmed,multi_sector,unmatched
-all,US,643,467,115,13,0,48,31,76,13
+all,US,644,468,115,13,0,48,31,76,13
 all,NY,149,100,36,1,0,12,11,4,4
 all,MI,51,37,10,2,0,2,2,8,1
 all,PA,41,35,0,0,0,6,0,2,0
@@ -15,7 +15,7 @@ all,NE,17,12,4,1,0,0,3,5,0
 all,MA,16,12,1,1,0,2,1,2,0
 all,TX,16,13,2,0,0,1,1,1,0
 all,NC,15,10,4,0,0,1,0,2,1
-all,WA,14,10,4,0,0,0,0,2,0
+all,WA,15,11,4,0,0,0,0,2,0
 all,VA,13,10,2,0,0,1,0,0,1
 all,VT,13,3,0,1,0,9,0,0,2
 all,GA,11,7,2,0,0,2,2,1,0
@@ -43,12 +43,12 @@ all,NV,2,1,1,0,0,0,0,0,0
 all,NM,1,0,1,0,0,0,0,0,0
 all,SD,1,1,0,0,0,0,0,0,0
 all,WY,1,1,0,0,0,0,0,0,0
-battery_storage,US,228,158,60,10,0,0,19,73,2
+battery_storage,US,229,159,60,10,0,0,19,73,2
 battery_storage,NY,104,72,31,1,0,0,9,3,1
 battery_storage,IA,17,15,2,0,0,0,1,10,0
 battery_storage,MI,15,11,2,2,0,0,1,8,0
 battery_storage,KS,11,8,3,0,0,0,0,9,0
-battery_storage,WA,10,7,3,0,0,0,0,2,0
+battery_storage,WA,11,8,3,0,0,0,0,2,0
 battery_storage,CA,9,5,4,0,0,0,0,2,0
 battery_storage,MA,7,4,1,2,0,0,1,3,0
 battery_storage,IN,6,3,3,0,0,0,1,4,0
