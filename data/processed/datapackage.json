@@ -25,6 +25,11 @@
       "license": "U.S. government work, public domain"
     },
     {
+      "title": "LegiScan bill records",
+      "path": "https://legiscan.com/legiscan",
+      "license": "CC-BY-4.0"
+    },
+    {
       "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
       "path": "https://github.com/Hawthorn-Group/renewable-opposition",
       "license": "see each evidence URL"
@@ -1681,6 +1686,177 @@
           "license": "see each evidence URL"
         }
       ]
+    },
+    {
+      "name": "state-bills",
+      "path": "state_bills.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "State bills on solar, wind and storage, one row per bill, with its topic, its effect on siting if it became law, and what became of it. Topic, effect and summary are read from the bill's official title and summary by two readers, not from its full text (scripts/legislation_tracker.py).",
+      "rows": 295,
+      "schema": {
+        "fields": [
+          {
+            "name": "bill_id",
+            "type": "integer",
+            "description": "LegiScan's id for the bill."
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "Two-letter state code."
+          },
+          {
+            "name": "session",
+            "type": "string",
+            "description": "The legislative session, as LegiScan names it."
+          },
+          {
+            "name": "bill_number",
+            "type": "string",
+            "description": "The bill's number in its session."
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "The source's title, when known."
+          },
+          {
+            "name": "summary",
+            "type": "string",
+            "description": "The source's summary of the provision (NREL's text, or the state policy row's summary)."
+          },
+          {
+            "name": "technology",
+            "type": "string",
+            "description": "solar, wind, battery_storage, transmission, hydro or geothermal; one per row (restrictions, siting standards) or a semicolon list (projects, policies)."
+          },
+          {
+            "name": "topic",
+            "type": "string",
+            "description": "What the bill is about, one code from config/legislation_tracker.json; empty when not yet read."
+          },
+          {
+            "name": "topic_label",
+            "type": "string",
+            "description": "The topic in words."
+          },
+          {
+            "name": "scale",
+            "type": "string",
+            "description": "large (larger projects), small (home, rooftop and other small systems) or both (both, or not stated)."
+          },
+          {
+            "name": "effect",
+            "type": "string",
+            "description": "What the bill would do to siting if it became law: limits, conditions, eases, none or unclear."
+          },
+          {
+            "name": "effect_label",
+            "type": "string",
+            "description": "The effect in words."
+          },
+          {
+            "name": "read",
+            "type": "string",
+            "description": "yes when two readers read the bill's current official title and summary."
+          },
+          {
+            "name": "outcome",
+            "type": "string",
+            "description": "blocked_confirmed, blocked_unverified, restricted_conditional, advanced_confirmed, advanced_unverified, pending or needs_review."
+          },
+          {
+            "name": "outcome_label",
+            "type": "string",
+            "description": "The outcome in words."
+          },
+          {
+            "name": "stage",
+            "type": "string",
+            "description": "The furthest stage reached: introduced, one_chamber, both_chambers, law or adopted."
+          },
+          {
+            "name": "stage_label",
+            "type": "string",
+            "description": "The stage in words."
+          },
+          {
+            "name": "status_detail",
+            "type": "string",
+            "description": "The legislative session model's verdict in words."
+          },
+          {
+            "name": "quiet",
+            "type": "string",
+            "description": "For a bill still alive, yes when it has had no action in quiet_after_days days."
+          },
+          {
+            "name": "dies_on",
+            "type": "string",
+            "description": "For a bill still alive, the day unpassed bills in its session die, when confirmed."
+          },
+          {
+            "name": "last_action",
+            "type": "string",
+            "description": "The bill's latest action, as LegiScan gives it."
+          },
+          {
+            "name": "last_action_date",
+            "type": "string",
+            "description": "Date of the latest action."
+          },
+          {
+            "name": "sponsors",
+            "type": "string",
+            "description": "The bill's primary sponsors, semicolon-separated; empty until looked up."
+          },
+          {
+            "name": "law_checked",
+            "type": "string",
+            "description": "yes when a reader read the enacted law itself; otherwise the outcome rests on LegiScan."
+          },
+          {
+            "name": "state_policy_id",
+            "type": "string",
+            "description": "The state_policies row that records the enacted law."
+          },
+          {
+            "name": "bill_url",
+            "type": "string",
+            "description": "The legislature's own page for the bill, or LegiScan's when none is given."
+          },
+          {
+            "name": "legiscan_url",
+            "type": "string",
+            "description": "LegiScan's page for the bill."
+          },
+          {
+            "name": "text_url",
+            "type": "string",
+            "description": "The latest bill text."
+          },
+          {
+            "name": "session_source_url",
+            "type": "string",
+            "description": "The source for the session's dates."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "title": "LegiScan bill records",
+          "path": "https://legiscan.com/legiscan",
+          "license": "CC-BY-4.0"
+        },
+        {
+          "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
+          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
+          "license": "see each evidence URL"
+        }
+      ],
+      "json_path": "state_bills.json"
     },
     {
       "name": "county-summary",
