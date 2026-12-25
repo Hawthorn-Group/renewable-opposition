@@ -2,6 +2,7 @@ import csv
 import io
 
 import build_sabin_seeds as bss
+import build_seed_outputs as bso
 import county_labels as cl
 import ended_restrictions as er
 import fetch_moratorium_nation as fmn
@@ -73,3 +74,35 @@ def test_labels_count_an_ended_severe_rule():
     with_ended = cl.label_rows([ended], frame)[0]
     assert (without["has_severe"], without["new_severe_2022_2025"]) == (0, 0)
     assert (with_ended["has_severe"], with_ended["new_severe_2022_2025"], with_ended["n_severe_ended"]) == (1, 1, 1)
+
+
+def _seed(path, rows):
+    with path.open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, sorted({k for r in rows for k in r}) or ["state"])
+        w.writeheader()
+        w.writerows(rows)
+
+
+def test_an_ended_rule_never_builds_as_in_force_and_never_blocks_a_live_one(tmp_path, monkeypatch):
+    live, _ = fmn.transform(mn_csv([mn("a", "active"), mn("b", "active")]))
+    ended = fmn.ended_rows(mn_csv([mn("b", "expired"), mn("c", "expired")]))
+    for r in live + ended:
+        r["description"] = "A moratorium on solar."
+    _seed(tmp_path / "restrictions_seed.csv", live)
+    _seed(tmp_path / "ended.csv", ended)
+    monkeypatch.setattr(bso, "SEED_DIR", tmp_path)
+    monkeypatch.setattr(bso, "ENDED_SEED", tmp_path / "ended.csv")
+    for name in ("apply_restriction_sources", "apply_date_resolutions"):
+        monkeypatch.setattr(bso.resolutions, name, lambda rows, retired=None: [])
+
+    def older_reading(rows, retired=None):
+        for r in rows:
+            r["status"] = "active"      # a reading taken while each rule was in force
+        return []
+
+    monkeypatch.setattr(bso.resolutions, "apply_status_resolutions", older_reading)
+    out: list[dict] = []
+    rows, errors = bso.build_entity("restrictions", "restrictions_seed.csv", ended=out)
+    assert errors == []
+    assert sorted(r["moratorium_id"] for r in rows) == ["a", "b"]
+    assert [(r["moratorium_id"], r["status"]) for r in out] == [("c", "expired")]

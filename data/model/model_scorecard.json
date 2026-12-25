@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-21",
   "program_version": "2026-11-29",
   "models": {
     "headwind_county": {
@@ -14,13 +14,13 @@
           "matured": false,
           "measures": {
             "n": 2540,
-            "positives": 51,
+            "positives": 49,
             "excluded": {},
-            "auc": 0.7569,
-            "auc_chance": 0.7076,
-            "brier_skill": 0.0106,
-            "ece": 0.0003,
-            "base_rate": 0.0201
+            "auc": 0.7502,
+            "auc_chance": 0.7023,
+            "brier_skill": 0.0099,
+            "ece": 0.0005,
+            "base_rate": 0.0193
           }
         },
         {

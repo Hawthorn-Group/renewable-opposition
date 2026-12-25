@@ -1,117 +1,117 @@
 {
   "registered": "2026-12-09",
-  "county_years": 30617,
-  "events": 349,
+  "county_years": 30881,
+  "events": 336,
   "triggers": {
     "local_standard": {
-      "hits": 21,
-      "triggered": 757,
-      "hit_rate": 0.0277,
+      "hits": 22,
+      "triggered": 739,
+      "hit_rate": 0.0298,
       "hit_rate_90": [
-        0.0195,
-        0.0394
+        0.0211,
+        0.0419
       ],
-      "base_rate": 0.011,
-      "rate_ratio": 1.003,
+      "base_rate": 0.0104,
+      "rate_ratio": 1.17,
       "ratio_90": [
-        0.664,
-        1.406
+        0.755,
+        1.649
       ],
-      "recall": 0.0602,
+      "recall": 0.0655,
       "lead_years": 1.0,
-      "ratio_early": 0.511,
-      "ratio_late": 1.056,
-      "ratio_covered": 0.813,
+      "ratio_early": 1.129,
+      "ratio_late": 1.175,
+      "ratio_covered": 0.991,
       "split_year": 2020,
       "grade": "C"
     },
     "neighbor_severe": {
-      "hits": 72,
-      "triggered": 1756,
-      "hit_rate": 0.041,
+      "hits": 71,
+      "triggered": 1739,
+      "hit_rate": 0.0408,
       "hit_rate_90": [
-        0.0339,
-        0.0495
+        0.0337,
+        0.0494
       ],
-      "base_rate": 0.0096,
-      "rate_ratio": 1.373,
+      "base_rate": 0.0091,
+      "rate_ratio": 1.438,
       "ratio_90": [
-        1.031,
-        1.711
+        1.1,
+        1.774
       ],
-      "recall": 0.2063,
+      "recall": 0.2113,
       "lead_years": 1.0,
-      "ratio_early": 2.049,
-      "ratio_late": 1.253,
-      "ratio_covered": 0.724,
+      "ratio_early": 2.055,
+      "ratio_late": 1.317,
+      "ratio_covered": 0.741,
       "split_year": 2020,
       "grade": "B"
     },
     "state_severe": {
-      "hits": 260,
-      "triggered": 12907,
-      "hit_rate": 0.0201,
+      "hits": 249,
+      "triggered": 12843,
+      "hit_rate": 0.0194,
       "hit_rate_90": [
-        0.0182,
-        0.0223
+        0.0175,
+        0.0215
       ],
-      "base_rate": 0.005,
-      "rate_ratio": 2.997,
+      "base_rate": 0.0048,
+      "rate_ratio": 3.026,
       "ratio_90": [
-        2.477,
-        3.71
+        2.493,
+        3.781
       ],
-      "recall": 0.745,
+      "recall": 0.7411,
       "lead_years": 1.0,
-      "ratio_early": 4.105,
-      "ratio_late": 2.728,
-      "ratio_covered": 2.102,
+      "ratio_early": 4.616,
+      "ratio_late": 2.665,
+      "ratio_covered": 2.245,
       "split_year": 2020,
       "grade": "A"
     },
     "contested_project": {
       "hits": 10,
-      "triggered": 221,
-      "hit_rate": 0.0452,
+      "triggered": 232,
+      "hit_rate": 0.0431,
       "hit_rate_90": [
-        0.0272,
-        0.0743
+        0.0259,
+        0.0708
       ],
-      "base_rate": 0.0112,
-      "rate_ratio": 2.026,
+      "base_rate": 0.0106,
+      "rate_ratio": 2.042,
       "ratio_90": [
-        0.969,
-        3.409
+        1.006,
+        3.418
       ],
-      "recall": 0.0287,
+      "recall": 0.0298,
       "lead_years": 1.0,
       "ratio_early": null,
-      "ratio_late": 2.198,
-      "ratio_covered": 1.744,
+      "ratio_late": 2.201,
+      "ratio_covered": 1.666,
       "split_year": 2020,
-      "grade": "C"
+      "grade": "B"
     },
     "strong_tactic": {
       "hits": 8,
-      "triggered": 159,
-      "hit_rate": 0.0503,
+      "triggered": 168,
+      "hit_rate": 0.0476,
       "hit_rate_90": [
-        0.0286,
-        0.0871
+        0.027,
+        0.0825
       ],
-      "base_rate": 0.0112,
-      "rate_ratio": 2.321,
+      "base_rate": 0.0107,
+      "rate_ratio": 2.284,
       "ratio_90": [
-        0.971,
-        3.687
+        1.042,
+        3.448
       ],
-      "recall": 0.0229,
+      "recall": 0.0238,
       "lead_years": 2.0,
-      "ratio_early": 3.416,
-      "ratio_late": 2.224,
-      "ratio_covered": 1.775,
+      "ratio_early": 3.702,
+      "ratio_late": 2.168,
+      "ratio_covered": 1.605,
       "split_year": 2020,
-      "grade": "C"
+      "grade": "B"
     },
     "named_group": {
       "hits": 2,
@@ -121,63 +121,63 @@
         0.0066,
         0.0581
       ],
-      "base_rate": 0.0114,
-      "rate_ratio": 1.785,
+      "base_rate": 0.0109,
+      "rate_ratio": 1.616,
       "ratio_90": [
-        0.637,
-        5.553
+        0.606,
+        4.884
       ],
-      "recall": 0.0057,
+      "recall": 0.006,
       "lead_years": 6.5,
       "ratio_early": null,
-      "ratio_late": 2.073,
-      "ratio_covered": 0.978,
+      "ratio_late": 2.097,
+      "ratio_covered": 0.672,
       "split_year": 2020,
       "grade": "D"
     },
     "queue_new": {
-      "hits": 138,
-      "triggered": 7247,
-      "hit_rate": 0.019,
+      "hits": 136,
+      "triggered": 7332,
+      "hit_rate": 0.0185,
       "hit_rate_90": [
-        0.0166,
-        0.0219
+        0.0161,
+        0.0213
       ],
-      "base_rate": 0.009,
-      "rate_ratio": 1.722,
+      "base_rate": 0.0085,
+      "rate_ratio": 1.744,
       "ratio_90": [
-        1.362,
-        2.084
+        1.431,
+        2.152
       ],
-      "recall": 0.3954,
+      "recall": 0.4048,
       "lead_years": 1.0,
-      "ratio_early": 2.311,
-      "ratio_late": 1.589,
-      "ratio_covered": 1.509,
+      "ratio_early": 2.057,
+      "ratio_late": 1.666,
+      "ratio_covered": 1.672,
       "split_year": 2020,
       "grade": "A"
     },
     "queue_large": {
-      "hits": 29,
-      "triggered": 1384,
-      "hit_rate": 0.021,
+      "hits": 28,
+      "triggered": 1396,
+      "hit_rate": 0.0201,
       "hit_rate_90": [
-        0.0155,
-        0.0283
+        0.0148,
+        0.0272
       ],
-      "base_rate": 0.0109,
-      "rate_ratio": 1.502,
+      "base_rate": 0.0104,
+      "rate_ratio": 1.399,
       "ratio_90": [
-        1.047,
-        2.028
+        0.966,
+        1.998
       ],
-      "recall": 0.0831,
+      "recall": 0.0833,
       "lead_years": 1.0,
-      "ratio_early": 2.018,
-      "ratio_late": 1.43,
-      "ratio_covered": 1.976,
+      "ratio_early": 1.52,
+      "ratio_late": 1.383,
+      "ratio_covered": 1.787,
       "split_year": 2020,
-      "grade": "A"
+      "grade": "C"
     }
   },
   "untested": [

@@ -2,15 +2,15 @@
 
 Registration: `config/survival_registration.json` (2026-12-09). Script: `scripts/survival_model.py`. The design is data-centers' `survival_model.py`.
 
-Frame: 55 contested projects with an announcement date. 50 reached a confirmed decision (19 blocked, 31 advanced). 5 are censored: still pending or not confirmed, counted from the announcement to their last known activity.
+Frame: 69 contested projects with an announcement date. 64 reached a confirmed decision (27 blocked, 37 advanced). 5 are censored: still pending or not confirmed, counted from the announcement to their last known activity.
 
-Left out: 459 with no announcement date, 3 decided with no usable decision date, and 62 with no activity after the announcement.
+Left out: 437 with no announcement date, 5 decided with no usable decision date, and 88 with no activity after the announcement.
 
 ## How long a decision takes
 
-Median time from announcement to a confirmed decision (Kaplan-Meier): 2450 days (about 80 months). The 90% interval of the median runs from 2165 days (about 71 months) to 2830 days (about 93 months). Without the censored projects the median would be 2375 days (about 78 months), which leaves out every project still waiting.
+Median time from announcement to a confirmed decision (Kaplan-Meier): 2300 days (about 76 months). The 90% interval of the median runs from 2049 days (about 67 months) to 2647 days (about 87 months). Without the censored projects the median would be 2278 days (about 75 months), which leaves out every project still waiting.
 
-Among confirmed decisions only: median 2175 days (about 71 months) for blocked projects and 2528 days (about 83 months) for advanced ones. Log-rank chi-square 0.09, p = 0.7645.
+Among confirmed decisions only: median 2165 days (about 71 months) for blocked projects and 2468 days (about 81 months) for advanced ones. Log-rank chi-square 0.076, p = 0.783.
 
 ## Cox model
 
@@ -18,12 +18,12 @@ Hazard ratios per standard deviation of each input, with 90% intervals. Above 1 
 
 | Input | Hazard ratio | 90% interval |
 |---|---:|---|
-| tech_wind | 0.83 | 0.632 to 1.091 |
-| tech_storage | 1.151 | 0.844 to 1.57 |
-| log_queue_capacity_mw | 0.962 | 0.763 to 1.212 |
-| log_pop_density | 0.892 | 0.67 to 1.187 |
+| tech_wind | 0.786 | 0.616 to 1.004 |
+| tech_storage | 1.089 | 0.831 to 1.428 |
+| log_queue_capacity_mw | 1.02 | 0.832 to 1.251 |
+| log_pop_density | 0.8 | 0.606 to 1.057 |
 
-Cross-validated concordance: 0.527 (0.5 is chance).
+Cross-validated concordance: 0.5 (0.5 is chance).
 
 ## Reading
 

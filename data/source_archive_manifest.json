@@ -1,27 +1,27 @@
 {
-  "run_at": "2026-12-07T23:05:39Z",
+  "run_at": "2026-12-21T09:38:42Z",
   "credentials": "anonymous",
-  "cited_urls": 96,
-  "lookups": 23,
-  "saves": 15,
+  "cited_urls": 2744,
+  "lookups": 44,
+  "saves": 7,
   "stop_reason": "time_budget",
-  "stop_at_url": "https://doi.org/10.25984/3363758",
+  "stop_at_url": "http://providencerules.com/docs/Final_Zoning_Ordinance.pdf",
   "counts_by_status": {
-    "archived": 61,
-    "requested": 7,
-    "not_archived": 31,
+    "archived": 98,
+    "requested": 2,
+    "not_archived": 36,
     "unresolved_redirect": 0,
     "failed": 0
   },
   "errors": {
     "save 404": 1,
     "save 520": 8,
-    "save 523": 3,
-    "save no response": 22
+    "save 523": 4,
+    "save no response": 24
   },
-  "resolvable": 96,
-  "archived": 60,
-  "coverage": 0.625,
+  "resolvable": 132,
+  "archived": 97,
+  "coverage": 0.7348,
   "history": [
     {
       "run_at": "2026-09-29T17:00:18Z",
@@ -77,6 +77,13 @@
       "archived": 60,
       "resolvable": 96,
       "coverage": 0.625,
+      "stop_reason": "time_budget"
+    },
+    {
+      "run_at": "2026-12-21T09:38:42Z",
+      "archived": 97,
+      "resolvable": 132,
+      "coverage": 0.7348,
       "stop_reason": "time_budget"
     }
   ]

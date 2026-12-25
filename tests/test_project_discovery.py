@@ -39,3 +39,14 @@ def test_reconcile_needs_two_agents_and_the_same_outcome(monkeypatch):
     assert out is None and "same agent" in differ[0]
     out, differ = pd.reconcile(d, packet("agent:blind-reviewer-2", packet="review", verdict="not_contested"), "2026-12-16")
     assert out is None and differ[0].startswith("verdict")
+
+
+def test_county_name_places_the_row_in_the_county_the_readers_gave():
+    import build_seed_outputs as bso
+    import classify
+    lookup = bso.load_fips_lookup()
+    for state, fips in (("MD", "24510"), ("MD", "24005"), ("MO", "29510"), ("VA", "51760"), ("VA", "51159"),
+                        ("VA", "51036"), ("LA", "22033"), ("KS", "20097")):
+        row = {"state": state, "county": pd.county_name(state, fips)}
+        assert classify.county_fips("contested_projects", row, lookup, bso.STATE_NAMES)[0] == fips
+    assert pd.county_name("CT", "09110") == "Capitol Planning Region"
