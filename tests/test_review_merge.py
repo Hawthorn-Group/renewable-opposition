@@ -65,3 +65,14 @@ def test_a_row_changed_differently_on_both_sides_stops_the_merge():
         assert "changed differently" in str(e)
     else:
         raise AssertionError("expected a conflict")
+
+
+def test_state_law_rows_from_two_branches_merge_by_policy():
+    path = "data/review/state_policies_candidates.csv"
+    head = "policy_id,state,summary\n"
+    base = head + "ME-other-1,ME,old\nVA-other-1,VA,old\n"
+    ours = head + "ME-other-1,ME,new\nVA-other-1,VA,old\nOR-other-2,OR,x\n"
+    theirs = head + "ME-other-1,ME,old\nVA-other-1,VA,new\nVA-local_preemption-1,VA,y\n"
+    merged, disputed, _ = rm.merge_rows(path, base, ours, theirs)
+    assert merged == head + "ME-other-1,ME,new\nVA-other-1,VA,new\nOR-other-2,OR,x\nVA-local_preemption-1,VA,y\n"
+    assert disputed == []
