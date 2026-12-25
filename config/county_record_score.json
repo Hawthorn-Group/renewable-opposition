@@ -306,7 +306,8 @@
       "MS-local_preemption-1": "Limits only local decommissioning and financial assurance terms.",
       "NJ-local_preemption-1": "Makes these facilities a permitted use only in industrial and commercial districts and on rooftops, landfills, brownfields and similar sites; a rule on agricultural land, where most projects go, is not reached.",
       "NV-local_preemption-1": "Protects an owner's own solar or wind system on the owner's property, not utility-scale projects.",
-      "OH-local_opt_out-1": "Gives county commissioners power to bar projects, the reverse of preemption; it is why OH-local_preemption-1 does not reach county instruments."
+      "OH-local_opt_out-1": "Gives county commissioners power to bar projects, the reverse of preemption; it is why OH-local_preemption-1 does not reach county instruments.",
+      "VA-local_preemption-1": "Reaches only storage added inside a parcel whose solar facility already holds a local special exception or similar permit, and only up to the solar facility's capacity. Stand-alone storage and the solar approval itself still go through the locality."
     },
     "siting_without_preemption": {
       "_note": "Added 2026-11-02. siting_authority rows where a state body has a role (who_decides state_board or hybrid) in a state with no rule above, and why none is made a rule: the row itself says local rules still apply, or it says nothing either way. Every such row must be here (tests/test_county_record_score.py).",

@@ -1,5 +1,6 @@
 """NREL mapping, its schema guard and the restriction threshold. Synthetic rows only."""
 import io
+import json
 
 import openpyxl
 import pytest
@@ -117,3 +118,20 @@ def test_sample_draw_is_repeatable_and_apply_needs_every_feature_confirmed():
     sources, added = nrel_sample.apply(a, [ok, bad], [])
     assert added == 1 and sources[0]["instrument_id"] == a[0]["instrument_id"] and sources[0]["verdict"] == "confirmed"
     assert nrel_sample.review_problems([{**ok, "access": "snippet"}], a)
+
+
+def test_corrections_reach_the_restriction_and_stop_when_nrel_changes(tmp_path):
+    def row(**kw):
+        return {"standard_id": "nrel:wind:47035:maximum_height", "feature": "Maximum Height", "value": "350",
+                "units": "feet", "summary": "S.", "ordinance_url": "old", **kw}
+    fix = {"standard_id": "nrel:wind:47035:maximum_height", "nrel_value": "350", "value": "300",
+           "applies_to": "on ridges only", "ordinance_url": "new", "checked_on": "2026-12-24", "why": "Read."}
+    path = tmp_path / "c.json"
+    path.write_text(json.dumps({"corrections": [fix]}))
+    got = n.apply_corrections([row()], path)[0]
+    assert n.feature_text(got) == "height limit 300 (in feet) on ridges only"
+    assert got["ordinance_url"] == "new" and got["summary"].endswith("[Checked against the ordinance 2026-12-24: Read.]")
+    with pytest.raises(n.SchemaError):
+        n.apply_corrections([row(value="400")], path)
+    with pytest.raises(n.SchemaError):
+        n.apply_corrections([], path)
