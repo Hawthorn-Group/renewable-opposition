@@ -87,6 +87,7 @@ FILES: dict[str, dict] = {
                                                  "queue": "project_date", "date": "checked_on"},
     "data/review/place_overrides.csv": {"key": ["instrument_id"]},
     "data/review/negative_checks.csv": {"key": ["county_fips", "scope"]},
+    "data/review/state_policies_candidates.csv": {"key": ["policy_id"]},
     "data/review/state_bill_leads.csv": {"key": ["bill_id"], "columns": True},
 }
 MARK = "scripts/review_merge.py"      # in the note of a disputed line this script wrote
