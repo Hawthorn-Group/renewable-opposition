@@ -39,7 +39,7 @@ You orchestrate; the agents read and write (`docs/AGENTS.md`). No step waits for
 
 ## Tracker readings
 
-The public legislation tracker (`legislation-tracker.html`) and the client portal show every lead with a topic, an effect and a one-line summary. A bill nobody has read, or whose official title or summary changed since, shows as "Not yet read". To read them:
+The client portal and the unpublished tracker page (`legislation-tracker.html`) show every lead with a topic, an effect and a one-line summary. A bill nobody has read, or whose official title or summary changed since, shows as "Not yet read". To read them:
 
 1. `python scripts/legislation_tracker.py cards --out .packets/<run>/` writes `cards.blind.json`: the official title and description of each unread bill, and nothing else.
 2. **Draft.** For each card, fill `scope` (`in` when the bill is about solar, wind or storage policy, `out` when it only mentions them), `topic`, `scale`, `effect` (codes and meanings in `config/legislation_tracker.json`) and `summary` (one line of at most 110 characters, stating only what the official text says). Save `{"signature": ..., "bills": {"<bill_id>": {...}}}` as `bills.draft.json`.
