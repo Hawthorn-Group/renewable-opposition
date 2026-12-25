@@ -125,6 +125,32 @@ def test_a_changed_bill_is_looked_up_again_and_review_fields_survive(tmp_path):
     assert lead["last_action"] == "Effective July 1" and lead["first_seen"] == "2026-11-19"
 
 
+def test_sponsors_are_kept_and_earlier_bills_are_filled_in_a_few_at_a_time(tmp_path, monkeypatch):
+    people = [{"name": "Ana Ruiz", "party": "D", "sponsor_type_id": 1},
+              {"name": "Bo Lee", "party": "R", "sponsor_type_id": 2}]
+    monkeypatch.setitem(BILLS["501"], "sponsors", people)
+    assert fl.sponsors_of({"sponsors": people}) == "Ana Ruiz (D)"
+    assert fl.sponsors_of({"sponsors": people[1:]}) == "Bo Lee (R)"
+    assert fl.sponsors_of({}) == "none listed"
+
+    _run(tmp_path, FakeClient())
+    rows = read_csv(tmp_path / "leads.csv")
+    assert {r["bill_id"]: r["sponsors"] for r in rows} == {"501": "Ana Ruiz (D)", "503": "none listed"}
+    fl.write_csv(tmp_path / "leads.csv", [{**r, "sponsors": ""} for r in rows], fl.LEAD_FIELDS)
+    before = {r["bill_id"]: r["change_hash"] for r in rows}
+
+    client = FakeClient()
+    stats = fl.run(client, {**CFG, "max_sponsor_lookups_per_run": 1}, TODAY)
+    assert [op for op, _ in client.calls] == ["getDatasetList", "getBill"] and stats["sponsors_filled"] == 1
+    fl.run(FakeClient(), CFG, TODAY)
+    after = read_csv(tmp_path / "leads.csv")
+    assert all(r["sponsors"] for r in after)
+    assert {r["bill_id"]: r["change_hash"] for r in after} == before
+    client = FakeClient()
+    fl.run(client, CFG, TODAY)
+    assert [op for op, _ in client.calls] == ["getDatasetList"]
+
+
 def test_the_lookup_cap_defers_the_rest_to_the_next_run(tmp_path):
     stats = _run(tmp_path, FakeClient(), max_bills=1)
     assert stats["bills_looked_up"] == 1 and stats["lookups_deferred"] == 1

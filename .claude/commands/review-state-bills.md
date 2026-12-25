@@ -37,6 +37,15 @@ You orchestrate; the agents read and write (`docs/AGENTS.md`). No step waits for
 
    Every lead's `review_note` gains the date, what was read, and the decision with its reason. The signatures go in `reviewer` and the notes. What was there is kept.
 
+## Tracker readings
+
+The public legislation tracker (`legislation-tracker.html`) and the client portal show every lead with a topic, an effect and a one-line summary. A bill nobody has read, or whose official title or summary changed since, shows as "Not yet read". To read them:
+
+1. `python scripts/legislation_tracker.py cards --out .packets/<run>/` writes `cards.blind.json`: the official title and description of each unread bill, and nothing else.
+2. **Draft.** For each card, fill `scope` (`in` when the bill is about solar, wind or storage policy, `out` when it only mentions them), `topic`, `scale`, `effect` (codes and meanings in `config/legislation_tracker.json`) and `summary` (one line of at most 110 characters, stating only what the official text says). Save `{"signature": ..., "bills": {"<bill_id>": {...}}}` as `bills.draft.json`.
+3. **Second reading.** Start a `blind-reviewer` with `cards.blind.json` and the config only, a different signature, and `bills.review.json` in the same shape without summaries. When that file is saved, give it the drafted summaries to check against the same cards; it saves `summaries.review.json` as `{"wrong": [{"key": "<ST> <bill number>", "fix": "<corrected line>"}]}`.
+4. `python scripts/legislation_tracker.py apply --draft ... --review ... --summaries ...` settles the two readings by rule and writes `data/review/bill_readings.csv`. A bill whose readers differ on scope stays unread for the next run. Never edit that file by hand.
+
 ## Checks, QC, commit, PR
 
-Run `python scripts/review_lint.py` on the branch, the tests for the files changed, and the `qc-auditor`. Commit only `data/review/state_bill_leads.csv`, `data/review/state_policies_candidates.csv`, `data/review/state_bill_status.csv`, `config/legislative_sessions.json` (when /check-sessions ran) and any pass note. Open one pull request. The Build dashboard data workflow republishes `state_policies` after the merge, and the client portal's State Siting Law section reads that table at its next pin move.
+Run `python scripts/review_lint.py` on the branch, the tests for the files changed, and the `qc-auditor`. Commit only `data/review/state_bill_leads.csv`, `data/review/state_policies_candidates.csv`, `data/review/state_bill_status.csv`, `data/review/bill_readings.csv`, `config/legislative_sessions.json` (when /check-sessions ran) and any pass note. Open one pull request. The Build dashboard data workflow republishes `state_policies` after the merge, and the client portal's State Siting Law section reads that table at its next pin move.

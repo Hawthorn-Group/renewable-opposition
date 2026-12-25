@@ -59,6 +59,11 @@ through `.claude/commands/review-state-bills.md` in the same run: a
 and the `record-editor` writes what both agree on. Their rows go in the same
 pull request. When the file is missing or has no leads, skip this.
 
+Then run `python scripts/legislation_tracker.py cards --out
+.packets/<today>-bill-readings`. When it reports unread bills, read up to 60
+of them for the legislation tracker (the Tracker readings section of the same
+command file).
+
 ## 2. Read each item (the drafting agent)
 
 For each item, write its card

@@ -111,6 +111,7 @@ FILES = {
     "data/review/state_policies_candidates.csv": (("policy_id",), ()),
     "data/review/state_policy_parts.csv": (("policy_id",), ("reviewer", "reviewed_on")),
     "data/review/state_bill_leads.csv": (("bill_id",), ()),
+    "data/review/bill_readings.csv": (("bill_id",), ("drafted_by", "reviewer", "reviewed_on")),
     "data/review/group_candidates.csv": (("source_record_id", "group_name"), ()),
     "data/review/organizing_actions.csv": (("source_record_id", "action", "source_url"), ()),
     "data/review/project_developers.csv": (("source_record_id", "developer"), ()),

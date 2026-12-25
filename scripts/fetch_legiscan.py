@@ -18,8 +18,10 @@ How it keeps the work small (three steps, cheapest first):
      here, in plain code, by the terms in config/legiscan.json: a bill is kept
      when its text holds a technology term and a siting term.
   3. getBill (one query per kept bill whose change hash is new) adds the
-     subjects, the state's own bill page and the latest text. Capped by
-     max_bill_lookups_per_run; the rest are looked up next week.
+     subjects, the sponsors, the state's own bill page and the latest text.
+     Capped by max_bill_lookups_per_run; the rest are looked up next week.
+     Bills looked up before the feed kept sponsors get theirs the same way,
+     max_sponsor_lookups_per_run a week, until none is blank.
 A quiet week costs one query. No Claude run is started: the leads wait for a
 reviewer like any other intake lead.
 
@@ -87,7 +89,7 @@ STATUS = {"0": "N/A", "1": "Introduced", "2": "Engrossed", "3": "Enrolled", "4":
 LEAD_FIELDS = [
     "bill_id", "state", "session", "bill_number", "title", "description", "technology",
     "matched_terms", "status", "status_date", "last_action", "last_action_date", "subjects",
-    "legiscan_url", "state_url", "text_url", "change_hash", "first_seen", "last_seen",
+    "sponsors", "legiscan_url", "state_url", "text_url", "change_hash", "first_seen", "last_seen",
     "review_status", "reviewer", "reviewed_on", "policy_id", "review_note",
 ]
 # Set by reviewers; a run never overwrites them.
@@ -238,9 +240,19 @@ def lead_from_master(entry: dict, session: dict, state: str, techs: list[str], t
     }
 
 
+def sponsors_of(bill: dict) -> str:
+    """The bill's primary sponsors as "Name (Party)", or every sponsor when
+    LegiScan marks none primary. "none listed" says the bill was looked up."""
+    people = [p for p in bill.get("sponsors") or [] if isinstance(p, dict) and _s(p.get("name"))]
+    primary = [p for p in people if _s(p.get("sponsor_type_id")) == "1"] or people
+    named = [f"{_s(p['name'])} ({_s(p['party'])})" if _s(p.get("party")) else _s(p["name"]) for p in primary]
+    return ";".join(n.replace(";", ",") for n in named) or "none listed"
+
+
 def add_bill_detail(lead: dict, bill: dict) -> None:
     lead["subjects"] = ";".join(_s(s.get("subject_name")) for s in bill.get("subjects") or []
                                 if isinstance(s, dict) and _s(s.get("subject_name")))
+    lead["sponsors"] = sponsors_of(bill)
     lead["state_url"] = _s(bill.get("state_link"))
     texts = [t for t in bill.get("texts") or [] if isinstance(t, dict)]
     if texts:
@@ -282,7 +294,7 @@ def run(client, cfg: dict, today: date, states: set[str] | None = None, max_bill
     sessions = current_sessions(datasets, today, cfg)
     stats = {"sessions_current": len(sessions), "sessions_checked": 0, "sessions_unchanged": 0,
              "bills_listed": 0, "bills_kept": 0, "new_leads": 0, "bills_looked_up": 0,
-             "lookups_deferred": 0, "errors": [], "stopped": "", "session_lists_read": 0}
+             "lookups_deferred": 0, "sponsors_filled": 0, "errors": [], "stopped": "", "session_lists_read": 0}
     try:
         _read_sessions(client, cfg, sessions, states, force, matcher, known_sessions, leads, stamp, stats)
     except LegiScanLimitReached as e:
@@ -297,6 +309,11 @@ def run(client, cfg: dict, today: date, states: set[str] | None = None, max_bill
         except LegiScanLimitReached as e:
             stats["stopped"] = str(e)
     stats["lookups_deferred"] = max(0, len(pending) - stats["bills_looked_up"])
+    if not stats["stopped"]:
+        try:
+            _fill_sponsors(client, cfg, states, leads, stats)
+        except LegiScanLimitReached as e:
+            stats["stopped"] = str(e)
     if calendar and not stats["stopped"]:
         try:
             _check_sine_die(client, known_sessions, calendar, today, stats)
@@ -433,6 +450,23 @@ def _look_up_bills(client, matcher, bill_ids, leads, stats):
             lead["matched_terms"] = ";".join(hit[1])
 
 
+def _fill_sponsors(client, cfg, states, leads, stats):
+    """Bills looked up before the feed kept sponsors have none. Fill them a few
+    at a time; the change hash stays, so nothing else about the bill moves."""
+    blank = [bid for bid, lead in leads.items() if lead.get("change_hash") and not lead.get("sponsors")
+             and wanted_state(lead.get("state", ""), states, cfg)]
+    for bill_id in blank[:cfg.get("max_sponsor_lookups_per_run", 0)]:
+        try:
+            bill = client.call("getBill", id=bill_id).get("bill") or {}
+        except LegiScanLimitReached:
+            raise
+        except LegiScanError as e:
+            stats["errors"].append(str(e))
+            continue
+        leads[bill_id]["sponsors"] = sponsors_of(bill)
+        stats["sponsors_filled"] += 1
+
+
 def summary_text(stats: dict) -> str:
     lines = [
         "## LegiScan state bill feed",
@@ -443,6 +477,7 @@ def summary_text(stats: dict) -> str:
         f"- Bills listed in changed sessions: {stats['bills_listed']}; kept by the term filter: "
         f"{stats['bills_kept']} ({stats['new_leads']} new)",
         f"- Bill details looked up: {stats['bills_looked_up']} (deferred to next run: {stats['lookups_deferred']})",
+        f"- Sponsors filled in for bills looked up earlier: {stats.get('sponsors_filled', 0)}",
         f"- Leads in data/review/state_bill_leads.csv: {stats['leads_total']}",
         f"- Session lists read to check LegiScan's sine die flag: {stats.get('session_lists_read', 0)}",
     ]

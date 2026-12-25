@@ -49,6 +49,7 @@ PAGES = {
     # index.html, dashboard.html and renewable-opposition-map.html redirect
     # here since phase 4; tests/ui/pages.spec.js checks the redirects.
     "national-dashboard.html": (".tile", "Restrictions on renewables"),
+    "legislation-tracker.html": (".tile", "Bills tracked"),
     "national-dashboard.html#/explore/restrictions": ("#resultCount", "restrictions"),
 }
 BLOCKED = re.compile(r"(tile\.openstreetmap|tiles\.openfreemap|basemaps\.cartocdn|arcgisonline|fontshare|fonts\.g)")

@@ -1,0 +1,53 @@
+{
+  "_about": [
+    "Settings for scripts/legislation_tracker.py, which turns the LegiScan bill leads into the published renewables legislation tracker.",
+    "Each bill has one reading in data/review/bill_readings.csv: whether it belongs in the tracker, its topic, the size of project it is about, what it would do to siting, and a one-line summary.",
+    "A reading is made from the bill's official title and summary as LegiScan gives them, by a drafter and then by a second reader who does not see the draft.",
+    "It says what the bill would do if it became law. It is not a prediction, and it is not a reading of the full text.",
+    "A new topic or effect is an entry here, never code."
+  ],
+  "topics": {
+    "ban": {"label": "Moratoriums and bans", "means": "Pauses or prohibits projects, statewide or in a named place."},
+    "standards": {"label": "Setbacks and siting standards", "means": "Distances, noise, lighting, fire safety, or other rules on where or how a project is built."},
+    "who": {"label": "Who decides", "means": "Moves or limits the power of the state, counties, cities, or townships to approve, refuse, or regulate projects."},
+    "decom": {"label": "Decommissioning and disposal", "means": "Removal plans, bonds, recycling, or disposal at the end of a project's life."},
+    "farmland": {"label": "Farmland", "means": "Rules aimed at projects on farmland, including projects that combine solar and farming."},
+    "tax": {"label": "Taxes, fees, and incentives", "means": "Taxes, fees, exemptions, credits, or valuation."},
+    "small": {"label": "Home and rooftop solar", "means": "Permits and rules for solar on homes, roofs, and parking areas, and plug-in devices."},
+    "grid": {"label": "Utilities and the grid", "means": "Power purchasing, renewable standards, net metering, community solar programs, and grid connection."},
+    "study": {"label": "Studies and task forces", "means": "Orders a study, report, commission, or task force."},
+    "other": {"label": "Other renewables policy", "means": "About solar, wind, or storage, and none of the above."}
+  },
+  "effects": {
+    "limits": {"label": "Adds limits", "means": "Would pause, prohibit, or keep projects farther away, or give a government more power to refuse or restrict them."},
+    "conditions": {"label": "Adds conditions", "means": "Projects could still go ahead but would have to meet new duties, such as bonds, plans, fees, notices, or permits."},
+    "eases": {"label": "Eases siting", "means": "Would remove a limit, shorten or automate a permit, or keep a government from refusing projects."},
+    "none": {"label": "No direct effect on siting", "means": "Changes something else, such as taxes, purchasing, or a study."},
+    "unclear": {"label": "Not clear from the summary", "means": "The official title and summary do not say which way the bill goes, or the two readers disagreed."}
+  },
+  "scales": {
+    "large": "Larger projects",
+    "small": "Home, rooftop, and other small systems",
+    "both": "Both, or not stated"
+  },
+  "stages": {
+    "law": {"label": "Became law", "order": 5},
+    "adopted": {"label": "Resolution adopted", "order": 5},
+    "both_chambers": {"label": "Passed both chambers", "order": 4},
+    "one_chamber": {"label": "Passed one chamber", "order": 3},
+    "introduced": {"label": "Introduced or in committee", "order": 1}
+  },
+  "outcomes": {
+    "law": "Became law",
+    "adopted": "Resolution adopted",
+    "alive": "Alive",
+    "dead": "Failed or died",
+    "unconfirmed": "Session status not confirmed"
+  },
+  "quiet_after_days": 180,
+  "attribution": {
+    "text": "Bill records from LegiScan, licensed CC BY 4.0. Topics, effects, and summaries added by Hawthorn Intelligence.",
+    "url": "https://legiscan.com/legiscan",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

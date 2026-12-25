@@ -267,6 +267,10 @@
       "layer": "review", "writers": ["scripts/legislative_sessions.py"],
       "reason": "One verdict per state bill lead (dead, alive, prefiled or unconfirmed), from the state session calendar in config/legislative_sessions.json and LegiScan's sine_die flag. Rewritten on every build because a bill dies on a date. Internal, like the leads."
     },
+    "data/review/bill_readings.csv": {
+      "layer": "review", "writers": ["scripts/legislation_tracker.py"],
+      "reason": "One reading per state bill lead: whether it belongs in the legislation tracker, its topic, project size, effect on siting and a one-line summary. Written only by legislation_tracker.py apply, from a draft and a blind second reading. A reading stops counting when the bill's official title or summary changes."
+    },
     "data/reference/legiscan_sessions.csv": {
       "layer": "raw", "writers": ["scripts/fetch_legiscan.py"],
       "reason": "The LegiScan session hashes last seen, so the weekly run reads only sessions that changed."
@@ -341,6 +345,8 @@
     "data/processed/opposition_effectiveness.csv": {"layer": "derived", "writers": ["scripts/opposition_effectiveness.py"]},
     "data/processed/opposition_effectiveness_summary.json": {"layer": "derived", "writers": ["scripts/opposition_effectiveness.py"]},
     "data/processed/local_body_votes.csv": {"layer": "derived", "writers": ["scripts/local_body_votes.py"]},
+    "data/processed/state_bills.csv": {"layer": "derived", "writers": ["scripts/legislation_tracker.py"]},
+    "data/processed/state_bills.json": {"layer": "derived", "writers": ["scripts/legislation_tracker.py"]},
     "data/processed/moratorium_census.csv": {"layer": "derived", "writers": ["scripts/moratorium_census.py"]},
     "data/processed/moratorium_census_jurisdictions.csv": {"layer": "derived", "writers": ["scripts/moratorium_census.py"]},
     "data/processed/diff_summary.md": {"layer": "derived", "writers": ["scripts/processed_diff.py"]},
@@ -395,6 +401,7 @@
   },
   "crossings": {
     "scripts/project_dates.py": "Appends a project date reading both readers agreed on (review) and builds the dates, report and worklist from the published records (derived).",
+    "scripts/legislation_tracker.py": "Appends a bill reading both readers settled (review) and publishes the tracker from the readings and session verdicts (derived).",
     "scripts/county_briefs.py": "Appends a confirmed brief (review) and publishes the briefs that still match their records (derived).",
     "scripts/parse.py": "Records what it parsed (raw) and queues what it found (review).",
     "scripts/development_scout.py": "Stores the development candidates it fetched (raw) and ranks the unresolved ones for a reader (derived worklist).",
@@ -407,6 +414,10 @@
     "scripts/campaign_strategies.py": "Writes the codes both coders agreed on (review) and measures them against outcomes (derived)."
   },
   "dynamic": {
+    "scripts/legislation_tracker.py": {
+      "files": [],
+      "reason": "cards --out writes the blind cards for unread bills to the folder the caller names, a packet folder under .packets/, which git ignores."
+    },
     "scripts/agent_rotation.py": {"files": ["data/review/agent_rotation_log.csv"], "reason": "append_log takes the log path so its test can write a temporary file; the command line passes only data/review/agent_rotation_log.csv."},
     "scripts/swarm.py": {"files": [], "reason": "The swarm harness, the same bytes as data-centers swarm.py (pinned by config/swarm_format.lock). It writes job state, logs and boards under work/swarm/<job>/, which git ignores, and runs each job's own worker, validator and merge commands from config/swarm_jobs.json. Its selftest writes to a temporary directory only."},
     "scripts/lsage_coverage.py": {"files": ["data/reference/lsage_county_coverage.csv", "data/reference/lsage_county_years.csv"], "reason": "The (L)SAGE worker, the same bytes as data-centers lsage_coverage.py (pinned by config/swarm_format.lock). Per-state files go to the swarm job's git-ignored out/ folder; merge writes the two tables that config/lsage.json names. Its selftest writes to a temporary directory only."},
