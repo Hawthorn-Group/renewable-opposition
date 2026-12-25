@@ -116,13 +116,19 @@ published as a download, or internal with a reason.
 | `data/processed/coverage_delta.md` | internal: column fill rates against the previous commit |
 | `data/processed/datapackage.json` | downloads: the Frictionless data package: every table, its fields and what they mean |
 | `data/processed/diff_summary.md` | internal: what the last build changed, keyed on id |
+| `data/processed/ended_restrictions.csv` | downloads: restrictions enacted and no longer in force; scripts/county_labels.py reads it for the Headwind labels, and the data package lists it |
+| `data/processed/ended_restrictions.json` | downloads: the same, as JSON, for downstream users of the data package |
 | `data/processed/group_registry.csv` | downloads: opposition groups with their sources |
 | `data/processed/headline_metrics.json` | national-dashboard.js; processed-data.js |
 | `data/processed/headline_metrics.md` | downloads: the headline numbers as prose; the JSON twin feeds the pages |
 | `data/processed/local_body_votes.csv` | downloads: votes by local bodies (county boards, councils, planning commissions) on solar, wind and storage, each with its tally, direction and date, quoted from a published record's text with its source (scripts/local_body_votes.py, docs/local_body_votes.md) |
+| `data/processed/moratorium_census.csv` | downloads: how many local governments have a solar, wind or storage moratorium or ban on record, by technology, state and status, each government counted once (scripts/moratorium_census.py, docs/moratorium_census.md) |
+| `data/processed/moratorium_census_jurisdictions.csv` | downloads: the local governments behind that count, each with its Census code, status and record ids (scripts/moratorium_census.py, docs/moratorium_census.md) |
 | `data/processed/negative_checks.csv` | internal: the negative checks the last build validated, which build_database.py reads; pages read data/db/ instead |
 | `data/processed/operations_summary.json` | internal: what the pipeline did and holds; a page may read it later |
 | `data/processed/operations_summary.md` | internal: the same, for a reader |
+| `data/processed/opposition_effectiveness.csv` | downloads: the share of decided contested projects that ended blocked_confirmed, by decision year, with 95% intervals (scripts/opposition_effectiveness.py, docs/opposition_effectiveness.md) |
+| `data/processed/opposition_effectiveness_summary.json` | downloads: how many decided projects carry a decision date, by outcome, and the change in the blocked share from year to year (scripts/opposition_effectiveness.py, docs/opposition_effectiveness.md) |
 | `data/processed/opposition_group_activity.csv` | downloads: each opposition group's dated records, renewables and data center (scripts/opposition_groups.py, docs/opposition_groups.md) |
 | `data/processed/opposition_groups.csv` | downloads: one row per opposition group: first and last record, counties, states, industries |
 | `data/processed/opposition_groups_county.csv` | downloads: opposition groups by county and tier (same county, same company, next door, other development), with the date each was first on record |
@@ -144,4 +150,4 @@ published as a download, or internal with a reason.
 | `data/snapshots/headline_history.csv` | downloads: the headline figures by day; the dashboard reads data/db/history.json, built from it |
 | `data/snapshots/manifest.csv` | national-dashboard.js |
 
-134 outputs; 0 finding(s).
+140 outputs; 0 finding(s).
