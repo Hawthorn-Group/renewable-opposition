@@ -33,51 +33,51 @@ rank,key,state,county,project_name,technology,capacity_mw,outcome,match,conflict
 32,S26P-4141,NV,Clark County,Battle Born Solar,solar,850,blocked_unverified,possible,,ladwp:q88,,an unnamed request and county and capacity,possible match
 33,S26P-4200,OH,Mahoning County,Alpin Sun Solar Project,solar,150,blocked_unverified,possible,,pjm:ah1-639,,an unnamed request and county and capacity,possible match
 34,S26P-4207,OH,Pickaway County,Chipmunk Solar,solar,400,blocked_confirmed,possible,,pjm:ae2-149,,an unnamed request and county and capacity,possible match
-35,S26P-4215,OH,Crawford County,Honey Creek Wind,wind,300,blocked_confirmed,possible,,pjm:v1-010;pjm:w3-014,,an unnamed request and county and capacity,possible match
-36,S26P-4386,OH,Union County,Richwood Solar,solar;battery_storage,300,blocked_unverified,possible,,pjm:ag1-218,,an unnamed request and county and capacity,possible match
-37,REC-0361,OK,McIntosh County,Canadian River Wind Project,wind,300,blocked_confirmed,possible,,spp:gen-2023-022,,an unnamed request and county and capacity,possible match
-38,REC-0363,OK,Osage County,Osage Wind,wind,84,advanced_confirmed,possible,,aec:gi-55,,an unnamed request and county and capacity,possible match
-39,REC-0375,OR,Harney County,Steens Wind,wind,350,blocked_confirmed,possible,,bpa:g0304,,an unnamed request and county and capacity,possible match
-40,S26P-4266,RI,Washington County,North Kingstown Solar Project,solar,32.7,blocked_unverified,possible,,iso-ne:777,Solar,an unnamed request and county and capacity,possible match
-41,S26P-4404,TX,Potter County,Oneida 2 Solar,solar,254,blocked_unverified,possible,,spp:gen-2023-238;spp:gen-2023-239,,an unnamed request and county and capacity,possible match
-42,S26P-4390,VA,Fauquier County,Almeda Solar Grazing Center,solar,90,blocked_unverified,possible,,pjm:ac2-082;pjm:af2-119,,an unnamed request and county and capacity,possible match
-43,S26P-4301,VA,Isle of Wight County,Carver Solar,solar,71,blocked_unverified,possible,,pjm:ag2-137,,an unnamed request and county and capacity,possible match
-44,S26P-4408,VA,Middlesex County,Deltaville Solar,solar,20,blocked_unverified,possible,,pjm:ac2-163;pjm:ah1-079,,an unnamed request and county and capacity,possible match
-45,S26P-4374,VA,Prince Edward County,Gabriel Solar Project,solar;battery_storage,200,blocked_unverified,possible,,pjm:ac1-162,,an unnamed request and county and capacity,possible match
-46,S26P-4309,VA,Dinwiddie County,Lily Pond Solar,solar,80,blocked_unverified,possible,,pjm:ae1-249,,an unnamed request and county and capacity,possible match
-47,S26P-4325,VA,Orange County,Sunfish Solar,solar,80,blocked_unverified,possible,,pjm:ag1-502;pjm:ag2-210;pjm:ag2-608,,an unnamed request and county and capacity,possible match
-48,REC-0466,WA,Douglas County,Badger Mountain Solar Project,solar,200,blocked_confirmed,possible,,cpud:4;pse:58;pse:74,,an unnamed request and county and capacity,possible match
-49,S26P-4349,WA,Klickitat County,Whistling Ridge Energy Project,wind,70,blocked_confirmed,possible,,bpa:g0249;bpa:g0278;bpa:g0396,,an unnamed request and county and capacity,possible match
-50,S26P-4353,WI,St. Croix County,Highland Wind Farm,wind,102.5,blocked_unverified,possible,,miso:j177,,an unnamed request and county and capacity,possible match
-51,S26P-4354,WI,Brown County,Ledge Wind Energy Center Project,wind,150,blocked_confirmed,possible,,miso:g773,,an unnamed request and county and capacity,possible match
-52,REC-0474,WV,Grant County,Mount Storm Wind Project,wind,264,advanced_confirmed,possible,,pjm:ah1-254,Mount Storm Repower,name,possible match
-53,S26P-4419,AZ,Apache County,Lava Run Solar,solar,450,pending,possible,,tep:149,,an unnamed request and county and capacity,possible match
-54,S26P-4418,AZ,Apache County,Lava Run Wind,wind,500,pending,possible,,srp:q73;tep:149;tep:97,,an unnamed request and county and capacity,possible match
-55,S26P-3942,IA,Dickinson County,Red Rock Wind Energy Center,wind,300,pending,possible,,miso:j982,,an unnamed request and county and capacity,possible match
-56,S26P-4394,IA,Emmet County,Red Rock Wind Energy Center,wind,300,pending,possible,,miso:g957,,an unnamed request and county and capacity,possible match
-57,S26P-3975,IN,Howard County,Emerald Green Solar Farm,solar,200,pending,possible,,miso:j1381;miso:j1481;pjm:ah1-653,,an unnamed request and county and capacity,possible match
-58,S26P-3997,KS,Sedgwick County,Chisholm Trail Solar Energy Center,solar,103,needs_review,possible,,spp:gen-2021-061,,an unnamed request and county and capacity,possible match
-59,S26P-3999,KS,Dickinson County,Hope Ridge Wind Project,wind,334,pending,possible,,spp:gen-2015-069,,an unnamed request and county and capacity,possible match
-60,S26P-4412,MD,Kent County,Betterton Halo Solar,solar,5,pending,possible,,pjm:z2-073;pjm:z2-074;pjm:z2-075,,an unnamed request and county and capacity,possible match
-61,S26P-4043,ME,Piscataquis County,Bingham Wind,wind,185,needs_review,possible,,iso-ne:333,Bingham Wind,name and capacity,possible match
-62,S26P-4380,MI,Otsego County,45th Parallel Solar,solar,200,pending,possible,,miso:j1603,,an unnamed request and county and capacity,possible match
-63,S26P-4366,MI,Tuscola County,Birch Valley Solar,solar,170,pending,possible,,miso:j2578;miso:j3852;miso:j4047,,an unnamed request and county and capacity,possible match
-64,S26P-4060,MI,Genesee County,Confluence Solar Project,solar,200,pending,possible,,miso:j1654,,an unnamed request and county and capacity,possible match
-65,S26P-4068,MI,Ingham County,Kalamink Wind Project,wind,300,needs_review,possible,,miso:j1666,,an unnamed request and county and capacity,possible match
-66,S26P-4071,MI,Muskegon County,Lakeside Solar Project,solar,200,pending,possible,,miso:j1522,,an unnamed request and county and capacity,possible match
-67,S26P-4074,MI,Montcalm County,Montcalm Wind Project,wind,375,needs_review,possible,,miso:j1043;miso:j3887,,an unnamed request and county and capacity,possible match
-68,S26P-4397,MI,Lenawee County,Mustang Mile Solar Energy,solar,150,pending,possible,,miso:j3652;miso:j4061;miso:j875,,an unnamed request and county and capacity,possible match
-69,S26P-4077,MI,Eaton County,Sandstone Creek Solar Project,solar,65,pending,possible,,miso:j1083;miso:j1178,,an unnamed request and county and capacity,possible match
-70,S26P-4413,MI,Ottawa County,Silver Maple Solar,solar,200,pending,possible,,miso:j1527;miso:j1556;miso:j1663,,an unnamed request and county and capacity,possible match
-71,S26P-4082,MI,Marquette County,Superior Solar Project,solar,150,pending,possible,,miso:j1750,,an unnamed request and county and capacity,possible match
-72,REC-0232,MO,Callaway County,Guthrie Solar Project,solar,100,needs_review,possible,,miso:j2121;miso:j994,,an unnamed request and county and capacity,possible match
-73,REC-0225,MS,Lamar County,Minkar Solar Farm,solar,90,pending,possible,,soco:ic-1021,,an unnamed request and county and capacity,possible match
-74,S26P-4115,NE,Greeley County,Greeley Wind Project,wind,115,pending,possible,,spp:gen-2006-038n023;spp:gen-2017-234,,an unnamed request and county and capacity,possible match
-75,S26P-4118,NE,Saline County,Milligan 1 Wind Project,wind,300,pending,possible,,spp:gen-2015-088,,an unnamed request and county and capacity,possible match
-76,S26P-4119,NE,Knox County,North Fork Wind,wind,600,pending,possible,,spp:gen-2021-007,,an unnamed request and county and capacity,possible match
-77,S26P-4439,NE,Lancaster County,Panama Energy Center,solar,304,pending,possible,,spp:gen-2022-198,,an unnamed request and county and capacity,possible match
-78,S26P-4197,NY,Tompkins County,SUN8 PDC Dryden Solar Project,solar,,pending,possible,,nyiso:460,Dryden Solar,part of the name and county,possible match
-79,S26P-4211,OH,Logan County,Fountain Point Solar Farm,solar,,pending,possible,,pjm:ae1-092,Fountain Point Solar,name,possible match
+35,S26P-4211,OH,Logan County,Fountain Point Solar Farm,solar,,advanced_confirmed,possible,,pjm:ae1-092,Fountain Point Solar,name,possible match
+36,S26P-4215,OH,Crawford County,Honey Creek Wind,wind,300,blocked_confirmed,possible,,pjm:v1-010;pjm:w3-014,,an unnamed request and county and capacity,possible match
+37,S26P-4386,OH,Union County,Richwood Solar,solar;battery_storage,300,blocked_unverified,possible,,pjm:ag1-218,,an unnamed request and county and capacity,possible match
+38,REC-0361,OK,McIntosh County,Canadian River Wind Project,wind,300,blocked_confirmed,possible,,spp:gen-2023-022,,an unnamed request and county and capacity,possible match
+39,REC-0363,OK,Osage County,Osage Wind,wind,84,advanced_confirmed,possible,,aec:gi-55,,an unnamed request and county and capacity,possible match
+40,REC-0375,OR,Harney County,Steens Wind,wind,350,blocked_confirmed,possible,,bpa:g0304,,an unnamed request and county and capacity,possible match
+41,S26P-4266,RI,Washington County,North Kingstown Solar Project,solar,32.7,blocked_unverified,possible,,iso-ne:777,Solar,an unnamed request and county and capacity,possible match
+42,S26P-4404,TX,Potter County,Oneida 2 Solar,solar,254,blocked_unverified,possible,,spp:gen-2023-238;spp:gen-2023-239,,an unnamed request and county and capacity,possible match
+43,S26P-4390,VA,Fauquier County,Almeda Solar Grazing Center,solar,90,blocked_unverified,possible,,pjm:ac2-082;pjm:af2-119,,an unnamed request and county and capacity,possible match
+44,S26P-4301,VA,Isle of Wight County,Carver Solar,solar,71,blocked_unverified,possible,,pjm:ag2-137,,an unnamed request and county and capacity,possible match
+45,S26P-4408,VA,Middlesex County,Deltaville Solar,solar,20,blocked_unverified,possible,,pjm:ac2-163;pjm:ah1-079,,an unnamed request and county and capacity,possible match
+46,S26P-4374,VA,Prince Edward County,Gabriel Solar Project,solar;battery_storage,200,blocked_unverified,possible,,pjm:ac1-162,,an unnamed request and county and capacity,possible match
+47,S26P-4309,VA,Dinwiddie County,Lily Pond Solar,solar,80,blocked_unverified,possible,,pjm:ae1-249,,an unnamed request and county and capacity,possible match
+48,S26P-4325,VA,Orange County,Sunfish Solar,solar,80,blocked_unverified,possible,,pjm:ag1-502;pjm:ag2-210;pjm:ag2-608,,an unnamed request and county and capacity,possible match
+49,REC-0466,WA,Douglas County,Badger Mountain Solar Project,solar,200,blocked_confirmed,possible,,cpud:4;pse:58;pse:74,,an unnamed request and county and capacity,possible match
+50,S26P-4349,WA,Klickitat County,Whistling Ridge Energy Project,wind,70,blocked_confirmed,possible,,bpa:g0249;bpa:g0278;bpa:g0396,,an unnamed request and county and capacity,possible match
+51,S26P-4353,WI,St. Croix County,Highland Wind Farm,wind,102.5,blocked_unverified,possible,,miso:j177,,an unnamed request and county and capacity,possible match
+52,S26P-4354,WI,Brown County,Ledge Wind Energy Center Project,wind,150,blocked_confirmed,possible,,miso:g773,,an unnamed request and county and capacity,possible match
+53,REC-0474,WV,Grant County,Mount Storm Wind Project,wind,264,advanced_confirmed,possible,,pjm:ah1-254,Mount Storm Repower,name,possible match
+54,S26P-4419,AZ,Apache County,Lava Run Solar,solar,450,pending,possible,,tep:149,,an unnamed request and county and capacity,possible match
+55,S26P-4418,AZ,Apache County,Lava Run Wind,wind,500,pending,possible,,srp:q73;tep:149;tep:97,,an unnamed request and county and capacity,possible match
+56,S26P-3942,IA,Dickinson County,Red Rock Wind Energy Center,wind,300,pending,possible,,miso:j982,,an unnamed request and county and capacity,possible match
+57,S26P-4394,IA,Emmet County,Red Rock Wind Energy Center,wind,300,pending,possible,,miso:g957,,an unnamed request and county and capacity,possible match
+58,S26P-3975,IN,Howard County,Emerald Green Solar Farm,solar,200,pending,possible,,miso:j1381;miso:j1481;pjm:ah1-653,,an unnamed request and county and capacity,possible match
+59,S26P-3997,KS,Sedgwick County,Chisholm Trail Solar Energy Center,solar,103,needs_review,possible,,spp:gen-2021-061,,an unnamed request and county and capacity,possible match
+60,S26P-3999,KS,Dickinson County,Hope Ridge Wind Project,wind,334,pending,possible,,spp:gen-2015-069,,an unnamed request and county and capacity,possible match
+61,S26P-4412,MD,Kent County,Betterton Halo Solar,solar,5,pending,possible,,pjm:z2-073;pjm:z2-074;pjm:z2-075,,an unnamed request and county and capacity,possible match
+62,S26P-4043,ME,Piscataquis County,Bingham Wind,wind,185,needs_review,possible,,iso-ne:333,Bingham Wind,name and capacity,possible match
+63,S26P-4380,MI,Otsego County,45th Parallel Solar,solar,200,pending,possible,,miso:j1603,,an unnamed request and county and capacity,possible match
+64,S26P-4366,MI,Tuscola County,Birch Valley Solar,solar,170,pending,possible,,miso:j2578;miso:j3852;miso:j4047,,an unnamed request and county and capacity,possible match
+65,S26P-4060,MI,Genesee County,Confluence Solar Project,solar,200,pending,possible,,miso:j1654,,an unnamed request and county and capacity,possible match
+66,S26P-4068,MI,Ingham County,Kalamink Wind Project,wind,300,needs_review,possible,,miso:j1666,,an unnamed request and county and capacity,possible match
+67,S26P-4071,MI,Muskegon County,Lakeside Solar Project,solar,200,pending,possible,,miso:j1522,,an unnamed request and county and capacity,possible match
+68,S26P-4074,MI,Montcalm County,Montcalm Wind Project,wind,375,needs_review,possible,,miso:j1043;miso:j3887,,an unnamed request and county and capacity,possible match
+69,S26P-4397,MI,Lenawee County,Mustang Mile Solar Energy,solar,150,pending,possible,,miso:j3652;miso:j4061;miso:j875,,an unnamed request and county and capacity,possible match
+70,S26P-4077,MI,Eaton County,Sandstone Creek Solar Project,solar,65,pending,possible,,miso:j1083;miso:j1178,,an unnamed request and county and capacity,possible match
+71,S26P-4413,MI,Ottawa County,Silver Maple Solar,solar,200,pending,possible,,miso:j1527;miso:j1556;miso:j1663,,an unnamed request and county and capacity,possible match
+72,S26P-4082,MI,Marquette County,Superior Solar Project,solar,150,pending,possible,,miso:j1750,,an unnamed request and county and capacity,possible match
+73,REC-0232,MO,Callaway County,Guthrie Solar Project,solar,100,needs_review,possible,,miso:j2121;miso:j994,,an unnamed request and county and capacity,possible match
+74,REC-0225,MS,Lamar County,Minkar Solar Farm,solar,90,pending,possible,,soco:ic-1021,,an unnamed request and county and capacity,possible match
+75,S26P-4115,NE,Greeley County,Greeley Wind Project,wind,115,pending,possible,,spp:gen-2006-038n023;spp:gen-2017-234,,an unnamed request and county and capacity,possible match
+76,S26P-4118,NE,Saline County,Milligan 1 Wind Project,wind,300,pending,possible,,spp:gen-2015-088,,an unnamed request and county and capacity,possible match
+77,S26P-4119,NE,Knox County,North Fork Wind,wind,600,pending,possible,,spp:gen-2021-007,,an unnamed request and county and capacity,possible match
+78,S26P-4439,NE,Lancaster County,Panama Energy Center,solar,304,pending,possible,,spp:gen-2022-198,,an unnamed request and county and capacity,possible match
+79,S26P-4197,NY,Tompkins County,SUN8 PDC Dryden Solar Project,solar,,pending,possible,,nyiso:460,Dryden Solar,part of the name and county,possible match
 80,REC-0360,OK,Craig County,Cabin Creek Wind Farm,wind,300,pending,possible,,aec:gi-112;aec:gi-123,,an unnamed request and county and capacity,possible match
 81,REC-0362,OK,Lincoln County,Cedar Run Wind Farm,wind,97.5,pending,possible,,aec:gi-96,,an unnamed request and county and capacity,possible match
 82,S26P-4401,PA,Westmoreland County,Derry Township Solar,solar,4.5,pending,possible,,pjm:ah2-361,,an unnamed request and county and capacity,possible match

@@ -1,11 +1,11 @@
 {
-  "cases": 203,
-  "county_has_instrument": 124,
-  "instrument_undated": 120,
-  "auc_p10": 0.501,
-  "auc_p50": 0.51,
-  "auc_p90": 0.521,
-  "rubric_auc": 0.493,
+  "cases": 210,
+  "county_has_instrument": 126,
+  "instrument_undated": 122,
+  "auc_p10": 0.488,
+  "auc_p50": 0.505,
+  "auc_p90": 0.514,
+  "rubric_auc": 0.494,
   "features": {
     "pause_new": {
       "coef": 0.0,
@@ -20,7 +20,7 @@
       "coef": 0.346,
       "min": 0.0,
       "median": 0.343,
-      "max": 0.354,
+      "max": 0.356,
       "sign_stable": false,
       "cases_with": 1,
       "blocked_share_with": 1.0
@@ -44,9 +44,9 @@
       "blocked_share_with": 0.0
     },
     "standards": {
-      "coef": -0.761,
-      "min": -0.771,
-      "median": -0.758,
+      "coef": -0.762,
+      "min": -0.772,
+      "median": -0.757,
       "max": 0.0,
       "sign_stable": false,
       "cases_with": 2,
@@ -54,41 +54,34 @@
     },
     "organized": {
       "coef": -0.561,
-      "min": -1.098,
-      "median": -0.48,
-      "max": -0.167,
+      "min": -0.897,
+      "median": -0.515,
+      "max": -0.153,
       "sign_stable": true,
       "cases_with": 13,
       "blocked_share_with": 0.385
     }
   },
   "gate": {
-    "n": 203,
-    "positives": 113,
-    "base_rate": 0.5567,
-    "brier": 0.246,
-    "brier_baseline": 0.2468,
-    "brier_skill_score": 0.0031,
-    "ece": 0.0189,
+    "n": 210,
+    "positives": 117,
+    "base_rate": 0.5571,
+    "brier": 0.2456,
+    "brier_baseline": 0.2467,
+    "brier_skill_score": 0.0047,
+    "ece": 0.0016,
     "reliability": [
-      {
-        "lo": 0.2,
-        "hi": 0.4,
-        "count": 3,
-        "mean_pred": 0.3896,
-        "observed": 1.0
-      },
       {
         "lo": 0.4,
         "hi": 0.6,
-        "count": 200,
-        "mean_pred": 0.56,
-        "observed": 0.55
+        "count": 210,
+        "mean_pred": 0.5587,
+        "observed": 0.5571
       }
     ],
     "verdict": "HOLD",
     "reasons": [
-      "NO_SKILL: Brier skill 0.003 < 0.05"
+      "NO_SKILL: Brier skill 0.005 < 0.05"
     ]
   }
 }

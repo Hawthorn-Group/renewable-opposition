@@ -147,3 +147,20 @@ def test_description_override_is_applied_and_keeps_the_edition_text():
             assert r["long_description"] and r["long_description"] != text
     rec = by_id["REC-0122"][0]
     assert "5,250 ft" in rec["description"] and rec["severity_basis"] == "wind setback 5250 ft"
+
+
+def test_project_field_override_is_applied_and_keeps_the_edition_text():
+    """A PROJECT_FIELD_OVERRIDES entry replaces the named fields in the committed
+    seed row and says why in notes; long_description still carries the report's text."""
+    by_id = {r["source_record_id"]: r for r in read_csv(b.CONTESTED_PATH)}
+    for rid, fix in b.PROJECT_FIELD_OVERRIDES.items():
+        assert rid in by_id, f"{rid}: override names no seed row"
+        row = by_id[rid]
+        for field, value in fix.items():
+            if field == "why":
+                assert value in row["notes"]
+            else:
+                assert row[field] == value
+        assert row["long_description"]
+    jawbone = by_id["S26P-3895"]
+    assert jawbone["capacity_mw"] == "37.4" and "339-MW" in jawbone["long_description"]

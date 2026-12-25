@@ -181,6 +181,30 @@ PROJECT_TECHNOLOGY_OVERRIDES = {
     "REC-0368": "transmission",  # Boardman-to-Hemingway Transmission Line
 }
 
+# Contested-project fields the report's entry states for something larger than
+# the project the row names. Each replacement comes from a source a reviewer
+# opened, and an empty string means no source gives the figure for the project
+# alone. The report's own text stays in long_description, and `why` goes in notes.
+PROJECT_FIELD_OVERRIDES = {
+    # The county reviewed Jawbone and North Sky River (S26P-3900, built) as one
+    # 339 MW project on 13,535 acres. The California ISO queue report (run date
+    # 2026-12-25, queue position 1421, withdrawn 2019-07-08), opened 2026-12-25,
+    # gives Jawbone alone as 37.4 MW.
+    "S26P-3895": {
+        "capacity_mw": "37.4",
+        "area_acres": "",
+        "description": (
+            "In 2011, a group called Citizens Opposing a Dangerous Environment filed a lawsuit against the Kern "
+            "County Board of Supervisors, which challenged the county's environmental impact report certification "
+            "and approval of a 339-MW wind project that combined Jawbone and North Sky River. This record covers "
+            "Jawbone alone, listed at 37.4 MW in its grid request."
+        ),
+        "why": ("capacity is Jawbone's own (California ISO queue position 1421, "
+                "https://www.caiso.com/documents/publicqueuereport.xlsx); the report's 339 MW and 13,535 acres "
+                "also include North Sky River (S26P-3900)"),
+    },
+}
+
 # Projects whose municipality column is blank but whose own text names the
 # town. Connecticut replaced its counties with planning regions in 2022, so a
 # Connecticut project naming only its old county is placed by its town
@@ -607,6 +631,10 @@ def build_contested(records: list[dict], rulings: dict[str, list[dict]] | None =
             **edition_columns(r),
             "notes": "; ".join(notes),
         }
+        if rid in PROJECT_FIELD_OVERRIDES:
+            fix = dict(PROJECT_FIELD_OVERRIDES[rid])
+            row["notes"] = "; ".join(x for x in (row["notes"], fix.pop("why")) if x)
+            row.update(fix)
         seed.append(row)
         if litigated:
             candidates.append({

@@ -43,7 +43,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Local and state laws that constrain renewable deployment, one row per technology of one instrument.",
-      "rows": 3364,
+      "rows": 3350,
       "schema": {
         "fields": [
           {
@@ -1493,7 +1493,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "State siting law, verified against the statute.",
-      "rows": 123,
+      "rows": 124,
       "schema": {
         "fields": [
           {
@@ -1896,7 +1896,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "One row per cited source document, with its Internet Archive snapshot.",
-      "rows": 116,
+      "rows": 114,
       "schema": {
         "fields": [
           {
@@ -2017,7 +2017,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Votes by local bodies (county boards, councils, planning commissions) on solar, wind and storage, quoted from a published record's text, one row per vote (scripts/local_body_votes.py, docs/local_body_votes.md). A county with no row may still have voted.",
-      "rows": 294,
+      "rows": 293,
       "schema": {
         "fields": [
           {
