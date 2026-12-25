@@ -1,40 +1,40 @@
 {
   "restrictions": {
-    "rows": 3353,
-    "instruments": 3186,
+    "rows": 3347,
+    "instruments": 3180,
     "by_scope": {
       "renewables_only": {
-        "instruments": 3112,
-        "severe_instruments": 1178,
+        "instruments": 3106,
+        "severe_instruments": 1176,
         "states": 51,
         "by_status": {
           "active": 886,
           "extended": 46,
           "pending": 7,
-          "unknown": 2173
+          "unknown": 2167
         },
         "by_technology": {
           "battery_storage": 114,
-          "solar": 1563,
-          "wind": 1564
+          "solar": 1559,
+          "wind": 1562
         },
         "by_evidence_level": {
-          "compiled_flagged": 2055,
+          "compiled_flagged": 2044,
           "compiled_record": 47,
-          "primary_source": 300,
-          "report_citation": 710
+          "primary_source": 307,
+          "report_citation": 708
         },
         "by_verification": {
-          "unverified": 2812,
-          "verified": 300
+          "unverified": 2799,
+          "verified": 307
         },
         "by_currency": {
           "in_force": 904,
           "lapsed_unconfirmed": 28,
           "pending": 7,
-          "unknown": 2173
+          "unknown": 2167
         },
-        "severe_where_state_limits_local": 809
+        "severe_where_state_limits_local": 807
       },
       "multi_sector_data_centers": {
         "instruments": 74,
@@ -72,8 +72,8 @@
         "instruments": 698,
         "severe_instruments": 476,
         "by_verification": {
-          "unverified": 663,
-          "verified": 35
+          "unverified": 661,
+          "verified": 37
         }
       },
       "Sabin 2025 (not in 2026 edition)": {
@@ -85,11 +85,11 @@
         }
       },
       "NREL": {
-        "instruments": 2218,
-        "severe_instruments": 555,
+        "instruments": 2212,
+        "severe_instruments": 553,
         "by_verification": {
-          "unverified": 2044,
-          "verified": 174
+          "unverified": 2033,
+          "verified": 179
         }
       },
       "Moratorium Nation": {
@@ -110,38 +110,38 @@
       }
     },
     "by_verification": {
-      "unverified": 2874,
-      "verified": 312
+      "unverified": 2861,
+      "verified": 319
     }
   },
   "contested_projects": {
     "rows": 599,
     "projects": 599,
-    "confirmed_outcomes": 249,
+    "confirmed_outcomes": 253,
     "by_outcome": {
       "advanced_confirmed": 109,
       "advanced_unverified": 34,
-      "blocked_confirmed": 140,
-      "blocked_unverified": 88,
+      "blocked_confirmed": 144,
+      "blocked_unverified": 84,
       "needs_review": 25,
       "pending": 201,
       "restricted_conditional": 2
     },
     "by_evidence_level": {
-      "confirmed": 249,
-      "report_citation": 350
+      "confirmed": 253,
+      "report_citation": 346
     },
     "by_verification": {
-      "unverified": 313,
-      "verified": 286
+      "unverified": 309,
+      "verified": 290
     },
     "by_source": {
       "Sabin 2026": {
         "instruments": 568,
         "severe_instruments": 389,
         "by_verification": {
-          "unverified": 302,
-          "verified": 266
+          "unverified": 298,
+          "verified": 270
         }
       },
       "Sabin 2025 (not in 2026 edition)": {
@@ -177,9 +177,9 @@
         "blocked_share": 0.615
       },
       "confirmed_only": {
-        "projects": 247,
-        "blocked": 140,
-        "blocked_share": 0.567
+        "projects": 251,
+        "blocked": 144,
+        "blocked_share": 0.574
       },
       "by_technology": {
         "battery_storage": {
@@ -223,7 +223,7 @@
       "grid_cost": 2
     },
     "with_no_concern_named": 248,
-    "in_county_with_severe_restriction": 192
+    "in_county_with_severe_restriction": 191
   },
   "cases": {
     "rows": 40,
@@ -254,7 +254,7 @@
     "restricting_rows": 7317
   },
   "state_policies": {
-    "rows": 124,
+    "rows": 125,
     "states": 51,
     "by_policy_type": {
       "local_opt_out": 1,
@@ -262,16 +262,16 @@
       "other": 16,
       "siting_authority": 49,
       "state_moratorium": 3,
-      "state_setback_standard": 24
+      "state_setback_standard": 25
     },
     "by_verification": {
-      "verified": 124
+      "verified": 125
     }
   },
   "county_coverage": {
     "counties": 3144,
     "with_any_record": 1414,
-    "with_restriction": 1173,
+    "with_restriction": 1169,
     "with_contested_project": 464,
     "with_siting_standard": 1158,
     "with_negative_check": 1,

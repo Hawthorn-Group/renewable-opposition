@@ -6,8 +6,8 @@
       "decided": 109
     },
     "blocked_confirmed|opposed": {
-      "dated": 134,
-      "decided": 140
+      "dated": 138,
+      "decided": 144
     }
   },
   "measure": "share of opposed projects decided in a year that ended blocked_confirmed",
@@ -133,10 +133,10 @@
         "to_year_partial": false
       },
       {
-        "change_in_blocked_share": 0.4127,
+        "change_in_blocked_share": 0.4306,
         "ci95": [
-          -0.0569,
-          0.6939
+          -0.0201,
+          0.706
         ],
         "from": 2016,
         "interval_excludes_zero": false,
@@ -144,10 +144,10 @@
         "to_year_partial": false
       },
       {
-        "change_in_blocked_share": -0.039,
+        "change_in_blocked_share": -0.0179,
         "ci95": [
-          -0.3565,
-          0.3536
+          -0.2942,
+          0.343
         ],
         "from": 2017,
         "interval_excludes_zero": false,
@@ -155,10 +155,10 @@
         "to_year_partial": false
       },
       {
-        "change_in_blocked_share": 0.0642,
+        "change_in_blocked_share": 0.0252,
         "ci95": [
-          -0.1965,
-          0.3713
+          -0.2228,
+          0.2954
         ],
         "from": 2018,
         "interval_excludes_zero": false,
@@ -289,10 +289,10 @@
         "to_year_partial": false
       },
       {
-        "change_in_blocked_share": 0.4444,
+        "change_in_blocked_share": 0.4556,
         "ci95": [
-          0.0105,
-          0.7159
+          0.0361,
+          0.7241
         ],
         "from": 2016,
         "interval_excludes_zero": true,
@@ -300,10 +300,10 @@
         "to_year_partial": false
       },
       {
-        "change_in_blocked_share": -0.0556,
+        "change_in_blocked_share": -0.0333,
         "ci95": [
-          -0.3513,
-          0.2897
+          -0.2922,
+          0.2856
         ],
         "from": 2017,
         "interval_excludes_zero": false,
@@ -311,10 +311,10 @@
         "to_year_partial": false
       },
       {
-        "change_in_blocked_share": 0.0,
+        "change_in_blocked_share": -0.0333,
         "ci95": [
-          -0.2553,
-          0.3014
+          -0.2784,
+          0.2349
         ],
         "from": 2018,
         "interval_excludes_zero": false,

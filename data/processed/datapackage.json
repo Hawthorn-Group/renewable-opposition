@@ -43,7 +43,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Local and state laws that constrain renewable deployment, one row per technology of one instrument.",
-      "rows": 3353,
+      "rows": 3347,
       "schema": {
         "fields": [
           {
@@ -1493,7 +1493,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "State siting law, verified against the statute.",
-      "rows": 124,
+      "rows": 125,
       "schema": {
         "fields": [
           {
@@ -1639,7 +1639,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "State siting law rows held for review, with the reason.",
-      "rows": 4,
+      "rows": 7,
       "schema": {
         "fields": [
           {

@@ -25972,7 +25972,7 @@ q:nyiso:1588,queue_request,nyiso:1588,,BR Project 2,NY,36109,battery_storage;sol
 q:nyiso:1620,queue_request,nyiso:1620,,Jerry Smith Storage,NY,36109,battery_storage,20,2023-10-12,withdrawn,,,,,
 q:nyiso:1640,queue_request,nyiso:1640,,Douglas Road Solar,NY,36109,solar,20,2023-11-21,withdrawn,,,,,
 q:nyiso:336,queue_request,nyiso:336,,Black Oak Wind,NY,36109,wind,50,2009-06-29,withdrawn,2012-06-30,,,,
-q:nyiso:398,queue_request,nyiso:398,,Black Oak Wind,NY,36109,wind,12.5,2013-01-10,withdrawn,2017-08-31,,,con_81b69c18cb,blocked_unverified
+q:nyiso:398,queue_request,nyiso:398,,Black Oak Wind,NY,36109,wind,12.5,2013-01-10,withdrawn,2017-08-31,,,con_81b69c18cb,blocked_confirmed
 q:nyiso:460,queue_request,nyiso:460,,Dryden Solar,NY,36109,solar,5,2014-11-10,withdrawn,2014-12-31,,,,
 q:nyiso:630,queue_request,nyiso:630,,Cayuga Solar,NY,36109,solar,20,2017-04-27,withdrawn,2018-01-31,,,,
 q:nyiso:712,queue_request,nyiso:712,,Cayuga Solar,NY,36109,solar,19.9,2018-05-31,withdrawn,2018-11-30,,,,
@@ -27021,7 +27021,7 @@ q:pjm:ah1-339,queue_request,pjm:ah1-339,,,OH,39175,solar,80,2025-02-18,withdrawn
 q:pjm:x1-033,queue_request,pjm:x1-033,,,OH,39175,solar,12,2011-03-17,withdrawn,2012-11-27,,,,
 q:pjm:y1-030,queue_request,pjm:y1-030,,,OH,39175,wind,100,2012-02-29,withdrawn,2015-02-18,,,,
 c:con_7f792fc53f,contested_only,,,Cimarron Link Transmission Line Project,OK,,transmission,"1,900",2024-10-03,,,,,con_7f792fc53f,pending
-c:con_ecf576530f,contested_only,,,Wind Catcher Energy Connection Project,OK,,wind;transmission,2000,2017-07-26,,,,,con_ecf576530f,blocked_unverified
+c:con_ecf576530f,contested_only,,,Wind Catcher Energy Connection Project,OK,,wind;transmission,2000,2017-07-26,,,,,con_ecf576530f,blocked_confirmed
 q:spp:gen-2016-128,queue_request,spp:gen-2016-128,,,OK,40003,wind,176,2016-11-30,active,,,,,
 q:spp:gen-2019-015,queue_request,spp:gen-2019-015,,,OK,40005,solar,72.6,2019-04-24,withdrawn,2020-05-22,,,,
 q:spp:gen-2023-069,queue_request,spp:gen-2023-069,,,OK,40005,battery_storage;solar,100,2023-10-02,active,,,,,
@@ -29182,7 +29182,7 @@ q:pge:24-254,queue_request,pge:24-254,,,OR,41067,battery_storage,200,2024-05-24,
 q:pge:24-256,queue_request,pge:24-256,,,OR,41067,battery_storage,200,2024-05-24,withdrawn,,,,,
 q:bpa:g0422,queue_request,bpa:g0422,,,OR,41069,wind,100,2010-04-09,withdrawn,,,,,
 q:bpa:g0427,queue_request,bpa:g0427,,,OR,41069,wind,300,2010-04-30,withdrawn,,,,,
-c:con_eea10efc3b,contested_only,,,Yamhill Creek Solar Project,OR,41071,solar,,2018-01-11,,,,,con_eea10efc3b,blocked_unverified
+c:con_eea10efc3b,contested_only,,,Yamhill Creek Solar Project,OR,41071,solar,,2018-01-11,,,,,con_eea10efc3b,blocked_confirmed
 eia:57372:operating,plant,,57372,Bellevue Solar Project,OR,41071,solar,1.6,,operating,,,2011,,
 eia:57652:operating,plant,,57652,Yamhill Solar LLC,OR,41071,solar,1,,operating,,,2011,,
 eia:61338:operating,plant,,61338,Mill Creek Solar (OR),OR,41071,solar,2.2,,operating,,,2017,,
@@ -32080,7 +32080,7 @@ q:tva:586,queue_request,tva:586,,,TN,47181,battery_storage,20,2023-10-11,withdra
 q:tva:528,queue_request,tva:528,,,TN,47183,solar,120,2023-01-04,withdrawn,,,,,
 q:tva:615,queue_request,tva:615,,,TN,47183,battery_storage,150,2024-05-29,withdrawn,,,,,
 c:con_24daa7136e,contested_only,,,Ranchland Wind Project,TX,,wind;battery_storage,354,2019-08-13,,,,,con_24daa7136e,pending
-c:con_bfb2ebe123,contested_only,,,Wind Catcher Energy Connection Project,TX,,wind;transmission,2000,2017-07-26,,,,,con_bfb2ebe123,blocked_unverified
+c:con_bfb2ebe123,contested_only,,,Wind Catcher Energy Connection Project,TX,,wind;transmission,2000,2017-07-26,,,,,con_bfb2ebe123,blocked_confirmed
 c:con_db39ab01b2,contested_only,,,"Fannin-Lamar Wind Farm, a/k/a Big Tussle Wind Ranch",TX,,wind,,2022-05-03,,,,,con_db39ab01b2,pending
 q:ercot:22inr0541,queue_request,ercot:22inr0541,,ALWEST BESS,TX,48001,battery_storage,208.63,2021-08-24,active,,,,,
 q:ercot:23inr0289,queue_request,ercot:23inr0289,,Skull Creek Solar,TX,48001,solar,137.26,2021-05-28,active,,,,,
