@@ -58,6 +58,8 @@
     "data/processed/opposition_effectiveness.csv": "the share of decided contested projects that ended blocked_confirmed, by decision year, with 95% intervals (scripts/opposition_effectiveness.py, docs/opposition_effectiveness.md)",
     "data/processed/opposition_effectiveness_summary.json": "how many decided projects carry a decision date, by outcome, and the change in the blocked share from year to year (scripts/opposition_effectiveness.py, docs/opposition_effectiveness.md)",
     "data/processed/local_body_votes.csv": "votes by local bodies (county boards, councils, planning commissions) on solar, wind and storage, each with its tally, direction and date, quoted from a published record's text with its source (scripts/local_body_votes.py, docs/local_body_votes.md)",
+    "data/processed/moratorium_census.csv": "how many local governments have a solar, wind or storage moratorium or ban on record, by technology, state and status, each government counted once (scripts/moratorium_census.py, docs/moratorium_census.md)",
+    "data/processed/moratorium_census_jurisdictions.csv": "the local governments behind that count, each with its Census code, status and record ids (scripts/moratorium_census.py, docs/moratorium_census.md)",
     "data/processed/datapackage.json": "the Frictionless data package: every table, its fields and what they mean",
     "data/processed/headline_metrics.md": "the headline numbers as prose; the JSON twin feeds the pages",
     "data/snapshots/headline_history.csv": "the headline figures by day; the dashboard reads data/db/history.json, built from it"

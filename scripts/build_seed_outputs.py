@@ -71,6 +71,7 @@ import county_opposition_measures  # noqa: E402
 import opposition_intensity  # noqa: E402
 import opposition_effectiveness  # noqa: E402
 import local_body_votes  # noqa: E402
+import moratorium_census  # noqa: E402
 import group_leads  # noqa: E402
 import headline_metrics  # noqa: E402
 import negative_checks  # noqa: E402
@@ -477,6 +478,9 @@ def main() -> int:
     write_json(PROCESSED_DIR / "ended_restrictions.json", json_records(ended, archive), compact=True)
     print(f"Wrote data/processed/ended_restrictions.csv/.json ({len(ended)} records, "
           f"{len({r.get('instrument_id') for r in ended})} instruments no longer in force)")
+    mc = moratorium_census.run(datasets.get("restrictions", []), ended)
+    print(f"Moratorium census: {mc['jurisdictions']} local government(s) with a moratorium or ban on record, "
+          f"{mc['adopted']} adopted")
 
     standards = siting_standards.build(fips_lookup, load_place_index())
     write_csv(PROCESSED_DIR / "siting_standards.csv", standards, siting_standards.OUT_FIELDS)

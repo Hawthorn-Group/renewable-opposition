@@ -43,6 +43,9 @@ def _no_real_group_files(monkeypatch, tmp_path):
     monkeypatch.setattr(opposition_effectiveness, "OUT_JSON", tmp_path / "opposition_effectiveness_summary.json")
     import local_body_votes
     monkeypatch.setattr(local_body_votes, "OUT", tmp_path / "local_body_votes.csv")
+    import moratorium_census
+    monkeypatch.setattr(moratorium_census, "OUT", tmp_path / "moratorium_census.csv")
+    monkeypatch.setattr(moratorium_census, "OUT_JURISDICTIONS", tmp_path / "moratorium_census_jurisdictions.csv")
     monkeypatch.setattr(group_leads, "OUT", tmp_path / "group_worklist.csv")
 
 
@@ -189,6 +192,9 @@ def seed_build(tmp_path_factory):
         mp.setattr(opposition_effectiveness, "OUT_JSON", out / "opposition_effectiveness_summary.json")
         import local_body_votes
         mp.setattr(local_body_votes, "OUT", out / "local_body_votes.csv")
+        import moratorium_census
+        mp.setattr(moratorium_census, "OUT", out / "moratorium_census.csv")
+        mp.setattr(moratorium_census, "OUT_JURISDICTIONS", out / "moratorium_census_jurisdictions.csv")
         mp.setattr(facility_matches, "WORKLIST_PATH", out / "facility_matches.csv")
         mp.setattr(promote_reviewed, "TRAIL_PATH", out / "promotion_trail.csv")
         mp.setattr(site_profile, "PROFILE_REQUESTS", out / "profile_requests.csv")
