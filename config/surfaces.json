@@ -22,7 +22,7 @@
       }
     },
     "legislation-tracker.js": {
-      "what": "The legislation tracker (legislation-tracker.html): state bills on solar, wind and storage by state, topic, effect and outcome, the session dates behind them, and state siting law in force.",
+      "what": "The legislation tracker (legislation-tracker.html): state bills on solar, wind and storage by state, topic, effect and outcome, the session dates behind them, and state siting law in force. Local use only: pages.yml keeps the page and its bill files off the public site, and clients read the bills in the portal.",
       "reads": [
         "data/processed/state_bills.json",
         "data/processed/state_policies.json"
@@ -47,7 +47,7 @@
     "data/processed/siting_standards.json": "the same, one record per line",
     "data/processed/plants.csv": "EIA-860M solar, wind and storage plants with a place; the client portal's renewables project map reads it through the data-centers builder",
     "data/processed/state_policies.csv": "state siting law; the Parquet copy feeds the SQL console",
-    "data/processed/state_bills.csv": "state bills on solar, wind and storage, one row per bill; the client portal reads it through the data-centers builder",
+    "data/processed/state_bills.csv": "state bills on solar, wind and storage, one row per bill, kept off the public site; the client portal reads it through the data-centers builder",
     "data/processed/county_summary.csv": "one row per county; the dashboard reads data/db/county_summary.json instead",
     "data/processed/county_summary.json": "the same, one record per line",
     "data/processed/county_briefs.csv": "plain-English county briefs, one row per bullet or section line (scripts/county_briefs.py publish); the client builder reads it",

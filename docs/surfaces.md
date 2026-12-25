@@ -5,7 +5,7 @@ Every tracked file under `data/processed/`, `data/db/` and `data/snapshots/` is 
 published as a download, or internal with a reason.
 
 - `national-dashboard.js`: The dashboard (national-dashboard.html): national, state and county views, explorer, record pages, coverage, downloads, data dictionary and SQL console.
-- `legislation-tracker.js`: The legislation tracker (legislation-tracker.html): state bills on solar, wind and storage by state, topic, effect and outcome, the session dates behind them, and state siting law in force.
+- `legislation-tracker.js`: The legislation tracker (legislation-tracker.html): state bills on solar, wind and storage by state, topic, effect and outcome, the session dates behind them, and state siting law in force. Local use only: pages.yml keeps the page and its bill files off the public site, and clients read the bills in the portal.
 - `processed-data.js`: The shared loader for data/processed/ used by map-audit.html (the internal geography audit).
 
 | Output | Read by, or what it is for |
@@ -145,7 +145,7 @@ published as a download, or internal with a reason.
 | `data/processed/siting_standards.json` | downloads: the same, one record per line |
 | `data/processed/sources.csv` | downloads: one row per source document with its archive snapshot |
 | `data/processed/sources.json` | downloads: the same, one record per line |
-| `data/processed/state_bills.csv` | downloads: state bills on solar, wind and storage, one row per bill; the client portal reads it through the data-centers builder |
+| `data/processed/state_bills.csv` | downloads: state bills on solar, wind and storage, one row per bill, kept off the public site; the client portal reads it through the data-centers builder |
 | `data/processed/state_bills.json` | legislation-tracker.js |
 | `data/processed/state_policies.csv` | downloads: state siting law; the Parquet copy feeds the SQL console |
 | `data/processed/state_policies.json` | legislation-tracker.js |
