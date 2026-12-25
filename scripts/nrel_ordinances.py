@@ -26,6 +26,12 @@ the stored spreadsheets)
   county logic (classify.county_fips_all); NREL's own county code (the first
   five digits of its FIPS code) is the fallback, method source_fips.
 
+Corrections (config/nrel_corrections.json)
+  A value two readers of the ordinance found wrong, or true only in part of
+  the jurisdiction, is corrected on every build. Each correction names the
+  value NREL gave; if a new workbook no longer holds it the run stops, so the
+  correction is compared again. The reason is appended to the row's summary.
+
 Restrictions (rows of data/seed/restrictions_seed.csv, source "NREL U.S. ...")
   The shared rules only. A jurisdiction and technology becomes a restriction
   when it has an outright prohibition or moratorium, or when
@@ -67,6 +73,7 @@ from __future__ import annotations
 
 import argparse
 import io
+import json
 import re
 import sys
 from pathlib import Path
@@ -82,6 +89,7 @@ from common import (  # noqa: E402
 RAW_MANIFEST = ROOT / "data" / "raw" / "manifest.csv"
 RESTRICTIONS_PATH = SEED_DIR / "restrictions_seed.csv"
 CONFLICTS_PATH = REVIEW_DIR / "nrel_restriction_conflicts.csv"
+CORRECTIONS_PATH = ROOT / "config" / "nrel_corrections.json"
 
 DATASETS = {
     "wind": {
@@ -335,6 +343,31 @@ def standard_rows(tech: str, raw: list[dict]) -> list[dict]:
     return sorted(out.values(), key=lambda x: (x["state"], x["jurisdiction"], x["technology"], x["feature"]))
 
 
+def apply_corrections(standards: list[dict], path: Path | None = None) -> list[dict]:
+    """Lay the read corrections (module docstring) over the rows, in place."""
+    by_id = {s["standard_id"]: s for s in standards}
+    for c in json.loads((path or CORRECTIONS_PATH).read_text(encoding="utf-8"))["corrections"]:
+        sid = c["standard_id"]
+        row = by_id.get(sid)
+        if row is None:
+            raise SchemaError(f"nrel_corrections.json: no NREL row has standard_id {sid!r}")
+        if row["value"] != c["nrel_value"]:
+            raise SchemaError(f"nrel_corrections.json: {sid} now reads {row['value']!r}, not {c['nrel_value']!r}; "
+                              "compare it with the ordinance again")
+        row["value"] = c.get("value", row["value"])
+        row["applies_to"] = c.get("applies_to", "")
+        row["ordinance_url"] = c["ordinance_url"]
+        row["summary"] = f"{row['summary']} [Checked against the ordinance {c['checked_on']}: {c['why']}]".strip()
+    return standards
+
+
+def corrected_standards() -> list[dict]:
+    standards = []
+    for tech in DATASETS:
+        standards += standard_rows(tech, load(tech))
+    return apply_corrections(standards)
+
+
 # ── Restrictions ─────────────────────────────────────────────────────────────
 
 _MORATORIUM = re.compile(r"moratori|temporar(?:y|ily) prohibit|temporarily (?:suspend|halt)", re.I)
@@ -389,7 +422,8 @@ def feature_text(s: dict) -> str:
         return f"setback from {f.lower()} " + ", ".join(parts)
     if f == "Maximum Height":
         # "(in feet)", never "430 feet": setback_feet reads any "<n> feet".
-        return f"height limit {v} (in {u})" if v and u else "height limit"
+        text = f"height limit {v} (in {u})" if v and u else "height limit"
+        return f"{text} {s['applies_to']}" if s.get("applies_to") else text
     if f in ("Maximum Project Size", "Maximum Lot Size", "Coverage"):
         return f"{f.lower()} {v} {u}".strip()
     if f == "Shadow Flicker":
@@ -494,9 +528,7 @@ def dedupe(candidates: list[dict], existing: list[dict]) -> tuple[list[dict], li
 def all_standards() -> list[dict]:
     """Every siting_standards row, from the newest stored workbooks, with
     nrel_restriction set for the features of a published NREL restriction."""
-    standards = []
-    for tech in DATASETS:
-        standards += standard_rows(tech, load(tech))
+    standards = corrected_standards()
     published = {r["nrel_id"] for r in read_csv(RESTRICTIONS_PATH) if r.get("nrel_id")}
     for s in standards:
         s["nrel_restriction"] = "yes" if s["nrel_id"] in published and s["restricting"] else ""
@@ -507,9 +539,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
-    standards = []
-    for tech in DATASETS:
-        standards += standard_rows(tech, load(tech))
+    standards = corrected_standards()
     existing = read_csv(RESTRICTIONS_PATH)
     kept = [r for r in existing if not (r.get("source") or "").startswith(SOURCE_PREFIX)]
     candidates = restriction_rows(standards)

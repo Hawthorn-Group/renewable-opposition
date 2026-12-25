@@ -4,13 +4,13 @@ Generated 2026-12-25 by `scripts/operations_summary.py`. Every number counts row
 
 ## Published
 
-3109 renewables-only restriction instruments (1175 severe, 297 verified, 28 past their end date with no confirmed extension, 807 severe ones in states whose siting law limits local reach); 599 contested projects (249 confirmed); 39 cases.
+3112 renewables-only restriction instruments (1178 severe, 300 verified, 28 past their end date with no confirmed extension, 809 severe ones in states whose siting law limits local reach); 599 contested projects (249 confirmed); 39 cases.
 
 Decided projects (events older than 90 days): 369, of which 227 blocked; confirmed outcomes only: 247, 140 blocked. Conditional on opposition being tracked; see headline_metrics.md.
 
 ## Held back
 
-319 rows quarantined by the QC gate (`data/processed/qc_report.md` lists each with what releases it): 311 PRIMARY_SOURCE_CONTRADICTS, 8 SCOPE_DATA_CENTER_ONLY.
+316 rows quarantined by the QC gate (`data/processed/qc_report.md` lists each with what releases it): 308 PRIMARY_SOURCE_CONTRADICTS, 8 SCOPE_DATA_CENTER_ONLY.
 
 ## Worklists
 
@@ -19,7 +19,7 @@ Decided projects (events older than 90 days): 369, of which 227 blocked; confirm
 | outcome_worklist.csv | 306 | 118 overdue, 8 with decision language in their text, 0 with a located source |
 | restriction_worklist.csv | 2894 | 34 lapsed, 231 sole severe in a county, 4 with a located source |
 | negative_check_worklist.csv | 25 | 25 no check on record |
-| adjacency_worklist.csv | 246 | neighbours of blocked projects not yet examined |
+| adjacency_worklist.csv | 245 | neighbours of blocked projects not yet examined |
 | fips_misses.csv | 62 | 50 several_counties, 9 not_a_2024_county, 3 not_in_lookup |
 
 ## Review and promotion
@@ -45,8 +45,8 @@ Reviewers' verdicts on primary sources, by the source family of the instrument c
 
 | Source family | Instruments checked | Confirmed | Contradicted | Opened | Archived | Snippet |
 |---|---:|---:|---:|---:|---:|---:|
-| Moratorium Nation | 89 | 49 | 40 | 86 | 3 | 0 |
-| NREL | 336 | 174 | 162 | 333 | 3 | 0 |
+| Moratorium Nation | 89 | 50 | 39 | 86 | 3 | 0 |
+| NREL | 336 | 176 | 160 | 333 | 3 | 0 |
 | Sabin | 101 | 37 | 64 | 96 | 5 | 0 |
 | review queue | 5 | 1 | 4 | 5 | 0 | 0 |
 
@@ -78,4 +78,4 @@ Last error by source: gdelt_renewable_news (2026-12-22: 429 Client Error: Too Ma
 
 ## History and archive
 
-282 snapshot rows over 5 published files; 36 headline changes recorded (2026-09-29 to 2026-12-25). Sources: 114, of which 62 have an Internet Archive snapshot.
+285 snapshot rows over 5 published files; 36 headline changes recorded (2026-09-29 to 2026-12-25). Sources: 114, of which 62 have an Internet Archive snapshot.

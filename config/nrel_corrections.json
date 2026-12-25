@@ -1,0 +1,42 @@
+{
+  "about": "Corrections to NREL's compiled ordinance values, each made after two separate readings of the ordinance. scripts/nrel_ordinances.py lays them over the stored workbook on every build. nrel_value is the value the workbook holds; the build stops if NREL changes it, so a correction is never laid over a value nobody compared. Leave out value when the number is right, and use applies_to when the limit covers only part of the county.",
+  "corrections": [
+    {
+      "standard_id": "nrel:solar:18011:maximum_height",
+      "nrel_value": "15",
+      "value": "10",
+      "ordinance_url": "https://boonecounty.in.gov/wp-content/uploads/2026/04/Ord.-2025-18-Energy-Overlay-25ZO-16-253-Adopted-1.pdf",
+      "checked_on": "2026-12-24",
+      "why": "NREL read Draft B of November 26, 2025, which said 15 feet. Ordinance 2025-18, adopted December 19, 2025, caps ground-mounted solar at 10 feet."
+    },
+    {
+      "standard_id": "nrel:solar:18011:maximum_lot_size",
+      "nrel_value": "400",
+      "ordinance_url": "https://boonecounty.in.gov/wp-content/uploads/2026/04/Ord.-2025-18-Energy-Overlay-25ZO-16-253-Adopted-1.pdf",
+      "checked_on": "2026-12-24",
+      "why": "The adopted ordinance has the same value as the draft NREL cites, so the source is now the adopted ordinance."
+    },
+    {
+      "standard_id": "nrel:solar:18011:noise",
+      "nrel_value": "45",
+      "ordinance_url": "https://boonecounty.in.gov/wp-content/uploads/2026/04/Ord.-2025-18-Energy-Overlay-25ZO-16-253-Adopted-1.pdf",
+      "checked_on": "2026-12-24",
+      "why": "The adopted ordinance has the same value as the draft NREL cites, so the source is now the adopted ordinance."
+    },
+    {
+      "standard_id": "nrel:solar:18011:property_line_non_participating",
+      "nrel_value": "1000",
+      "ordinance_url": "https://boonecounty.in.gov/wp-content/uploads/2026/04/Ord.-2025-18-Energy-Overlay-25ZO-16-253-Adopted-1.pdf",
+      "checked_on": "2026-12-24",
+      "why": "The adopted ordinance has the same value as the draft NREL cites, so the source is now the adopted ordinance."
+    },
+    {
+      "standard_id": "nrel:wind:47035:maximum_height",
+      "nrel_value": "350",
+      "applies_to": "on high mountain ridges only",
+      "ordinance_url": "https://cumberlandcountytn.gov/wp-content/uploads/2019/07/CCC-October-2019.pdf",
+      "checked_on": "2026-12-24",
+      "why": "Section 11 of Resolution 10-2019-14 applies the 350-foot limit only to turbines on high mountain ridges and exempts single on-site turbines under 100 feet. The resolution states no height limit elsewhere in the county."
+    }
+  ]
+}
