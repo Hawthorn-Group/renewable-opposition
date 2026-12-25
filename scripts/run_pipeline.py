@@ -127,6 +127,8 @@ BUILD = [
     # rewritten on every build as well as after the weekly LegiScan feed.
     ("legislative_sessions", ["scripts/legislative_sessions.py", "status"],
      "each state bill lead alive or dead, from the state session calendar", True),
+    ("legislation_tracker", ["scripts/legislation_tracker.py"],
+     "every state bill with its topic, effect and outcome into data/processed/state_bills.json", True),
     ("verification_worklist", ["scripts/verification_worklist.py"], "rank what to verify next", False),
     ("client_view_audit", ["scripts/client_view_audit.py"],
      "questions a client reader would ask of each county profile", True),

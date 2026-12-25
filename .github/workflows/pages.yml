@@ -7,7 +7,8 @@ name: Deploy dashboard to GitHub Pages
 # "GitHub Actions" for this workflow to be what the site serves.
 #
 # What the pages fetch (keep this list in step with them):
-#   the five root pages and national-dashboard.js, basemap.js, processed-data.js;
+#   the six root pages, site.css, legislation-tracker.js, national-dashboard.js,
+#   basemap.js and processed-data.js;
 #   data/processed/ (map-audit.html through processed-data.js, and
 #   headline_metrics.json for the dashboard), data/db/ (summaries, state
 #   files, Parquet), data/geo/ (county TopoJSON), data/snapshots/manifest.csv
@@ -59,6 +60,7 @@ jobs:
           rm -rf "$site"
           mkdir -p "$site/data/snapshots" "$site/db"
           cp index.html dashboard.html renewable-opposition-map.html map-audit.html national-dashboard.html \
+             legislation-tracker.html legislation-tracker.js site.css \
              national-dashboard.js basemap.js processed-data.js "$site/"
           cp -R data/processed data/db data/geo "$site/data/"
           cp data/snapshots/manifest.csv "$site/data/snapshots/"

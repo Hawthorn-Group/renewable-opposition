@@ -89,6 +89,7 @@ FILES: dict[str, dict] = {
     "data/review/negative_checks.csv": {"key": ["county_fips", "scope"]},
     "data/review/state_policies_candidates.csv": {"key": ["policy_id"]},
     "data/review/state_bill_leads.csv": {"key": ["bill_id"], "columns": True},
+    "data/review/bill_readings.csv": {"key": ["bill_id"]},
 }
 MARK = "scripts/review_merge.py"      # in the note of a disputed line this script wrote
 PENDING_GLOB = "origin/claude/verify-*"

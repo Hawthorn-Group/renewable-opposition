@@ -31,6 +31,7 @@ SOURCES = {
                             "Photovoltaic Database (USGS, LBNL)",
                    "path": "https://www.eia.gov/electricity/data/eia860m/",
                    "license": "U.S. government work, public domain"},
+    "legiscan": {"title": "LegiScan bill records", "path": "https://legiscan.com/legiscan", "license": "CC-BY-4.0"},
     "review": {"title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
                "path": "https://github.com/Hawthorn-Group/renewable-opposition", "license": "see each evidence URL"},
     "census": {"title": "U.S. Census Bureau 2024 county boundaries", "path": "https://www.census.gov/",
@@ -54,6 +55,10 @@ RESOURCES = {
                "canceled or postponed), each with its county and place.", ["facilities"]),
     "state_policies": ("State siting law, verified against the statute.", ["review"]),
     "state_policies_held": ("State siting law rows held for review, with the reason.", ["review"]),
+    "state_bills": ("State bills on solar, wind and storage, one row per bill, with its topic, its effect on siting "
+                    "if it became law, and what became of it. Topic, effect and summary are read from the bill's "
+                    "official title and summary by two readers, not from its full text "
+                    "(scripts/legislation_tracker.py).", ["legiscan", "review"]),
     "county_summary": ("One row per county: published records counted by instrument, and how the "
                        "county stands (record, negative check or none).",
                        ["sabin", "moratorium_nation", "nrel", "review", "census"]),
@@ -78,6 +83,31 @@ RESOURCES = {
 }
 
 DESCRIPTIONS = {
+    "bill_id": "LegiScan's id for the bill.",
+    "session": "The legislative session, as LegiScan names it.",
+    "bill_number": "The bill's number in its session.",
+    "topic": "What the bill is about, one code from config/legislation_tracker.json; empty when not yet read.",
+    "topic_label": "The topic in words.",
+    "scale": "large (larger projects), small (home, rooftop and other small systems) or both (both, or not stated).",
+    "effect": "What the bill would do to siting if it became law: limits, conditions, eases, none or unclear.",
+    "effect_label": "The effect in words.",
+    "read": "yes when two readers read the bill's current official title and summary.",
+    "outcome": "law, adopted (a resolution), alive, dead, or unconfirmed (the session's end is not confirmed).",
+    "outcome_label": "The outcome in words.",
+    "stage": "The furthest stage reached: introduced, one_chamber, both_chambers, law or adopted.",
+    "stage_label": "The stage in words.",
+    "status_detail": "The legislative session model's verdict in words.",
+    "quiet": "For a bill still alive, yes when it has had no action in quiet_after_days days.",
+    "dies_on": "For a bill still alive, the day unpassed bills in its session die, when confirmed.",
+    "last_action": "The bill's latest action, as LegiScan gives it.",
+    "last_action_date": "Date of the latest action.",
+    "sponsors": "The bill's primary sponsors, semicolon-separated; empty until looked up.",
+    "law_checked": "yes when a reader read the enacted law itself; otherwise the outcome rests on LegiScan.",
+    "state_policy_id": "The state_policies row that records the enacted law.",
+    "bill_url": "The legislature's own page for the bill, or LegiScan's when none is given.",
+    "legiscan_url": "LegiScan's page for the bill.",
+    "text_url": "The latest bill text.",
+    "session_source_url": "The source for the session's dates.",
     "group_id": "Stable id of one opposition group (grp_ and a hash of its name key).",
     "group_name": "The group's name as the records give it.",
     "group_type": "The kind of group when a record states it; empty otherwise.",
