@@ -14,33 +14,34 @@ separate. Price set this on 2026-11-19.
   Competitor Scout reads rival and complementary products (SitePath
   Intelligence among them). Every verdict goes into one registry there
   (`configs/integrations.json`), so no run judges the same thing twice.
-- **Deciding (shared).** Each Friday one "Tool picks" issue in data-centers
-  lists every shortlisted item. An item for this repository says
-  "renewables" in its type. Price ticks Yes or No. Nothing is built without
-  a Yes.
+- **Testing (shared).** An agent that did not find the item, `tool-tester` in
+  data-centers, checks its security, license and running cost, and tries it on
+  a small real job. Only an item that passes is built. Until 2026-12-26 each
+  item waited for Price's Yes in a weekly issue. That day he said approval is
+  only needed for things that greatly raise Claude usage, so only those items
+  still ask him.
 - **Building (this repository).** Each Tuesday the "Renewables scout: build
   approved picks" routine follows this page. The `renewables-integrator`
-  agent (`.claude/agents/renewables-integrator.md`) builds each approved
-  item marked `build_in: "renewable-opposition"`, through this repository's
+  agent (`.claude/agents/renewables-integrator.md`) builds each item that passed,
+  when it is marked `build_in: "renewable-opposition"`, through this repository's
   own paths, and records it in `config/adopted_tools.json`. The data center
   build run never builds these items, and this run never builds theirs.
 
 - **Model inputs.** `config/headwind_inputs.json` lists the inputs the
   Renewable Headwind Model lacks (its `wanted` list). In the renewables lane
-  the scouts look for sources that fill it first. The integrator plugs an
-  approved one in by its "Headwind Model input" path, and the next refit
+  the scouts look for sources that fill it first. The integrator plugs one
+  that passed its test in by its "Headwind Model input" path, and the next refit
   reports whether it helps (`docs/headwind_model.md`, section 6).
 
-- **Research papers.** Since 2026-11-21 three paper scouts in
-  data-centers (`docs/paper_scout_routine.md` there) look each week for new
-  research that could help the Headwind Model forecast better. Each reads
-  one kind of source with the tools made for it: academic research (arXiv,
-  Semantic Scholar and OpenAlex), national laboratory and industry reports
-  (OSTI.gov), and methods that publish code (Hugging Face Papers). A paper
-  Price ticks reaches this run like any other pick. The integrator trials
-  its method by the "Headwind Model method" path. The method is kept only
-  if the proof run shows that it passes the model's forward test on later
-  years.
+- **Research papers.** Five research scouts in data-centers
+  (`docs/research_scout_routine.md` there) read journals, preprints, working
+  papers, national laboratory reports and industry reports. A paper that could
+  help the Headwind Model is marked `build_in: "renewable-opposition"` in
+  `docs/paper_digest/papers.json` there. The "Paper trials" routine
+  (`docs/paper_trials_routine.md` there) brings it here and dispatches
+  `renewables-integrator`, by the "Headwind Model method" path. The method is
+  kept only if the proof run shows that it passes the model's forward test on
+  later years. The Tuesday run below does not take papers.
 
 Nothing here names a client: this repository is public, and the registry
 and the picks issue that might hold client context stay in the private
@@ -59,8 +60,6 @@ repository.
    git fetch origin main
    gh api 'repos/Hawthorn-Group/renewable-opposition/pulls?state=open&per_page=100' \
      --jq '.[] | select(.title | startswith("Renewables scout: builds")) | "\(.number) \(.html_url)"'
-   gh api 'repos/Hawthorn-Group/data-centers/issues?state=all&labels=tool-picks&per_page=1' \
-     --jq '.[] | "\(.number) \(.state) \(.title)"'
    ```
 
    If a call fails, stop and reply "Renewables scout build did not run:
@@ -69,27 +68,21 @@ repository.
 
 ## 2. Pace
 
-Stop with one line, and open nothing, when:
-
-- a `Renewables scout: builds` pull request is still open (one waits for
-  Price at a time); or
-- no item is approved. Save the newest picks issue's body to `$W/picks.md`
-  and run `python scripts/tool_picks.py --parse $W/picks.md` in the
-  data-centers checkout. The items to build are the ids in its `yes` list
-  whose registry entries (on data-centers main, or on an open `Repo scout:
-  shortlist`, `Gov data scout: shortlist` or `Competitor scout:` branch
-  there) carry `build_in: "renewable-opposition"`, are `deferred` with a
-  trigger starting `Shortlisted for adoption`, and are not in this
-  repository's `config/adopted_tools.json`. Take them in the issue's order,
-  at most 3. The rest wait for next Tuesday.
+- When a `Renewables scout: builds` pull request is still open, finish that one
+  first: make its checks green and merge it.
+- In the data-centers checkout, run
+  `python scripts/improvement_flow.py --next to_build --repo renewable-opposition`.
+  It lists the items that passed their test and that nothing holds. Leave out
+  any already in this repository's `config/adopted_tools.json`, and take at
+  most 3. When none is left, stop with one line and open nothing.
 
 ## 3. Build
 
 1. `git checkout -B <session branch> origin/main`.
 2. For each item: save its registry entry to
    `.packets/scout-builds/<id>.json` (`.packets/` is never committed), then
-   dispatch `renewables-integrator` with that path, the picks issue number
-   and today's date. Take its report back and do not redo its work. One
+   dispatch `renewables-integrator` with that path, the tester's note from
+   data-centers `docs/improvement_log.csv` and today's date. Take its report back and do not redo its work. One
    item that fails does not stop the others.
 3. Review: `git status --short` and `git diff --stat` show only the files the
    report names, and nothing under `data/`, `docs/`, `.github/` or
@@ -120,20 +113,21 @@ body (after the humanizer pass, then the copy-editor agent as usual) starts
 with a short table (item, registry id, what it adds, proof run), and then,
 for each item, says in plain words:
 
-- that Price approved it, by picks issue number in the data-centers
-  repository;
+- what the test checked and found;
 - what was built, by which path, its license and any notice the license
   requires;
 - the URL of the green proof run, or why there is none;
-- what Price checks before merging: the license page and the source.
+- the license page and the source, linked.
 
 The registry ids must appear in the body: the next Repo Scout run in
 data-centers reads them from the merged pull request and records that the
-item was built here. Wait for `validate.yml` and make it green, give Price
-the link, and stop. Price merges. No reminders or wakeups.
+item was built here. Run `/security-review` before the push, wait for
+`validate.yml`, make it green, and merge once the branch is up to date with
+main (Price's standing authority, 2026-12-11). No reminders or wakeups.
 
 ## 5. Reply
 
-One short reply: what was built, the proof run URLs, what Price checks
-before merging, and the pull request link, or the one line saying why the
-run stopped.
+One short reply: what was built, the proof run URLs and the pull request link,
+or the one line saying why the run stopped. Send the same to the orchestrating
+Claude with `message_coordinator` when that tool is available, so that it can
+tell Price what works and what does not.
