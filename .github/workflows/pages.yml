@@ -7,10 +7,9 @@ name: Deploy dashboard to GitHub Pages
 # "GitHub Actions" for this workflow to be what the site serves.
 #
 # What the pages fetch (keep this list in step with them):
-#   the five root pages, site.css, national-dashboard.js, basemap.js and
-#   processed-data.js;
-#   data/processed/ (map-audit.html through processed-data.js, and
-#   headline_metrics.json for the dashboard), data/db/ (summaries, state
+#   the four root pages, site.css, national-dashboard.js and basemap.js;
+#   data/processed/ (headline_metrics.json for the dashboard, and the
+#   downloads in config/surfaces.json), data/db/ (summaries, state
 #   files, Parquet), data/geo/ (county TopoJSON), data/snapshots/manifest.csv
 #   (the data date) and db/schema.sql (the data dictionary).
 #
@@ -59,12 +58,14 @@ jobs:
           site="$RUNNER_TEMP/site"
           rm -rf "$site"
           mkdir -p "$site/data/snapshots" "$site/db"
-          cp index.html dashboard.html renewable-opposition-map.html map-audit.html national-dashboard.html \
-             site.css national-dashboard.js basemap.js processed-data.js "$site/"
+          cp index.html dashboard.html renewable-opposition-map.html national-dashboard.html \
+             site.css national-dashboard.js basemap.js "$site/"
           cp -R data/processed data/db data/geo "$site/data/"
           # The legislation tracker is behind the client portal sign-in (Price,
           # 2026-12-25), so its page and its bill files stay off the site.
           rm -f "$site"/data/processed/state_bills.*
+          # The geography audit (map-audit.html, with its loader) is an internal
+          # check (Price, 2026-12-26), so it stays off the site too.
           cp data/snapshots/manifest.csv "$site/data/snapshots/"
           cp db/schema.sql "$site/db/"
           du -sh "$site"
@@ -76,7 +77,8 @@ jobs:
           bad=$(find "$SITE" \( -name CLAUDE.md -o -name .claude -o -name docs -o -name deliverables \
                   -o -path "$SITE/data/model" -o -path "$SITE/data/review" -o -iname '*.docx' \
                   -o -iname '*local_knowledge*' -o -name '.env*' \
-                  -o -name 'legislation-tracker*' -o -name 'state_bills.*' \) -print)
+                  -o -name 'legislation-tracker*' -o -name 'state_bills.*' \
+                  -o -name 'map-audit*' \) -print)
           if [ -n "$bad" ]; then
             echo "::error::the staged site holds files that must not be published:"
             echo "$bad"

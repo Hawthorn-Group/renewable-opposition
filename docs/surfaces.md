@@ -6,7 +6,7 @@ published as a download, or internal with a reason.
 
 - `national-dashboard.js`: The dashboard (national-dashboard.html): national, state and county views, explorer, record pages, coverage, downloads, data dictionary and SQL console.
 - `legislation-tracker.js`: The legislation tracker (legislation-tracker.html): state bills on solar, wind and storage by state, topic, effect and outcome, the session dates behind them, and state siting law in force. Local use only: pages.yml keeps the page and its bill files off the public site, and clients read the bills in the portal.
-- `processed-data.js`: The shared loader for data/processed/ used by map-audit.html (the internal geography audit).
+- `processed-data.js`: The shared loader for data/processed/ used by map-audit.html (the internal geography audit). Local use only: pages.yml keeps both off the public site.
 
 | Output | Read by, or what it is for |
 |---|---|
