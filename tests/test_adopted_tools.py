@@ -1,5 +1,5 @@
-"""config/adopted_tools.json: what renewables-integrator built after Price
-approved it (docs/SCOUT_BUILDS.md). Every entry is complete and traceable."""
+"""config/adopted_tools.json: what renewables-integrator built after it passed
+its test (docs/SCOUT_BUILDS.md). Every entry is complete and traceable."""
 import json
 import re
 from pathlib import Path
