@@ -29,7 +29,7 @@
       ]
     },
     "processed-data.js": {
-      "what": "The shared loader for data/processed/ used by map-audit.html (the internal geography audit).",
+      "what": "The shared loader for data/processed/ used by map-audit.html (the internal geography audit). Local use only: pages.yml keeps both off the public site.",
       "reads": [
         "data/processed/restrictions.json", "data/processed/contested_projects.json",
         "data/processed/cases.json", "data/processed/headline_metrics.json"
