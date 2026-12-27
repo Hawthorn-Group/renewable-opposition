@@ -44,6 +44,18 @@ remand, a rehearing), the outcome is `pending` and the note says why.
 `evidence_date` is the date of the event the document records (YYYY, YYYY-MM
 or YYYY-MM-DD), not the date you read it or the article's crawl date.
 
+### Old approvals
+
+A card whose worklist tier is `approval_check` holds an approval confirmed more
+than a year ago, and no plant inventory shows anything built. Find what
+happened after the approval: a building permit, construction, operation, an
+extension, a withdrawal, or a permit that ran out. Start with the approving
+body's later minutes and the approval's own text, which often says how long it
+lasts. A developer that withdrew or abandoned the project gives
+`blocked_confirmed`, as above. A permit that only ran out does not: keep
+`advanced_confirmed`, state the end of the permit in the note, and add it to
+`leads` with its address. Silence is not a sign that a permit ran out.
+
 ## What counts as the document
 
 - Official records (`instrument`, `minutes`, `official_copy`): a board's

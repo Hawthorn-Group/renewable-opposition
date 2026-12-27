@@ -229,11 +229,12 @@
       "goals": [
         "R3"
       ],
-      "status": "queued",
+      "status": "ported",
       "priority": 2,
-      "target": "",
-      "reason": "The outcome of 143 projects is advanced. The federal plant files say which were built, and nothing says which approvals ran out.",
-      "decided_on": "2026-12-27"
+      "target": "scripts/verification_worklist.py, .claude/agents/outcome-reader.md",
+      "reason": "An approval confirmed more than a year ago with nothing built on record comes back to the outcome worklist (21 on 2026-12-27). There is no separate tracker or checker agent, because the outcome reader already does this reading.",
+      "decided_on": "2026-12-27",
+      "ported_in": "#412"
     },
     {
       "id": "bill-project-links",
@@ -244,10 +245,10 @@
       "goals": [
         "R3"
       ],
-      "status": "queued",
+      "status": "not_ported",
       "priority": 3,
       "target": "",
-      "reason": "data/processed/state_bills.csv and contested_projects.csv are not linked.",
+      "reason": "Tried on 2026-12-27. Thirteen contested projects name a bill, and none of those bills is among the 295 in data/processed/state_bills.csv: most are laws already on the books (Ohio S.B. 52, California A.B. 205). A link table would be empty.",
       "decided_on": "2026-12-27"
     },
     {

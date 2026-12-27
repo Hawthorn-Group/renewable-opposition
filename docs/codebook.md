@@ -187,6 +187,7 @@ Outcome tiers, in the order checked, and what would confirm each:
 | `blocked_unverified` | Withdrawal or cancellation notice, permit or zoning denial, or interconnection queue withdrawal |
 | `advanced_unverified` | Permit or zoning approval, construction start, or commercial operation (EIA-860, utility or developer announcement) |
 | `needs_review` | The project's current status from county records or recent coverage |
+| `approval_check` | What happened after the approval: construction, operation, an extension, a withdrawal, or a permit that ran out |
 | `pending` | Any decision since the event date: approval, denial or withdrawal |
 
 Restriction tiers, weakest evidence first: `compiled_flagged`, `compiled_record`, `report_citation`. An instrument whose currency is `lapsed_unconfirmed` is listed first whatever its tier.

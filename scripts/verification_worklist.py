@@ -3,7 +3,8 @@
 
 Writes
   data/review/outcome_worklist.csv       contested projects whose outcome is not
-                                         confirmed, most consequential first
+                                         confirmed, most consequential first,
+                                         and old approvals with nothing built
   data/review/restriction_worklist.csv   restriction instruments with no primary
                                          source, weakest evidence first
 
@@ -17,7 +18,7 @@ Nothing here edits a record.
 
 Ranking
   Outcomes      blocked_unverified, then advanced_unverified, then needs_review,
-                then pending. A blocked or advanced claim is what a reader
+                then approval_check, then pending. A blocked or advanced claim is what a reader
                 quotes, so it is checked first. Inside a tier, litigated projects
                 first, then the oldest event (an old pending project has most
                 likely been decided since).
@@ -26,6 +27,15 @@ Ranking
                 renewables_only before multi-sector, higher severity first,
                 then active before extended before pending. NREL rows are
                 compiled_flagged, so they come first, most severe first.
+
+Old approvals (approval_check; after data-centers' approval_lapse_audit.py)
+  A permit usually runs out when nothing is built in time, and the record
+  goes on saying "advanced". A project is listed when its approval was
+  confirmed more than APPROVAL_DAYS ago, no plant inventory shows it
+  operating or under construction, and the evidence note on file does not say
+  so either. It leaves the list for APPROVAL_DAYS once a reading has been
+  logged; readings before APPROVAL_ASKED did not ask this question. Power
+  lines are left out: no inventory here would show one as built.
 
 flags (restrictions) says why an item needs a closer look: an NREL row whose
 values disagree with a Sabin, Moratorium Nation or queue row for the same
@@ -85,7 +95,7 @@ from __future__ import annotations
 import json
 import re
 import sys
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -96,16 +106,19 @@ from common import (  # noqa: E402
 from later_news import headlines, later_news  # noqa: E402
 
 OUTCOME_WORKLIST = REVIEW_DIR / "outcome_worklist.csv"
+VERIFICATION_LOG = REVIEW_DIR / "verification_log.csv"
 RESTRICTION_WORKLIST = REVIEW_DIR / "restriction_worklist.csv"
 QUEUE_MATCHES = ROOT / "data" / "reference" / "queue_matches.csv"
 
-OUTCOME_TIERS = ("blocked_unverified", "advanced_unverified", "needs_review", "pending")
+OUTCOME_TIERS = ("blocked_unverified", "advanced_unverified", "needs_review", "approval_check", "pending")
 WHAT_CONFIRMS = {
     "blocked_unverified": "Withdrawal or cancellation notice, permit or zoning denial, "
                           "or interconnection queue withdrawal",
     "advanced_unverified": "Permit or zoning approval, construction start, or commercial "
                            "operation (EIA-860, utility or developer announcement)",
     "needs_review": "The project's current status from county records or recent coverage",
+    "approval_check": "What happened after the approval: construction, operation, an extension, "
+                      "a withdrawal, or a permit that ran out",
     "pending": "Any decision since the event date: approval, denial or withdrawal",
 }
 EVIDENCE_TIERS = ("compiled_flagged", "compiled_record", "report_citation")
@@ -114,6 +127,16 @@ EVIDENCE_TIERS = ("compiled_flagged", "compiled_record", "report_citation")
 # 120 days; anything else defaults to a year.
 STALE_PENDING_DAYS = 120
 STALE_OUTCOME_DAYS = 365
+APPROVAL_DAYS = 365
+APPROVAL_ASKED = date(2026, 12, 27)
+BUILT_STATUS = ("operating", "under_construction")
+# Words in an evidence note that say the project was built or is being built.
+# "not under construction" and "does not say the site is operating" are not.
+BUILT = re.compile(
+    r"\b(commercial operation|began operat\w+|in operation|operating (since|month|turbine|\d)|fully operational|"
+    r"energized|construction (began|started|is complete)|finished building|installation was completed|"
+    r"operating (tab|sheet): plant id|plant \d+ [^.]{0,40}under construction)|"
+    r"\((OP|U)\) (operating|under construction)", re.I)
 LAPSED = "lapsed_unconfirmed"
 IMPACT_RANK = {"sole_severe": 0, "sole_record": 1, "": 2}
 SEVERE = 3
@@ -181,18 +204,37 @@ def _row_text(row: dict) -> str:
     return " ".join(_s(row.get(f)) for f in ("description", "long_description", "notes"))
 
 
+def approval_checks(projects: list[dict], notes: dict[str, str], log: list[dict], today: date) -> set[str]:
+    """Record ids of old confirmed approvals that nothing shows as built and
+    that no reading has looked at since the question was first asked."""
+    since = max(APPROVAL_ASKED, today - timedelta(days=APPROVAL_DAYS)).isoformat()
+    asked = {_s(r.get("key")) for r in log if r.get("queue") == "outcome" and _s(r.get("date")) > since}
+    out = set()
+    for p in projects:
+        rid, when = _s(p.get("source_record_id")), latest_date(_s(p.get("resolution_date")))
+        if (_s(p.get("outcome")) == "advanced_confirmed" and rid not in asked
+                and when and (today - when).days > APPROVAL_DAYS
+                and _techs(p.get("technology")) not in ([], ["transmission"])
+                and _s(p.get("facility_status")) not in BUILT_STATUS and not BUILT.search(notes.get(rid, ""))):
+            out.add(rid)
+    return out
+
+
 def outcome_rows(projects: list[dict], resolved: set[str], located: dict[str, str] | None = None,
                  today: date | None = None, queue_conflicts: dict[str, str] | None = None,
-                 later: dict[str, dict] | None = None) -> list[dict]:
+                 later: dict[str, dict] | None = None, old_approvals: set[str] | None = None) -> list[dict]:
     """queue_conflicts: source_record_id -> the conflict scripts/queue_matches.py
-    found between a strong queue match and the published outcome."""
+    found between a strong queue match and the published outcome.
+    old_approvals: the ids approval_checks() returns."""
     today = today or date.today()
     queue_conflicts, later = queue_conflicts or {}, later or {}
     seen, rows = set(), []
     for p in projects:
         rid, outcome = _s(p.get("source_record_id")), _s(p.get("outcome"))
-        if outcome not in OUTCOME_TIERS or rid in resolved or rid in seen:
+        old = rid in (old_approvals or ())
+        if rid in seen or not old and (outcome not in OUTCOME_TIERS or rid in resolved):
             continue
+        tier = "approval_check" if old else outcome
         seen.add(rid)
         tech = " ".join(TECH_WORDS.get(t, t) for t in _techs(p.get("technology")))
         place = _s(p.get("municipality")) or _s(p.get("county"))
@@ -202,7 +244,7 @@ def outcome_rows(projects: list[dict], resolved: set[str], located: dict[str, st
         age = age_days(_s(p.get("event_date_text")), today)
         overdue = outcome == "pending" and age is not None and age > STALE_OUTCOME_DAYS
         rows.append({
-            "tier": outcome, "source_record_id": rid, "state": p.get("state"),
+            "tier": tier, "source_record_id": rid, "state": p.get("state"),
             "county": p.get("county"), "municipality": p.get("municipality"),
             "project_name": name, "technology": p.get("technology"), "outcome": outcome,
             "event_date_text": p.get("event_date_text"),
@@ -210,7 +252,7 @@ def outcome_rows(projects: list[dict], resolved: set[str], located: dict[str, st
             "recheck": f"overdue: pending {age} days, past {STALE_OUTCOME_DAYS}" if overdue else "",
             "decision_language": decision_language(_row_text(p)) if outcome in ("pending", "needs_review") else "",
             "has_litigation": p.get("has_litigation"),
-            "what_would_confirm": WHAT_CONFIRMS[outcome], 
+            "what_would_confirm": WHAT_CONFIRMS[tier],
             "located_url": (located or {}).get(rid, "") or later.get(rid, {}).get("url", ""),
             "search_query": query,
             "facility_status": p.get("facility_status") or "",
@@ -389,7 +431,10 @@ def main() -> int:
     queue_conflicts = {_s(m.get("source_record_id")): _s(m.get("conflict"))
                        for m in read_csv(QUEUE_MATCHES) if m.get("match") == "strong" and _s(m.get("conflict"))}
     project_news, rule_news = later_news(projects, restrictions, headlines())
-    outcomes = outcome_rows(projects, resolved, lead_outcomes, queue_conflicts=queue_conflicts, later=project_news)
+    notes = {_s(r.get("source_record_id")): _s(r.get("evidence_note"))
+             for r in read_csv(REVIEW_DIR / "outcome_resolutions.csv")}
+    outcomes = outcome_rows(projects, resolved, lead_outcomes, queue_conflicts=queue_conflicts, later=project_news,
+                            old_approvals=approval_checks(projects, notes, read_csv(VERIFICATION_LOG), date.today()))
     restr = restriction_rows(restrictions, checked, lead_sources, sample, later=rule_news)
     write_csv(OUTCOME_WORKLIST, outcomes, OUTCOME_FIELDS)
     write_csv(RESTRICTION_WORKLIST, restr, RESTRICTION_FIELDS)

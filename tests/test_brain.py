@@ -1,4 +1,6 @@
 """Counting, scope, evidence and reviewer-resolution rules."""
+from datetime import date
+
 import classify
 import coverage_delta as cd
 import headline_metrics as hm
@@ -575,3 +577,21 @@ def test_decided_rate_excludes_young_records_and_reports_confirmed_only_apart():
     assert "absent by construction" in text and "| farmland | 1 |" in text
     empty = hm.compute({"contested_projects": []}, today=T)["contested_projects"]["decided"]
     assert empty["all"]["blocked_share"] is None
+
+
+def test_old_approvals_with_nothing_built_are_listed_until_a_reading_is_logged():
+    today = date(2027, 3, 1)
+    base = {"outcome": "advanced_confirmed", "technology": "solar", "resolution_date": "2023-05-01", "state": "OH"}
+    projects = [dict(base, source_record_id=k, **over) for k, over in {
+        "OLD": {}, "NEW": {"resolution_date": "2026-09-01"}, "BUILT": {"facility_status": "operating"},
+        "PLANNED": {"facility_status": "planned"}, "SAYS_BUILT": {}, "LINE": {"technology": "transmission"},
+        "NOT_YET": {}, "LOGGED": {}, "UNDATED": {"resolution_date": ""},
+        "PENDING": {"outcome": "pending"}}.items()]
+    notes = {"SAYS_BUILT": "Status (OP) Operating since 2024.", "NOT_YET": "Status (L). Not under construction."}
+    log = [{"queue": "outcome", "key": "OLD", "date": "2026-10-16"}, {"queue": "outcome", "key": "LOGGED", "date": "2027-01-05"}]
+    due = vw.approval_checks(projects, notes, log, today)
+    assert due == {"OLD", "PLANNED", "NOT_YET"}
+    assert "LOGGED" in vw.approval_checks(projects, notes, log, date(2028, 2, 1))  # a year later it is asked again
+    rows = vw.outcome_rows(projects, {"OLD"}, old_approvals=due, today=today)
+    assert [r["tier"] for r in rows] == ["approval_check"] * 3 + ["pending"]
+    assert rows[0]["outcome"] == "advanced_confirmed" and "ran out" in rows[0]["what_would_confirm"]

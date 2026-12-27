@@ -92,6 +92,11 @@ record the item as `not_read` in the log with each URL tried and move on.
 Never treat search-result text as a reading, and never mark `access`
 `opened` for a page that was not opened in this session.
 
+An outcome with the tier `approval_check` is an approval confirmed more than a
+year ago with nothing built on record. Its question is what happened since.
+The reader follows "Old approvals" in `.claude/agents/outcome-reader.md`, and
+the `record-editor` edits the row it already has instead of adding one.
+
 ## 3. Second reading (a separate reviewing agent)
 
 First run `python scripts/cited_page_check.py packets <draft>...` on the
