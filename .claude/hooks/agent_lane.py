@@ -28,6 +28,9 @@ Lanes
            repository root or data/ (a search names a narrower path the hook
            can check), no xargs. Everything it needs is in its blind card,
            the published data, the code and the source.
+  sealed   detection-auditor. The blind lane, and it never sees what the record
+           holds either: in the repository it reads only its own instructions,
+           docs/COUNTY_CHECK.md and packets. Its evidence comes from the web.
   editor   record-editor. Writes the review files a reviewer keeps by hand
            (config/layers.json "hand_edited", plus the files whose reviewer
            columns are hand-kept) and packets. It has no web tools.
@@ -110,7 +113,7 @@ LOOK_SCRIPTS = {"review_packets.py", "review_lint.py", "verification_batch.py", 
 # The blind lane runs only what reads no review file: checking its own packet.
 BLIND_SCRIPTS = {"review_packets.py": {"check"}, "development_scout.py": {"check"},
                  "queue_matches.py": {"check"}, "project_discovery.py": {"check"},
-                 "project_dates.py": {"check"}}
+                 "project_dates.py": {"check"}, "detection_audit.py": {"check"}}
 # Scripts allowed only with a flag (all lanes): the flag keeps them from writing
 # or from reading what the lane may not read. site_profile.py still records the
 # county and date in data/review/profile_requests.csv, as every profile does.
@@ -181,11 +184,13 @@ class Lane:
     scripts: str         # "look" (LOOK_SCRIPTS), "blind" (BLIND_SCRIPTS) or "any"
     git: str             # "look", "none", "restore"
     blind: bool = False
+    sealed: bool = False
 
 
 LANES = {
     "reader": Lane("reader", writes="packets", scripts="look", git="look"),
     "blind": Lane("blind", writes="packets", scripts="blind", git="none", blind=True),
+    "sealed": Lane("sealed", writes="packets", scripts="blind", git="none", blind=True, sealed=True),
     "editor": Lane("editor", writes="review", scripts="look", git="look"),
     "copy": Lane("copy", writes="prose", scripts="look", git="look"),
     "qc": Lane("qc", writes="packets", scripts="any", git="restore"),
@@ -279,6 +284,17 @@ def _blind_hidden(rel: str) -> bool:
     return rel == "data/review" or rel.startswith("data/review/") or is_draft(rel)
 
 
+# All a sealed agent may read in the repository, besides packets.
+SEALED_READS = {"docs/COUNTY_CHECK.md", ".claude/agents/detection-auditor.md", "scripts/detection_audit.py"}
+
+
+SEALED_NAMES = re.compile(r"data/(?:processed|seed|db|model|raw|reference|snapshots)\b|(?:restrictions|queue)\.(?:csv|json)")
+
+
+def _sealed_hidden(rel: str) -> bool:
+    return rel not in SEALED_READS and rel != PACKETS and not rel.startswith(PACKETS + "/")
+
+
 # ── Rules ────────────────────────────────────────────────────────────────────
 
 def check_write(lane: Lane, path: Path | None, roots: list[Path], what: str) -> None:
@@ -326,12 +342,18 @@ def check_read(lane: Lane, path: Path | None, roots: list[Path], what: str) -> N
         raise Refused(f"{what} {rel}: a blind reviewer works from its blind card, the published data "
                       "(data/processed/, data/db/), the code and the source itself, never data/review/ "
                       "or a draft packet")
+    # A shell word that names no file (an option's value) reads nothing.
+    if lane.sealed and rel is not None and _sealed_hidden(rel) and path.is_file():
+        raise Refused(f"{what} {rel}: the audit measures what the record misses, so its auditor never looks "
+                      f"at the repository beyond {', '.join(sorted(SEALED_READS))} and packets")
 
 
-def _blind_search_scope(path: Path, roots: list[Path]) -> None:
+def _blind_search_scope(lane: Lane, path: Path, roots: list[Path]) -> None:
     rel = locate(path, roots)
     if rel is None:
         return
+    if lane.sealed and _sealed_hidden(rel):
+        raise Refused(f"search over {rel}: the audit's auditor never searches the repository")
     if rel in (".", "data") or _blind_hidden(rel):
         raise Refused(f"search over {rel}: it would read data/review/; a blind reviewer searches a narrower "
                       "path (data/processed, scripts, docs, config)")
@@ -727,6 +749,8 @@ def check_command(lane: Lane, command: str, cwd: str, roots: list[Path], depth: 
         _code(command, "interpreter code that")
     if lane.blind and ("data/review" in command or ".draft.json" in command):
         raise Refused("the command names data/review/ or a draft packet; a blind reviewer never touches either")
+    if lane.sealed and SEALED_NAMES.search(command):
+        raise Refused("the command names the record's own files; the audit's auditor never looks at them")
     for segment in split_commands(command):
         words = _tokens(segment)
         _env_and_network(lane, words, cwd, roots, depth)
@@ -767,7 +791,7 @@ def check_command(lane: Lane, command: str, cwd: str, roots: list[Path], depth: 
         if prog.startswith("python"):
             _python(lane, rest, cwd, roots)
         if lane.blind:
-            _blind_command(prog, rest, cwd, roots)
+            _blind_command(lane, prog, rest, cwd, roots)
 
 
 def _python(lane: Lane, args: list[str], cwd: str, roots: list[Path]) -> None:
@@ -825,7 +849,7 @@ def _search_paths(prog: str, args: list[str], cwd: str) -> list[str]:
     return positional or [cwd]
 
 
-def _blind_command(prog: str, args: list[str], cwd: str, roots: list[Path]) -> None:
+def _blind_command(lane: Lane, prog: str, args: list[str], cwd: str, roots: list[Path]) -> None:
     if prog == "xargs":
         raise Refused("xargs: a blind reviewer names the files it reads, so the lane can check each one")
     recursive = prog in SEARCHERS or prog == "find" or (prog in ("grep", "egrep", "fgrep") and any(
@@ -835,7 +859,7 @@ def _blind_command(prog: str, args: list[str], cwd: str, roots: list[Path]) -> N
         for target in _search_paths(prog, args, cwd):
             path = _abs(target, cwd)
             if path is not None:
-                _blind_search_scope(path, roots)
+                _blind_search_scope(lane, path, roots)
     for a in args:
         if a.startswith("-"):
             continue
@@ -844,9 +868,9 @@ def _blind_command(prog: str, args: list[str], cwd: str, roots: list[Path]) -> N
             continue
         if any(ch in a for ch in "*?["):
             for hit in itertools.islice(globmod.iglob(str(p), recursive=True), 5000):
-                check_read(LANES["blind"], Path(hit), roots, "read")
+                check_read(lane, Path(hit), roots, "read")
         else:
-            check_read(LANES["blind"], p, roots, "read")
+            check_read(lane, p, roots, "read")
 
 
 # ── Tool calls ───────────────────────────────────────────────────────────────
@@ -876,7 +900,7 @@ def decide(lane_name: str, payload: dict) -> str:
                     raise Refused("Grep for reports from local contacts: they stay outside every agent's reach")
             if lane.blind:
                 if path is not None:
-                    _blind_search_scope(path, roots)
+                    _blind_search_scope(lane, path, roots)
                 if "draft" in str(inp.get("glob") or "") or "review" in str(inp.get("glob") or ""):
                     raise Refused("Grep over review files or drafts: a blind reviewer never reads either")
         elif tool == "Glob":
@@ -885,6 +909,8 @@ def decide(lane_name: str, payload: dict) -> str:
                     raise Refused("Glob for reports from local contacts: they stay outside every agent's reach")
                 if lane.blind and "draft" in text:
                     raise Refused("Glob for draft packets: a blind reviewer never reads one")
+            if lane.sealed:
+                _blind_search_scope(lane, _abs(str(inp.get("path") or cwd), cwd), roots)
     except Refused as why:
         return f"[{lane.name} lane] {why}"
     return ""

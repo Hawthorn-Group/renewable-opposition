@@ -295,6 +295,22 @@
       "layer": "review", "writers": ["scripts/nrel_sample.py"],
       "reason": "The fixed-seed random sample of NREL restrictions checked against their ordinances (scripts/nrel_sample.py draw)."
     },
+    "data/review/detection_audit_sample.csv": {
+      "layer": "review", "writers": ["scripts/detection_audit.py"],
+      "reason": "The registered random sample of counties for the detection audit (config/detection_audit.json). Drawn once, never redrawn."
+    },
+    "data/review/detection_audit_record.csv": {
+      "layer": "review", "writers": ["scripts/detection_audit.py"],
+      "reason": "The record's rules in the sampled counties, frozen on the day the audit was registered. Never rebuilt, so rules added later do not count as found."
+    },
+    "data/review/detection_audit_log.csv": {
+      "layer": "review", "writers": ["scripts/detection_audit.py"],
+      "reason": "One line per county the detection audit searched (detection-auditor packets)."
+    },
+    "data/review/detection_audit_findings.csv": {
+      "layer": "review", "writers": ["scripts/detection_audit.py"],
+      "reason": "Each rule the detection audit found, with a second reader's verdict (blind-reviewer packets). Only confirmed rows count."
+    },
     "data/review/nrel_sample_review.csv": {
       "layer": "review", "writers": [], "hand_edited": true,
       "reason": "A reviewing agent's verdict on each sampled NREL feature against the ordinance (docs/AGENT_REVIEW.md). Read by nrel_sample.py and siting_standards.py."
@@ -398,6 +414,8 @@
     "data/db/history.json": {"layer": "derived", "writers": ["scripts/build_database.py"]},
     "data/review/coverage_gaps.csv": {"layer": "derived", "writers": ["scripts/coverage_audit.py"]},
     "docs/sabin_2026_reconciliation.md": {"layer": "derived", "writers": ["scripts/extract_sabin_edition.py"]},
+    "data/model/detection_audit.json": {"layer": "derived", "writers": ["scripts/detection_audit.py"]},
+    "docs/detection_audit_report.md": {"layer": "derived", "writers": ["scripts/detection_audit.py"]},
     "docs/nrel_sample_report.md": {"layer": "derived", "writers": ["scripts/nrel_sample.py"]},
     "docs/coverage_audit.md": {"layer": "derived", "writers": ["scripts/coverage_audit.py"]},
     "docs/codebook.md": {"layer": "derived", "writers": ["scripts/codebook.py"]},
@@ -413,11 +431,16 @@
     "scripts/build_sabin_seeds.py": "Rebuilds Sabin seed rows and holds back the rows that need a reviewer.",
     "scripts/extract_sabin_edition.py": "Writes the edition's extraction (seed) and its count reconciliation (derived).",
     "scripts/nrel_ordinances.py": "Writes NREL's restriction rows (seed) and the conflicts they raise with other sources (review).",
+    "scripts/detection_audit.py": "Draws the county sample and records what the auditors and the second reader found (review), and reports the share the record held (derived).",
     "scripts/nrel_sample.py": "Draws the accuracy sample and records passing instruments (review), and reports the error rates (derived).",
     "scripts/promote_reviewed.py": "The gated step from review to seed; marks each promoted row and records its decisions (derived).",
     "scripts/campaign_strategies.py": "Writes the codes both coders agreed on (review) and measures them against outcomes (derived)."
   },
   "dynamic": {
+    "scripts/detection_audit.py": {
+      "files": [],
+      "reason": "cards --out writes the second reader's cards to the folder the caller names, a packet folder under .packets/, which git ignores."
+    },
     "scripts/legislation_tracker.py": {
       "files": [],
       "reason": "cards --out writes the blind cards for unread bills to the folder the caller names, a packet folder under .packets/, which git ignores."
