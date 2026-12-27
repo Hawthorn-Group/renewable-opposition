@@ -48,7 +48,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Local and state laws that constrain renewable deployment, one row per technology of one instrument.",
-      "rows": 3321,
+      "rows": 3258,
       "schema": {
         "fields": [
           {
@@ -429,7 +429,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Local restrictions that were enacted and no longer apply (lifted, expired, replaced or rescinded), one row per technology of one instrument, scored as they stood while in force. Not counted as in force anywhere; the Renewable Headwind Model's labels read them to date a county's first severe rule.",
-      "rows": 200,
+      "rows": 201,
       "schema": {
         "fields": [
           {
@@ -733,6 +733,11 @@
             "description": "The Internet Archive copy the reviewer read, when access is archived."
           },
           {
+            "name": "primary_source_checked_on",
+            "type": "string",
+            "description": "The date the reviewer checked the primary source."
+          },
+          {
             "name": "status_checked_on",
             "type": "string",
             "description": "The date two reviewers settled the instrument's status from its code, the instrument or the minutes that acted on it (data/review/status_resolutions.csv); blank when no status reading has been made."
@@ -746,11 +751,6 @@
             "name": "status_note",
             "type": "string",
             "description": "The agreed status reading's note: what the code or minutes say about the instrument today."
-          },
-          {
-            "name": "primary_source_checked_on",
-            "type": "string",
-            "description": "The date the reviewer checked the primary source."
           },
           {
             "name": "placement_url",
@@ -2072,7 +2072,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "One row per cited source document, with its Internet Archive snapshot.",
-      "rows": 148,
+      "rows": 165,
       "schema": {
         "fields": [
           {
@@ -2193,7 +2193,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Votes by local bodies (county boards, councils, planning commissions) on solar, wind and storage, quoted from a published record's text, one row per vote (scripts/local_body_votes.py, docs/local_body_votes.md). A county with no row may still have voted.",
-      "rows": 293,
+      "rows": 292,
       "schema": {
         "fields": [
           {
