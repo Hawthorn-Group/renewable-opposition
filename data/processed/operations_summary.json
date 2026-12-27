@@ -5,7 +5,7 @@
   "restriction_instruments": 3103,
   "severe": 1172,
   "verified": 340,
-  "lapsed_unconfirmed": 28,
+  "lapsed_unconfirmed": 44,
   "severe_where_state_limits_local": 804,
   "projects": 599,
   "projects_confirmed": 258,
@@ -82,21 +82,21 @@
    "with_located_url": 2
   },
   "restrictions": {
-   "rows": 2845,
+   "rows": 2849,
    "by_tier": {
     "compiled_flagged": 2022,
     "compiled_record": 100,
     "report_citation": 703,
-    "primary_source": 20
+    "primary_source": 24
    },
-   "lapsed": 34,
+   "lapsed": 51,
    "by_county_impact": {
-    "none": 2365,
+    "none": 2369,
     "sole_severe": 222,
     "sole_record": 258
    },
    "with_located_url": 4,
-   "flagged": 421
+   "flagged": 438
   },
   "negative_checks": {
    "rows": 25,
@@ -209,7 +209,7 @@
   "case_candidates_promoted": 40
  },
  "history": {
-  "snapshot_rows": 304,
+  "snapshot_rows": 305,
   "snapshot_files": 5,
   "headline_history_rows": 37,
   "headline_first_change": "2026-09-29",

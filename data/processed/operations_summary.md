@@ -4,7 +4,7 @@ Generated 2026-12-27 by `scripts/operations_summary.py`. Every number counts row
 
 ## Published
 
-3103 renewables-only restriction instruments (1172 severe, 340 verified, 28 past their end date with no confirmed extension, 804 severe ones in states whose siting law limits local reach); 599 contested projects (258 confirmed); 39 cases.
+3103 renewables-only restriction instruments (1172 severe, 340 verified, 44 past their end date with no confirmed extension, 804 severe ones in states whose siting law limits local reach); 599 contested projects (258 confirmed); 39 cases.
 
 Decided projects (events older than 90 days): 369, of which 227 blocked; confirmed outcomes only: 256, 149 blocked. Conditional on opposition being tracked; see headline_metrics.md.
 
@@ -17,7 +17,7 @@ Decided projects (events older than 90 days): 369, of which 227 blocked; confirm
 | Worklist | Rows | Notes |
 |---|---:|---|
 | outcome_worklist.csv | 318 | 118 overdue, 8 with decision language in their text, 2 with a located source |
-| restriction_worklist.csv | 2845 | 34 lapsed, 222 sole severe in a county, 4 with a located source |
+| restriction_worklist.csv | 2849 | 51 lapsed, 222 sole severe in a county, 4 with a located source |
 | negative_check_worklist.csv | 25 | 25 no check on record |
 | adjacency_worklist.csv | 245 | neighbours of blocked projects not yet examined |
 | fips_misses.csv | 62 | 50 several_counties, 9 not_a_2024_county, 3 not_in_lookup |
@@ -78,4 +78,4 @@ Last error by source: gdelt_renewable_news (2026-12-22: 429 Client Error: Too Ma
 
 ## History and archive
 
-304 snapshot rows over 5 published files; 37 headline changes recorded (2026-09-29 to 2026-12-27). Sources: 115, of which 62 have an Internet Archive snapshot.
+305 snapshot rows over 5 published files; 37 headline changes recorded (2026-09-29 to 2026-12-27). Sources: 115, of which 62 have an Internet Archive snapshot.
