@@ -233,3 +233,5 @@ decided_on,file,key,entity_type,state,place,action,reason
 2026-12-25,queue.csv,q_8c31d1b2af,restriction,NY,Town of Hope,awaiting_review,awaiting review by someone other than its drafter
 2026-12-25,queue.csv,q_e5012d59cb,restriction,NY,Town of Hampton,awaiting_review,awaiting review by someone other than its drafter
 2026-12-25,queue.csv,q_207a4f83de,restriction,NY,Town of Riga,awaiting_review,awaiting review by someone other than its drafter
+2026-12-27,queue.csv,q_03ee95fa3d,restriction,MN,Mower County,promoted,
+2026-12-27,queue.csv,q_fbda16d04c,restriction,MN,Mower County,promoted,
