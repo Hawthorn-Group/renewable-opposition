@@ -1364,7 +1364,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 27093,MN,Meeker,yes,siting_standards_only,0,0,0,0,0,0,0,,,0,0,0,0,1,,5,1,hybrid,yes,23468,38.6
 27095,MN,Mille Lacs,yes,rules_in_force,2,1,0,0,0,1,0,solar;wind,,0,0,0,0,2,,7,4,hybrid,yes,27125,47.4
 27097,MN,Morrison,yes,severe_rules_in_force,2,1,1,0,0,1,0,solar;wind,,0,0,0,0,1,,6,3,hybrid,yes,34249,30.44
-27099,MN,Mower,yes,severe_rules_in_force,2,1,1,0,0,1,0,solar;wind,,0,0,0,0,1,,8,3,hybrid,yes,40343,56.72
+27099,MN,Mower,yes,rules_in_force,2,2,0,0,0,0,0,solar;wind,2018,0,0,0,0,1,,8,3,hybrid,yes,40343,56.72
 27101,MN,Murray,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,0,0,0,0,1,,6,0,hybrid,yes,8097,11.49
 27103,MN,Nicollet,yes,severe_rules_in_force,2,1,1,0,0,1,0,wind,,0,0,0,0,1,,5,2,hybrid,yes,34411,76.72
 27105,MN,Nobles,yes,restrictions_status_unknown,2,0,0,0,0,2,0,,,0,0,0,0,2,,6,0,hybrid,yes,22041,30.82
