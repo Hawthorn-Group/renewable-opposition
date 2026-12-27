@@ -42,7 +42,7 @@ Each rule in `state_preemption` caps the severity a local instrument counts at (
 | MA-local_preemption-2:small | statutory_ceiling | 2 | all_local | solar: any size, 100 (fallback) MW; wind: any size, 100 (fallback) MW; battery_storage: any size, 100 (fallback) MW | 0 | 0 |
 | FL-local_preemption-1 | replaces_local | 1 | all_local | solar: 75 MW, 74.5 MW | 0 | 0 |
 | FL-local_preemption-2 | statutory_ceiling | 2 | county | solar: any size, 74.5 MW | 0 | 0 |
-| MN-local_preemption-1 | replaces_local | 1 | all_local | solar: 50 MW, 50.0 MW; wind: 5 MW, 155.0 MW; battery_storage: 10 MW, 100 (fallback) MW | 57 | 1279.92 |
+| MN-local_preemption-1 | replaces_local | 1 | all_local | solar: 50 MW, 50.0 MW; wind: 5 MW, 155.0 MW; battery_storage: 10 MW, 100 (fallback) MW | 57 | 1247.92 |
 | IA-local_preemption-1 | discretionary_override | 2 | all_local | solar: 25 MW, 100.0 MW; battery_storage: 25 MWh, 100 (fallback) MW | 24 | 383.66 |
 | MI-local_preemption-1 | replaces_local | 1 | all_local | solar: 50 MW, 100.0 MW; wind: 100 MW, 159.3 MW; battery_storage: 50 MW, 118.45 MW | 64 | 1125.14 |
 | OH-local_preemption-1 | replaces_local | 1 | non_county | solar: 50 MW, 120.0 MW; wind: 5 MW, 100 (fallback) MW | 2 | 21.28 |
@@ -60,9 +60,9 @@ Each rule in `state_preemption` caps the severity a local instrument counts at (
 
 | Tier with no cap | closed | severe | restrictive | regulated | open | no_record |
 |---|---:|---:|---:|---:|---:|---:|
-| closed | 56 | 13 | 15 | 16 | 2 | 0 |
+| closed | 56 | 13 | 15 | 16 | 1 | 0 |
 | severe | 0 | 251 | 39 | 63 | 4 | 0 |
-| restrictive | 0 | 0 | 253 | 55 | 14 | 0 |
+| restrictive | 0 | 0 | 253 | 55 | 15 | 0 |
 | regulated | 0 | 0 | 0 | 553 | 40 | 0 |
 | open | 0 | 0 | 0 | 0 | 492 | 0 |
 | no_record | 0 | 0 | 0 | 0 | 0 | 1278 |
@@ -75,15 +75,14 @@ Rows are the tier with no cap, columns the tier scored.
 |---|---|---|---:|---|
 | Monroe, MI | closed to regulated | 53.4 to 5.13 | 58.76 | MI-local_preemption-1 |
 | Pine, MN | closed to regulated | 48.92 to 4.4 | 44.52 | MN-local_preemption-1 |
-| Aitkin, MN | closed to regulated | 48.64 to 4.5 | 54.52 | MN-local_preemption-1 |
+| Aitkin, MN | closed to regulated | 48.61 to 4.5 | 54.52 | MN-local_preemption-1 |
 | Yolo, CA | closed to regulated | 47.48 to 4.5 | 54.52 | CA-local_preemption-1 |
 | Huron, MI | closed to severe | 74.0 to 31.15 | 42.85 | MI-local_preemption-1 |
-| Mower, MN | closed to open | 44.0 to 2.2 | 41.8 | MN-local_preemption-1 |
-| Freeborn, MN | closed to regulated | 45.51 to 4.5 | 50.35 | MN-local_preemption-1 |
+| Freeborn, MN | closed to regulated | 45.49 to 4.5 | 50.35 | MN-local_preemption-1 |
 | Berrien, MI | closed to regulated | 46.38 to 6.7 | 39.68 | MI-local_preemption-1 |
 | Genesee, MI | closed to regulated | 47.42 to 7.92 | 39.5 | MI-local_preemption-1 |
 | Pope, MN | closed to regulated | 43.82 to 4.5 | 49.65 | MN-local_preemption-1 |
-| Chisago, MN | closed to open | 41.89 to 2.85 | 47.72 | MN-local_preemption-1 |
+| Chisago, MN | closed to open | 41.86 to 2.85 | 47.72 | MN-local_preemption-1 |
 | Marathon, WI | closed to regulated | 48.29 to 9.66 | 51.5 | WI-local_preemption-1 |
 | Allegan, MI | closed to regulated | 42.1 to 3.7 | 38.4 | MI-local_preemption-1 |
 | Wabasha, MN | closed to regulated | 42.23 to 4.5 | 47.52 | MN-local_preemption-1 |
@@ -91,8 +90,9 @@ Rows are the tier with no cap, columns the tier scored.
 | Chautauqua, NY | closed to severe | 65.0 to 28.0 | 37.0 | NY-local_preemption-1 |
 | Orleans, VT | closed to restrictive | 59.4 to 22.43 | 36.97 | VT-local_preemption-1 |
 | St. Clair, MI | closed to regulated | 40.0 to 3.27 | 36.73 | MI-local_preemption-1 |
-| Carlton, MN | closed to regulated | 41.14 to 4.5 | 44.52 | MN-local_preemption-1 |
+| Carlton, MN | closed to regulated | 41.11 to 4.5 | 44.52 | MN-local_preemption-1 |
 | St. Louis, MN | closed to regulated | 40.31 to 4.5 | 42.15 | MN-local_preemption-1 |
+| Stevens, MN | closed to regulated | 40.11 to 4.5 | 44.7 | MN-local_preemption-1 |
 
 ### Partial exemptions
 
@@ -127,8 +127,8 @@ Deciles of U.S. counties ranked by combined score, ties broken by Headwind score
 | 6 | 315 | 5.26 to 6.8 | 0.0 to 0.253 |
 | 7 | 314 | 6.8 to 10.01 | 0.254 to 0.524 |
 | 8 | 315 | 10.01 to 13.15 | 0.525 to 0.842 |
-| 9 | 314 | 13.15 to 25.05 | 0.843 to 1.281 |
-| 10 | 314 | 25.06 to 62.55 | 1.283 to 3.542 |
+| 9 | 314 | 13.15 to 25.04 | 0.843 to 1.281 |
+| 10 | 314 | 25.05 to 62.55 | 1.283 to 3.542 |
 
 ## Highest combined scores
 

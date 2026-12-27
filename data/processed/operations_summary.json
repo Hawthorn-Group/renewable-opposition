@@ -3,10 +3,10 @@
  "note": "Every number counts rows another module wrote; check it against the file named in the key.",
  "headline": {
   "restriction_instruments": 3103,
-  "severe": 1173,
-  "verified": 339,
+  "severe": 1172,
+  "verified": 340,
   "lapsed_unconfirmed": 28,
-  "severe_where_state_limits_local": 805,
+  "severe_where_state_limits_local": 804,
   "projects": 599,
   "projects_confirmed": 258,
   "decided": {
@@ -58,12 +58,12 @@
   }
  },
  "quarantine": {
-  "rows": 324,
+  "rows": 326,
   "by_entity": {
-   "restrictions": 324
+   "restrictions": 326
   },
   "by_blocking_code": {
-   "PRIMARY_SOURCE_CONTRADICTS": 316,
+   "PRIMARY_SOURCE_CONTRADICTS": 318,
    "SCOPE_DATA_CENTER_ONLY": 8
   }
  },
@@ -82,21 +82,21 @@
    "with_located_url": 2
   },
   "restrictions": {
-   "rows": 2846,
+   "rows": 2845,
    "by_tier": {
     "compiled_flagged": 2022,
     "compiled_record": 100,
-    "report_citation": 704,
+    "report_citation": 703,
     "primary_source": 20
    },
    "lapsed": 34,
    "by_county_impact": {
     "none": 2365,
-    "sole_severe": 223,
+    "sole_severe": 222,
     "sole_record": 258
    },
-   "with_located_url": 5,
-   "flagged": 422
+   "with_located_url": 4,
+   "flagged": 421
   },
   "negative_checks": {
    "rows": 25,
@@ -117,21 +117,35 @@
   }
  },
  "promotion_trail": {
-  "decisions": 234,
+  "decisions": 236,
   "by_action": {
-   "promoted": 126,
+   "promoted": 128,
    "rejected": 48,
    "held": 42,
    "awaiting_review": 17,
    "unpublished": 1
   },
   "by_file": {
-   "queue.csv": 186,
+   "queue.csv": 188,
    "cases_candidates.csv": 48
   },
   "first": "2026-10-13",
-  "last": "2026-12-25",
+  "last": "2026-12-27",
   "recent": [
+   {
+    "date": "2026-12-27",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "MN Mower County",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-27",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "MN Mower County",
+    "reason": ""
+   },
    {
     "date": "2026-12-25",
     "file": "queue.csv",
@@ -173,26 +187,12 @@
     "action": "awaiting_review",
     "what": "NY Town of Potsdam",
     "reason": "awaiting review by someone other than its drafter"
-   },
-   {
-    "date": "2026-12-25",
-    "file": "queue.csv",
-    "action": "awaiting_review",
-    "what": "NY Town of Freedom",
-    "reason": "awaiting review by someone other than its drafter"
-   },
-   {
-    "date": "2026-12-25",
-    "file": "queue.csv",
-    "action": "rejected",
-    "what": "",
-    "reason": ""
    }
   ]
  },
  "review": {
   "queue_by_status": {
-   "promoted": 85,
+   "promoted": 87,
    "rejected": 48,
    "confirmed": 29,
    "pending": 5,
@@ -200,7 +200,7 @@
    "lead": 168
   },
   "queue_by_entity": {
-   "restriction": 268,
+   "restriction": 270,
    "contested_project": 65,
    "case": 14
   },
@@ -209,15 +209,15 @@
   "case_candidates_promoted": 40
  },
  "history": {
-  "snapshot_rows": 301,
+  "snapshot_rows": 304,
   "snapshot_files": 5,
   "headline_history_rows": 37,
   "headline_first_change": "2026-09-29",
   "headline_last_change": "2026-12-27",
   "latest": {
    "restrictions": "3103",
-   "severe_restrictions": "1173",
-   "verified_restrictions": "339",
+   "severe_restrictions": "1172",
+   "verified_restrictions": "340",
    "multi_sector_restrictions": "74",
    "contested_projects": "599",
    "confirmed_outcomes": "258",
@@ -230,9 +230,9 @@
   }
  },
  "source_archive": {
-  "sources": 114,
+  "sources": 115,
   "archived": 62,
-  "archived_share": 0.544
+  "archived_share": 0.539
  },
  "evidence_checks": {
   "restriction_sources": {
@@ -252,10 +252,10 @@
    },
    "Sabin": {
     "access_archived": 5,
-    "access_opened": 102,
-    "checked": 107,
+    "access_opened": 103,
+    "checked": 108,
     "confirmed": 42,
-    "contradicts": 65
+    "contradicts": 66
    },
    "review queue": {
     "access_opened": 5,

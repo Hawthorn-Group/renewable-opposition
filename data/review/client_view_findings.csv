@@ -633,9 +633,6 @@ county_fips,state,county,check,route,instrument_id,detail
 27097,MN,Morrison,PAUSE_NO_START_DATE,restriction,sabin:S26R-5842,"Morrison County (solar;wind): no enactment date, so its time in force is unknown"
 27097,MN,Morrison,BAN_OR_PAUSE_UNCLEAR,restriction,sabin:S26R-5842,Morrison County (solar;wind): the source files it as 'ban or moratorium' without saying which
 27097,MN,Morrison,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5842,"Morrison County (solar;wind): severity 4 in force, not yet read against its source"
-27099,MN,Mower,PAUSE_NO_START_DATE,restriction,sabin:S26R-5841,"Mower County (solar;wind): no enactment date, so its time in force is unknown"
-27099,MN,Mower,BAN_OR_PAUSE_UNCLEAR,restriction,sabin:S26R-5841,Mower County (solar;wind): the source files it as 'ban or moratorium' without saying which
-27099,MN,Mower,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5841,"Mower County (solar;wind): severity 4 in force, not yet read against its source"
 27103,MN,Nicollet,PAUSE_NO_START_DATE,restriction,sabin:S26R-5840,"Nicollet County (wind): no enactment date, so its time in force is unknown"
 27103,MN,Nicollet,BAN_OR_PAUSE_UNCLEAR,restriction,sabin:S26R-5840,Nicollet County (wind): the source files it as 'ban or moratorium' without saying which
 27103,MN,Nicollet,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5840,"Nicollet County (wind): severity 4 in force, not yet read against its source"
@@ -721,7 +718,7 @@ county_fips,state,county,check,route,instrument_id,detail
 31059,NE,Fillmore,PAST_END_DATE,status,mn:ne-fillmore-county-2026,"Fillmore County (solar): runs to 2026-12-23 (text); nothing on record says whether it was extended, replaced or lapsed"
 31059,NE,Fillmore,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 25.5, national rank 286 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 31065,NE,Furnas,PAUSE_DRAFTING_UNKNOWN,status,mn:ne-furnas-county-2025,Furnas County (solar;wind): the record does not say whether rules are being drafted
-31067,NE,Gage,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 28.36, national rank 218 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+31067,NE,Gage,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 28.34, national rank 218 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 31077,NE,Greeley,PAUSE_DRAFTING_UNKNOWN,status,sabin:REC-0249,Greeley County (solar;wind): the record does not say whether rules are being drafted
 31077,NE,Greeley,PAUSE_NO_START_DATE,restriction,sabin:REC-0249,"Greeley County (solar;wind): no enactment date, so its time in force is unknown"
 31081,NE,Hamilton,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0250,"Hamilton County (wind): severity 3 in force, not yet read against its source"
@@ -1430,7 +1427,7 @@ county_fips,state,county,check,route,instrument_id,detail
 51077,VA,Grayson,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0457,"Grayson County (solar): severity 3 in force, not yet read against its source"
 51077,VA,Grayson,PAUSE_NO_START_DATE,restriction,nrel:wind:51077,"Grayson County (wind): no enactment date, so its time in force is unknown"
 51083,VA,Halifax,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0459,"Halifax County (solar): severity 3 in force, not yet read against its source"
-51087,VA,Henrico,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 25.05, national rank 315 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+51087,VA,Henrico,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 25.05, national rank 314 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 51095,VA,James City,PAUSE_NO_END_DATE,status,sabin:REC-0460,James City County (solar): in force with no end date on record
 51095,VA,James City,PAUSE_DRAFTING_UNKNOWN,status,sabin:REC-0460,James City County (solar): the record does not say whether rules are being drafted
 51095,VA,James City,PAUSE_NO_START_DATE,restriction,sabin:REC-0460,"James City County (solar): no enactment date, so its time in force is unknown"
