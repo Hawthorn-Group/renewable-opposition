@@ -86,3 +86,52 @@ def test_a_pause_whose_own_text_says_it_ended_reads_lapsed():
     settled = {**row, "status_checked_on": "2026-11-01"}
     classify.stamp("restrictions", settled, T)
     assert settled["currency"] == "in_force"
+
+
+def _pause(text, today=date(2026, 12, 27), **row):
+    r = mt.derive({"restriction_type": "moratorium", "status": "active", "description": text, **row}, today)
+    return r["ends_on"], r["ends_on_basis"]
+
+
+def test_a_term_in_days_or_weeks_gives_an_end_date():
+    assert _pause("The city set a 180-day moratorium.", date_enacted_iso="2026-09-08") == ("2027-03-07", "term")
+    assert _pause("A moratorium on large projects for 26 weeks.", date_enacted_iso="2026-01-01") \
+        == ("2026-07-02", "term")
+    # Only a month is known, so the days run from its last day and the end is never early.
+    assert _pause("On October 9, 2024, the city put in place a 45-day moratorium.") == ("2024-12", "term")
+
+
+def test_an_extension_with_its_own_term_moves_the_end():
+    assert _pause("In January 2019, the county adopted a 60-day moratorium, which was extended by 90 days in "
+                  "March 2019.")[1] == "term"
+    assert _pause("In October 2022, the board imposed a 6-month moratorium. In April 2023, it extended the moratorium "
+                  "for 18 months. In December 2024, it extended the moratorium by another 6 months.") \
+        == ("2025-06", "term")
+    # The last extension states no term, so the record does not say when the pause ends.
+    assert _pause("In June 2022, the county set a 6-month moratorium. It approved a 180-day extension in June 2023. "
+                  "In November 2023, the county extended the moratorium again.") == ("", "")
+    assert _pause("On April 25, 2023, the county adopted a 90-day moratorium, later extended by 60 days to "
+                  "August 15, 2023.") == ("2023-08-15", "text")
+
+
+def test_an_expiration_is_an_end_date_and_not_an_extension_date():
+    r = mt.derive({"restriction_type": "moratorium", "status": "extended",
+                   "description": "Reported by two trackers, giving a current expiration of 2026-07-31 (extended "
+                                  "2025-12-09 to 2026-07-31)."}, date(2026, 12, 27))
+    assert (r["ends_on"], r["ends_on_basis"], r["last_extended_on"]) == ("2026-07-31", "text", "2025-12-09")
+    assert _pause("Listed with an expiration of 2026-03-01.", date_enacted_iso="2026-03") == ("", "")
+
+
+def test_no_end_date_when_the_text_shows_the_restriction_went_on():
+    assert _pause("Extended to August 25, 2026. Active as of 2026-09-23.") == ("", "")
+    assert _pause("In October 2023, the board enacted a 180-day moratorium. In March 2024, it enacted an ordinance "
+                  "that bans solar farms of 10 MW or more.") == ("", "")
+    assert _pause("In September 2025, the county extended the moratorium for an additional 6 months, through 2026.") \
+        == ("", "")
+
+
+def test_a_pending_rule_has_no_months_in_force():
+    row = {"restriction_type": "ban", "status": "pending", "date_enacted_iso": "2026-07-10",
+           "description": "Solar would be prohibited."}
+    assert mt.derive(row, T)["months_in_force"] == ""
+    assert mt.derive({**row, "status": "active"}, T)["months_in_force"] == "4.3"
