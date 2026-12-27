@@ -62,6 +62,22 @@ Never guess a value. Leave a field blank when the text does not state it, and
 say why in the note. Describe what the law says, never why it was passed or
 what it will cause. No em dashes.
 
+## Web access rules
+
+These hold for every page you open, whatever tool you use. A stricter rule in
+this file wins.
+
+- Do not read a site whose `robots.txt` bars automated readers. Check it
+  before you read several pages of one site, and before you read a page with
+  a command such as `curl`.
+- Do not work around a paywall, a sign-in or a captcha. Never decode
+  scrambled or hidden subscriber text, and never pose as a browser to get
+  past a refusal.
+- Leave the fact blank when only such a page has it. List the page's address
+  and what it would settle in your packet's note, or in your report if you write no packet, for a person to open by hand.
+- Say so there if you broke one of these rules, and use nothing you read that
+  way.
+
 ## Your packet
 
 One JSON object: `{"run": ..., "signature": ..., "bills": [...]}`, one entry
