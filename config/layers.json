@@ -236,6 +236,10 @@
       "layer": "review", "writers": ["scripts/agent_rotation.py"],
       "reason": "The scheduled agent rotation's log, one line per lane a run worked (docs/AGENT_ROTATION.md). agent_rotation.py due reads it to know when each lane last ran; nothing builds or publishes it."
     },
+    "config/data_center_ports.json": {
+      "layer": "review", "writers": ["scripts/dc_ports.py"],
+      "reason": "The record of which data-centers changes are here (docs/DATA_CENTER_PORTS.md). dc_ports.py scanned moves only the commit the last scan read; the port agents and a session edit the items. Nothing builds or publishes it."
+    },
     "data/review/promotion_trail.csv": {
       "layer": "derived", "writers": ["scripts/promote_reviewed.py"],
       "reason": "Append-only record of promotion decisions, new or changed ones only (scripts/promotion_trail.py, after pricephillips/data-center-map). Never published; committed by build-data.yml."
