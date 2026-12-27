@@ -3,5 +3,11 @@
     "Deliberate column drops for scripts/coverage_delta.py. Each entry clears",
     "only the exact expect_after count. Delete an entry once a build has",
     "committed the new baseline."
-  ]
+  ],
+  "sources.csv": {
+    "archived_url": {
+      "expect_after": 62,
+      "reason": "No archived copy was lost: 62 before and 62 after. The correction of Sabin 2026 ban codes (from 2026-12-27) publishes rules read from the ordinances themselves, so the first batch raised the cited sources from 115 to 148, and the new ones wait for the weekly archive run (source-archive.yml). Delete this entry when the last batch has been built."
+    }
+  }
 }
