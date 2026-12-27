@@ -374,6 +374,38 @@
       "ordinance_url": "https://www.co.mower.mn.us/DocumentCenter/View/5257/Mower-County-Zoning-Ordinance-updated-10092026-",
       "checked_on": "2026-12-27",
       "why": "NREL read this from the state site permit for the 17.4 MW Rose Creek Wind project, not from a county ordinance."
+    },
+    {
+      "standard_id": "nrel:wind:27001:maximum_height",
+      "nrel_value": "130",
+      "not_a_rule": true,
+      "ordinance_url": "https://www.aitkincountymn.gov/ordinances/pdf/celltowerord.pdf",
+      "checked_on": "2026-12-27",
+      "why": "The 130 feet is a limit on the lowest point of a commercial turbine's blade. The ordinance sets no limit on total height."
+    },
+    {
+      "standard_id": "nrel:wind:27007:maximum_height",
+      "nrel_value": "130",
+      "not_a_rule": true,
+      "ordinance_url": "https://www.co.beltrami.mn.us/media/rtxf2pbf/ordinance-35-tower.pdf",
+      "checked_on": "2026-12-27",
+      "why": "The 130 feet is a limit on the lowest point of a commercial turbine's blade. The ordinance sets no limit on total height."
+    },
+    {
+      "standard_id": "nrel:solar:27001:maximum_height",
+      "nrel_value": "15",
+      "not_a_rule": true,
+      "ordinance_url": "https://www.co.aitkin.mn.us/ordinances/pdf/zoning-ordinance.pdf",
+      "checked_on": "2026-12-27",
+      "why": "The 15 feet covers only accessory ground-mounted systems. Solar farms follow the height limit of the zoning district."
+    },
+    {
+      "standard_id": "nrel:wind:27103:property_line_non_participating",
+      "nrel_value": "5",
+      "applies_to": "in the prevailing wind direction and 3 in other directions",
+      "ordinance_url": "https://www.co.nicollet.mn.us/DocumentCenter/Home/View/440",
+      "checked_on": "2026-12-27",
+      "why": "The setback table sets 5 rotor diameters in the prevailing wind direction and 3 in other directions, not 5 in every direction."
     }
   ],
   "places": [
