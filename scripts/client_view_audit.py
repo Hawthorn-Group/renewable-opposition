@@ -146,7 +146,9 @@ def profile(fips: str, rows: list[dict], score: dict | None, state_rows: list[di
     for i in sorted(instruments(rows), key=lambda r: (-_sev(r), _s(r.get("jurisdiction")))):
         lines.append(
             f"- {_s(i.get('jurisdiction'))} | {i['technology']} | {_s(i.get('restriction_type'))} severity {_sev(i)} | "
-            f"{_s(i.get('currency'))} | {_s(i.get('verification'))} | adopted {_s(i.get('date_enacted_iso')) or '?'}"
+            f"{_s(i.get('currency'))} | {_s(i.get('verification'))} | "
+            + (f"dated {_s(i.get('date_enacted_iso')) or '?'}, not adopted" if _s(i.get("currency")) == "pending"
+               else f"adopted {_s(i.get('date_enacted_iso')) or '?'}")
             + (f" | {_s(i.get('term'))}, ends {_s(i.get('ends_on')) or '?'}, extensions {_s(i.get('extensions'))}, "
                f"{_s(i.get('months_in_force')) or '?'} months in force, drafting {_s(i.get('drafting')) or '?'}"
                if _s(i.get("term")) else "")
