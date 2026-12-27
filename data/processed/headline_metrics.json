@@ -1,40 +1,40 @@
 {
   "restrictions": {
-    "rows": 3344,
+    "rows": 3343,
     "instruments": 3177,
     "by_scope": {
       "renewables_only": {
         "instruments": 3103,
-        "severe_instruments": 1173,
+        "severe_instruments": 1172,
         "states": 51,
         "by_status": {
-          "active": 885,
+          "active": 886,
           "extended": 46,
           "pending": 7,
-          "unknown": 2165
+          "unknown": 2164
         },
         "by_technology": {
           "battery_storage": 114,
           "solar": 1557,
-          "wind": 1561
+          "wind": 1560
         },
         "by_evidence_level": {
           "compiled_flagged": 2013,
           "compiled_record": 47,
-          "primary_source": 339,
-          "report_citation": 704
+          "primary_source": 340,
+          "report_citation": 703
         },
         "by_verification": {
-          "unverified": 2764,
-          "verified": 339
+          "unverified": 2763,
+          "verified": 340
         },
         "by_currency": {
-          "in_force": 903,
+          "in_force": 904,
           "lapsed_unconfirmed": 28,
           "pending": 7,
-          "unknown": 2165
+          "unknown": 2164
         },
-        "severe_where_state_limits_local": 805
+        "severe_where_state_limits_local": 804
       },
       "multi_sector_data_centers": {
         "instruments": 74,
@@ -69,10 +69,10 @@
     },
     "by_source": {
       "Sabin 2026": {
-        "instruments": 697,
-        "severe_instruments": 474,
+        "instruments": 696,
+        "severe_instruments": 473,
         "by_verification": {
-          "unverified": 657,
+          "unverified": 656,
           "verified": 40
         }
       },
@@ -85,11 +85,11 @@
         }
       },
       "NREL": {
-        "instruments": 2210,
+        "instruments": 2209,
         "severe_instruments": 552,
         "by_verification": {
           "unverified": 2002,
-          "verified": 208
+          "verified": 207
         }
       },
       "Moratorium Nation": {
@@ -101,17 +101,17 @@
         }
       },
       "review queue": {
-        "instruments": 56,
+        "instruments": 58,
         "severe_instruments": 23,
         "by_verification": {
           "unverified": 4,
-          "verified": 52
+          "verified": 54
         }
       }
     },
     "by_verification": {
-      "unverified": 2826,
-      "verified": 351
+      "unverified": 2825,
+      "verified": 352
     }
   },
   "contested_projects": {

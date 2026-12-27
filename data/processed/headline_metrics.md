@@ -9,27 +9,27 @@ however many technologies it covers. Quote these, not row counts.
 | | Renewables only | Also covers data centers |
 |---|---:|---:|
 | Instruments | 3103 | 74 |
-| Severe (severity 3 or 4) | 1173 | 66 |
+| Severe (severity 3 or 4) | 1172 | 66 |
 | States | 51 | 26 |
 | Evidence: compiled_flagged | 2013 | 9 |
 | Evidence: compiled_record | 47 | 53 |
-| Evidence: primary_source | 339 | 12 |
-| Evidence: report_citation | 704 | 0 |
-| Verification: verified | 339 | 12 |
+| Evidence: primary_source | 340 | 12 |
+| Evidence: report_citation | 703 | 0 |
+| Verification: verified | 340 | 12 |
 | Verification: located | 0 | 0 |
-| Verification: unverified | 2764 | 62 |
-| Currency: in_force | 903 | 60 |
+| Verification: unverified | 2763 | 62 |
+| Currency: in_force | 904 | 60 |
 | Currency: lapsed_unconfirmed | 28 | 6 |
 | Currency: pending | 7 | 8 |
-| Currency: unknown | 2165 | 0 |
+| Currency: unknown | 2164 | 0 |
 
 Verified: checked against the instrument itself or the minutes that adopted it, opened or read in an archived copy. Located: that document is found but not yet read. Unverified: a news article or a compiled tracker locates the instrument but does not verify it.
 
-Of the severe instruments, 805 (renewables only) and 28 (also covering data centers) sit in a state whose verified siting law limits how far a local instrument reaches for that technology (a size threshold above which a state body decides, or a preemption rule; `state_limits_local` on the row). The count is a context, not a subtraction: the law's effect on a given instrument is for a reader to judge.
+Of the severe instruments, 804 (renewables only) and 28 (also covering data centers) sit in a state whose verified siting law limits how far a local instrument reaches for that technology (a size threshold above which a state body decides, or a preemption rule; `state_limits_local` on the row). The count is a context, not a subtraction: the law's effect on a given instrument is for a reader to judge.
 
 Currency: in_force means the status is active or extended and no end date has passed. lapsed_unconfirmed means the instrument's own end date is before the build date and no reviewer has confirmed an extension; it keeps its source status and severity, so subtract it before quoting what is in force today. unknown is a row with no status (NREL ordinance features).
 
-3344 published rows describe 3177 instruments.
+3343 published rows describe 3177 instruments.
 
 ## Contested projects
 
@@ -115,11 +115,11 @@ Instruments (restrictions) and projects by the source they came from, with their
 
 | Entity | Source | Count | Severe | Verified | Located | Unverified |
 |---|---|---:|---:|---:|---:|---:|
-| Restrictions | Sabin 2026 | 697 | 474 | 40 | 0 | 657 |
+| Restrictions | Sabin 2026 | 696 | 473 | 40 | 0 | 656 |
 | Restrictions | Sabin 2025 (not in 2026 edition) | 45 | 32 | 2 | 0 | 43 |
-| Restrictions | NREL | 2210 | 552 | 208 | 0 | 2002 |
+| Restrictions | NREL | 2209 | 552 | 207 | 0 | 2002 |
 | Restrictions | Moratorium Nation | 169 | 158 | 49 | 0 | 120 |
-| Restrictions | review queue | 56 | 23 | 52 | 0 | 4 |
+| Restrictions | review queue | 58 | 23 | 54 | 0 | 4 |
 | Contested projects | Sabin 2026 | 568 |  | 275 | 0 | 293 |
 | Contested projects | Sabin 2025 (not in 2026 edition) | 6 |  | 3 | 0 | 3 |
 | Contested projects | review queue | 25 |  | 17 | 0 | 8 |
