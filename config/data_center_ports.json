@@ -146,11 +146,12 @@
       "goals": [
         "R1"
       ],
-      "status": "queued",
+      "status": "ported",
       "priority": 2,
-      "target": "",
-      "reason": "scripts/review_packets.py checks a packet's shape, and the qc-auditor opens only a sample of pages.",
-      "decided_on": "2026-12-27"
+      "target": "scripts/cited_page_check.py, docs/VERIFICATION_ROUTINE.md",
+      "reason": "Built as cited_page_check.py: opens the page behind each packet or changed review row and looks for its quote, date and place. The data-centers host list was left out, because source kinds are already checked here.",
+      "decided_on": "2026-12-27",
+      "ported_in": "#411"
     },
     {
       "id": "ballot-and-recall-results",

@@ -23,7 +23,7 @@ For each item:
 
 1. **Card.** `python scripts/review_packets.py card <restriction|outcome> <key> > .packets/<run>/<queue>/<slug>.card.json`.
 2. **First reading.** Start an `instrument-reader` (restrictions) or `outcome-reader` (outcomes) with the card path, its signature and the draft path `<slug>.draft.json`. Independent items can run in parallel; send them in one message.
-3. **Second reading.** If the draft's `result` is `read`: `python scripts/review_packets.py blind <card> <draft> > <slug>.blind.json`, then start a `blind-reviewer` with the blind card only (never the draft or its summary), a signature that is not the drafter's, and `<slug>.review.json`.
+3. **Second reading.** If the draft's `result` is `read`, first run `python scripts/cited_page_check.py packets <draft>`, which looks for the quote on the cited page; send a draft whose quote is `missing` back to its reader once (docs/VERIFICATION_ROUTINE.md, section 3). Then `python scripts/review_packets.py blind <card> <draft> > <slug>.blind.json`, then start a `blind-reviewer` with the blind card only (never the draft or its summary), a signature that is not the drafter's, and `<slug>.review.json`.
 4. **Reconcile.** `python scripts/review_packets.py reconcile <card> <draft> <review>`. If `disputed`, send the drafter the reviewer's packet once and ask it to re-read; reconcile again. Still disputed: write nothing but the log line, which gives both readings.
 5. **Write.** Start the `record-editor` with the reconciled items. It appends rows with `--row`, edits an existing snippet row in place when `--row` says the key is held, and appends every log line with `--log`.
 

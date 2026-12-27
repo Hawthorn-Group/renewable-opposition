@@ -92,6 +92,12 @@ and confirm `git status --short` lists no tracked file.
 
 ## 4. Spot checks against the sources
 
+Run `python3 scripts/cited_page_check.py rows --base <base>` first. It opens
+the page behind every row the branch adds or changes and looks for the text
+the row quotes. Add each row it calls `missing` to the sample below and open
+it: a note may quote the record or a second page, so `missing` is a finding
+only when you confirm it.
+
 Draw the sample by a rule written in the report, not by eye: sort the
 branch's new or changed rows with `access` `opened` or `archived` by key and
 take every one when there are 5 or fewer, otherwise every fifth starting at

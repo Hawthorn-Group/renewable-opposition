@@ -94,6 +94,13 @@ Never treat search-result text as a reading, and never mark `access`
 
 ## 3. Second reading (a separate reviewing agent)
 
+First run `python scripts/cited_page_check.py packets <draft>...` on the
+drafts that read their document. It opens each cited page again and looks for
+the quote. For a `missing` quote, open the page yourself. If the quote is not
+there, send the draft back to its reader once with that line, and give the
+draft to a reviewer only when the quote or the source is corrected. `look` and
+`unread` are for the reviewer's attention and never stop a draft.
+
 Give each draft that read its document to a `blind-reviewer`, with only
 the blind card (`python scripts/review_packets.py blind <card> <draft>`): the
 published record, the source URL and the names of the fields the drafter
