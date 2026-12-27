@@ -78,4 +78,4 @@ Last error by source: gdelt_renewable_news (2026-12-22: 429 Client Error: Too Ma
 
 ## History and archive
 
-294 snapshot rows over 5 published files; 37 headline changes recorded (2026-09-29 to 2026-12-27). Sources: 114, of which 62 have an Internet Archive snapshot.
+295 snapshot rows over 5 published files; 37 headline changes recorded (2026-09-29 to 2026-12-27). Sources: 114, of which 62 have an Internet Archive snapshot.
