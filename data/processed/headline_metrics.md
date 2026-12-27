@@ -8,28 +8,28 @@ however many technologies it covers. Quote these, not row counts.
 
 | | Renewables only | Also covers data centers |
 |---|---:|---:|
-| Instruments | 3094 | 74 |
-| Severe (severity 3 or 4) | 1173 | 66 |
+| Instruments | 3102 | 74 |
+| Severe (severity 3 or 4) | 1174 | 66 |
 | States | 51 | 26 |
-| Evidence: compiled_flagged | 2015 | 9 |
+| Evidence: compiled_flagged | 2014 | 9 |
 | Evidence: compiled_record | 47 | 53 |
-| Evidence: primary_source | 328 | 12 |
+| Evidence: primary_source | 337 | 12 |
 | Evidence: report_citation | 704 | 0 |
-| Verification: verified | 328 | 12 |
+| Verification: verified | 337 | 12 |
 | Verification: located | 0 | 0 |
-| Verification: unverified | 2766 | 62 |
-| Currency: in_force | 902 | 60 |
+| Verification: unverified | 2765 | 62 |
+| Currency: in_force | 903 | 60 |
 | Currency: lapsed_unconfirmed | 28 | 6 |
 | Currency: pending | 7 | 8 |
-| Currency: unknown | 2157 | 0 |
+| Currency: unknown | 2164 | 0 |
 
 Verified: checked against the instrument itself or the minutes that adopted it, opened or read in an archived copy. Located: that document is found but not yet read. Unverified: a news article or a compiled tracker locates the instrument but does not verify it.
 
-Of the severe instruments, 805 (renewables only) and 28 (also covering data centers) sit in a state whose verified siting law limits how far a local instrument reaches for that technology (a size threshold above which a state body decides, or a preemption rule; `state_limits_local` on the row). The count is a context, not a subtraction: the law's effect on a given instrument is for a reader to judge.
+Of the severe instruments, 806 (renewables only) and 28 (also covering data centers) sit in a state whose verified siting law limits how far a local instrument reaches for that technology (a size threshold above which a state body decides, or a preemption rule; `state_limits_local` on the row). The count is a context, not a subtraction: the law's effect on a given instrument is for a reader to judge.
 
 Currency: in_force means the status is active or extended and no end date has passed. lapsed_unconfirmed means the instrument's own end date is before the build date and no reviewer has confirmed an extension; it keeps its source status and severity, so subtract it before quoting what is in force today. unknown is a row with no status (NREL ordinance features).
 
-3335 published rows describe 3168 instruments.
+3343 published rows describe 3176 instruments.
 
 ## Contested projects
 
@@ -115,9 +115,9 @@ Instruments (restrictions) and projects by the source they came from, with their
 
 | Entity | Source | Count | Severe | Verified | Located | Unverified |
 |---|---|---:|---:|---:|---:|---:|
-| Restrictions | Sabin 2026 | 696 | 474 | 39 | 0 | 657 |
+| Restrictions | Sabin 2026 | 697 | 474 | 40 | 0 | 657 |
 | Restrictions | Sabin 2025 (not in 2026 edition) | 45 | 32 | 2 | 0 | 43 |
-| Restrictions | NREL | 2202 | 552 | 198 | 0 | 2004 |
+| Restrictions | NREL | 2209 | 553 | 206 | 0 | 2003 |
 | Restrictions | Moratorium Nation | 169 | 158 | 49 | 0 | 120 |
 | Restrictions | review queue | 56 | 23 | 52 | 0 | 4 |
 | Contested projects | Sabin 2026 | 568 |  | 275 | 0 | 293 |
@@ -126,7 +126,7 @@ Instruments (restrictions) and projects by the source they came from, with their
 
 ## Siting standards (NREL)
 
-23778 feature rows for 2713 jurisdiction and technology pairs (solar 11481, wind 12297); 135 verified against the ordinance, 23643 unverified. NREL compiled them with language models; unverified rows are NREL's reading, not a checked fact.
+23778 feature rows for 2714 jurisdiction and technology pairs (solar 11481, wind 12297); 135 verified against the ordinance, 23643 unverified. NREL compiled them with language models; unverified rows are NREL's reading, not a checked fact.
 
 ## State siting law
 
@@ -139,7 +139,7 @@ Of 3144 counties and county equivalents (50 states and DC):
 | | Counties |
 |---|---:|
 | Any published record | 1414 |
-| A restriction | 1163 |
+| A restriction | 1169 |
 | A contested project | 464 |
 | An NREL siting standard | 1158 |
 | A documented negative check | 1 |

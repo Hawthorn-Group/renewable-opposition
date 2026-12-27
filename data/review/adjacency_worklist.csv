@@ -235,7 +235,6 @@ county_fips,state,county,trigger_instrument_id,trigger_jurisdiction,trigger_stat
 31073,NE,Gosper,mn:ne-furnas-county-2025,Furnas County,NE,moratorium,active,2025-08-26,solar;wind,"""Gosper County"" Nebraska moratorium OR ordinance solar OR wind OR ""battery storage"""
 20137,KS,Norton,mn:ne-furnas-county-2025,Furnas County,NE,moratorium,active,2025-08-26,solar;wind,"""Norton County"" Kansas moratorium OR ordinance solar OR wind OR ""battery storage"""
 20039,KS,Decatur,mn:ne-furnas-county-2025,Furnas County,NE,moratorium,active,2025-08-26,solar;wind,"""Decatur County"" Kansas moratorium OR ordinance solar OR wind OR ""battery storage"""
-27043,MN,Faribault,mn:mn-freeborn-county-2025,Freeborn County,MN,moratorium,extended,2025-08-19,battery_storage,"""Faribault County"" Minnesota moratorium OR ordinance solar OR wind OR ""battery storage"""
 19189,IA,Winnebago,mn:mn-freeborn-county-2025,Freeborn County,MN,moratorium,extended,2025-08-19,battery_storage,"""Winnebago County"" Iowa moratorium OR ordinance solar OR wind OR ""battery storage"""
 19077,IA,Guthrie,mn:ia-audubon-county-2025,Audubon County,IA,moratorium,extended,2025-08-12,battery_storage,"""Guthrie County"" Iowa moratorium OR ordinance solar OR wind OR ""battery storage"""
 19029,IA,Cass,mn:ia-audubon-county-2025,Audubon County,IA,moratorium,extended,2025-08-12,battery_storage,"""Cass County"" Iowa moratorium OR ordinance solar OR wind OR ""battery storage"""

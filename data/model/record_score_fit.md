@@ -6,7 +6,7 @@ Cases: 217 contested projects with a confirmed outcome, a county and a resolutio
 
 Learned model (L2 logistic regression, 5 folds x 5 repeats): out-of-fold AUC 0.513 (p10 0.493, p90 0.525). The hand rubric's instrument points on the same cases: AUC 0.493. AUC is the chance that a blocked project, picked at random, scores above an advanced one; 0.5 is a coin toss.
 
-Coverage: 126 of the 217 projects are in a county with an instrument on their technology in the record, and for 122 of them at least one such instrument has no enactment date, so it cannot be placed before or after the decision and is left out. Dated instruments and decision dates are what the fit needs most.
+Coverage: 127 of the 217 projects are in a county with an instrument on their technology in the record, and for 123 of them at least one such instrument has no enactment date, so it cannot be placed before or after the decision and is left out. Dated instruments and decision dates are what the fit needs most.
 
 Calibration gate: HOLD (NO_SKILL: Brier skill 0.008 < 0.05).
 

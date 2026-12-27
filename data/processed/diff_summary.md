@@ -6,57 +6,28 @@ What the last build changed in `data/processed/`, compared with the previous com
 
 | Entity | Added | Removed | Modified |
 |---|---|---|---|
-| restrictions | 0 | 0 | 0 |
-| contested_projects | 0 | 0 | 19 |
+| restrictions | 9 | 1 | 0 |
+| contested_projects | 0 | 0 | 0 |
 | cases | 0 | 0 | 0 |
 | state_policies | 0 | 0 | 0 |
 
 ## Tracked field changes
 
-| Entity | Row | Column | Before | After |
-|---|---|---|---|---|
-| contested_projects | con_3f85f07642 (Panoche Valley Solar Farm, CA) | finality_evidence | resolution: https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx | resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx |
-| contested_projects | con_8b55fa65cb (Salt Creek Wind, IA) | finality_evidence | resolution: https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx | resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx |
-| contested_projects | con_f586701f99 (Ford Ridge Wind Farm, IL) | finality_evidence | resolution: https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx | resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/september_generator2026.xlsx |
-| contested_projects | con_c4ae6b93fe (Top Hat Wind Project, IL) | finality_evidence | resolution: https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx | resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx |
-| contested_projects | con_a01883c584 (Elkhart County Solar Project, IN) | finality_evidence | resolution: https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx | resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx |
-| contested_projects | con_e5fc646228 (Future Generation Wind, MA) | finality_evidence | resolution: https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx | resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/september_generator2026.xlsx |
-| contested_projects | con_2f8fa304b7 (Bull Hill Wind Project, ME) | finality_evidence | resolution: https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx | resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx |
-| contested_projects | con_1f641ee426 (Fox Islands Wind, ME) | finality_evidence | resolution: https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx | resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/september_generator2026.xlsx |
-| contested_projects | con_8c2479c496 (Monmouth Solar, ME) | finality_evidence | resolution: https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx | resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/september_generator2026.xlsx |
-| contested_projects | con_d072b078d9 (Passadumkeag Wind Project, ME) | finality_evidence | resolution: https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx | resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx |
-| contested_projects | con_d94ff6b2aa (Saddleback Ridge Wind Farm, ME) | finality_evidence | resolution: https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx | resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx |
-| contested_projects | con_06a622dac1 (Brady Wind Farm, ND) | finality_evidence | resolution: https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx | resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx |
-| contested_projects | con_2d35230faf (Searchlight Wind Project, NV) | finality_evidence | resolution: https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx | resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/september_generator2026.xlsx |
-| contested_projects | con_4b99837cc8 (Bluestone Wind Farm, NY) | finality_evidence | resolution: https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx | resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx |
-| contested_projects | con_47a240f156 (Cassadaga Wind Project, NY) | finality_evidence | resolution: https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx | resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx |
-| contested_projects | con_9e151f926a (Orangeville Wind Farm, NY) | finality_evidence | resolution: https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx | resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/september_generator2026.xlsx |
-| contested_projects | con_d673e8fdd8 (Firefly Solar Project, PA) | finality_evidence | resolution: https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx | resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx |
-| contested_projects | con_e1903d5b37 (Laurel Hill Wind, PA) | finality_evidence | resolution: https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx | resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx |
-| contested_projects | con_19743b49ea (Rio Lago Solar, TX) | finality_evidence | resolution: https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx | resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/september_generator2026.xlsx |
+No changes to outcome, status, case_status, finality_evidence, severity_score.
 
 ## Detail
 
-### contested_projects
+### restrictions
 
-| @@ | id | state | project_name | finality_evidence | resolution_url |
-|---|---|---|---|---|---|
-| -> | con_3f85f07642 | CA | Panoche Valley Solar Farm | resolution: https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx->resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx | https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx->https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx |
-| -> | con_8b55fa65cb | IA | Salt Creek Wind | resolution: https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx->resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx | https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx->https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx |
-| -> | con_f586701f99 | IL | Ford Ridge Wind Farm | resolution: https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx->resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/september_generator2026.xlsx | https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx->https://www.eia.gov/electricity/data/eia860m/archive/xls/september_generator2026.xlsx |
-| -> | con_c4ae6b93fe | IL | Top Hat Wind Project | resolution: https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx->resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx | https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx->https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx |
-| -> | con_a01883c584 | IN | Elkhart County Solar Project | resolution: https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx->resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx | https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx->https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx |
-| -> | con_e5fc646228 | MA | Future Generation Wind | resolution: https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx->resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/september_generator2026.xlsx | https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx->https://www.eia.gov/electricity/data/eia860m/archive/xls/september_generator2026.xlsx |
-| -> | con_2f8fa304b7 | ME | Bull Hill Wind Project | resolution: https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx->resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx | https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx->https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx |
-| -> | con_1f641ee426 | ME | Fox Islands Wind | resolution: https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx->resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/september_generator2026.xlsx | https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx->https://www.eia.gov/electricity/data/eia860m/archive/xls/september_generator2026.xlsx |
-| -> | con_8c2479c496 | ME | Monmouth Solar | resolution: https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx->resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/september_generator2026.xlsx | https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx->https://www.eia.gov/electricity/data/eia860m/archive/xls/september_generator2026.xlsx |
-| -> | con_d072b078d9 | ME | Passadumkeag Wind Project | resolution: https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx->resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx | https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx->https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx |
-| -> | con_d94ff6b2aa | ME | Saddleback Ridge Wind Farm | resolution: https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx->resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx | https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx->https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx |
-| -> | con_06a622dac1 | ND | Brady Wind Farm | resolution: https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx->resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx | https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx->https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx |
-| -> | con_2d35230faf | NV | Searchlight Wind Project | resolution: https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx->resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/september_generator2026.xlsx | https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx->https://www.eia.gov/electricity/data/eia860m/archive/xls/september_generator2026.xlsx |
-| -> | con_4b99837cc8 | NY | Bluestone Wind Farm | resolution: https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx->resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx | https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx->https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx |
-| -> | con_47a240f156 | NY | Cassadaga Wind Project | resolution: https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx->resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx | https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx->https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx |
-| -> | con_9e151f926a | NY | Orangeville Wind Farm | resolution: https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx->resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/september_generator2026.xlsx | https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx->https://www.eia.gov/electricity/data/eia860m/archive/xls/september_generator2026.xlsx |
-| -> | con_d673e8fdd8 | PA | Firefly Solar Project | resolution: https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx->resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx | https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx->https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx |
-| -> | con_e1903d5b37 | PA | Laurel Hill Wind | resolution: https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx->resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx | https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx->https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx |
-| -> | con_19743b49ea | TX | Rio Lago Solar | resolution: https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx->resolution: https://www.eia.gov/electricity/data/eia860m/archive/xls/september_generator2026.xlsx | https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx->https://www.eia.gov/electricity/data/eia860m/archive/xls/september_generator2026.xlsx |
+| @@ | id | state | jurisdiction |
+|---|---|---|---|
+| +++ | res_a34404786e | IN | Miami County |
+| +++ | res_979946368b | IN | Wells County |
+| +++ | res_3fc29ce83e | MI | Otsego County |
+| +++ | res_7eadf79839 | MN | Clay County |
+| --- | res_dcc4d23049 | IN | Miami County |
+| +++ | res_0aad0a5376 | MN | Faribault County |
+| +++ | res_32a3256432 | MN | Lincoln County |
+| +++ | res_06f7153f95 | MN | Norman County |
+| +++ | res_e84b4953e2 | MN | Otter Tail County |
+| +++ | res_996a025911 | MN | Rock County |
