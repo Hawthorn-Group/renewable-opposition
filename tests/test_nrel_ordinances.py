@@ -135,3 +135,28 @@ def test_corrections_reach_the_restriction_and_stop_when_nrel_changes(tmp_path):
         n.apply_corrections([row(value="400")], path)
     with pytest.raises(n.SchemaError):
         n.apply_corrections([], path)
+
+
+def test_a_correction_can_split_a_limit_drop_one_and_move_the_place(tmp_path):
+    rows = [std("Property Line (Non-Participating)", "5", "rotor-diameter-multiplier"),
+            {**std("Structures (Non-Participating)", "1.1", "tip-height-multiplier"), "min_setback_ft": "750"},
+            std("Maximum Height", "10", "feet")]
+    base = {"ordinance_url": "new", "checked_on": "2026-12-27", "why": "Read."}
+    line, homes, height = (r["standard_id"] for r in rows)
+    place = {"nrel_id": "wind:20001", "nrel_jurisdiction": "Alpha County", "jurisdiction": "Beta County",
+             "jurisdiction_type": "County"}
+    config = {"corrections": [
+        {**base, "standard_id": line, "nrel_value": "5", "applies_to": "north-south and 3 east-west"},
+        {**base, "standard_id": homes, "nrel_value": "1.1", "value": "750", "units": "feet", "min_setback_ft": ""},
+        {**base, "standard_id": height, "nrel_value": "10", "not_a_rule": True, "ordinance_year": "2021"}],
+        "places": [place]}
+    path = tmp_path / "c.json"
+    path.write_text(json.dumps(config))
+    (row,) = n.restriction_rows(n.apply_corrections([dict(r) for r in rows], path))
+    assert row["jurisdiction"] == "Beta County" and row["nrel_id"] == "wind:20001"
+    assert row["description"].endswith("5 rotor diameters north-south and 3 east-west; "
+                                       "setback from structures (non-participating) 750 feet")
+    assert row["restriction_type"] == "setback" and "height" not in row["description"]
+    path.write_text(json.dumps({"corrections": [], "places": [{**place, "nrel_jurisdiction": "Gamma County"}]}))
+    with pytest.raises(n.SchemaError):
+        n.apply_corrections([dict(r) for r in rows], path)

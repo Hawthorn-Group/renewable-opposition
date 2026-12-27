@@ -1,5 +1,5 @@
 {
-  "about": "Corrections to NREL's compiled ordinance values, each made after two separate readings of the ordinance. scripts/nrel_ordinances.py lays them over the stored workbook on every build. nrel_value is the value the workbook holds; the build stops if NREL changes it, so a correction is never laid over a value nobody compared. Leave out value when the number is right, and use applies_to when the limit covers only part of the county.",
+  "about": "Corrections to NREL's compiled ordinance values, each made after two separate readings of the ordinance. scripts/nrel_ordinances.py lays them over the stored workbook on every build. nrel_value is the value the workbook holds; the build stops if NREL changes it, so a correction is never laid over a value nobody compared. Leave out value when the number is right, and use applies_to when the limit covers only part of the county. units, min_setback_ft and ordinance_year may be corrected the same way. not_a_rule marks a number that the ordinance does not set as a limit. places moves an NREL entry to the government whose ordinance it is.",
   "corrections": [
     {
       "standard_id": "nrel:solar:18011:maximum_height",
@@ -37,6 +37,176 @@
       "ordinance_url": "https://cumberlandcountytn.gov/wp-content/uploads/2019/07/CCC-October-2019.pdf",
       "checked_on": "2026-12-24",
       "why": "Section 11 of Resolution 10-2019-14 applies the 350-foot limit only to turbines on high mountain ridges and exempts single on-site turbines under 100 feet. The resolution states no height limit elsewhere in the county."
+    },
+    {
+      "standard_id": "nrel:solar:18179:structures_non_participating",
+      "nrel_value": "400",
+      "value": "1500",
+      "applies_to": "measured to the residential property line",
+      "ordinance_year": "2026",
+      "ordinance_url": "https://wellscounty.org/wp-content/uploads/2026/04/APCMEO-WCZFMO-WCSCO-WCOFHA-4-14-2026-1.pdf",
+      "checked_on": "2026-12-27",
+      "why": "Ordinance 2026-04, passed March 16, 2026, and effective April 14, 2026, replaced 400 feet from the residence with 1,500 feet from a non-participating pre-existing residential property line."
+    },
+    {
+      "standard_id": "nrel:solar:18179:property_line_non_participating",
+      "nrel_value": "200",
+      "value": "60",
+      "applies_to": "in the A-1 district",
+      "ordinance_year": "2026",
+      "ordinance_url": "https://wellscounty.org/wp-content/uploads/2026/04/APCMEO-WCZFMO-WCSCO-WCOFHA-4-14-2026-1.pdf",
+      "checked_on": "2026-12-27",
+      "why": "Ordinance 2026-04 replaced 200 feet with the setback of the zoning district, or 60 feet in the A-1 district."
+    },
+    {
+      "standard_id": "nrel:solar:18179:maximum_height",
+      "nrel_value": "25",
+      "ordinance_year": "2026",
+      "ordinance_url": "https://wellscounty.org/wp-content/uploads/2026/04/APCMEO-WCZFMO-WCSCO-WCOFHA-4-14-2026-1.pdf",
+      "checked_on": "2026-12-27",
+      "why": "Ordinance 2026-04 keeps the 25-foot limit, so the source is now the current ordinance."
+    },
+    {
+      "standard_id": "nrel:solar:18179:noise",
+      "nrel_value": "35",
+      "not_a_rule": true,
+      "ordinance_year": "2026",
+      "ordinance_url": "https://wellscounty.org/wp-content/uploads/2026/04/APCMEO-WCZFMO-WCSCO-WCOFHA-4-14-2026-1.pdf",
+      "checked_on": "2026-12-27",
+      "why": "35 dBA appears only in a table note, as an accepted noise level in a rural setting. The ordinance sets distances of 560 to 1,580 feet from homes for equipment louder than 73 dBA, not a noise limit."
+    },
+    {
+      "standard_id": "nrel:solar:27027:structures_non_participating",
+      "nrel_value": "200",
+      "value": "300",
+      "ordinance_url": "https://claycountymn.municipalcodeonline.com/book/print?type=ordinances&name=8-8-6_PUBLIC_SERVICE_AND_UTILITY_USES",
+      "checked_on": "2026-12-27",
+      "why": "The county raised the setback from dwellings on non-participating properties from 200 to 300 feet. The section's history line dates the amendment (Ord. 2026-03) to November 10, 2026."
+    },
+    {
+      "standard_id": "nrel:solar:27027:property_line_non_participating",
+      "nrel_value": "100",
+      "ordinance_url": "https://claycountymn.municipalcodeonline.com/book/print?type=ordinances&name=8-8-6_PUBLIC_SERVICE_AND_UTILITY_USES",
+      "checked_on": "2026-12-27",
+      "why": "The amended section keeps 100 feet from lot lines, which a recorded agreement with the neighbor can now reduce."
+    },
+    {
+      "standard_id": "nrel:solar:27027:maximum_height",
+      "nrel_value": "15",
+      "ordinance_url": "https://claycountymn.municipalcodeonline.com/book/print?type=ordinances&name=8-8-6_PUBLIC_SERVICE_AND_UTILITY_USES",
+      "checked_on": "2026-12-27",
+      "why": "The amended section keeps the 15-foot limit for solar farms."
+    },
+    {
+      "standard_id": "nrel:solar:27027:coverage",
+      "nrel_value": "1",
+      "applies_to": "for accessory systems in non-agricultural districts",
+      "ordinance_url": "https://claycountymn.municipalcodeonline.com/book/print?type=ordinances&name=8-8-6_PUBLIC_SERVICE_AND_UTILITY_USES",
+      "checked_on": "2026-12-27",
+      "why": "The one percent cap is in the standards for accessory systems and covers only non-agricultural districts. It is not a cap on solar farms."
+    },
+    {
+      "standard_id": "nrel:solar:2613737360:maximum_height",
+      "nrel_value": "10",
+      "not_a_rule": true,
+      "ordinance_year": "2021",
+      "ordinance_url": "https://www.otsegocountymi.gov/DocumentCenter/View/2917/Otsego-County-Zoning-Ordinance---Amended-August-12-2025",
+      "checked_on": "2026-12-27",
+      "why": "The 10 feet is a staff finding about one project in the county planning commission's minutes of February 3, 2025. Section 21.48 sets no height limit for solar."
+    },
+    {
+      "standard_id": "nrel:solar:2613737360:structures_non_participating",
+      "nrel_value": "30",
+      "applies_to": "in residential, recreation, forestry and agricultural districts",
+      "ordinance_year": "2021",
+      "ordinance_url": "https://www.otsegocountymi.gov/DocumentCenter/View/2917/Otsego-County-Zoning-Ordinance---Amended-August-12-2025",
+      "checked_on": "2026-12-27",
+      "why": "The rule is Section 21.48.1 of the Otsego County ordinance: 30 feet from any residential structure in the R1, R2, R3, RR, FR and AR districts. The section was added April 13, 2021."
+    },
+    {
+      "standard_id": "nrel:wind:27081:property_line_non_participating",
+      "nrel_value": "5",
+      "applies_to": "on the north-south axis and 3 on the east-west axis",
+      "ordinance_url": "https://cms2.revize.com/revize/lincolncountymn/Documents/Departments%20and%20Agencies/Environmental/Document%20Center/Planning%20%26%20Zoning/Website%20Comprehensive%20Development%20Ordinances.pdf?t=202511061323430",
+      "checked_on": "2026-12-27",
+      "why": "Table 801.0 sets 5 rotor diameters on the north-south axis and 3 on the east-west axis for commercial turbines, not 5 in every direction."
+    },
+    {
+      "standard_id": "nrel:wind:27081:structures_non_participating",
+      "nrel_value": "1320",
+      "ordinance_url": "https://cms2.revize.com/revize/lincolncountymn/Documents/Departments%20and%20Agencies/Environmental/Document%20Center/Planning%20%26%20Zoning/Website%20Comprehensive%20Development%20Ordinances.pdf?t=202511061323430",
+      "checked_on": "2026-12-27",
+      "why": "The ordinance has the same distance from dwellings, so the source is now the copy that was read."
+    },
+    {
+      "standard_id": "nrel:wind:27111:property_line_non_participating",
+      "nrel_value": "5",
+      "applies_to": "on the north-south axis and 3 on the east-west axis",
+      "ordinance_url": "https://energyzoning.org/sites/default/files/PDF/27111_Otter%20Tail_20230124.pdf",
+      "checked_on": "2026-12-27",
+      "why": "The Section 4 setback table sets 5 rotor diameters on the north-south axis and 3 on the east-west axis for commercial turbines, not 5 in every direction."
+    },
+    {
+      "standard_id": "nrel:wind:27111:structures_non_participating",
+      "nrel_value": "1000",
+      "ordinance_url": "https://energyzoning.org/sites/default/files/PDF/27111_Otter%20Tail_20230124.pdf",
+      "checked_on": "2026-12-27",
+      "why": "The ordinance has the same distance from dwellings, so the source is now the copy that was read."
+    },
+    {
+      "standard_id": "nrel:wind:27133:property_line_non_participating",
+      "nrel_value": "5",
+      "applies_to": "on the north-south axis and 3 on the east-west axis",
+      "ordinance_year": "2022",
+      "ordinance_url": "https://www.co.rock.mn.us/Title%20XV%20Land%20Useage%20Chapters%20150-153%20(2025).pdf?t=202506021217430",
+      "checked_on": "2026-12-27",
+      "why": "Section 153.408 sets 5 rotor diameters on the north-south axis and 3 on the east-west axis for commercial turbines, not 5 in every direction. The wind sections are marked passed in 2022; 2025 is the edition of the code."
+    },
+    {
+      "standard_id": "nrel:wind:27133:structures_non_participating",
+      "nrel_value": "1000",
+      "ordinance_year": "2022",
+      "ordinance_url": "https://www.co.rock.mn.us/Title%20XV%20Land%20Useage%20Chapters%20150-153%20(2025).pdf?t=202506021217430",
+      "checked_on": "2026-12-27",
+      "why": "The ordinance has the same distance from dwellings, so the source is now the copy that was read."
+    },
+    {
+      "standard_id": "nrel:wind:27043:property_line_non_participating",
+      "nrel_value": "15",
+      "value": "3 x 5",
+      "ordinance_url": "https://www.faribaultcountymn.gov/DocumentCenter/View/1910/Section-35---Renewable-Energy-Ordinance-242020",
+      "checked_on": "2026-12-27",
+      "why": "The ordinance says \"3 x 5 rotor diameter\" and does not explain the phrase. It never says 15, so its own words are kept."
+    },
+    {
+      "standard_id": "nrel:wind:27107:property_line_non_participating",
+      "nrel_value": "1.1",
+      "min_setback_ft": "",
+      "ordinance_url": "https://www.normanmn.gov/Documents%20Center/Department/Environmental%20Services/2020%20%20NC%20Renewable%20Energy%20Ordinance.pdf?t=202305051002290",
+      "checked_on": "2026-12-27",
+      "why": "Table 801 sets 1.1 times total height from property lines, with no 750-foot minimum."
+    },
+    {
+      "standard_id": "nrel:wind:27107:structures_non_participating",
+      "nrel_value": "1.1",
+      "value": "750",
+      "units": "feet",
+      "min_setback_ft": "",
+      "applies_to": "from dwellings",
+      "ordinance_url": "https://www.normanmn.gov/Documents%20Center/Department/Environmental%20Services/2020%20%20NC%20Renewable%20Energy%20Ordinance.pdf?t=202305051002290",
+      "checked_on": "2026-12-27",
+      "why": "Table 801 sets 750 feet from dwellings, and enough distance to meet the state noise standard, with no multiple of height for commercial turbines. The 1.1 times total height applies to other structures."
+    }
+  ],
+  "places": [
+    {
+      "nrel_id": "solar:2613737360",
+      "nrel_jurisdiction": "Hayes Township",
+      "jurisdiction": "Otsego County",
+      "jurisdiction_type": "County",
+      "ordinance_url": "https://www.otsegocountymi.gov/DocumentCenter/View/2917/Otsego-County-Zoning-Ordinance---Amended-August-12-2025",
+      "checked_on": "2026-12-27",
+      "why": "The rule is in the Otsego County zoning ordinance. NREL read it from county planning commission minutes about a project in Hayes Township."
     }
   ]
 }

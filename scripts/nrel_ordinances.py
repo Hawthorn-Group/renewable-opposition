@@ -31,6 +31,11 @@ Corrections (config/nrel_corrections.json)
   the jurisdiction, is corrected on every build. Each correction names the
   value NREL gave; if a new workbook no longer holds it the run stops, so the
   correction is compared again. The reason is appended to the row's summary.
+  A correction may also replace the units, minimum setback or ordinance year.
+  not_a_rule: true marks a number the ordinance does not set as a limit: the
+  value is cleared and the feature no longer counts toward a restriction.
+  "places" moves every row of one NREL code to the government whose ordinance
+  it is; the nrel_id, and so the instrument id, stays the same.
 
 Restrictions (rows of data/seed/restrictions_seed.csv, source "NREL U.S. ...")
   The shared rules only. A jurisdiction and technology becomes a restriction
@@ -346,7 +351,8 @@ def standard_rows(tech: str, raw: list[dict]) -> list[dict]:
 def apply_corrections(standards: list[dict], path: Path | None = None) -> list[dict]:
     """Lay the read corrections (module docstring) over the rows, in place."""
     by_id = {s["standard_id"]: s for s in standards}
-    for c in json.loads((path or CORRECTIONS_PATH).read_text(encoding="utf-8"))["corrections"]:
+    config = json.loads((path or CORRECTIONS_PATH).read_text(encoding="utf-8"))
+    for c in config["corrections"]:
         sid = c["standard_id"]
         row = by_id.get(sid)
         if row is None:
@@ -354,10 +360,22 @@ def apply_corrections(standards: list[dict], path: Path | None = None) -> list[d
         if row["value"] != c["nrel_value"]:
             raise SchemaError(f"nrel_corrections.json: {sid} now reads {row['value']!r}, not {c['nrel_value']!r}; "
                               "compare it with the ordinance again")
-        row["value"] = c.get("value", row["value"])
+        for f in ("value", "units", "min_setback_ft", "ordinance_year"):
+            if f in c:
+                row[f] = c[f]
+        if c.get("not_a_rule"):
+            row["value"] = row["units"] = row["restricting"] = ""
         row["applies_to"] = c.get("applies_to", "")
         row["ordinance_url"] = c["ordinance_url"]
         row["summary"] = f"{row['summary']} [Checked against the ordinance {c['checked_on']}: {c['why']}]".strip()
+    for p in config.get("places", []):
+        rows = [s for s in standards if s["nrel_id"] == p["nrel_id"]]
+        if not rows or any(s["jurisdiction"] != p["nrel_jurisdiction"] for s in rows):
+            raise SchemaError(f"nrel_corrections.json: {p['nrel_id']} is no longer {p['nrel_jurisdiction']!r}; "
+                              "compare it with the ordinance again")
+        for s in rows:
+            s.update({"jurisdiction": p["jurisdiction"], "jurisdiction_type": p["jurisdiction_type"],
+                      "nrel_jurisdiction_type": p["jurisdiction_type"], "subdivision": ""})
     return standards
 
 
@@ -403,6 +421,12 @@ _UNIT_WORDS = {
 
 
 def feature_text(s: dict) -> str:
+    """_feature_words, then the part of the jurisdiction or the way of measuring
+    that a correction says the limit applies to."""
+    return " ".join(x for x in (_feature_words(s), s.get("applies_to")) if x)
+
+
+def _feature_words(s: dict) -> str:
     """The feature as words the shared severity rule reads (setback_feet,
     height_multiplier, min_noise_dba). Only A-weighted noise is written as
     dBA, and only setbacks as "<n> feet": other noise units are spelled out
@@ -422,8 +446,7 @@ def feature_text(s: dict) -> str:
         return f"setback from {f.lower()} " + ", ".join(parts)
     if f == "Maximum Height":
         # "(in feet)", never "430 feet": setback_feet reads any "<n> feet".
-        text = f"height limit {v} (in {u})" if v and u else "height limit"
-        return f"{text} {s['applies_to']}" if s.get("applies_to") else text
+        return f"height limit {v} (in {u})" if v and u else "height limit"
     if f in ("Maximum Project Size", "Maximum Lot Size", "Coverage"):
         return f"{f.lower()} {v} {u}".strip()
     if f == "Shadow Flicker":
