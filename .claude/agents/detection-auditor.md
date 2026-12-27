@@ -75,10 +75,9 @@ ordinance that replaced it are two rows.
    only when neither can be reached; use `source_kind` `news`.
 
 Read with WebFetch, or `curl -sSL -m 60 -A 'Mozilla/5.0' -o /tmp/<name> <url>`
-and `pdftotext`. When a page refuses you, try
-`curl -sS -m 60 "https://r.jina.ai/<url>"` once. Never get past a bot check
-or a sign-in: once a page answers with one, note it and move on, and do not try
-the same page with another tool. A search snippet is never evidence. Spend
+and `pdftotext`. Never get past a refusal, a bot check or a sign-in: once a page
+answers with one, note it and move on, and do not try the same page through
+another tool or a copy service. A search snippet is never evidence. Spend
 about 12 to 25 calls on a county and stop when the steps are done.
 
 ## The packet
