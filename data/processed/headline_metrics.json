@@ -1,40 +1,40 @@
 {
   "restrictions": {
-    "rows": 3343,
-    "instruments": 3176,
+    "rows": 3344,
+    "instruments": 3177,
     "by_scope": {
       "renewables_only": {
-        "instruments": 3102,
-        "severe_instruments": 1174,
+        "instruments": 3103,
+        "severe_instruments": 1173,
         "states": 51,
         "by_status": {
           "active": 885,
           "extended": 46,
           "pending": 7,
-          "unknown": 2164
+          "unknown": 2165
         },
         "by_technology": {
           "battery_storage": 114,
           "solar": 1557,
-          "wind": 1560
+          "wind": 1561
         },
         "by_evidence_level": {
-          "compiled_flagged": 2014,
+          "compiled_flagged": 2013,
           "compiled_record": 47,
-          "primary_source": 337,
+          "primary_source": 339,
           "report_citation": 704
         },
         "by_verification": {
-          "unverified": 2765,
-          "verified": 337
+          "unverified": 2764,
+          "verified": 339
         },
         "by_currency": {
           "in_force": 903,
           "lapsed_unconfirmed": 28,
           "pending": 7,
-          "unknown": 2164
+          "unknown": 2165
         },
-        "severe_where_state_limits_local": 806
+        "severe_where_state_limits_local": 805
       },
       "multi_sector_data_centers": {
         "instruments": 74,
@@ -85,11 +85,11 @@
         }
       },
       "NREL": {
-        "instruments": 2209,
-        "severe_instruments": 553,
+        "instruments": 2210,
+        "severe_instruments": 552,
         "by_verification": {
-          "unverified": 2003,
-          "verified": 206
+          "unverified": 2002,
+          "verified": 208
         }
       },
       "Moratorium Nation": {
@@ -110,8 +110,8 @@
       }
     },
     "by_verification": {
-      "unverified": 2827,
-      "verified": 349
+      "unverified": 2826,
+      "verified": 351
     }
   },
   "contested_projects": {
@@ -251,7 +251,7 @@
       "unverified": 23643,
       "verified": 135
     },
-    "restricting_rows": 7315
+    "restricting_rows": 7310
   },
   "state_policies": {
     "rows": 125,
