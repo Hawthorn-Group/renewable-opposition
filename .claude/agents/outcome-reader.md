@@ -67,6 +67,10 @@ lasts. A developer that withdrew or abandoned the project gives
   (download the workbook or CSV and find the plant's row). It shows whether a
   plant operates, was cancelled or retired; quote the row's name, ID, status
   and date. It never says whether opposition had anything to do with it.
+  EIA keeps only the newest EIA-860M workbook at `eia860m/xls/`. Each older
+  month moves to `eia860m/archive/xls/` under the same file name, and the old
+  address then returns a web page. Cite the archive address for any month but
+  the newest.
 - A tracker or compiled report (Sabin, a developer's marketing page) locates a
   document; it is not one.
 - `access` is `opened` (you read it in this session) or `archived` (an
