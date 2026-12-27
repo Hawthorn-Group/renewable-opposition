@@ -46,6 +46,10 @@ python scripts/verification_batch.py
 
 This prints 20 restriction instruments and 5 contested-project outcomes:
 instruments whose source is already located come first, then worklist order.
+A row with `later_news` leads its worklist: live intake has seen a newer
+headline about it, and `located_url` is that article unless a source was
+already located. Read the article, then find the document it reports on. The
+headline itself settles nothing.
 It skips anything logged in `data/review/verification_log.csv` in the last
 14 days, so a source that could not be read yesterday does not take today's
 slot.

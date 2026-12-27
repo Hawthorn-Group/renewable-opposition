@@ -69,6 +69,14 @@ reports the decision:
                 cheap to settle and sorts first within its tier. Both are
                 leads for a reviewer; neither changes a record.
 
+  Later news    later_news lists headlines live intake stored after the
+                record's own date (scripts/later_news.py): a project that is
+                pending or needs review, a rule that is pending or past its
+                end date, or a rule in force that a headline says was lifted
+                or extended. Such a row comes first in its list, and the
+                newest headline's address goes in located_url when the row
+                has none. A headline is a place to look, never evidence.
+
 Usage
   python scripts/verification_worklist.py
 """
@@ -85,6 +93,7 @@ from classify import latest_date  # noqa: E402
 from common import (  # noqa: E402
     PROCESSED_DIR, REVIEW_DIR, ROOT, STATE_NAMES, jurisdiction_key, jurisdiction_kind, read_csv, write_csv,
 )
+from later_news import headlines, later_news  # noqa: E402
 
 OUTCOME_WORKLIST = REVIEW_DIR / "outcome_worklist.csv"
 RESTRICTION_WORKLIST = REVIEW_DIR / "restriction_worklist.csv"
@@ -128,12 +137,12 @@ OUTCOME_FIELDS = ["priority", "tier", "source_record_id", "state", "county", "mu
                   "project_name", "technology", "outcome", "event_date_text", "age_days", "recheck",
                   "decision_language", "has_litigation",
                   "what_would_confirm", "located_url", "search_query", "facility_status",
-                  "facility_conflict", "queue_conflict"]
+                  "facility_conflict", "queue_conflict", "later_news"]
 RESTRICTION_FIELDS = ["priority", "tier", "instrument_id", "state", "jurisdiction",
                       "jurisdiction_type", "scope", "county_impact", "technologies", "status", "currency",
                       "status_as_of",
                       "severity_score", "date_enacted_iso", "current_end_date_iso", "legal_basis",
-                      "located_url", "search_query", "flags"]
+                      "located_url", "search_query", "flags", "later_news"]
 
 
 def _s(v) -> str:
@@ -173,11 +182,12 @@ def _row_text(row: dict) -> str:
 
 
 def outcome_rows(projects: list[dict], resolved: set[str], located: dict[str, str] | None = None,
-                 today: date | None = None, queue_conflicts: dict[str, str] | None = None) -> list[dict]:
+                 today: date | None = None, queue_conflicts: dict[str, str] | None = None,
+                 later: dict[str, dict] | None = None) -> list[dict]:
     """queue_conflicts: source_record_id -> the conflict scripts/queue_matches.py
     found between a strong queue match and the published outcome."""
     today = today or date.today()
-    queue_conflicts = queue_conflicts or {}
+    queue_conflicts, later = queue_conflicts or {}, later or {}
     seen, rows = set(), []
     for p in projects:
         rid, outcome = _s(p.get("source_record_id")), _s(p.get("outcome"))
@@ -200,17 +210,20 @@ def outcome_rows(projects: list[dict], resolved: set[str], located: dict[str, st
             "recheck": f"overdue: pending {age} days, past {STALE_OUTCOME_DAYS}" if overdue else "",
             "decision_language": decision_language(_row_text(p)) if outcome in ("pending", "needs_review") else "",
             "has_litigation": p.get("has_litigation"),
-            "what_would_confirm": WHAT_CONFIRMS[outcome], "located_url": (located or {}).get(rid, ""),
+            "what_would_confirm": WHAT_CONFIRMS[outcome], 
+            "located_url": (located or {}).get(rid, "") or later.get(rid, {}).get("url", ""),
             "search_query": query,
             "facility_status": p.get("facility_status") or "",
             "facility_conflict": p.get("facility_conflict") or "",
             "queue_conflict": queue_conflicts.get(rid, ""),
+            "later_news": later.get(rid, {}).get("note", ""),
         })
-    # A plant inventory that contradicts the outcome goes first: its drafted
+    # Later news goes first: someone reported on the project since the record
+    # was made. Then a plant inventory that contradicts the outcome: its drafted
     # evidence note is in data/review/facility_matches.csv. Then a queue match
     # that does (data/reference/queue_matches.csv): every request withdrawn,
     # or one operating.
-    rows.sort(key=lambda r: (not r["facility_conflict"], not r["queue_conflict"], OUTCOME_TIERS.index(r["tier"]),
+    rows.sort(key=lambda r: (not r["later_news"], not r["facility_conflict"], not r["queue_conflict"], OUTCOME_TIERS.index(r["tier"]),
                              not r["decision_language"], _s(r["has_litigation"]) != "yes",
                              _year(_s(r["event_date_text"])), r["state"], r["project_name"]))
     for i, r in enumerate(rows, 1):
@@ -286,8 +299,8 @@ def sibling_sources(restrictions: list[dict]) -> dict[str, tuple[str, str]]:
 
 def restriction_rows(restrictions: list[dict], checked: set[str],
                      located: dict[str, str] | None = None, sample: dict[str, list[str]] | None = None,
-                     today: date | None = None) -> list[dict]:
-    today = today or date.today()
+                     today: date | None = None, later: dict[str, dict] | None = None) -> list[dict]:
+    today, later = today or date.today(), later or {}
     impact = county_impacts(restrictions)
     siblings = sibling_sources(restrictions)
     inst: dict[str, dict] = {}
@@ -296,7 +309,8 @@ def restriction_rows(restrictions: list[dict], checked: set[str],
         lapsed = _s(r.get("currency")) == LAPSED
         # A lapsed instrument is listed whatever its evidence and whether or
         # not it was checked before: the question (was it extended?) is new.
-        if not iid or (not lapsed and (iid in checked or _s(r.get("evidence_level")) not in EVIDENCE_TIERS)):
+        # So is one with later news.
+        if not iid or (not lapsed and iid not in later and (iid in checked or _s(r.get("evidence_level")) not in EVIDENCE_TIERS)):
             continue
         cur = inst.setdefault(iid, {**r, "_techs": set()})
         cur["_techs"].update(_techs(r.get("technology")))
@@ -307,7 +321,8 @@ def restriction_rows(restrictions: list[dict], checked: set[str],
         age = age_days(as_of, today) if as_of else None
         stale = _s(r.get("status")) == "pending" and age is not None and age > STALE_PENDING_DAYS
         sibling = siblings.get(iid)
-        located_url = (located or {}).get(iid, "") or (sibling[1] if sibling else "")
+        located_url = (located or {}).get(iid, "") or (sibling[1] if sibling else "") \
+            or later.get(iid, {}).get("url", "")
         currency_flags = [
             f"end date {_s(r.get('current_end_date_iso'))} passed with no confirmed extension" if currency == LAPSED
             else "",
@@ -333,8 +348,9 @@ def restriction_rows(restrictions: list[dict], checked: set[str],
                 *currency_flags,
                 f"values conflict with {r['conflicts_with']}" if _s(r.get("conflicts_with")) else "",
                 *(sample or {}).get(iid, [])) if x),
+            "later_news": later.get(iid, {}).get("note", ""),
         })
-    rows.sort(key=lambda r: (r["currency"] != LAPSED,
+    rows.sort(key=lambda r: (not r["later_news"], r["currency"] != LAPSED,
                              EVIDENCE_TIERS.index(r["tier"]) if r["tier"] in EVIDENCE_TIERS else len(EVIDENCE_TIERS),
                              _s(r["scope"]) != "renewables_only",
                              IMPACT_RANK.get(r["county_impact"], 2),
@@ -372,11 +388,13 @@ def main() -> int:
                 f"NREL sample: {r['feature']} {r['verdict']}")
     queue_conflicts = {_s(m.get("source_record_id")): _s(m.get("conflict"))
                        for m in read_csv(QUEUE_MATCHES) if m.get("match") == "strong" and _s(m.get("conflict"))}
-    outcomes = outcome_rows(projects, resolved, lead_outcomes, queue_conflicts=queue_conflicts)
-    restr = restriction_rows(restrictions, checked, lead_sources, sample)
+    project_news, rule_news = later_news(projects, restrictions, headlines())
+    outcomes = outcome_rows(projects, resolved, lead_outcomes, queue_conflicts=queue_conflicts, later=project_news)
+    restr = restriction_rows(restrictions, checked, lead_sources, sample, later=rule_news)
     write_csv(OUTCOME_WORKLIST, outcomes, OUTCOME_FIELDS)
     write_csv(RESTRICTION_WORKLIST, restr, RESTRICTION_FIELDS)
-    print(f"verification_worklist: {len(outcomes)} outcomes, {len(restr)} restriction instruments")
+    print(f"verification_worklist: {len(outcomes)} outcomes, {len(restr)} restriction instruments; later news on "
+          f"{len(project_news)} projects and {len(rule_news)} rules")
     return 0
 
 

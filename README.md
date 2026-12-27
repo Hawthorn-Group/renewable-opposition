@@ -550,6 +550,7 @@ renewable-opposition/
 │   │                                         ny_ores_permit_applications, legistar_renewable_matters,
 │   │                                         ny_dos_local_laws
 │   ├── news_place.py                       ← places a headline in a county only when it names one (after data-center-map)
+│   ├── later_news.py                       ← newer headlines about records still open, for the verification worklists
 │   ├── promote_reviewed.py                 ← complete review rows -> seed CSVs (run by build-data.yml)
 │   ├── review_packets.py                   ← agent packets: cards, blind cards, checks, reconciling two readings (writes nothing)
 │   ├── review_lint.py                      ← QC of a branch's review-file changes and its lane (writes nothing)
