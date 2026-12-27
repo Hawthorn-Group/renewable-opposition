@@ -255,28 +255,13 @@ all,MI,Wales Township,2614782900,26147,expired,0,0,res_75ef5f38f6;res_9c712ceb39
 all,MI,Weare Township,2612785040,26127,expired,0,0,res_0fc5b828bd
 all,MI,Webster Township,2616185100,26161,adopted,0,1,res_7c97b89755
 all,MI,Zeeland Charter Township,2613989280,26139,adopted,0,1,res_66ae09c41d;res_b32fa63fd5;res_c4c80a20c4
-all,MN,Aitkin County,27001,27001,adopted,0,0,res_21b2861125;res_e197e57da4
 all,MN,Anoka County,27003,27003,adopted,0,0,res_11210e6c12
-all,MN,Beltrami County,27007,27007,adopted,0,0,res_e860b482b1
-all,MN,Carlton County,27017,27017,adopted,0,0,res_7873f93051
 all,MN,Chisago County,27025,27025,adopted,0,0,res_2fc3c3d952;res_7455c40e9d
-all,MN,Cook County,27031,27031,adopted,0,0,res_f4900fb980
-all,MN,Crow Wing County,27035,27035,adopted,0,0,res_20f0aa6796;res_2169260bbd
 all,MN,Freeborn County,27047,27047,adopted,0,0,res_6d8bfe3478;res_f5525d524f
-all,MN,Le Sueur County,27079,27079,adopted,0,0,res_2575588708;res_5b541e38f4
 all,MN,Meeker County,27093,27093,expired,0,0,res_017369a983;res_64153e1277
 all,MN,Morrison County,27097,27097,adopted,0,0,res_8b69fcaf8c;res_afc5f75bd6
-all,MN,Nicollet County,27103,27103,adopted,0,0,res_d31047b952
-all,MN,Olmsted County,27109,27109,adopted,0,0,res_7190f49951
-all,MN,Pine County,27115,27115,adopted,0,0,res_a31002c3ce
-all,MN,Pope County,27121,27121,adopted,0,0,res_d33ca1adad
 all,MN,Ramsey County,27123,27123,adopted,0,0,res_1031863e9d;res_8fb833cc50
-all,MN,St. Louis County,27137,27137,adopted,0,0,res_5d760d4249;res_f626d0d3c7
-all,MN,Stevens County,27149,27149,adopted,0,0,res_ebe2d6e2b0;res_fd605ce144
 all,MN,Traverse County,27155,27155,adopted,1,0,res_4f803fd80e;res_6afa58c33d;res_98f6d481cb;res_ccff39fb66
-all,MN,Wabasha County,27157,27157,adopted,0,0,res_55cea6c381
-all,MN,Wadena County,27159,27159,adopted,0,0,res_005868e676
-all,MN,Yellow Medicine County,27173,27173,adopted,0,0,res_a8ae2805c8
 all,MO,Buchanan County,29021,29021,adopted,0,0,res_5348ebca02
 all,MO,Caldwell County,29025,29025,adopted,0,0,res_1a55153c72
 all,MO,Cedar County,29039,29039,adopted,0,1,res_79b5d401a8;res_937d40a25c;res_a986d9d2c2
@@ -336,12 +321,10 @@ all,NV,Nye County,32023,32023,expired,0,0,res_550af16fdc;res_93ec20ea7d
 all,NY,Albion,3607301044,36073,expired,0,0,res_05ae95603b;res_11ebb2a627
 all,NY,Angelica,3600302187,36003,expired,0,0,res_024acd28d5;res_3661d50c40;res_657613b0ae
 all,NY,Arietta,3604102572,36041,adopted,0,0,res_f2fbb7f97d
-all,NY,Ashland,3601502781,36015,adopted,0,0,res_8607319da2
 all,NY,Athens,3603902913,36039,adopted,0,0,res_4f04d73fe8
 all,NY,Babylon,3610304000,36103,adopted,0,0,res_339b87c3bc
 all,NY,Bedford,3611905320,36119,adopted,0,0,res_25f533c224
 all,NY,Benson,3604105958,36041,adopted,0,0,res_ac4e90f582
-all,NY,Benton,3612306002,36123,adopted,0,0,res_9cacc8f6b5
 all,NY,Berne,3600106211,36001,adopted,0,0,res_337e1aa287;res_db4c9ecfa0
 all,NY,Boston (Erie County),3602907454,36029,adopted,0,0,res_f13f600cdc
 all,NY,Broome County,36007,36007,adopted,0,0,res_00d7467877;res_bf2650c977
@@ -356,7 +339,6 @@ all,NY,Carmel,3607912529,36079,expired,0,0,res_be53819201
 all,NY,Carrollton,3600912661,36009,expired,0,0,res_a7a787cab0
 all,NY,Catlin,3601512947,36015,adopted,0,0,res_47a26e7659
 all,NY,Cattaraugus County,36009,36009,expired,0,0,res_67765abdcd;res_d07551e98f
-all,NY,Chautauqua County,36013,36013,adopted,0,0,res_a3020560d0
 all,NY,Chemung,3601515077,36015,expired,0,0,res_0b4ce854b3;res_97a42c1183;res_f2184aabcb
 all,NY,Chester (Orange County),3607115308,36071,adopted,0,0,res_d926683703
 all,NY,Cicero,3606715704,36067,adopted,0,0,res_90af8abc3f
@@ -369,7 +351,7 @@ all,NY,Corning,3610118267,36101,adopted,0,0,res_718ec32d7b
 all,NY,Cortlandt,3611918410,36119,adopted,0,0,res_b32907bff7
 all,NY,De Witt Town,3606720478,36067,unknown,0,0,res_1b609d98aa
 all,NY,DeWitt,,36067,adopted,0,0,res_c78efe6872;res_e460616150
-all,NY,Denmark,3604920214,36049,adopted,0,0,res_016d2de11c;res_018eb34b3d;res_cb60d4b791
+all,NY,Denmark (Lewis County),3604920214,36049,adopted,0,0,res_018eb34b3d;res_cb60d4b791
 all,NY,Denning,3611120247,36111,adopted,0,0,res_da1fc9cca6
 all,NY,Dunkirk Town,3601321116,36013,adopted,1,0,res_3d0bc74261;res_53ad076814
 all,NY,East Bloomfield Town,3606921699,36069,unknown,0,0,res_98801297c2
@@ -380,7 +362,6 @@ all,NY,Essex County,36031,36031,adopted,0,0,res_c3106f7774
 all,NY,Florida,3605726308,36057,adopted,0,0,res_5344351abb;res_a400f633e0;res_d05eb227e2
 all,NY,Frankfort,3604327199,36043,proposed,0,0,res_3612f77e30;res_42692009ee;res_d0b2ef55cd
 all,NY,Freedom (Cattaraugus County),3600927441,36009,adopted,0,0,res_96237745fb
-all,NY,Fremont,3610127551,36101,adopted,0,0,res_161f205d31
 all,NY,Fulton County,36035,36035,adopted,0,0,res_3b570c4368
 all,NY,Gainesville,3612127980,36121,adopted,1,0,res_b4d9483faa
 all,NY,Gardiner,3611128255,36111,adopted,0,0,res_4c153b0025
@@ -388,9 +369,8 @@ all,NY,Glen Cove,3629113,36059,adopted,0,0,res_810c008942
 all,NY,Gloversville,3629443,36035,expired,0,0,res_3e04eb20d2;res_60e3b70b25
 all,NY,Gorham Town,3606929531,36069,expired,0,0,res_840472510c
 all,NY,Goshen Town,3607129553,36071,expired,0,0,res_7caea4206a;res_bba697533d
-all,NY,Greig,3604930796,36049,adopted,0,0,res_250a8b4c8d;res_65076926b6;res_a74cf4bff7;res_d0e5ecaa92
+all,NY,Greig (Lewis County),3604930796,36049,adopted,0,0,res_250a8b4c8d;res_65076926b6;res_a74cf4bff7
 all,NY,Halfmoon,3609131489,36091,adopted,0,0,res_6595c95c9a
-all,NY,Harrisburg,3604932358,36049,adopted,0,0,res_98da8d46d6
 all,NY,Harrison,3611932413,36119,expired,0,0,res_30fed81ee0
 all,NY,Hartland Town,3606332490,36063,unknown,0,0,res_c8fb1a28b9
 all,NY,Hempstead,3605934000,36059,adopted,0,0,res_c44a2c3b91
@@ -404,7 +384,6 @@ all,NY,Le Ray,3604542015,36045,expired,0,0,res_e890fc3a03
 all,NY,Leyden (Lewis County),3604942213,36049,expired,0,0,res_8a3db9e130;res_f0c9f39b12
 all,NY,Livingston (Columbia County),3602142917,36021,adopted,0,0,res_aef734abb5
 all,NY,Long Lake,3604143412,36041,expired,0,0,res_43c7b8a692
-all,NY,Lowville,,36049,adopted,0,0,res_646087fef4
 all,NY,Lysander (Onondaga County),3606744039,36067,adopted,1,0,res_d70061dcc7
 all,NY,Mamaroneck Village,3644831,36119,expired,0,0,res_f896e6a27b
 all,NY,Mentz,3601146602,36011,adopted,1,0,res_8a9ca78001
@@ -424,7 +403,6 @@ all,NY,Oswego City,3655574,36075,adopted,0,0,res_2048a509c2;res_c7a491e45b;res_e
 all,NY,Oyster Bay,3605956000,36059,adopted,0,0,res_8d6bce7db5
 all,NY,Pendleton,3606357111,36063,expired,0,0,res_234e96cc80
 all,NY,Perth (Fulton County),3603557353,36035,adopted,0,1,res_1e9a9eba29;res_6534152404;res_8b74f390ed
-all,NY,Pompey,3606759036,36067,adopted,0,0,res_5a2a1cf604
 all,NY,Port Chester,3659223,09190,expired,0,0,res_833a965a89
 all,NY,Pound Ridge,3611959685,36119,expired,0,0,res_d675a27355
 all,NY,Preble,3602359773,36023,adopted,1,0,res_4a5e5e4312
@@ -448,7 +426,6 @@ all,NY,Stockport,3602171443,36021,adopted,0,0,res_688f0e010e
 all,NY,Syracuse,3673000,36067,adopted,0,0,res_32ee6ac456
 all,NY,Ticonderoga,3603173891,36031,adopted,1,0,res_7a7feac939
 all,NY,Tonawanda Town,3602975000,36029,adopted,0,0,res_fecf9339c6
-all,NY,Town of Ballston,3609104220,36091,adopted,0,0,res_ebd5b17c2c
 all,NY,Town of Chautauqua,3601314069,36013,adopted,0,0,res_029be09f37;res_62e82faaff;res_f41b585b29
 all,NY,Town of Clifton Park,3609116353,36091,adopted,1,0,res_a830ee38a5;res_e2803a4c0c
 all,NY,Town of Coxsackie,3603918729,36039,adopted,0,0,res_c51d54df7b
@@ -474,11 +451,9 @@ all,NY,Village of Wilson,3682359,36063,expired,0,0,res_5a67b47415
 all,NY,Virgil,3602377596,36023,adopted,1,0,res_4921cbf856
 all,NY,Walworth,3611778102,36117,expired,0,0,res_2edd5b87b6;res_46937880cc
 all,NY,Warwick,3607178366,36071,expired,0,0,res_58ee8d4e12
-all,NY,West Turin,3604981094,36049,adopted,0,0,res_60be2d0dda;res_66beee0d78
 all,NY,Westerlo Town,3600179851,36001,expired,0,0,res_5c56cdcfeb;res_97a62034cb;res_b7ed984fbd;res_cb241f565b
 all,NY,Westfield,3601379950,36013,adopted,0,0,res_7e763cc34f;res_fa47a32ee4
 all,NY,Whitehall Town,3611581633,36115,unknown,0,0,res_19cca7416d
-all,NY,Wilmington,3603182315,36031,adopted,0,0,res_1b54e8bcc1
 all,NY,Wilson Town,3606382370,36063,unknown,0,0,res_b91ec19f1b
 all,NY,Wilton,3609182403,36091,adopted,0,0,res_430b703492
 all,NY,Yorktown,3611984077,36119,expired,0,0,res_1cacb34b15
@@ -515,45 +490,25 @@ all,OR,City of Hillsboro,4134100,41067,adopted,1,1,res_cf0a4c6640
 all,OR,Crook County,41013,41013,proposed,0,0,res_7b8bbb9162
 all,OR,Wallowa County,41063,41063,adopted,0,0,res_e7e2b82ca0
 all,PA,Bensalem Township,4201705616,42017,adopted,0,1,res_243cf763f3;res_91dd06320d
-all,PA,Bethel,4201106008,42011,adopted,0,0,res_ea07673f5e
 all,PA,Carroll,4209911416,42099,adopted,0,0,res_1f482ae3bc
-all,PA,Cass,4210711608,42107,adopted,0,0,res_fef7ebdb8e
 all,PA,Charleroi Borough,4212704,42125,unknown,0,0,res_c7aa709344
-all,PA,Cherrytree,4212113136,42121,adopted,0,0,res_8243bd04d2
 all,PA,Conewago,4204315640,42043,adopted,0,0,res_3d32ab266c
-all,PA,Coopersburg,4216056,42077,adopted,0,0,res_c67ab6ce04;res_eb6fbc8b64
 all,PA,Cummings Township,4208117696,42081,unknown,0,0,res_96e7179174
-all,PA,Curwensville,4217840,42033,adopted,0,0,res_0e600fab46
 all,PA,East Lampeter Township,4207121344,42071,adopted,0,0,res_307e390e0e
 all,PA,East Pikeland,4202921696,42029,adopted,0,0,res_5f83cdc7aa;res_ac5968bc59
-all,PA,Findlay,4200325904,42003,adopted,0,0,res_9a55c2f276
-all,PA,Franklin,4200727336,42007,adopted,0,0,res_a4eed4d29c
 all,PA,Frankstown,4201327600,42013,adopted,0,0,res_5040214a76
 all,PA,Greenwich,4201131352,42011,adopted,0,0,res_313e6f38a2
-all,PA,Halfmoon,4202731992,42027,adopted,0,0,res_26c09d69c1
 all,PA,Hanover Township,4200732392,42007,unknown,0,0,res_201253381a
-all,PA,Jackson,4202137352,42021,adopted,0,0,res_1abc1ea0fc
 all,PA,Jackson Township,4213337488,42133,unknown,0,0,res_749df35f79
-all,PA,Kiskiminetas Township,4200539968,42005,adopted,0,0,res_11d3180a1b
 all,PA,Londonderry,4204344464,42043,adopted,0,0,res_68cf6e41bf;res_bf41de051d
-all,PA,Middle Paxton,4204349040,42043,adopted,0,0,res_fc487a60be
 all,PA,North Beaver Township,4207354768,42073,adopted,0,0,res_5bb6ce28b0
 all,PA,North Cornwall Township,4207554928,42075,unknown,0,0,res_77f3e42af2
 all,PA,Ralpho Township,4209763328,42097,adopted,0,0,res_0f241db752
-all,PA,South Fayette,4200372160,42003,adopted,0,0,res_3b03d3bcdc
 all,PA,Tuscarora,4209977960,42099,adopted,0,0,res_a831f5e0f5
-all,PA,Union,4201178280,42011,adopted,0,0,res_3316e9c5e6
-all,PA,Upper Paxton,4204379216,42043,adopted,0,0,res_6f0cee32c4
 all,PA,Upper Uwchlan,4202979352,42029,adopted,0,0,res_9f6e8f0c08
-all,PA,Upper Yoder,4202179360,42021,adopted,0,0,res_8f901af457
 all,PA,Warminster,4201780952,42017,adopted,0,0,res_a823ff0ec1
-all,PA,Warrington,4201781048,42017,adopted,0,0,res_685a972ed8
-all,PA,West Deer,4200382800,42003,adopted,0,0,res_7ed72069bc
 all,PA,West Mahanoy Township,4210783408,42107,adopted,0,1,res_dfb0e7fab7
-all,PA,West Penn,4210783792,42107,adopted,0,0,res_89455b46c9
 all,PA,West Reading,4283928,42011,adopted,0,0,res_022a0cc9d6
-all,PA,West Sadsbury,4202983968,42029,adopted,0,0,res_0eb78ed63d
-all,PA,Westtown,4202984104,42029,adopted,0,0,res_d66d38b0fb
 all,RI,Charlestown Town,4400914500,44009,unknown,0,0,res_15cfa53d80
 all,RI,City of Cranston,4419180,44007,adopted,0,0,res_518c358211
 all,RI,Foster,4400727460,44007,proposed,0,0,res_97a3ac0647
@@ -1014,17 +969,10 @@ solar,MI,Tyrone Township,2609381160,26093,adopted,0,0,res_09fab41a0f;res_8416a11
 solar,MI,Wales Township,2614782900,26147,expired,0,0,res_75ef5f38f6
 solar,MI,Weare Township,2612785040,26127,expired,0,0,res_0fc5b828bd
 solar,MI,Zeeland Charter Township,2613989280,26139,adopted,0,1,res_66ae09c41d
-solar,MN,Aitkin County,27001,27001,adopted,0,0,res_e197e57da4
 solar,MN,Chisago County,27025,27025,adopted,0,0,res_2fc3c3d952
-solar,MN,Crow Wing County,27035,27035,adopted,0,0,res_2169260bbd
-solar,MN,Le Sueur County,27079,27079,adopted,0,0,res_2575588708
 solar,MN,Meeker County,27093,27093,expired,0,0,res_64153e1277
 solar,MN,Morrison County,27097,27097,adopted,0,0,res_afc5f75bd6
-solar,MN,Olmsted County,27109,27109,adopted,0,0,res_7190f49951
-solar,MN,St. Louis County,27137,27137,adopted,0,0,res_f626d0d3c7
-solar,MN,Stevens County,27149,27149,adopted,0,0,res_ebe2d6e2b0
 solar,MN,Traverse County,27155,27155,adopted,1,0,res_6afa58c33d
-solar,MN,Wadena County,27159,27159,adopted,0,0,res_005868e676
 solar,MO,Cedar County,29039,29039,adopted,0,1,res_a986d9d2c2
 solar,MO,City of New Bloomfield,2951680,29027,adopted,0,0,res_ba4ac4fe8e
 solar,MO,Clinton County,29049,29049,unknown,0,0,res_39ae18ef47
@@ -1081,7 +1029,7 @@ solar,NY,Frankfort,3604327199,36043,proposed,0,0,res_3612f77e30
 solar,NY,Fulton County,36035,36035,adopted,0,0,res_3b570c4368
 solar,NY,Gloversville,3629443,36035,expired,0,0,res_60e3b70b25
 solar,NY,Gorham Town,3606929531,36069,expired,0,0,res_840472510c
-solar,NY,Greig,3604930796,36049,adopted,0,0,res_a74cf4bff7;res_d0e5ecaa92
+solar,NY,Greig (Lewis County),3604930796,36049,adopted,0,0,res_a74cf4bff7
 solar,NY,Hartland Town,3606332490,36063,unknown,0,0,res_c8fb1a28b9
 solar,NY,Hurley,3611137143,36111,adopted,0,0,res_52bb0d676e
 solar,NY,Jerusalem,3612338583,36123,adopted,0,0,res_0d7fa956f4
@@ -1093,12 +1041,10 @@ solar,NY,North Harmony,3601352155,36013,adopted,0,0,res_00590a079b
 solar,NY,Ossian Town,3605155508,36051,unknown,0,0,res_10b9a27c6c
 solar,NY,Oswego City,3655574,36075,adopted,0,0,res_c7a491e45b
 solar,NY,Perth (Fulton County),3603557353,36035,adopted,0,1,res_6534152404
-solar,NY,Pompey,3606759036,36067,adopted,0,0,res_5a2a1cf604
 solar,NY,Putnam Valley,3607960147,36079,expired,0,0,res_9dba306b29
 solar,NY,Rose,3611763605,36117,adopted,1,0,res_2757b344b6
 solar,NY,Schroeppel,3607565618,36075,adopted,0,1,res_3592f44a5f
 solar,NY,Southport,3601569617,36015,adopted,1,0,res_468d6495cc
-solar,NY,Town of Ballston,3609104220,36091,adopted,0,0,res_ebd5b17c2c
 solar,NY,Town of Chautauqua,3601314069,36013,adopted,0,0,res_f41b585b29
 solar,NY,Town of Coxsackie,3603918729,36039,adopted,0,0,res_c51d54df7b
 solar,NY,Town of Dryden,3610920962,36109,adopted,1,0,res_b8e468ccab
@@ -1112,7 +1058,6 @@ solar,NY,Town of Riverhead,3610361984,36103,expired,0,0,res_cc11a47ed2
 solar,NY,Town of Root,3605763561,36057,expired,0,0,res_fb0c524dfc
 solar,NY,Town of Westerlo,3600179851,36001,expired,0,0,res_cb241f565b
 solar,NY,Walworth,3611778102,36117,expired,0,0,res_2edd5b87b6
-solar,NY,West Turin,3604981094,36049,adopted,0,0,res_60be2d0dda
 solar,OH,Adams County,39001,39001,adopted,0,0,res_093e887131
 solar,OH,Allen County,39003,39003,adopted,0,0,res_71a0eb71ef
 solar,OH,Auglaize County,39011,39011,adopted,0,0,res_46a2e0ecd6
@@ -1141,21 +1086,13 @@ solar,OH,Union County,39159,39159,adopted,0,0,res_2051901610
 solar,OH,Wyandot County,39175,39175,adopted,0,0,res_49c197a27e
 solar,OR,Crook County,41013,41013,proposed,0,0,res_7b8bbb9162
 solar,PA,Bensalem Township,4201705616,42017,adopted,0,1,res_243cf763f3
-solar,PA,Cherrytree,4212113136,42121,adopted,0,0,res_8243bd04d2
 solar,PA,Conewago,4204315640,42043,adopted,0,0,res_3d32ab266c
-solar,PA,Coopersburg,4216056,42077,adopted,0,0,res_eb6fbc8b64
-solar,PA,Curwensville,4217840,42033,adopted,0,0,res_0e600fab46
 solar,PA,East Pikeland,4202921696,42029,adopted,0,0,res_ac5968bc59
-solar,PA,Findlay,4200325904,42003,adopted,0,0,res_9a55c2f276
-solar,PA,Franklin,4200727336,42007,adopted,0,0,res_a4eed4d29c
 solar,PA,Greenwich,4201131352,42011,adopted,0,0,res_313e6f38a2
-solar,PA,Kiskiminetas Township,4200539968,42005,adopted,0,0,res_11d3180a1b
 solar,PA,Londonderry,4204344464,42043,adopted,0,0,res_bf41de051d
 solar,PA,North Beaver Township,4207354768,42073,adopted,0,0,res_5bb6ce28b0
 solar,PA,Ralpho Township,4209763328,42097,adopted,0,0,res_0f241db752
-solar,PA,West Deer,4200382800,42003,adopted,0,0,res_7ed72069bc
 solar,PA,West Mahanoy Township,4210783408,42107,adopted,0,1,res_dfb0e7fab7
-solar,PA,Westtown,4202984104,42029,adopted,0,0,res_d66d38b0fb
 solar,RI,City of Cranston,4419180,44007,adopted,0,0,res_518c358211
 solar,SC,Calhoun County,45017,45017,adopted,1,0,res_52055abc58
 solar,SC,Sumter County,45085,45085,adopted,0,1,res_a433db3007
@@ -1309,26 +1246,13 @@ wind,MI,Stanton Township,2606176200,26061,expired,0,0,res_dd690b5df7
 wind,MI,Tyrone Township,2609381160,26093,adopted,0,0,res_48de1475fc
 wind,MI,Wales Township,2614782900,26147,expired,0,0,res_9c712ceb39
 wind,MI,Zeeland Charter Township,2613989280,26139,adopted,0,1,res_b32fa63fd5
-wind,MN,Aitkin County,27001,27001,adopted,0,0,res_21b2861125
 wind,MN,Anoka County,27003,27003,adopted,0,0,res_11210e6c12
-wind,MN,Beltrami County,27007,27007,adopted,0,0,res_e860b482b1
-wind,MN,Carlton County,27017,27017,adopted,0,0,res_7873f93051
 wind,MN,Chisago County,27025,27025,adopted,0,0,res_7455c40e9d
-wind,MN,Cook County,27031,27031,adopted,0,0,res_f4900fb980
-wind,MN,Crow Wing County,27035,27035,adopted,0,0,res_20f0aa6796
 wind,MN,Freeborn County,27047,27047,adopted,0,0,res_6d8bfe3478
-wind,MN,Le Sueur County,27079,27079,adopted,0,0,res_5b541e38f4
 wind,MN,Meeker County,27093,27093,expired,0,0,res_017369a983
 wind,MN,Morrison County,27097,27097,adopted,0,0,res_8b69fcaf8c
-wind,MN,Nicollet County,27103,27103,adopted,0,0,res_d31047b952
-wind,MN,Pine County,27115,27115,adopted,0,0,res_a31002c3ce
-wind,MN,Pope County,27121,27121,adopted,0,0,res_d33ca1adad
 wind,MN,Ramsey County,27123,27123,adopted,0,0,res_1031863e9d;res_8fb833cc50
-wind,MN,St. Louis County,27137,27137,adopted,0,0,res_5d760d4249
-wind,MN,Stevens County,27149,27149,adopted,0,0,res_fd605ce144
 wind,MN,Traverse County,27155,27155,expired,0,0,res_98f6d481cb;res_ccff39fb66
-wind,MN,Wabasha County,27157,27157,adopted,0,0,res_55cea6c381
-wind,MN,Yellow Medicine County,27173,27173,adopted,0,0,res_a8ae2805c8
 wind,MO,Buchanan County,29021,29021,adopted,0,0,res_5348ebca02
 wind,MO,Caldwell County,29025,29025,adopted,0,0,res_1a55153c72
 wind,MO,Cedar County,29039,29039,adopted,0,1,res_79b5d401a8
@@ -1364,31 +1288,24 @@ wind,NJ,Atlantic County,34001,34001,adopted,0,0,res_9f60f3f636
 wind,NJ,Middletown Township,3402545990,34025,adopted,0,0,res_9936732268
 wind,NV,Lander County,32015,32015,adopted,0,0,res_a7302612d6;res_dc4e6bde33
 wind,NY,Angelica,3600302187,36003,expired,0,0,res_3661d50c40
-wind,NY,Ashland,3601502781,36015,adopted,0,0,res_8607319da2
-wind,NY,Benton,3612306002,36123,adopted,0,0,res_9cacc8f6b5
 wind,NY,Cairo Town,3603911649,36039,unknown,0,0,res_3a11a26923
 wind,NY,Callicoon,3610511759,36105,adopted,0,0,res_71df030995
 wind,NY,Campbell,3610111946,36101,expired,0,0,res_36fe6a4fca
 wind,NY,Catlin,3601512947,36015,adopted,0,0,res_47a26e7659
 wind,NY,Cattaraugus County,36009,36009,expired,0,0,res_d07551e98f
-wind,NY,Chautauqua County,36013,36013,adopted,0,0,res_a3020560d0
 wind,NY,Chemung,3601515077,36015,expired,0,0,res_0b4ce854b3;res_97a42c1183
 wind,NY,Clarkson Town,3605515957,36055,unknown,0,0,res_61d7f048c0
 wind,NY,DeWitt,,36067,adopted,0,0,res_e460616150
-wind,NY,Denmark,3604920214,36049,adopted,0,0,res_016d2de11c
 wind,NY,Denning,3611120247,36111,adopted,0,0,res_da1fc9cca6
 wind,NY,Dunkirk Town,3601321116,36013,unknown,0,0,res_3d0bc74261
 wind,NY,Easton Town,3611522656,36115,unknown,0,0,res_3b53718f61
 wind,NY,Elba,3603723756,36037,adopted,0,0,res_533ec0969c
 wind,NY,Florida,3605726308,36057,adopted,0,0,res_a400f633e0
 wind,NY,Frankfort,3604327199,36043,proposed,0,0,res_42692009ee
-wind,NY,Fremont,3610127551,36101,adopted,0,0,res_161f205d31
 wind,NY,Goshen Town,3607129553,36071,unknown,0,0,res_bba697533d
 wind,NY,Greig (Lewis County),3604930796,36049,adopted,0,0,res_250a8b4c8d
-wind,NY,Harrisburg,3604932358,36049,adopted,0,0,res_98da8d46d6
 wind,NY,Ira Town,3601137660,36011,unknown,0,0,res_1c3f414012
 wind,NY,Johnstown,3603538792,36035,expired,0,0,res_5153c2641a
-wind,NY,Lowville,,36049,adopted,0,0,res_646087fef4
 wind,NY,Mina Town,3601347592,36013,unknown,0,0,res_cc44eff7fc
 wind,NY,Newfane Town,3606350232,36063,unknown,0,0,res_56b9f11ed2
 wind,NY,Oneida City,3654837,36053,unknown,0,0,res_d8347e11de
@@ -1405,11 +1322,9 @@ wind,NY,Town of Chautauqua,3601314069,36013,adopted,0,0,res_62e82faaff
 wind,NY,Town of Lewis (Lewis County),3604942125,36049,adopted,0,0,res_9f3308cab1
 wind,NY,Town of Middleburgh,3609546855,36095,adopted,0,0,res_c876541efd
 wind,NY,Town of Somerset,3606368330,36063,adopted,0,0,res_9117b75fce
-wind,NY,West Turin,3604981094,36049,adopted,0,0,res_66beee0d78
 wind,NY,Westerlo Town,3600179851,36001,expired,0,0,res_5c56cdcfeb;res_97a62034cb
 wind,NY,Westfield Town,3601379950,36013,unknown,0,0,res_fa47a32ee4
 wind,NY,Whitehall Town,3611581633,36115,unknown,0,0,res_19cca7416d
-wind,NY,Wilmington,3603182315,36031,adopted,0,0,res_1b54e8bcc1
 wind,NY,Wilson Town,3606382370,36063,unknown,0,0,res_b91ec19f1b
 wind,OH,Allen County,39003,39003,adopted,0,0,res_70a9395801
 wind,OH,Auglaize County,39011,39011,adopted,0,0,res_31b2a2e1c4
@@ -1437,33 +1352,20 @@ wind,OH,Wayne County,39169,39169,unknown,0,0,res_b4e7540e53
 wind,OH,Wyandot County,39175,39175,adopted,0,0,res_dc546ff59a
 wind,OR,Wallowa County,41063,41063,adopted,0,0,res_e7e2b82ca0
 wind,PA,Bensalem Township,4201705616,42017,adopted,0,1,res_91dd06320d
-wind,PA,Bethel,4201106008,42011,adopted,0,0,res_ea07673f5e
 wind,PA,Carroll,4209911416,42099,adopted,0,0,res_1f482ae3bc
-wind,PA,Cass,4210711608,42107,adopted,0,0,res_fef7ebdb8e
 wind,PA,Charleroi Borough,4212704,42125,unknown,0,0,res_c7aa709344
-wind,PA,Coopersburg,4216056,42077,adopted,0,0,res_c67ab6ce04
 wind,PA,Cummings Township,4208117696,42081,unknown,0,0,res_96e7179174
 wind,PA,East Lampeter Township,4207121344,42071,adopted,0,0,res_307e390e0e
 wind,PA,East Pikeland,4202921696,42029,adopted,0,0,res_5f83cdc7aa
 wind,PA,Frankstown,4201327600,42013,adopted,0,0,res_5040214a76
-wind,PA,Halfmoon,4202731992,42027,adopted,0,0,res_26c09d69c1
 wind,PA,Hanover Township,4200732392,42007,unknown,0,0,res_201253381a
-wind,PA,Jackson,4202137352,42021,adopted,0,0,res_1abc1ea0fc
 wind,PA,Jackson Township,4213337488,42133,unknown,0,0,res_749df35f79
 wind,PA,Londonderry,4204344464,42043,adopted,0,0,res_68cf6e41bf
-wind,PA,Middle Paxton,4204349040,42043,adopted,0,0,res_fc487a60be
 wind,PA,North Cornwall Township,4207554928,42075,unknown,0,0,res_77f3e42af2
-wind,PA,South Fayette,4200372160,42003,adopted,0,0,res_3b03d3bcdc
 wind,PA,Tuscarora,4209977960,42099,adopted,0,0,res_a831f5e0f5
-wind,PA,Union,4201178280,42011,adopted,0,0,res_3316e9c5e6
-wind,PA,Upper Paxton,4204379216,42043,adopted,0,0,res_6f0cee32c4
 wind,PA,Upper Uwchlan,4202979352,42029,adopted,0,0,res_9f6e8f0c08
-wind,PA,Upper Yoder,4202179360,42021,adopted,0,0,res_8f901af457
 wind,PA,Warminster,4201780952,42017,adopted,0,0,res_a823ff0ec1
-wind,PA,Warrington,4201781048,42017,adopted,0,0,res_685a972ed8
-wind,PA,West Penn,4210783792,42107,adopted,0,0,res_89455b46c9
 wind,PA,West Reading,4283928,42011,adopted,0,0,res_022a0cc9d6
-wind,PA,West Sadsbury,4202983968,42029,adopted,0,0,res_0eb78ed63d
 wind,RI,Charlestown Town,4400914500,44009,unknown,0,0,res_15cfa53d80
 wind,RI,Foster,4400727460,44007,proposed,0,0,res_97a3ac0647
 wind,RI,Town of North Kingstown,4400951580,44009,adopted,0,0,res_77a29c706c

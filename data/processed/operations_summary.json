@@ -2,11 +2,11 @@
  "generated": "2026-12-27",
  "note": "Every number counts rows another module wrote; check it against the file named in the key.",
  "headline": {
-  "restriction_instruments": 3103,
-  "severe": 1172,
-  "verified": 340,
+  "restriction_instruments": 3089,
+  "severe": 1137,
+  "verified": 391,
   "lapsed_unconfirmed": 44,
-  "severe_where_state_limits_local": 804,
+  "severe_where_state_limits_local": 781,
   "projects": 599,
   "projects_confirmed": 258,
   "decided": {
@@ -58,12 +58,12 @@
   }
  },
  "quarantine": {
-  "rows": 326,
+  "rows": 386,
   "by_entity": {
-   "restrictions": 326
+   "restrictions": 386
   },
   "by_blocking_code": {
-   "PRIMARY_SOURCE_CONTRADICTS": 318,
+   "PRIMARY_SOURCE_CONTRADICTS": 378,
    "SCOPE_DATA_CENTER_ONLY": 8
   }
  },
@@ -82,21 +82,21 @@
    "with_located_url": 2
   },
   "restrictions": {
-   "rows": 2849,
+   "rows": 2784,
    "by_tier": {
-    "compiled_flagged": 2022,
+    "compiled_flagged": 2008,
     "compiled_record": 100,
-    "report_citation": 703,
+    "report_citation": 652,
     "primary_source": 24
    },
    "lapsed": 51,
    "by_county_impact": {
-    "none": 2369,
-    "sole_severe": 222,
+    "none": 2310,
+    "sole_severe": 216,
     "sole_record": 258
    },
-   "with_located_url": 4,
-   "flagged": 438
+   "with_located_url": 40,
+   "flagged": 426
   },
   "negative_checks": {
    "rows": 25,
@@ -105,7 +105,7 @@
    }
   },
   "adjacency": {
-   "rows": 245
+   "rows": 252
   },
   "fips_misses": {
    "rows": 62,
@@ -117,16 +117,16 @@
   }
  },
  "promotion_trail": {
-  "decisions": 236,
+  "decisions": 274,
   "by_action": {
-   "promoted": 128,
+   "promoted": 166,
    "rejected": 48,
    "held": 42,
    "awaiting_review": 17,
    "unpublished": 1
   },
   "by_file": {
-   "queue.csv": 188,
+   "queue.csv": 226,
    "cases_candidates.csv": 48
   },
   "first": "2026-10-13",
@@ -136,63 +136,63 @@
     "date": "2026-12-27",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "MN Mower County",
+    "what": "MN Stevens County",
     "reason": ""
    },
    {
     "date": "2026-12-27",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "MN Mower County",
+    "what": "MN Stevens County",
     "reason": ""
    },
    {
-    "date": "2026-12-25",
+    "date": "2026-12-27",
     "file": "queue.csv",
-    "action": "awaiting_review",
-    "what": "NY Town of Riga",
-    "reason": "awaiting review by someone other than its drafter"
+    "action": "promoted",
+    "what": "MN St. Louis County",
+    "reason": ""
    },
    {
-    "date": "2026-12-25",
+    "date": "2026-12-27",
     "file": "queue.csv",
-    "action": "awaiting_review",
-    "what": "NY Town of Hampton",
-    "reason": "awaiting review by someone other than its drafter"
+    "action": "promoted",
+    "what": "MN Le Sueur County",
+    "reason": ""
    },
    {
-    "date": "2026-12-25",
+    "date": "2026-12-27",
     "file": "queue.csv",
-    "action": "awaiting_review",
-    "what": "NY Town of Hope",
-    "reason": "awaiting review by someone other than its drafter"
+    "action": "promoted",
+    "what": "MN Le Sueur County",
+    "reason": ""
    },
    {
-    "date": "2026-12-25",
+    "date": "2026-12-27",
     "file": "queue.csv",
-    "action": "awaiting_review",
-    "what": "NY Town of Germantown",
-    "reason": "awaiting review by someone other than its drafter"
+    "action": "promoted",
+    "what": "MN Crow Wing County",
+    "reason": ""
    },
    {
-    "date": "2026-12-25",
+    "date": "2026-12-27",
     "file": "queue.csv",
-    "action": "awaiting_review",
-    "what": "NY Town of Granger",
-    "reason": "awaiting review by someone other than its drafter"
+    "action": "promoted",
+    "what": "MN Crow Wing County",
+    "reason": ""
    },
    {
-    "date": "2026-12-25",
+    "date": "2026-12-27",
     "file": "queue.csv",
-    "action": "awaiting_review",
-    "what": "NY Town of Potsdam",
-    "reason": "awaiting review by someone other than its drafter"
+    "action": "promoted",
+    "what": "NY Town of Wilmington",
+    "reason": ""
    }
   ]
  },
  "review": {
   "queue_by_status": {
-   "promoted": 87,
+   "promoted": 125,
    "rejected": 48,
    "confirmed": 29,
    "pending": 5,
@@ -200,7 +200,7 @@
    "lead": 168
   },
   "queue_by_entity": {
-   "restriction": 270,
+   "restriction": 308,
    "contested_project": 65,
    "case": 14
   },
@@ -209,15 +209,15 @@
   "case_candidates_promoted": 40
  },
  "history": {
-  "snapshot_rows": 305,
+  "snapshot_rows": 309,
   "snapshot_files": 5,
   "headline_history_rows": 37,
   "headline_first_change": "2026-09-29",
   "headline_last_change": "2026-12-27",
   "latest": {
-   "restrictions": "3103",
-   "severe_restrictions": "1172",
-   "verified_restrictions": "340",
+   "restrictions": "3089",
+   "severe_restrictions": "1137",
+   "verified_restrictions": "391",
    "multi_sector_restrictions": "74",
    "contested_projects": "599",
    "confirmed_outcomes": "258",
@@ -230,9 +230,9 @@
   }
  },
  "source_archive": {
-  "sources": 115,
+  "sources": 148,
   "archived": 62,
-  "archived_share": 0.539
+  "archived_share": 0.419
  },
  "evidence_checks": {
   "restriction_sources": {
@@ -245,17 +245,17 @@
    },
    "NREL": {
     "access_archived": 3,
-    "access_opened": 374,
-    "checked": 377,
-    "confirmed": 210,
-    "contradicts": 167
+    "access_opened": 388,
+    "checked": 391,
+    "confirmed": 220,
+    "contradicts": 171
    },
    "Sabin": {
     "access_archived": 5,
-    "access_opened": 103,
-    "checked": 108,
-    "confirmed": 42,
-    "contradicts": 66
+    "access_opened": 154,
+    "checked": 159,
+    "confirmed": 45,
+    "contradicts": 114
    },
    "review queue": {
     "access_opened": 5,
