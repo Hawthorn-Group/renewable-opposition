@@ -406,6 +406,63 @@
       "ordinance_url": "https://www.co.nicollet.mn.us/DocumentCenter/Home/View/440",
       "checked_on": "2026-12-27",
       "why": "The setback table sets 5 rotor diameters in the prevailing wind direction and 3 in other directions, not 5 in every direction."
+    },
+    {
+      "standard_id": "nrel:solar:2602147600:maximum_project_size",
+      "nrel_value": "2",
+      "not_a_rule": true,
+      "ordinance_url": "https://www.lctberrien.org/AgendaCenter/ViewFile/Item/1600?fileID=482",
+      "checked_on": "2026-12-27",
+      "why": "The 2 MW figure is the ceiling for small systems. Utility-scale solar has no maximum size."
+    },
+    {
+      "standard_id": "nrel:solar:51071:maximum_project_size",
+      "nrel_value": "5",
+      "not_a_rule": true,
+      "ordinance_url": "https://virginiasmtnplayground.com/wp-content/uploads/2026/08/Official-Zoning-Ordinance-CURRENT-8-24-2026.pdf",
+      "checked_on": "2026-12-27",
+      "why": "The 5 MW figure separates community-scale from utility-scale solar. Both are allowed as conditional uses."
+    },
+    {
+      "standard_id": "nrel:wind:17075:property_line_non_participating",
+      "nrel_value": "2.1",
+      "value": "1.1",
+      "ordinance_url": "https://iroquoiscountyil.gov/wp-content/uploads/2026/09/Ordinane-2026-13-Commercial-Wind-Energy-Facility001.pdf",
+      "checked_on": "2026-12-27",
+      "why": "The 2.1 multiplier applies to neighboring homes. The ordinance sets 1.1 times blade tip height from the property lines of neighbors outside the project."
+    },
+    {
+      "standard_id": "nrel:wind:17139:property_line_non_participating",
+      "nrel_value": "2.1",
+      "value": "1.1",
+      "ordinance_url": "https://cms9files.revize.com/moultrie//Planning%20and%20Zoning/ordinances/Wind%20Ordinance-05312023135444.pdf?t=202409181410150&t=202409181410150",
+      "checked_on": "2026-12-27",
+      "why": "The 2.1 multiplier applies to neighboring homes. The ordinance sets 1.1 times blade tip height from the property lines of neighbors outside the project."
+    },
+    {
+      "standard_id": "nrel:wind:17183:property_line_non_participating",
+      "nrel_value": "2.1",
+      "value": "1.1",
+      "ordinance_url": "https://www.vercounty.org/wp-content/uploads/2023/05/Ordinance-23-0508-Commercial-Wind-Energy-Facility.pdf",
+      "checked_on": "2026-12-27",
+      "why": "The 2.1 multiplier applies to neighboring homes. The ordinance sets 1.1 times blade tip height from the property lines of neighbors outside the project."
+    },
+    {
+      "standard_id": "nrel:solar:17111:maximum_height",
+      "nrel_value": "15",
+      "value": "20",
+      "ordinance_url": "https://files.amlegal.com/pdffiles/McHenryCounty/O-202304-12-016.pdf",
+      "checked_on": "2026-12-27",
+      "why": "The 2023 ordinance strikes out 15 feet and inserts 20 feet."
+    },
+    {
+      "standard_id": "nrel:solar:06021:structures_non_participating",
+      "nrel_value": "200",
+      "value": "60",
+      "applies_to": "near a home on a neighboring lot, as one of two options (the other is screening)",
+      "ordinance_url": "https://glenn.municipalcodeonline.com/book?type=ordinances#name=15.86.030_Standards",
+      "checked_on": "2026-12-27",
+      "why": "The 200-foot distance is for wind turbines. For solar panels the code gives 60 feet."
     }
   ],
   "places": [
