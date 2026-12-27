@@ -2,7 +2,7 @@
   "name": "renewable-opposition",
   "title": "Local opposition to renewable energy facilities in the United States",
   "description": "Restrictions, contested projects, cases, NREL siting standards and state siting law, each row traceable to its source. Count instrument_id, not rows; restrictions that also cover data centers are a separate figure. The numbers to quote are in headline_metrics.json.",
-  "homepage": "https://github.com/Hawthorn-Group/renewable-opposition",
+  "homepage": "https://hawthorn-group.github.io/renewable-opposition/",
   "sources": [
     {
       "title": "Sabin Center for Climate Change Law, Opposition to Renewable Energy Facilities in the United States (June 2025 and September 2026 editions)",
@@ -30,8 +30,8 @@
       "license": "CC-BY-4.0"
     },
     {
-      "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-      "path": "https://github.com/Hawthorn-Group/renewable-opposition",
+      "title": "Hawthorn's reviewed rows, each with its own evidence URL",
+      "path": "https://hawthorn-group.github.io/renewable-opposition/",
       "license": "see each evidence URL"
     },
     {
@@ -415,8 +415,8 @@
           "license": "CC-BY-4.0"
         },
         {
-          "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
+          "title": "Hawthorn's reviewed rows, each with its own evidence URL",
+          "path": "https://hawthorn-group.github.io/renewable-opposition/",
           "license": "see each evidence URL"
         }
       ],
@@ -776,8 +776,8 @@
           "license": "CC-BY-4.0"
         },
         {
-          "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
+          "title": "Hawthorn's reviewed rows, each with its own evidence URL",
+          "path": "https://hawthorn-group.github.io/renewable-opposition/",
           "license": "see each evidence URL"
         }
       ],
@@ -1082,8 +1082,8 @@
           "license": "Reuse terms not stated; cited as the compiled source of each row"
         },
         {
-          "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
+          "title": "Hawthorn's reviewed rows, each with its own evidence URL",
+          "path": "https://hawthorn-group.github.io/renewable-opposition/",
           "license": "see each evidence URL"
         },
         {
@@ -1223,8 +1223,8 @@
           "license": "Reuse terms not stated; cited as the compiled source of each row"
         },
         {
-          "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
+          "title": "Hawthorn's reviewed rows, each with its own evidence URL",
+          "path": "https://hawthorn-group.github.io/renewable-opposition/",
           "license": "see each evidence URL"
         }
       ],
@@ -1630,8 +1630,8 @@
       },
       "sources": [
         {
-          "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
+          "title": "Hawthorn's reviewed rows, each with its own evidence URL",
+          "path": "https://hawthorn-group.github.io/renewable-opposition/",
           "license": "see each evidence URL"
         }
       ],
@@ -1681,8 +1681,8 @@
       },
       "sources": [
         {
-          "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
+          "title": "Hawthorn's reviewed rows, each with its own evidence URL",
+          "path": "https://hawthorn-group.github.io/renewable-opposition/",
           "license": "see each evidence URL"
         }
       ]
@@ -1851,8 +1851,8 @@
           "license": "CC-BY-4.0"
         },
         {
-          "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
+          "title": "Hawthorn's reviewed rows, each with its own evidence URL",
+          "path": "https://hawthorn-group.github.io/renewable-opposition/",
           "license": "see each evidence URL"
         }
       ],
@@ -1972,8 +1972,8 @@
           "license": "CC-BY-4.0"
         },
         {
-          "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
+          "title": "Hawthorn's reviewed rows, each with its own evidence URL",
+          "path": "https://hawthorn-group.github.io/renewable-opposition/",
           "license": "see each evidence URL"
         },
         {
@@ -2058,8 +2058,8 @@
       },
       "sources": [
         {
-          "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
+          "title": "Hawthorn's reviewed rows, each with its own evidence URL",
+          "path": "https://hawthorn-group.github.io/renewable-opposition/",
           "license": "see each evidence URL"
         }
       ],
@@ -2114,8 +2114,8 @@
       },
       "sources": [
         {
-          "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
+          "title": "Hawthorn's reviewed rows, each with its own evidence URL",
+          "path": "https://hawthorn-group.github.io/renewable-opposition/",
           "license": "see each evidence URL"
         }
       ],
@@ -2180,8 +2180,8 @@
           "license": "Reuse terms not stated; cited as the compiled source of each row"
         },
         {
-          "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
+          "title": "Hawthorn's reviewed rows, each with its own evidence URL",
+          "path": "https://hawthorn-group.github.io/renewable-opposition/",
           "license": "see each evidence URL"
         }
       ]
@@ -2315,8 +2315,8 @@
           "license": "CC-BY-4.0"
         },
         {
-          "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
+          "title": "Hawthorn's reviewed rows, each with its own evidence URL",
+          "path": "https://hawthorn-group.github.io/renewable-opposition/",
           "license": "see each evidence URL"
         }
       ]
@@ -2420,8 +2420,8 @@
           "license": "Reuse terms not stated; cited as the compiled source of each row"
         },
         {
-          "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
+          "title": "Hawthorn's reviewed rows, each with its own evidence URL",
+          "path": "https://hawthorn-group.github.io/renewable-opposition/",
           "license": "see each evidence URL"
         }
       ]
@@ -2495,8 +2495,8 @@
           "license": "Reuse terms not stated; cited as the compiled source of each row"
         },
         {
-          "title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-          "path": "https://github.com/Hawthorn-Group/renewable-opposition",
+          "title": "Hawthorn's reviewed rows, each with its own evidence URL",
+          "path": "https://hawthorn-group.github.io/renewable-opposition/",
           "license": "see each evidence URL"
         }
       ]
