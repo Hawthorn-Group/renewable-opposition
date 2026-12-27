@@ -3,7 +3,6 @@ MA,Municipality,Methuen Town City,25009,no_match,0,,14
 VT,Municipality,Glastenbury Town,50003,no_match,0,,6
 MI,Municipality,LaSalle Township,26115,no_match,0,,2
 NY,Municipality,DeWitt,36067,no_match,0,,2
-NY,Municipality,Lowville,36049,ambiguous,2,"Lowville town (3604943731, county 36049); Lowville village (3643720, county 36049)",2
 NY,Municipality,Queens Borough,36081,no_match,0,,2
 OH,Municipality,"Green, Austintown, Beaver, Berlin, Canfield, Coitsville, Goshen, Jackson, Milton, Poland, and Springfield Townships",39099,no_match,0,,2
 OH,Township,Shawnee Township,39127,county_differs,1,"Shawnee township (3900371955, county 39003); Shawnee village (3971962, county 39127)",2
