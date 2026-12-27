@@ -16,7 +16,7 @@ Decided projects (events older than 90 days): 369, of which 227 blocked; confirm
 
 | Worklist | Rows | Notes |
 |---|---:|---|
-| outcome_worklist.csv | 302 | 118 overdue, 8 with decision language in their text, 2 with a located source |
+| outcome_worklist.csv | 323 | 118 overdue, 8 with decision language in their text, 2 with a located source |
 | restriction_worklist.csv | 2881 | 34 lapsed, 226 sole severe in a county, 5 with a located source |
 | negative_check_worklist.csv | 25 | 25 no check on record |
 | adjacency_worklist.csv | 245 | neighbours of blocked projects not yet examined |

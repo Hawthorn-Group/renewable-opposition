@@ -69,9 +69,10 @@
  },
  "worklists": {
   "outcomes": {
-   "rows": 302,
+   "rows": 323,
    "by_tier": {
     "pending": 178,
+    "approval_check": 21,
     "blocked_unverified": 81,
     "advanced_unverified": 21,
     "needs_review": 22
