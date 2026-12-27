@@ -113,11 +113,12 @@
         "R1",
         "R3"
       ],
-      "status": "queued",
+      "status": "ported",
       "priority": 1,
-      "target": "",
-      "reason": "201 contested projects and 24 rules read as pending, and 41 rules are past their end date. Nothing here looks for later coverage. Needs open-news-files first.",
-      "decided_on": "2026-12-27"
+      "target": "scripts/later_news.py, scripts/verification_worklist.py",
+      "reason": "Looks for each open record in the headlines live intake stores and puts a match first on the verification worklist. The first run found news on 2 projects, one of which withdrew its county applications in October.",
+      "decided_on": "2026-12-27",
+      "ported_in": "#410"
     },
     {
       "id": "restriction-detection-audit",
