@@ -17,7 +17,9 @@ hooks run inside subagents too.
 Lanes
   reader   Research extraction (instrument-reader, status-checker,
            outcome-reader, case-researcher, lead-triager, county-examiner,
-           development-reader, queue-match-reader, project-reader).
+           development-reader, queue-match-reader, project-reader), and
+           the two that read data-centers for ports (dc-change-scanner,
+           dc-change-translator).
            Reads anything in the repository and on the web; writes only its
            packet, under .packets/ or outside the repository.
   blind    The second reading (blind-reviewer). The reader lane, and it never
@@ -36,11 +38,11 @@ Lanes
            branch; writes only its report under .packets/ or outside the
            repository, and may restore files a check regenerated (git
            restore, git checkout --).
-  build    renewables-integrator. Builds one tool Price approved in his
-           tool picks: writes code, tests, config, requirements and the
+  build    renewables-integrator and dc-change-integrator. Build one tested
+           tool, or one translated data-centers change: write code, tests, config, requirements and the
            public pages' script tags (scripts/, tests/, config/,
            requirements/, styles/, *.html and *.js at the top), never data/,
-           docs/, .github/ or .claude/. Runs any script and test.
+           docs/, .github/ or .claude/. Run any script and test.
 
 Every lane
   - never touches reports from local contacts (local_knowledge*,
@@ -121,7 +123,9 @@ SUBCOMMAND_SCRIPTS = {"precommit_gates.py": {"emdash", "private", "nodecheck", "
                       "development_scout.py": {"card", "check", "reconcile"},
                       "queue_matches.py": {"card", "check", "reconcile"},
                       "project_discovery.py": {"batch", "card", "check", "reconcile"},
-                      "project_dates.py": {"batch", "card", "check", "reconcile"}}
+                      "project_dates.py": {"batch", "card", "check", "reconcile"},
+                      # "scanned" writes the ledger, so the session runs it.
+                      "dc_ports.py": {"changes", "formats", "next", "check"}}
 
 GIT_LOOK = {
     "status", "diff", "log", "show", "ls-files", "ls-tree", "rev-parse", "merge-base", "blame",

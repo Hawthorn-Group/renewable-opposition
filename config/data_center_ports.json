@@ -1,0 +1,665 @@
+{
+  "_comment": [
+    "What the data-centers repository has built that renewables could use, and what was decided about each (docs/DATA_CENTER_PORTS.md). Price asked on 2026-12-27 for its changes to keep reaching this repository.",
+    "scanned_through is the data-centers commit the last scan read up to. The next scan starts there.",
+    "items: from lists the data-centers pull requests, idea says in renewables terms what the change does, status is one of the words in scripts/dc_ports.py STATUSES, priority 1 is first, target names the files here, reason says why it was decided. A ported item adds ported_in.",
+    "This repository is public: no client, no internal data-centers figure and no unfixed flaw is described here.",
+    "routine_titles and routine_paths leave scheduled data-centers work out of a scan. shared_files lists the files both repositories hold byte for byte; they change in data-centers first."
+  ],
+  "scanned_through": "a1422d547df457a2670d34e73edad29dd646c907",
+  "scanned_on": "2026-12-27",
+  "routine_titles": [
+    "\\[skip ci\\]",
+    "^Daily research",
+    "^Weekly triage",
+    "^Bump ",
+    "^Renewables pin",
+    "^Research scout",
+    "^Repo scout",
+    "^Paper trials",
+    "^Model battery",
+    "^Cost ledger research",
+    "^Code health",
+    "^Update the agent registry",
+    "^Add .*(missed|confirmed).*(restriction|morator)",
+    "^Add restrictions f",
+    "sourced (decision|approval) dates",
+    "^Decision dates?"
+  ],
+  "routine_paths": [
+    "data/",
+    "snapshots/",
+    "status/",
+    "docs/paper_digest/",
+    "docs/review/",
+    "models/cards/",
+    "docs/visibility_matrix.md",
+    "change_log.csv",
+    "master_opposition"
+  ],
+  "shared_files": [
+    {
+      "here": "scripts/variable_core.py",
+      "data_centers": "variable_core.py",
+      "lock": "config/variable_format.lock"
+    },
+    {
+      "here": "scripts/cost_core.py",
+      "data_centers": "cost_core.py",
+      "lock": "config/cost_format.lock"
+    },
+    {
+      "here": "scripts/brief_core.py",
+      "data_centers": "brief_core.py",
+      "lock": "config/brief_format.lock"
+    },
+    {
+      "here": "scripts/policy_outlook_core.py",
+      "data_centers": "policy_outlook_core.py",
+      "lock": "config/policy_outlook_format.lock"
+    },
+    {
+      "here": "scripts/swarm.py",
+      "data_centers": "scripts/swarm.py",
+      "lock": "config/swarm_format.lock"
+    },
+    {
+      "here": "scripts/lsage_coverage.py",
+      "data_centers": "scripts/lsage_coverage.py",
+      "lock": "config/swarm_format.lock"
+    }
+  ],
+  "items": [
+    {
+      "id": "open-news-files",
+      "from": [
+        "#1025"
+      ],
+      "idea": "Read news headlines from GDELT's open article files, which are plain downloads, instead of its search address, which refuses many requests.",
+      "goals": [
+        "R5",
+        "R1"
+      ],
+      "status": "queued",
+      "priority": 1,
+      "target": "",
+      "reason": "From 2026-10-20 to 2026-12-22 the search address refused 22 of our 45 weekly news queries (data/raw/manifest.csv).",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "silent-source-alarm",
+      "from": [
+        "#952"
+      ],
+      "idea": "Notice when a source refuses every request, keep what it gave before, and raise an alarm.",
+      "goals": [
+        "R5"
+      ],
+      "status": "queued",
+      "priority": 1,
+      "target": "",
+      "reason": "Legistar has answered 403 to all 33 of our requests since 2026-12-08, and every one of those intake runs reported success.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "later-news-follow-up",
+      "from": [
+        "#1025"
+      ],
+      "idea": "For every pending record, look for later news that says how it ended, and list it as a lead.",
+      "goals": [
+        "R1",
+        "R3"
+      ],
+      "status": "queued",
+      "priority": 1,
+      "target": "",
+      "reason": "201 contested projects and 24 rules read as pending, and 41 rules are past their end date. Nothing here looks for later coverage. Needs open-news-files first.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "restriction-detection-audit",
+      "from": [
+        "#963",
+        "#970"
+      ],
+      "idea": "Search a random sample of counties without looking at the record, to measure how many local rules the record misses and whether small counties are missed more.",
+      "goals": [
+        "R2",
+        "R4"
+      ],
+      "status": "queued",
+      "priority": 1,
+      "target": "",
+      "reason": "docs/coverage_audit.md compares two trackers with each other. It cannot say what both miss.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "cited-page-check",
+      "from": [
+        "#788"
+      ],
+      "idea": "Check each drafted row against the page it cites (does the page load, does it hold the quote, the date and the place) before a person or a reviewer reads it.",
+      "goals": [
+        "R1"
+      ],
+      "status": "queued",
+      "priority": 2,
+      "target": "",
+      "reason": "scripts/review_packets.py checks a packet's shape, and the qc-auditor opens only a sample of pages.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "ballot-and-recall-results",
+      "from": [
+        "#459",
+        "#855"
+      ],
+      "idea": "Keep a list of local ballot measures and recall efforts about solar, wind and storage rules, with how each ended.",
+      "goals": [
+        "R1",
+        "R4"
+      ],
+      "status": "queued",
+      "priority": 2,
+      "target": "",
+      "reason": "The (L)SAGE election returns hold older measures. Nothing here follows this year's votes, or recalls at all. Ballotpedia refuses plain requests, so the port needs an allowed way to read it.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "meeting-portals",
+      "from": [
+        "#814",
+        "#816",
+        "#907"
+      ],
+      "idea": "Read county meeting agendas from more portals (CivicClerk, eSCRIBE, iQM2 and county YouTube channels), not only Legistar.",
+      "goals": [
+        "R5",
+        "R2"
+      ],
+      "status": "queued",
+      "priority": 2,
+      "target": "",
+      "reason": "Live intake reads one meeting platform, Legistar, for 11 governments.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "state-vested-rights",
+      "from": [
+        "#844"
+      ],
+      "idea": "A sourced table of when a project's rights vest in each state, after which a new local rule no longer reaches it.",
+      "goals": [
+        "R1",
+        "R6"
+      ],
+      "status": "queued",
+      "priority": 2,
+      "target": "",
+      "reason": "The law is the same for a solar farm. Share the table's format with data-centers and check state siting law for renewables exceptions.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "statewide-orders",
+      "from": [
+        "#1000"
+      ],
+      "idea": "A hand-read table of what governors and state agencies ordered across a whole state.",
+      "goals": [
+        "R1",
+        "R6"
+      ],
+      "status": "queued",
+      "priority": 2,
+      "target": "",
+      "reason": "data/processed/state_policies.csv holds siting law only: it has no row type for an executive order.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "approval-lapse",
+      "from": [
+        "#421"
+      ],
+      "idea": "List approved projects whose permit may have lapsed because nothing was built in time.",
+      "goals": [
+        "R3"
+      ],
+      "status": "queued",
+      "priority": 2,
+      "target": "",
+      "reason": "The outcome of 143 projects is advanced. The federal plant files say which were built, and nothing says which approvals ran out.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "bill-project-links",
+      "from": [
+        "#872"
+      ],
+      "idea": "Link a state bill to the contested projects whose own records name it.",
+      "goals": [
+        "R3"
+      ],
+      "status": "queued",
+      "priority": 3,
+      "target": "",
+      "reason": "data/processed/state_bills.csv and contested_projects.csv are not linked.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "concern-trend",
+      "from": [
+        "#872"
+      ],
+      "idea": "Measure how precise the concern word lists are, then count concerns by year.",
+      "goals": [
+        "R1"
+      ],
+      "status": "queued",
+      "priority": 3,
+      "target": "",
+      "reason": "scripts/classify.py CONCERNS tags every project, and its precision has never been measured.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "score-stress-tests",
+      "from": [
+        "#785"
+      ],
+      "idea": "Test the county score the way a hostile reviewer would: whole states held out, state inputs alone against county inputs alone.",
+      "goals": [
+        "R4"
+      ],
+      "status": "queued",
+      "priority": 3,
+      "target": "",
+      "reason": "Takes its turn in the model program (docs/model_program.md).",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "agent-pause-and-problem-reports",
+      "from": [
+        "#828",
+        "#825",
+        "#923"
+      ],
+      "idea": "One switch that pauses a scheduled agent, and one place where an unattended run reports that something is broken.",
+      "goals": [
+        "R5"
+      ],
+      "status": "queued",
+      "priority": 3,
+      "target": "",
+      "reason": "The renewables routines do not check the switch. Their runbooks can point at data-centers' own scripts instead of copying them.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "site-surroundings",
+      "from": [
+        "#900",
+        "#919"
+      ],
+      "idea": "Count homes, schools and roads around each project's location.",
+      "goals": [
+        "R3"
+      ],
+      "status": "queued",
+      "priority": 3,
+      "target": "",
+      "reason": "No renewables measure of who lives near a contested project. Only projects with a location can use it.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "add-a-source-recipe",
+      "from": [
+        "#817"
+      ],
+      "idea": "A page and a starter command for adding an intake source.",
+      "goals": [
+        "R5"
+      ],
+      "status": "queued",
+      "priority": 3,
+      "target": "",
+      "reason": "config/sources.yaml and the extractor tests show the pattern, and no page explains it.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "code-layers",
+      "from": [
+        "#998"
+      ],
+      "idea": "Refuse an import that points from a lower layer of code to a higher one.",
+      "goals": [
+        "R5"
+      ],
+      "status": "queued",
+      "priority": 3,
+      "target": "",
+      "reason": "scripts/ is one flat folder with no such check.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "opposition-facebook-groups",
+      "from": [
+        "#916"
+      ],
+      "idea": "Find local opposition groups' Facebook pages by machine.",
+      "goals": [
+        "R1"
+      ],
+      "status": "needs_price",
+      "priority": 3,
+      "target": "",
+      "reason": "The portal's rules say nothing is collected from Facebook by a machine, and Price allowed it for data centers only. This repository is public.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "opposition-group-tiers",
+      "from": [
+        "#777"
+      ],
+      "idea": "Opposition groups with their county, their reach and their dates.",
+      "goals": [
+        "R1"
+      ],
+      "status": "ported",
+      "priority": 2,
+      "target": "scripts/opposition_groups.py",
+      "ported_in": "#277",
+      "reason": "Same group format and tier numbers as data-centers.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "trigger-backtest",
+      "from": [
+        "#770"
+      ],
+      "idea": "Test whether an event in a county came before a new rule more often than chance.",
+      "goals": [
+        "R4"
+      ],
+      "status": "ported",
+      "priority": 2,
+      "target": "scripts/trigger_backtest.py, docs/trigger_backtest.md",
+      "ported_in": "December 2026",
+      "reason": "Run on renewables records.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "crowd-size-counts",
+      "from": [
+        "#813"
+      ],
+      "idea": "Dated counts of people taking part, quoted from the record.",
+      "goals": [
+        "R1"
+      ],
+      "status": "ported",
+      "priority": 2,
+      "target": "scripts/opposition_intensity.py, docs/opposition_intensity.md",
+      "ported_in": "December 2026",
+      "reason": "Counts for the projects whose text states one.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "local-body-votes",
+      "from": [
+        "#839"
+      ],
+      "idea": "Recorded votes of local bodies.",
+      "goals": [
+        "R1"
+      ],
+      "status": "ported",
+      "priority": 2,
+      "target": "scripts/local_body_votes.py, docs/local_body_votes.md",
+      "ported_in": "#310",
+      "reason": "Votes only. Named officials' positions stay out of this public repository.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "session-calendars",
+      "from": [
+        "#849"
+      ],
+      "idea": "Mark a bill dead or alive from its state's session calendar.",
+      "goals": [
+        "R1"
+      ],
+      "status": "ported",
+      "priority": 2,
+      "target": "scripts/legislative_sessions.py, config/legislative_sessions.json",
+      "ported_in": "#309",
+      "reason": "Built for renewables bills with a shared core.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "blocked-share-by-year",
+      "from": [
+        "#858"
+      ],
+      "idea": "The blocked share of decided projects by decision year.",
+      "goals": [
+        "R3"
+      ],
+      "status": "ported",
+      "priority": 2,
+      "target": "scripts/opposition_effectiveness.py, docs/opposition_effectiveness.md",
+      "ported_in": "#321",
+      "reason": "By technology as well.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "swarm-harness",
+      "from": [
+        "#883",
+        "#890",
+        "#895"
+      ],
+      "idea": "Read a large source in many small checked jobs.",
+      "goals": [
+        "R5"
+      ],
+      "status": "ported",
+      "priority": 2,
+      "target": "scripts/swarm.py, scripts/lsage_coverage.py, scripts/localview_mentions.py",
+      "ported_in": "#328",
+      "reason": "The harness is a shared pinned file.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "moratorium-count",
+      "from": [
+        "#880"
+      ],
+      "idea": "Count each local government with a moratorium or ban once.",
+      "goals": [
+        "R1",
+        "R2"
+      ],
+      "status": "ported",
+      "priority": 1,
+      "target": "scripts/moratorium_census.py, docs/moratorium_census.md",
+      "ported_in": "#376",
+      "reason": "Built for renewables, with its own test.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "bill-tracker-page",
+      "from": [
+        "#994"
+      ],
+      "idea": "A staff page of state bills with plain summaries.",
+      "goals": [
+        "R1",
+        "R6"
+      ],
+      "status": "ported",
+      "priority": 2,
+      "target": "scripts/legislation_tracker.py, config/legislation_tracker.json",
+      "ported_in": "#398",
+      "reason": "Built for renewables, with its own test.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "client-outcome-wording",
+      "from": [
+        "#896",
+        "#897"
+      ],
+      "idea": "Client wording rules: reasons, medians, no '(confirmed)' label.",
+      "goals": [
+        "R6"
+      ],
+      "status": "ported",
+      "priority": 2,
+      "target": "config/county_report.json",
+      "ported_in": "#340",
+      "reason": "Built for renewables, with its own test.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "moratorium-terms",
+      "from": [
+        "#420",
+        "#969"
+      ],
+      "idea": "Where each moratorium stands, with its term and extensions.",
+      "goals": [
+        "R1"
+      ],
+      "status": "covered",
+      "priority": 1,
+      "target": "scripts/moratorium_terms.py, scripts/ended_restrictions.py",
+      "reason": "Same idea, built for renewables first.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "rule-numbers",
+      "from": [
+        "#971"
+      ],
+      "idea": "The numbers a local rule sets.",
+      "goals": [
+        "R1"
+      ],
+      "status": "covered",
+      "priority": 2,
+      "target": "scripts/siting_standards.py, data/processed/siting_standards.csv",
+      "reason": "From NREL's ordinance database, with far more rows.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "model-test-battery",
+      "from": [
+        "#892"
+      ],
+      "idea": "A weekly run of the same model tests.",
+      "goals": [
+        "R4"
+      ],
+      "status": "covered",
+      "priority": 2,
+      "target": "scripts/headwind_search.py, scripts/headwind_screen.py, scripts/headwind_compare.py",
+      "reason": "The weekly Headwind tests.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "forward-forecast",
+      "from": [
+        "#942",
+        "#953",
+        "#954",
+        "#1007",
+        "#1024"
+      ],
+      "idea": "The chance of a new restriction in the next 12 months, with a range.",
+      "goals": [
+        "R4"
+      ],
+      "status": "covered",
+      "priority": 2,
+      "target": "scripts/headwind_forward.py",
+      "reason": "The forward target was tested on renewables records in pull request 360 and not promoted. The model program decides when to try the monthly design.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "developer-strategies",
+      "from": [
+        "#854",
+        "#908"
+      ],
+      "idea": "What developers did about opposition, and what happened next.",
+      "goals": [
+        "R3"
+      ],
+      "status": "covered",
+      "priority": 2,
+      "target": "scripts/campaign_strategies.py, docs/campaign_strategies.md",
+      "reason": "The renewables pilot. Record text is too thin for more until sources are read.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "source-independence",
+      "from": [
+        "#852"
+      ],
+      "idea": "Which records rest on a tracker alone.",
+      "goals": [
+        "R1"
+      ],
+      "status": "covered",
+      "priority": 2,
+      "target": "config/source_registry.csv",
+      "reason": "data-centers measures this repository from its pinned copy.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "project-twins",
+      "from": [
+        "#973"
+      ],
+      "idea": "Find projects listed twice.",
+      "goals": [
+        "R3"
+      ],
+      "status": "not_ported",
+      "priority": 3,
+      "target": "",
+      "reason": "Tried on 2026-12-27: names that contain each other inside one county give 5 pairs among 599 projects, and one is a real repeat (Davison County wind, SD). A tool would cost more than fixing the pair.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "land-use-appeals",
+      "from": [
+        "#791"
+      ],
+      "idea": "State court appeals of land-use decisions as a measure of local opposition.",
+      "goals": [
+        "R4"
+      ],
+      "status": "not_ported",
+      "priority": 3,
+      "target": "",
+      "reason": "The registered data-centers test found no gain.",
+      "decided_on": "2026-12-27"
+    },
+    {
+      "id": "cheaper-checks",
+      "from": [
+        "#943",
+        "#989"
+      ],
+      "idea": "Run fewer checks on each pull request.",
+      "goals": [
+        "R5"
+      ],
+      "status": "not_ported",
+      "priority": 3,
+      "target": "",
+      "reason": "It saves paid minutes. This repository is public, so its minutes are free.",
+      "decided_on": "2026-12-27"
+    }
+  ]
+}
