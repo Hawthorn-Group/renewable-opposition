@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-27",
  "note": "Every number counts rows another module wrote; check it against the file named in the key.",
  "headline": {
   "restriction_instruments": 3106,
@@ -71,14 +71,14 @@
   "outcomes": {
    "rows": 302,
    "by_tier": {
+    "pending": 178,
     "blocked_unverified": 81,
     "advanced_unverified": 21,
-    "needs_review": 22,
-    "pending": 178
+    "needs_review": 22
    },
    "overdue": 118,
    "with_decision_language": 8,
-   "with_located_url": 0
+   "with_located_url": 2
   },
   "restrictions": {
    "rows": 2881,
@@ -208,7 +208,7 @@
   "case_candidates_promoted": 40
  },
  "history": {
-  "snapshot_rows": 289,
+  "snapshot_rows": 290,
   "snapshot_files": 5,
   "headline_history_rows": 36,
   "headline_first_change": "2026-09-29",

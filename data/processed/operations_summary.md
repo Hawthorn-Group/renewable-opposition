@@ -1,6 +1,6 @@
 # Operations summary
 
-Generated 2026-12-25 by `scripts/operations_summary.py`. Every number counts rows another module wrote; check it against the file named in the key.
+Generated 2026-12-27 by `scripts/operations_summary.py`. Every number counts rows another module wrote; check it against the file named in the key.
 
 ## Published
 
@@ -16,7 +16,7 @@ Decided projects (events older than 90 days): 369, of which 227 blocked; confirm
 
 | Worklist | Rows | Notes |
 |---|---:|---|
-| outcome_worklist.csv | 302 | 118 overdue, 8 with decision language in their text, 0 with a located source |
+| outcome_worklist.csv | 302 | 118 overdue, 8 with decision language in their text, 2 with a located source |
 | restriction_worklist.csv | 2881 | 34 lapsed, 226 sole severe in a county, 5 with a located source |
 | negative_check_worklist.csv | 25 | 25 no check on record |
 | adjacency_worklist.csv | 245 | neighbours of blocked projects not yet examined |
@@ -78,4 +78,4 @@ Last error by source: gdelt_renewable_news (2026-12-22: 429 Client Error: Too Ma
 
 ## History and archive
 
-289 snapshot rows over 5 published files; 36 headline changes recorded (2026-09-29 to 2026-12-25). Sources: 114, of which 62 have an Internet Archive snapshot.
+290 snapshot rows over 5 published files; 36 headline changes recorded (2026-09-29 to 2026-12-25). Sources: 114, of which 62 have an Internet Archive snapshot.
