@@ -337,23 +337,36 @@ _SPACING = re.compile(r"^\W*(?:\w+\W+){0,3}?(?:(?:from|to|of)\s+(?:another|(?:an
                       + _FACILITY + r"(?!\s+(?:and|or|to)\b))")
 
 
-def _spacing(t: str, end: int) -> bool:
+# A distance kept only from water (half a mile from rivers or reservoirs) is not
+# the setback from neighbors that the severity rule is written for. The whole
+# clause, up to the next number, must name nothing else, so "from rivers and
+# property lines" still counts.
+_WATER = r"(?:[\w-]+\s+){0,2}?(?:rivers?|reservoirs?|lakes?|streams?|creeks?|ponds?|wetlands?|shorelines?)"
+_WATER_ONLY = re.compile(r"\W*(?:away\s+)?from\s+" + _WATER + r"(?:(?:\s*,)?\s*(?:(?:and|or)\s+)?" + _WATER
+                         + r")*(?:\s*,)?(?:\s+(?:and|or))?\s*")
+
+
+def _not_a_neighbor_setback(t: str, end: int) -> bool:
+    """The distance ending at ``end`` is not a setback from a neighbor."""
+    if _WATER_ONLY.fullmatch(re.split(r"[.;\d]", t[end:end + 160])[0]):
+        return True
     return bool(_SPACING.search(t[end:end + 80].split(";")[0]))
 
 
 def setback_feet(text: str) -> float:
     """Largest distance stated in feet or miles, in feet (0 if none); a
-    spacing between facilities of one kind is not a setback (_SPACING)."""
+    spacing between facilities of one kind (_SPACING) or a distance kept only
+    from water (_WATER_ONLY) is not counted."""
     t = text.lower()
     best = 0.0
     for m in re.finditer(_NUM + r"[\s-]*(?:feet|foot|ft\b)", t):
-        if not _spacing(t, m.end()):
+        if not _not_a_neighbor_setback(t, m.end()):
             best = max(best, float(m.group(1).replace(",", "")))
     for m in re.finditer(_NUM + r"[\s-]*miles?\b", t):
-        if not _spacing(t, m.end()):
+        if not _not_a_neighbor_setback(t, m.end()):
             best = max(best, float(m.group(1).replace(",", "")) * 5280)
     for m in re.finditer(r"\b(one-half|half|one|two|three|four|five)[\s-]+(?:a\s+)?miles?\b", t):
-        if not _spacing(t, m.end()):
+        if not _not_a_neighbor_setback(t, m.end()):
             best = max(best, _WORD_NUM[m.group(1)] * 5280)
     return best
 

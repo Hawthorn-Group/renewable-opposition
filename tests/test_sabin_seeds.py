@@ -30,6 +30,19 @@ def test_a_spacing_between_facilities_is_not_a_setback():
     assert b.setback_feet("1,200 feet between turbines") == 0
 
 
+def test_a_distance_kept_only_from_water_is_not_a_setback_from_neighbors():
+    # Miami County, IN (REC-0100): the half mile is from rivers and reservoirs.
+    text = ("setbacks to 2,000 feet from property lines and roadways. Under the 2021 version of the ordinance, "
+            "wind turbines must be set back 0.5 miles from rivers or reservoirs.")
+    assert b.setback_feet(text) == 2000
+    assert b.restriction_severity({"setback"}, "wind", "active", text)[0] == 2
+    assert b.setback_feet("1,000 feet from lakes, streams, and wetlands; 300 feet from homes") == 300
+    assert b.setback_feet("1,000 feet from lakes and 500 feet from homes") == 500
+    # A clause that also names a neighbor still counts.
+    assert b.setback_feet("1,000 feet from rivers and property lines") == 1000
+    assert b.setback_feet("1,000 feet from lake homes") == 1000
+
+
 def test_height_multiplier():
     assert b.height_multiplier("the greater of 1 mile or 10 times turbine height") == 10
     assert b.height_multiplier("1.5x the total height") == 1.5
