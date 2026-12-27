@@ -104,9 +104,10 @@ def test_the_roster_documents_every_agent_and_nothing_else():
 def test_commands_and_docs_name_only_agents_that_exist():
     """A command or doc that starts `some-reader` must find it in .claude/agents/."""
     names = set(agents())
-    role = re.compile(r"`([a-z]+(?:-[a-z]+)*-(?:reader|reviewer|editor|researcher|triager|examiner|auditor|analyst|checker|integrator|drafter|clerk))`")
+    role = re.compile(r"`([a-z]+(?:-[a-z]+)*-(?:reader|reviewer|editor|researcher|triager|examiner|auditor|analyst|checker|integrator|drafter|clerk|scanner|translator))`")
     used = set()
-    for path in [*COMMANDS.glob("*.md"), ROSTER, ROOT / "docs" / "VERIFICATION_ROUTINE.md", ROOT / "README.md"]:
+    for path in [*COMMANDS.glob("*.md"), ROSTER, ROOT / "docs" / "VERIFICATION_ROUTINE.md",
+                 ROOT / "docs" / "DATA_CENTER_PORTS.md", ROOT / "README.md"]:
         for name in role.findall(path.read_text(encoding="utf-8")):
             assert name in names, f"{path.name} names {name}, which is not in .claude/agents/"
             used.add(name)

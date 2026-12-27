@@ -12,6 +12,9 @@ outside them: it reads only published data and writes pattern briefs. One
 more agent (`renewables-integrator`) builds tools, not records. The scouts
 shared with the data center platform find an open-source tool or open
 dataset, Price approves it, and the agent builds it (`docs/SCOUT_BUILDS.md`).
+Three more bring over what changes in the data center platform itself: one
+finds a change, one restates it for renewables, and one builds it
+(`docs/DATA_CENTER_PORTS.md`).
 
 - **Research extraction.** A reader finds the document behind one item and
   reports what it says, field by field, in a packet. Readers write nothing in
@@ -51,6 +54,9 @@ dataset, Price approves it, and the agent builds it (`docs/SCOUT_BUILDS.md`).
 | `county-analyst` | `copy` | analysis | a scope: states, a region or the nation | a pattern brief under `deliverables/state_briefs/`, every number traced to `data/processed/` |
 | `qc-auditor` | `qc` | quality control | a committed branch | a report: PASS, PASS WITH WARNINGS or FAIL, with every finding |
 | `renewables-integrator` | `build` | building | one tool or paper method that data-centers tested or queued, with its registry entry | the tool built by this repository's own path, its row in `config/adopted_tools.json`, and the workflow that proves it live |
+| `dc-change-scanner` | `reader` | building | the data-centers checkout | a scan packet: what merged there since the last scan that renewables could use, each checked against this repository, with a goal and a priority |
+| `dc-change-translator` | `reader` | building | one queued item from `config/data_center_ports.json` | a build brief: what each data center rule becomes for solar, wind and battery storage, tried on this repository's own records |
+| `dc-change-integrator` | `build` | building | one item and its brief | the change built by this repository's own path, with tests, and the item marked ported |
 
 `tests/test_agents.py` checks this table against `.claude/agents/`, and each
 agent's tools against its lane.
