@@ -34,5 +34,7 @@
     "counties": "two-list estimate (Chapman) of the counties with a rule, from the audit's list and the record's"
   },
   "record_frozen": "data/review/detection_audit_record.csv holds the record's rows for the sampled counties as they stood on the registered date, so rules added later, by this audit or a county sweep, never count as found on the record's own.",
-  "amendments": []
+  "amendments": [
+    "2026-12-27, before any comparison with the record: the report also gives the share of places held (one government and one family of rule, counted once), because one town can renew a moratorium many times and each renewal is a rule. The primary measure is unchanged."
+  ]
 }

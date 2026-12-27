@@ -119,6 +119,13 @@ def test_the_share_is_weighted_by_band_and_counts_only_confirmed_rules():
     assert m["missed_ids"] == ["b"] and m["missed"]["counties_with_nothing_on_record"] == 1
 
 
+def test_a_renewed_moratorium_is_one_place():
+    found = [finding(restriction_type="moratorium", enacted_on=d) for d in ("2023-01-05", "2024-06-01", "2025-06-01")]
+    m = da.analyze(sample(), log(), found, [rule(restriction_type="moratorium", enacted="2023-01-05")], CFG)
+    assert (m["share_held"]["rules"], m["share_held"]["held"]) == (3, 1)
+    assert (m["places"]["rules"], m["places"]["held"]) == (1, 1)
+
+
 def test_a_county_that_could_not_be_searched_is_left_out():
     m = da.analyze(sample(), log(c1="undeterminable"), [finding()], [rule()], CFG)
     assert m["counties_searched"] == 3 and m["share_held"]["rules"] == 0

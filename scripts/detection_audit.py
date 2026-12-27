@@ -380,6 +380,10 @@ def analyze(sample: list[dict], log: list[dict], findings: list[dict], record: l
         counted.append(row)
         for t in technology_tokens(f["technology"]):
             by_tech[t].append({"held": t in held})
+    places: dict[tuple, bool] = {}
+    for r in counted:
+        k = (r["county_fips"], government_key(r["state"], r["government_level"], r["government"]), r["family"])
+        places[k] = places.get(k, False) or r["held"]
     rules: dict[str, list[dict]] = {}
     for r in counted:
         rules.setdefault(r["county_fips"], []).append(r)
@@ -396,6 +400,7 @@ def analyze(sample: list[dict], log: list[dict], findings: list[dict], record: l
         "confirmed_out_of_period": sum(f["review"] == "confirmed" and not in_scope(f, cfg) for f in findings),
         "share_held": {**share(counted), "weighted": round(w, 4) if w is not None else None,
                        "weighted_interval_90": interval(rules, by_band, sizes, cfg["seed"])},
+        "places": share([{"held": h} for h in places.values()]),
         "by_band": {b: {"band_size": sizes[b], "counties_searched": len(c),
                         "population": [min(int(r["population"]) for r in sample if int(r["band"]) == b),
                                        max(int(r["population"]) for r in sample if int(r["band"]) == b)],
@@ -439,6 +444,9 @@ def report(m: dict) -> str:
         f"reader confirmed {s['rules']} local rules on solar, wind or battery storage that count for the period. The "
         f"record held {s['held']} of them. Weighted to all counties, it held {pct(s['weighted'])} "
         f"(90% interval {span(s['weighted_interval_90'])}).", "",
+        f"One town can renew a moratorium several times, and each renewal is a rule. Counted once for each government and "
+        f"family of rule, the record held {m['places']['held']} of {m['places']['rules']} "
+        f"({pct(m['places']['share'])}, 90% interval {span(m['places']['interval_90'])}).", "",
         "## By county size", "",
         "| Population of the counties drawn | Counties searched | Rules found | Held by the record | Share held (90% interval) | "
         "Counties with a rule, audit | Counties with a rule, record |", "|---|---:|---:|---:|---|---:|---:|"]
