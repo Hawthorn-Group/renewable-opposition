@@ -13,7 +13,7 @@ ROSTER = ROOT / "docs" / "AGENTS.md"
 COMMANDS = ROOT / ".claude" / "commands"
 SETTINGS = ROOT / ".claude" / "settings.json"
 HOOK = 'python3 "$CLAUDE_PROJECT_DIR/.claude/hooks/agent_lane.py"'
-LANES = {"reader", "blind", "editor", "copy", "qc", "build"}
+LANES = {"reader", "blind", "sealed", "editor", "copy", "qc", "build"}
 WEB = {"WebFetch", "WebSearch"}
 EDIT = {"Edit", "MultiEdit", "NotebookEdit"}
 MATCHED = {"Bash", "Edit", "MultiEdit", "Write", "NotebookEdit", "Read", "Grep", "Glob"}
@@ -22,6 +22,7 @@ MATCHED = {"Bash", "Edit", "MultiEdit", "Write", "NotebookEdit", "Read", "Grep",
 ALLOWED = {
     "reader": {"Read", "Grep", "Glob", "Bash", "WebFetch", "WebSearch", "Write"},
     "blind": {"Read", "Grep", "Glob", "Bash", "WebFetch", "WebSearch", "Write"},
+    "sealed": {"Read", "Grep", "Glob", "Bash", "WebFetch", "WebSearch", "Write"},
     "editor": {"Read", "Grep", "Glob", "Bash", "Edit", "Write"},
     "copy": {"Read", "Grep", "Glob", "Bash", "Edit", "Write"},
     "qc": {"Read", "Grep", "Glob", "Bash", "WebFetch", "Write"},
@@ -71,7 +72,7 @@ def test_each_agent_is_well_formed_and_in_its_lane(name):
     lane = lane_of(meta)
     assert tools <= ALLOWED[lane], f"{name} ({lane}) holds {sorted(tools - ALLOWED[lane])}"
     assert "Agent" not in tools and "Workflow" not in tools
-    if lane in ("reader", "blind", "qc"):
+    if lane in ("reader", "blind", "sealed", "qc"):
         assert not tools & EDIT, "readers, reviewers and the auditor edit nothing"
     if lane in ("editor", "copy"):
         assert not tools & WEB, "editors add no fact a reader did not see"

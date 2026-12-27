@@ -147,7 +147,7 @@ apply` writes a session only where your dates and rule match the draft's.
 
 ## Mode 2: claim check
 
-Queues `queue_row`, `negative_check` and `brief`: the card holds the drafted row's
+Queues `queue_row`, `negative_check`, `brief` and `detection_audit`: the card holds the drafted row's
 claimed values (`claim`) and its sources, without the drafter's notes.
 
 - `queue_row`: open the source and check every claimed value
@@ -176,6 +176,23 @@ claimed values (`claim`) and its sources, without the drafter's notes.
   `{where, supported, problem}`, and `verdict` `confirmed` only when every
   item is supported. Leaving out a fact is not a fault unless the headline
   omits the strongest rule in force; say so as a problem on headline 1.
+
+- `detection_audit` (a card from `python scripts/detection_audit.py cards`; a
+  list of rules an audit found, with their sources): for each claim open
+  `source_url` and check that this government adopted it, that it limits
+  commercial or utility-scale solar, wind or battery storage as
+  `.claude/agents/detection-auditor.md`, "What counts", says, and that each
+  value and the quote match. Here you do correct: put a wrong value under
+  `corrections`, blank when the source gives none. `rejected` means it is not
+  such a rule or was never adopted, or repeats another claim on the card;
+  `unverifiable` means you could not read a source for it. A source other than
+  the one cited will do when that one no longer opens; name it in `note`. Do not
+  look the rule up in `data/processed/`. Write
+  `{"packet": "audit_review", "agent": "", "date": "", "verdicts":
+  [{"finding_id": "", "verdict": "confirmed | rejected | unverifiable",
+  "corrections": {}, "note": "<what the source shows>"}]}` and run
+  `python3 scripts/detection_audit.py check <packet>` instead of the packet
+  and command below.
 
 Give `verdict` `confirmed` (every claim holds), `contradicts` (name each field,
 the claimed value and what the document says) or `unverifiable` (the document

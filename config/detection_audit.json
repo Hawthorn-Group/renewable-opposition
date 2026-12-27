@@ -1,0 +1,40 @@
+{
+  "_comment": [
+    "Pre-registration for the detection audit (scripts/detection_audit.py, docs/detection_audit.md): how many local solar, wind and storage rules the record misses, measured on a random sample of counties.",
+    "The renewables counterpart of data-centers restriction_detection_audit.py (pull requests 963 and 970 there). The random sample, the population bands, the fixed search, the second reading and the two-list estimate are carried over. What changed is in docs/detection_audit.md.",
+    "Committed before any county was searched. A change after that is a dated line in amendments with its reason, never an edit in place. The sample is never redrawn."
+  ],
+  "registered": "2026-12-27",
+  "asked_by": "Price, 2026-12-27: 'keep agents working across all fronts'. Ledger item restriction-detection-audit in config/data_center_ports.json.",
+  "question": "Of the local rules a fixed, independent search finds in randomly drawn counties, what share does the record already hold, and is the share lower in small counties?",
+  "frame": "every county in data/reference/county_covariates.csv (the 50 states and D.C.)",
+  "seed": 20261227,
+  "bands": 5,
+  "per_band": 40,
+  "stage_one_per_band": 20,
+  "stage_rule": "The order interleaves the bands, so any prefix is balanced. Stage one is the first 100 counties. Later stages continue down the same order.",
+  "named_governments": 4,
+  "named_governments_rule": "Besides the county, up to this many governments drawn at random from the county's active cities, towns, villages, boroughs and zoning townships. They get their own searches, so a rural township is as likely to be searched as a city.",
+  "township_zoning_states": ["CT", "MA", "ME", "MI", "MN", "ND", "NH", "NJ", "NY", "OH", "PA", "RI", "SD", "VT", "WI"],
+  "period": {
+    "enacted_from": "2023-01-01",
+    "enacted_to": "2026-06-30",
+    "rule": "A rule counts when it was in force on enacted_to, whatever its age, or was enacted inside the window and has since ended. A rule enacted later is logged and left out, because the record has not had time to find it. A rule in force with no date on its face counts as undated."
+  },
+  "match_days": 90,
+  "match_rule": "A found rule is held when the record has a rule by the same government for at least one of the same technologies and of the same family: a pause or ban, or a siting limit. Two dated pauses also have to be within match_days, or the found date has to fall inside the recorded term. Dates do not decide a siting limit, because most recorded ones carry no date and codes are amended.",
+  "families": {
+    "pause_or_ban": ["moratorium", "ban", "ban_or_moratorium"],
+    "siting_limit": ["setback", "height_limit", "size_cap", "noise_limit", "zoning_restriction", "siting_standard", "other"]
+  },
+  "measures": {
+    "share_held": "primary: weighted share of confirmed rules the record holds, each county weighted by its band's size over the counties searched there, with a 90% interval from resampling counties within bands",
+    "by_band": "the same by population band, unweighted, with a Wilson 90% interval",
+    "by_group": "by family, by county or municipal government, by technology, and by whether the rule is dated inside the window",
+    "counties": "two-list estimate (Chapman) of the counties with a rule, from the audit's list and the record's"
+  },
+  "record_frozen": "data/review/detection_audit_record.csv holds the record's rows for the sampled counties as they stood on the registered date, so rules added later, by this audit or a county sweep, never count as found on the record's own.",
+  "amendments": [
+    "2026-12-27, before any comparison with the record: the report also gives the share of places held (one government and one family of rule, counted once), because one town can renew a moratorium many times and each renewal is a rule. The primary measure is unchanged."
+  ]
+}

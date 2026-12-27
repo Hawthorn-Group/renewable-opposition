@@ -42,6 +42,7 @@ finds a change, one restates it for renewables, and one builds it
 | `state-law-reader` | `reader` | extraction | LegiScan state bill leads | a draft packet: on topic, enacted or not, and for an enacted bill the state siting law row drafted from the statute |
 | `legislative-clerk` | `reader` | extraction | a state's session card (`legislative_sessions.py card`) | a draft packet: the state's session calendar (convened, sine die, the carryover rule and the day unpassed bills die), each date quoted from the legislature's record; also answers procedure questions |
 | `county-examiner` | `reader` | extraction | a county | a draft packet: governments covered, sources searched, restrictions read or a negative check |
+| `detection-auditor` | `sealed` | quality control | a batch of randomly drawn counties (`detection_audit.py batch`) | an audit packet: every local rule one fixed search found in each county, read at its source, without seeing what the record holds (`docs/detection_audit.md`) |
 | `client-view-reviewer` | `reader` | quality control | a county FIPS code | a findings packet: each reader question (`config/reader_questions.json`) the county's renewables profile leaves open, with its route (a status or restriction card, or an issue) and the exact fix |
 | `development-reader` | `reader` | extraction | a development card (`development_scout.py card`) | a draft packet: what a candidate the development scout found is (a new development, a known plant or queue request, or not a development), with its technology, stage, name and county |
 | `project-reader` | `reader` | extraction | a project discovery card (`project_discovery.py card`) | a draft packet: whether a project an open dataset names was contested and is new to the record, read in the acting body's own record or local news, with the fields a contested-project row needs |
@@ -80,7 +81,8 @@ and `data/review/` unopposed.
 | Lane | Reads | Writes | Runs |
 |---|---|---|---|
 | `reader` | the repository and the web | its packet under `.packets/`, or outside the repository | scripts that write nothing (`review_packets.py`, `review_lint.py`, `verification_batch.py`, `examination_batch.py`); git to look |
-| `blind` | the web, the published data, code and docs; never `data/review/`, a `*.draft.json` or a `drafts/` folder | its own `*.review.json` | `review_packets.py check` only; no git; searches name a path the hook checks (never the repository root or `data/`); no `xargs` |
+| `blind` | the web, the published data, code and docs; never `data/review/`, a `*.draft.json` or a `drafts/` folder | its own `*.review.json` | the `check` step of a packet script; no git; searches name a path the hook checks (never the repository root or `data/`); no `xargs` |
+| `sealed` | the web, and in the repository only its own instructions, `docs/COUNTY_CHECK.md` and packets | its audit packet | `detection_audit.py check` only; no git; no search of the repository |
 | `editor` | the repository; no web tools | the hand-kept review files, packets | the same scripts as a reader, `promote_reviewed.py --dry-run`; git to look |
 | `copy` | the repository; no web tools | hand-written markdown (README, docs/, deliverables/); never a generated doc | `precommit_gates.py emdash`, Vale; git to look |
 | `qc` | everything | its report under `.packets/` | any check, on a clean checkout of the committed branch; git to look, and `git restore` for what a check regenerated |

@@ -1,0 +1,201 @@
+order,county_fips,state,county,population,band,band_size,named_governments
+1,19135,IA,Monroe,7513,1,628,Albia city; Lovilia city; Melrose city
+2,19171,IA,Tama,16868,2,629,Gladbrook city; Lincoln city; Chelsea city; Tama city
+3,29007,MO,Audrain,24548,3,629,Vandiver village; Farber city; Rush Hill village; Vandalia city
+4,04001,AZ,Apache,65341,4,629,Springerville town; Eagar town; St. Johns city
+5,47119,TN,Maury,107791,5,629,Columbia city; Mount Pleasant city; Spring Hill city
+6,13125,GA,Glascock,2932,1,628,Gibson city; Mitchell town; Edge Hill city
+7,48379,TX,Rains,12775,2,629,East Tawakoni city; Emory city; Point city
+8,18027,IN,Daviess,33658,3,629,Plainville town; Washington city; Alfordsville town; Montgomery town
+9,36105,NY,Sullivan,79721,4,629,Wurtsboro village; Liberty village; Liberty town; Bloomingburg village
+10,42011,PA,Berks,433015,5,629,Bally borough; Bernville borough; Douglass township; Wernersville borough
+11,51181,VA,Surry,6549,1,628,Surry town; Claremont town; Dendron town
+12,55041,WI,Forest,9369,2,629,Ross town; Crandon town; Argonne town; Laona town
+13,37165,NC,Scotland,33590,3,629,Wagram town; Gibson town; Laurinburg city
+14,13175,GA,Laurens,49798,4,629,Rentz city; Montrose town; East Dublin city; Dudley city
+15,49011,UT,Davis,370924,5,629,West Point city; Fruit Heights city; Woods Cross city; Sunset city
+16,37075,NC,Graham,8072,1,628,Fontana Dam town; Robbinsville town; Lake Santeetlah town
+17,46127,SD,Union,17081,2,629,Big Springs township; Civil Bend township; Alcester city; Jefferson township
+18,28123,MS,Scott,27718,3,629,Sebastopol town; Morton city; Forest city
+19,37031,NC,Carteret,69148,4,629,Indian Beach town; Peletier town; Morehead City town; Newport town
+20,55101,WI,Racine,197532,5,629,Mount Pleasant village; Dover town; Union Grove village; Rochester village
+21,19053,IA,Decatur,7759,1,628,Van Wert city; Lamoni city; Le Roy city; Leon city
+22,28103,MS,Noxubee,10025,2,629,Shuqualak town; Macon city; Brooksville town
+23,18075,IN,Jay,20229,3,629,Redkey town; Salamonia town; Bryant town; Pennville town
+24,35005,NM,Chaves,64217,4,629,Lake Arthur town; Hagerman town; Dexter town; Roswell city
+25,13121,GA,Fulton,1076561,5,629,South Fulton city; Hapeville city; Atlanta city; Alpharetta city
+26,27081,MN,Lincoln,5603,1,628,Hope township; Drammen township; Hendricks township; Lake Stay township
+27,48315,TX,Marion,9737,2,629,Jefferson city; Uncertain city
+28,47109,TN,McNairy,25970,3,629,Ramer city; Adamsville town; Milledgeville town; Selmer town
+29,39007,OH,Ashtabula,97167,4,629,Jefferson township; Plymouth township; Ashtabula township; Andover township
+30,12017,FL,Citrus,162472,5,629,Inverness city; Crystal River city
+31,30075,MT,Powder River,1815,1,628,Broadus town
+32,13155,GA,Irwin,9285,2,629,Ocilla city
+33,16051,ID,Jefferson,33154,3,629,Rigby city; Roberts city; Menan city; Ririe city
+34,47107,TN,McMinn,54884,4,629,Calhoun town; Niota city; Etowah city; Athens city
+35,22017,LA,Caddo,230004,5,629,Greenwood town; Rodessa village; Vivian town; Mooringsport town
+36,40029,OK,Coal,5320,1,628,Lehigh city; Phillips town; Centrahoma city; Coalgate city
+37,48313,TX,Madison,13648,2,629,Midway city; Madisonville city
+38,27057,MN,Hubbard,21831,3,629,Henrietta township; Fern township; Lake Alice township; Hart Lake township
+39,21195,KY,Pike,56727,4,629,Coal Run Village city; Elkhorn City city; Pikeville city
+40,29510,MO,St. Louis,288512,5,629,St. Louis city
+41,29125,MO,Maries,8450,1,628,Belle city; Vienna city
+42,19141,IA,O'Brien,14126,2,629,Primghar city; Archer city; Paullina city; Hartley city
+43,54067,WV,Nicholas,24277,3,629,Richwood city; Summersville city
+44,21199,KY,Pulaski,65897,4,629,Burnside city; Eubank city; Science Hill city; Ferguson city
+45,12127,FL,Volusia,579622,5,629,Daytona Beach city; New Smyrna Beach city; Daytona Beach Shores city; Lake Helen city
+46,16037,ID,Custer,4470,1,628,Challis city; Mackay city; Stanley city; Clayton city
+47,05047,AR,Franklin,17326,2,629,Wiederkehr Village city; Ozark city; Branch city; Altus city
+48,13311,GA,White,28810,3,629,Helen city; Cleveland city
+49,13157,GA,Jackson,84757,4,629,Pendergrass town; Arcade city; Jefferson city; Commerce city
+50,34003,NJ,Bergen,962316,5,629,Tenafly borough; Glen Rock borough; Upper Saddle River borough; Carlstadt borough
+51,28063,MS,Jefferson,7068,1,628,Fayette city
+52,48059,TX,Callahan,14241,2,629,Clyde city; Baird city; Cross Plains town; Putnam town
+53,22003,LA,Allen,22477,3,629,Elizabeth village; Oberlin town; Reeves village; Kinder town
+54,39143,OH,Sandusky,58778,4,629,Clyde city; Helena village; Riley township; Green Creek township
+55,17097,IL,Lake,714223,5,629,Vernon Hills village; Lindenhurst village; North Chicago city; Gurnee village
+56,31061,NE,Franklin,2846,1,628,Naponee village; Bloomington village; Upland village; Riverton village
+57,19069,IA,Franklin,9956,2,629,Geneva city; Hansell city; Coulter city; Alexander city
+58,21231,KY,Wayne,19602,3,629,Monticello city
+59,42127,PA,Wayne,51262,4,629,Berlin township; Salem township; Oregon township; Waymart borough
+60,53061,WA,Snohomish,844430,5,629,Darrington town; Marysville city; Snohomish city; Brier city
+61,38083,ND,Sheridan,1303,1,628,Berlin township; Rosenfield township; Highland township; Prophets township
+62,06051,CA,Mono,13148,2,629,Mammoth Lakes town
+63,13227,GA,Pickens,34951,3,629,Jasper city; Talking Rock town
+64,53071,WA,Walla Walla,62161,4,629,College Place city; Waitsburg city; Walla Walla city; Prescott city
+65,17143,IL,Peoria,179645,5,629,Elmwood city; Peoria city; Peoria Heights village; Mapleton village
+66,27155,MN,Traverse,3243,1,628,Browns Valley city; Wheaton city; Walls township; Dumont city
+67,21229,KY,Washington,12140,2,629,Willisburg city; Springfield city; Mackville city
+68,42131,PA,Wyoming,25967,3,629,Noxen township; Monroe township; North Branch township; Laceyville borough
+69,51069,VA,Frederick,95008,4,629,Middletown town; Stephens City town
+70,17111,IL,McHenry,312591,5,629,McHenry city; Oakwood Hills village; Cary village; Holiday Hills village
+71,48327,TX,Menard,1955,1,628,Menard city
+72,21161,KY,Mason,16956,2,629,Aberdeen village; Dover city; Sardis city; Maysville city
+73,18175,IN,Washington,28212,3,629,Little York town; Salem city; Livonia town; Campbellsburg town
+74,08043,CO,Fremont,49634,4,629,Williamsburg town; Rockvale town; Brookside town; Coal Creek town
+75,36047,NY,Kings,2631580,5,629,New York city
+76,38041,ND,Hettinger,2432,1,628,Regent city; Mott township; Merrill township; Madison township
+77,31145,NE,Red Willow,10557,2,629,McCook city; Danbury village; Bartley village; Lebanon village
+78,13055,GA,Chattooga,25036,3,629,Summerville city; Trion town; Menlo city; Lyerly town
+79,55109,WI,St. Croix,96033,4,629,Wilson village; Springfield town; Somerset town; North Hudson village
+80,04013,AZ,Maricopa,4559748,5,629,Gilbert town; Scottsdale city; Mesa city; Queen Creek town
+81,17175,IL,Stark,5308,1,628,La Fayette village; Bradford village; Toulon city; Wyoming city
+82,30023,MT,Deer Lodge,9597,2,629,Anaconda-Deer Lodge County
+83,37017,NC,Bladen,29566,3,629,Bladenboro town; Tar Heel town; White Lake town; East Arcadia town
+84,01009,AL,Blount,59518,4,629,Cleveland town; Locust Fork town; Susan Moore town; County Line town
+85,29165,MO,Platte,110371,5,629,Ferrelview village; Northmoor city; Houston Lake city; Edgerton city
+86,29211,MO,Sullivan,5857,1,628,Humphreys village; Green City city; Pollock village; Harris town
+87,17187,IL,Warren,16447,2,629,Alexis village; Roseville village; Little York village; Kirkwood village
+88,31141,NE,Platte,34716,3,629,Monroe village; Tarnov village; Creston village; Duncan village
+89,36043,NY,Herkimer,59757,4,629,Litchfield town; Frankfort village; Little Falls city; German Flatts town
+90,47011,TN,Bradley,111065,5,629,Charleston city; Cleveland city
+91,21105,KY,Hickman,4439,1,628,Clinton city; Columbus city
+92,29039,MO,Cedar,14615,2,629,Umber View Heights village; Stockton city; El Dorado Springs city; Jerico Springs village
+93,12123,FL,Taylor,21503,3,629,Perry city
+94,42097,PA,Northumberland,90560,4,629,Snydertown borough; Riverside borough; Little Mahanoy township; Jackson township
+95,37049,NC,Craven,102612,5,629,Trent Woods town; Havelock city; Dover town; Bridgeton town
+96,40043,OK,Dewey,4360,1,628,Vici town; Leedey town; Taloga town; Seiling city
+97,45061,SC,Lee,16166,2,629,Bishopville city; Lynchburg town; Mayesville town
+98,51105,VA,Lee,21900,3,629,Pennington Gap town; Jonesville town
+99,29109,MO,Lawrence,38593,4,629,Pierce City city; Hoberg village; Halltown village; Aurora city
+100,02020,AK,Anchorage,288976,5,629,Anchorage municipality
+101,31125,NE,Nance,3324,1,628,Genoa city; Fullerton city; Belgrade village
+102,21203,KY,Rockcastle,16163,2,629,Brodhead city; Livingston city; Mount Vernon city
+103,48419,TX,Shelby,24155,3,629,Huxley city; Joaquin city; Timpson city; Tenaha town
+104,54011,WV,Cabell,92739,4,629,Barboursville village; Huntington city; Milton town
+105,48423,TX,Smith,241740,5,629,Whitehouse city; Tyler city; New Chapel Hill city; Lindale city
+106,46057,SD,Hamlin,6373,1,628,Hamlin township; Estelline township; Dixon township; Dempster township
+107,19007,IA,Appanoose,12184,2,629,Moravia city; Rathbun city; Udell city; Cincinnati city
+108,37007,NC,Anson,22289,3,629,Polkton town; McFarlan town; Peachland town; Lilesville town
+109,51740,VA,Portsmouth,97190,4,629,Portsmouth city
+110,37135,NC,Orange,149678,5,629,Hillsborough town; Carrboro town; Chapel Hill town
+111,46071,SD,Jackson,2802,1,628,Kadoka city; Interior township; Belvidere town; Grandview II township
+112,26011,MI,Arenac,15077,2,629,Standish city; Clayton township; Sterling village; Deep River township
+113,20079,KS,Harvey,33756,3,629,North Newton city; Newton city; Sedgwick city; Walton city
+114,38105,ND,Williams,39555,4,629,Judson township; Athens township; Ellisville township; Hazel township
+115,12117,FL,Seminole,481470,5,629,Oviedo city; Casselberry city; Winter Springs city; Sanford city
+116,20141,KS,Osborne,3452,1,628,Osborne city; Portis city; Natoma city; Downs city
+117,30017,MT,Custer,11961,2,629,Miles City city; Ismay town
+118,39161,OH,Van Wert,28826,3,629,Washington township; Ohio City village; Pleasant township; Jackson township
+119,28073,MS,Lamar,65713,4,629,Lumberton city; Sumrall town; Purvis city
+120,39061,OH,Hamilton,830774,5,629,Cincinnati city; Newtown village; The Village of Indian Hill city; Symmes township
+121,13061,GA,Clay,2850,1,628,Fort Gaines city; Bluffton town
+122,08019,CO,Clear Creek,9262,2,629,Idaho Springs city; Empire town; Georgetown town; Silver Plume town
+123,18077,IN,Jefferson,32998,3,629,Brooksburg town; Madison city; Hanover town
+124,47047,TN,Fayette,43267,4,629,Rossville town; Piperton city; Braden town; Moscow city
+125,53015,WA,Cowlitz,112360,5,629,Castle Rock city; Longview city; Kalama city; Woodland city
+126,48017,TX,Bailey,6913,1,628,Muleshoe city
+127,18007,IN,Benton,8735,2,629,Earl Park town; Oxford town; Ambia town; Boswell town
+128,26129,MI,Ogemaw,20885,3,629,Richland township; West Branch city; Cumming township; Prescott village
+129,38101,ND,Ward,68973,4,629,Newman township; Waterford township; Lund township; Spencer township
+130,42045,PA,Delaware,579222,5,629,Yeadon borough; Bethel township; Upper Chichester township; Upper Darby township
+131,48151,TX,Fisher,3655,1,628,Roby city; Rotan city
+132,40023,OK,Choctaw,14297,2,629,Hugo city; Fort Towson town; Boswell town; Sawyer town
+133,22119,LA,Webster,35820,3,629,Minden city; Shongaloo village; Heflin village; Dubberly village
+134,51137,VA,Orange,37822,4,629,Orange town
+135,42029,PA,Chester,547840,5,629,London Britain township; Westtown township; East Bradford township; Kennett Square borough
+136,16063,ID,Lincoln,5358,1,628,Shoshone city; Dietrich city; Richfield city
+137,13193,GA,Macon,11864,2,629,Montezuma city; Marshallville city; Oglethorpe city; Ideal city
+138,13133,GA,Greene,20109,3,629,Greensboro city; Union Point city; Siloam town; Woodville city
+139,37069,NC,Franklin,74386,4,629,Louisburg town; Franklinton town; Youngsville town; Bunn town
+140,42017,PA,Bucks,647461,5,629,Middletown township; Quakertown borough; Milford township; Upper Makefield township
+141,47175,TN,Van Buren,6437,1,628,Spencer city
+142,51131,VA,Northampton,12059,2,629,Eastville town; Exmore town; Nassawadox town; Cape Charles town
+143,27161,MN,Waseca,18885,3,629,Alton township; Otisco township; New Richland township; Vivian township
+144,53027,WA,Grays Harbor,77053,4,629,Hoquiam city; Cosmopolis city; Montesano city; McCleary city
+145,12119,FL,Sumter,143408,5,629,Wildwood city; Bushnell city; Coleman city; Webster city
+146,31181,NE,Webster,3360,1,628,Bladen village; Red Cloud city; Guide Rock village; Cowles village
+147,05061,AR,Howard,12583,2,629,Nashville city; Mineral Springs city; Tollette town; Dierks city
+148,28027,MS,Coahoma,20540,3,629,Lyon town; Jonestown town; Clarksdale city; Coahoma town
+149,36101,NY,Steuben,92588,4,629,Hornell city; Jasper town; Avoca town; Canisteo village
+150,12053,FL,Hernando,207018,5,629,Brooksville city
+151,48243,TX,Jeff Davis,1865,1,628,Valentine town
+152,40073,OK,Kingfisher,15430,2,629,Dover town; Loyal town; Hennessey town; Kingfisher city
+153,51053,VA,Dinwiddie,28191,3,629,McKenney town
+154,27169,MN,Winona,49779,4,629,Hart township; Pleasant Hill township; Lewiston city; Hillsdale township
+155,54003,WV,Berkeley,129514,5,629,Martinsburg city; Hedgesville town
+156,02275,AK,Wrangell,2088,1,628,Wrangell city and borough
+157,13271,GA,Telfair,11831,2,629,McRae-Helena city; Lumber City city; Milan city; Jacksonville city
+158,01047,AL,Dallas,36858,3,629,Selma city; Orrville town; Valley Grande city
+159,37111,NC,McDowell,44817,4,629,Marion city; Old Fort town
+160,23005,ME,Cumberland,308827,5,629,Harpswell town; Yarmouth town; Casco town; Raymond town
+161,29005,MO,Atchison,5187,1,628,Fairfax city; Watson village; Tarkio city; Westboro city
+162,17127,IL,Massac,13865,2,629,Brookport city; Joppa village; Metropolis city
+163,48233,TX,Hutchinson,20184,3,629,Sanford town; Fritch city; Stinnett city; Borger city
+164,22115,LA,Vernon,47117,4,629,Leesville city; New Llano town; Rosepine town; Simpson village
+165,37051,NC,Cumberland,338545,5,629,Spring Lake town; Eastover town; Falcon town; Wade town
+166,30045,MT,Judith Basin,2071,1,628,Stanford town; Hobson city
+167,21109,KY,Jackson,13086,2,629,McKee city
+168,29195,MO,Saline,23231,3,629,Marshall city; Gilliam city; Sweet Springs city; Grand Pass village
+169,36115,NY,Washington,60522,4,629,Dresden town; Jackson town; Fort Edward town; Hampton town
+170,47125,TN,Montgomery,234153,5,629,Clarksville city
+171,48461,TX,Upton,3191,1,628,Rankin city; McCamey city
+172,30083,MT,Richland,11235,2,629,Fairview town; Sidney city
+173,28117,MS,Prentiss,25184,3,629,Jumpertown town; Marietta town; Booneville city
+174,17141,IL,Ogle,51495,4,629,Polo city; Davis Junction village; Stillman Valley village; Adeline village
+175,25003,MA,Berkshire,129430,5,629,Lanesborough town; Washington town; Monterey town; Sandisfield town
+176,40059,OK,Harper,3203,1,628,Buffalo town; Laverne town; Rosston town; May town
+177,22059,LA,LaSalle,14789,2,629,Tullos town; Jena town; Urania town; Olla town
+178,01091,AL,Marengo,18851,3,629,Linden town; Demopolis city; Sweet Water town; Providence town
+179,53007,WA,Chelan,80172,4,629,Wenatchee city; Entiat city; Leavenworth city; Chelan city
+180,01015,AL,Calhoun,116090,5,629,Anniston city; Hobson City town; Ohatchee town; Weaver city
+181,20017,KS,Chase,2561,1,628,Matfield Green city; Strong City city; Cottonwood Falls city; Cedar Point city
+182,17035,IL,Cumberland,10334,2,629,Greenup village; Jewett village; Toledo village; Neoga city
+183,17109,IL,McDonough,26920,3,629,Sciota village; Blandinsville village; Good Hope village; Tennessee village
+184,42115,PA,Susquehanna,38219,4,629,Bridgewater township; Silver Lake township; Liberty township; Herrick township
+185,17091,IL,Kankakee,106635,5,629,Reddick village; Hopkins Park village; Essex village; Bradley village
+186,29035,MO,Carter,5297,1,628,Van Buren town; Grandin city; Ellsinore city
+187,30001,MT,Beaverhead,9713,2,629,Dillon city; Lima town
+188,20061,KS,Geary,35815,3,629,Grandview Plaza city; Junction City city; Milford city
+189,47063,TN,Hamblen,65669,4,629,Morristown city
+190,12073,FL,Leon,297542,5,629,Tallahassee city
+191,31091,NE,Hooker,647,1,628,Mullen village
+192,27075,MN,Lake,10879,2,629,Two Harbors city; Stony River township; Beaver Bay city; Silver Creek township
+193,45069,SC,Marlboro,25975,3,629,Blenheim town; Tatum town; Bennettsville city; Clio town
+194,48071,TX,Chambers,51498,4,629,Old River-Winfree city; Mont Belvieu city; Beach City city; Cove city
+195,49035,UT,Salt Lake,1196523,5,629,Riverton city; West Jordan city; White City metro township; Midvale city
+196,31139,NE,Pierce,7325,1,628,Hadar village; Plainview city; Pierce city; Foster village
+197,27117,MN,Pipestone,9284,2,629,Troy township; Trosky city; Osborne township; Sweet township
+198,21177,KY,Muhlenberg,30591,3,629,Drakesboro city; Central City city; Bremen city; South Carrollton city
+199,16011,ID,Bingham,49664,4,629,Shelley city; Aberdeen city; Firth city; Blackfoot city
+200,53021,WA,Franklin,98902,5,629,Connell city; Mesa city; Kahlotus city; Pasco city

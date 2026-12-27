@@ -40,7 +40,7 @@ def test_no_lane_reaches_reports_from_local_contacts(name):
     assert not ok(tool(name, "Grep", pattern="claim", path=f"{R}/data/review", glob="local_knowledge*"))
     assert not ok(bash(name, "python3 scripts/site_profile.py --fips 19113"))
     # A profile prints pending review rows, so a blind reviewer runs none at all.
-    assert ok(bash(name, "python3 scripts/site_profile.py --fips 19113 --no-local")) == (name != "blind")
+    assert ok(bash(name, "python3 scripts/site_profile.py --fips 19113 --no-local")) == (name not in ("blind", "sealed"))
 
 
 @pytest.mark.parametrize("name", sorted(lane.LANES))
@@ -51,7 +51,7 @@ def test_no_lane_stages_commits_pushes_or_moves_a_branch(name):
         assert not ok(bash(name, cmd)), (name, cmd)
 
 
-@pytest.mark.parametrize("name", sorted(set(lane.LANES) - {"blind"}))
+@pytest.mark.parametrize("name", sorted(set(lane.LANES) - {"blind", "sealed"}))
 def test_looking_with_git_is_fine(name):
     for cmd in ("git status", "git diff origin/main -- data/review", "git log --oneline -5",
                 "git -C /tmp show HEAD:README.md", "git fetch origin main", "git branch --show-current",
@@ -64,8 +64,8 @@ def test_no_lane_edits_in_place_from_the_shell(name):
     assert not ok(bash(name, "sed -i 's/a/b/' data/review/queue.csv"))
     assert not ok(bash(name, "sed --in-place=.bak 's/a/b/' docs/x.md"))
     assert not ok(bash(name, "perl -pi -e 's/a/b/' README.md"))
-    assert ok(bash(name, "sed -n 1,5p README.md"))
-    assert ok(bash(name, "perl -ne 'print if /x/' README.md"))
+    assert ok(bash(name, "sed -n 1,5p docs/COUNTY_CHECK.md"))
+    assert ok(bash(name, "perl -ne 'print if /x/' docs/COUNTY_CHECK.md"))
 
 
 @pytest.mark.parametrize("name", sorted(lane.LANES))
@@ -228,6 +228,26 @@ def test_blind_reviewer_searches_only_where_the_lane_can_check():
     assert not ok(tool("blind", "Grep", pattern="Cherokee", path=f"{R}/data/processed", glob="*draft*"))
     assert ok(tool("blind", "Grep", pattern="Cherokee", path=f"{R}/data/processed"))
     assert ok(tool("blind", "Grep", pattern="MECHANISM_TYPE", path=f"{R}/scripts"))
+
+
+def test_the_detection_auditor_never_sees_the_record():
+    """The audit measures what the record misses, so a look at the record would spoil it."""
+    for path in ("data/processed/restrictions.csv", "data/db/record_index.json", "data/review/queue.csv",
+                 "docs/county_checks/2026-10-22_sweep.md", "docs/ohio_sb52_first_pass.md", "README.md"):
+        assert not ok(tool("sealed", "Read", file_path=f"{R}/{path}")), path
+        assert not ok(bash("sealed", f"cat {path}")), path
+    assert not ok(bash("sealed", "python3 -c \"open('data/processed/restrictions.csv').read()\""))
+    assert not ok(bash("sealed", "grep -rn Cherokee scripts"))
+    assert not ok(bash("sealed", "git log -p"))
+    assert not ok(tool("sealed", "Grep", pattern="Cherokee", path=f"{R}/data/processed"))
+    assert not ok(tool("sealed", "Glob", pattern="data/**/*.csv"))
+    assert not ok(bash("sealed", "python3 scripts/detection_audit.py report"))
+    assert ok(tool("sealed", "Read", file_path=f"{R}/docs/COUNTY_CHECK.md"))
+    assert ok(tool("sealed", "Read", file_path=f"{R}/.packets/r1/audit-1.batch.json"))
+    assert ok(tool("sealed", "Write", file_path=f"{R}/.packets/r1/audit-1.json"))
+    assert ok(bash("sealed", "python3 scripts/detection_audit.py check .packets/r1/audit-1.json"))
+    assert ok(bash("sealed", "curl -sSL -o /tmp/code.pdf https://example.gov/code.pdf"))
+    assert ok(bash("sealed", "grep -n solar /tmp/code.txt"))
 
 
 def test_blind_reviewer_writes_its_review_packet_never_a_draft():
