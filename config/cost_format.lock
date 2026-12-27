@@ -6,7 +6,7 @@
     "(data-centers) fail when the local core differs from this lock. A change to the core bumps the lock",
     "here and there in the same week. Other repository: data-centers (configs/cost_format.lock)."
   ],
-  "format_version": 1,
-  "core_sha256": "61d6e7735c316ef08c93dadc275ccd970bbb080c9cd88b9895af356f57616cb4",
-  "updated": "2026-11-13"
+  "format_version": 2,
+  "core_sha256": "bfa5ee4af4ef162fb4a6339098f235163fe08204d031f131f3c7746824c4cb16",
+  "updated": "2026-12-27"
 }

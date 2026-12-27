@@ -1854,8 +1854,7 @@
         { part: done.length, whole: inScope.length })));
     view.appendChild(el('section', { class: 'card', 'aria-labelledby': 'covStatesHeading' },
       el('h2', { id: 'covStatesHeading', text: 'Examination progress by state' }),
-      el('p', { class: 'muted small' }, 'A county is examined once it has a published record or a reviewed search that found nothing. How a county is checked: ',
-        el('a', { href: 'https://github.com/Hawthorn-Group/renewable-opposition/blob/main/docs/COUNTY_CHECK.md', text: 'the county check' }), '.'),
+      el('p', { class: 'muted small' }, 'A county is examined once it has a published record or a reviewed search that found nothing. A check covers every government that can zone land in the county, and searches its code, its minutes, and the news.'),
       sortableTable('Each state\'s counties by what is known about them. Select a column heading to sort.', [
         { key: 'state_name', label: 'State', render: function (s) { return link(href('state', s.state_code), s.state_name); } },
         { key: 'counties', label: 'Counties', num: true },
@@ -1957,8 +1956,10 @@
       el('p', { class: 'lede', text: 'The national database as files you can download, what each table holds, and queries to start from. Everything is rebuilt from the published CSVs on every data build and checked against the headline numbers before it is published.' })));
     view.appendChild(el('section', { class: 'card', 'aria-labelledby': 'dlHeading' },
       el('h2', { id: 'dlHeading', text: 'Downloads' }),
-      el('p', { class: 'muted small' }, 'Parquet opens in DuckDB, pandas, R (arrow) and most data tools. The same data as CSV and JSON, one file per entity, is in ',
-        el('a', { href: 'https://github.com/Hawthorn-Group/renewable-opposition/tree/main/data/processed', text: 'data/processed' }), '.'),
+      el('p', { class: 'muted small' }, 'Parquet opens in DuckDB, pandas, R (arrow) and most data tools. The main tables are also here as CSV: ',
+        [['restrictions', 'restrictions'], ['contested_projects', 'contested projects'], ['cases', 'court cases'],
+          ['siting_standards', 'siting standards'], ['state_policies', 'state siting law'], ['county_summary', 'county summary']]
+          .map(function (f, i) { return [i === 5 ? ', and ' : i ? ', ' : '', el('a', { href: './data/processed/' + f[0] + '.csv', download: '', text: f[1] })]; }), '.'),
       el('div', { class: 'table-wrap' }, el('table', { id: 'downloadsTable' },
         el('caption', { text: 'Published Parquet files' }),
         el('thead', null, el('tr', null, ['File', 'Kind', 'Rows', 'Size'].map(function (h, i) {

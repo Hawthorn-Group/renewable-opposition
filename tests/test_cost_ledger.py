@@ -70,12 +70,13 @@ def test_decided_project_prices_request_to_decision():
     assert (r["start_source"], r["end_source"], r["mw_source"]) == ("queue_request", "resolution_date", "record")
     assert r["span_days"] == r["span_days_low"] == r["span_days_high"] == str((date(2023, 6, 15) - date(2021, 6, 15)).days)
     assert (r["capex_low"], r["capex_high"]) == ("100000000", "150000000")
-    # Escalation, by hand: capex x rate x months / 12.
-    months = 730 / cl.DAYS_PER_MONTH
-    assert float(r["escalation_cost_low"]) == pytest.approx(100e6 * 0.02 * months / 12, abs=1)
+    # Escalation, by hand: the higher price of the same build, paid t years later.
+    t = 730 / cl.DAYS_PER_MONTH / 12
+    assert float(r["escalation_cost_low"]) == pytest.approx(100e6 * (1.02 ** t - 1) * 1.09 ** -t, abs=1)
     assert r["block_sunk_cost_low"] == ""
-    total = float(r["escalation_cost_low"]) + float(r["deferral_npv_cost_low"])
-    assert float(r["total_economic_cost_low"]) == pytest.approx(total, abs=2)
+    # Escalation and deferral are ranged together: the total lies within the sum of their ends.
+    ends = [float(r[f"escalation_cost_{e}"]) + float(r[f"deferral_npv_cost_{e}"]) for e in ("low", "high")]
+    assert ends[0] - 2 <= float(r["total_economic_cost_low"]) < float(r["total_economic_cost_high"]) <= ends[1] + 2
 
 
 def test_blocked_project_carries_capital_at_risk_only():
@@ -155,16 +156,18 @@ def test_storage_revenue_is_a_capacity_payment():
     assert hi == pytest.approx(10 * 0.26 * 8760 * 60)
 
 
-def test_deferral_npv_bounds_cover_every_cost_of_capital_corner():
+def test_deferral_prices_the_net_gain_not_the_whole_stream():
     anchors = fixture_anchors()
-    lo, hi = cl.deferral_npv(anchors, "wind", 100, (12, 12))
-    assert 0 < lo < hi
-    # Higher net revenue and a longer delay cost more.
-    assert cl.deferral_npv(anchors, "wind", 100, (24, 24))[1] > hi
-    # By hand at one corner: r = 6%, life 30, low O&M, high revenue.
+    lo, hi = cl.delay_costs(anchors, "wind", 100, (12, 12))["deferral"]
+    # At low revenue the project does not recover its build cost, so nothing is deferred.
+    assert lo == 0 < hi
+    # A longer delay costs more.
+    assert cl.delay_costs(anchors, "wind", 100, (24, 24))["deferral"][1] > hi
+    # By hand at the high corner: r = 6%, life 30, low O&M, high revenue, low build cost.
     net = 100 * 0.40 * 8760 * 70 - 100 * 1000 * 30
     value = net * (1 - 1.06 ** -30) / 0.06
-    assert hi >= value * (1 - 1.06 ** -1) - 1
+    assert hi == pytest.approx((value - 180e6) * (1 - 1 / 1.06), rel=1e-3)
+    assert hi < value * (1 - 1 / 1.06) / 2
 
 
 def test_stale_anchor_is_flagged_not_fatal():

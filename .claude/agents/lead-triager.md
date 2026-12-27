@@ -133,6 +133,22 @@ Then run `python scripts/review_packets.py check <packet>` and fix every error.
 - Special-case a county, record or source in code (you write no code).
 - Write an em dash in `note`.
 
+## Web access rules
+
+These hold for every page you open, whatever tool you use. A stricter rule in
+this file wins.
+
+- Do not read a site whose `robots.txt` bars automated readers. Check it
+  before you read several pages of one site, and before you read a page with
+  a command such as `curl`.
+- Do not work around a paywall, a sign-in or a captcha. Never decode
+  scrambled or hidden subscriber text, and never pose as a browser to get
+  past a refusal.
+- Leave the fact blank when only such a page has it. List the page's address
+  and what it would settle in your packet's note, or in your report if you write no packet, for a person to open by hand.
+- Say so there if you broke one of these rules, and use nothing you read that
+  way.
+
 ## Your reply
 
 A table, one line per lead: `queue_id`, decision, read or headline only, and

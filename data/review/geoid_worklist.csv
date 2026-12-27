@@ -3,7 +3,6 @@ MA,Municipality,Methuen Town City,25009,no_match,0,,14
 VT,Municipality,Glastenbury Town,50003,no_match,0,,6
 MI,Municipality,LaSalle Township,26115,no_match,0,,2
 NY,Municipality,DeWitt,36067,no_match,0,,2
-NY,Municipality,Lowville,36049,ambiguous,2,"Lowville town (3604943731, county 36049); Lowville village (3643720, county 36049)",2
 NY,Municipality,Queens Borough,36081,no_match,0,,2
 OH,Municipality,"Green, Austintown, Beaver, Berlin, Canfield, Coitsville, Goshen, Jackson, Milton, Poland, and Springfield Townships",39099,no_match,0,,2
 OH,Township,Shawnee Township,39127,county_differs,1,"Shawnee township (3900371955, county 39003); Shawnee village (3971962, county 39127)",2
@@ -22,7 +21,6 @@ NY,Municipality,Skaneateles,36067,ambiguous,2,"Skaneateles town (3606767521, cou
 NY,Town,Victory,36091,county_differs,1,"Victory town (3601177420, county 36011); Victory village (3677431, county 36091)",1
 OK,Municipality,Ponca,40071,no_match,0,,1
 PA,Municipality,Athens,42015,ambiguous,2,"Athens borough (4203392, county 42015); Athens township (4201503400, county 42015); Athens township (4203903408, county 42039)",1
-VT,County,Caledonia County; Essex County; Orleans County,50005;50009;50019,no_match,0,,1
 VT,County,"Caledonia, Essex, Orleans Counties",50005;50009;50019,no_match,0,,1
 VT,Municipality,Woodstock,50027,ambiguous,2,"Woodstock town (5002785975, county 50027); Woodstock village (5085900, county 50027)",1
 WI,Municipality,Deerfield,55025,ambiguous,2,"Deerfield town (5502519275, county 55025); Deerfield town (5513719300, county 55137); Deerfield village (5519250, county 55025)",1

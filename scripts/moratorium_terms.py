@@ -26,16 +26,23 @@ term            moratorium, ban and ban_or_moratorium rows only:
 ends_on         the date a temporary instrument runs to: current_end_date_iso,
                 or the first "through/until/runs to/expires <date>" in the
                 text when that field is blank
+                An end the text gives as an expiration, as the date a pause
+                was extended to, or as a term counted from an extension is
+                read only when the record is not known to have been active
+                after it ("Active as of <date>")
 ends_on_basis   record (current_end_date_iso), text (parsed), term (a stated
-                term such as "a one-year moratorium" counted from a full
-                enactment date; approximate) or blank
+                term such as "a one-year moratorium" or "a 180-day moratorium"
+                counted from the enactment date, or the term of an extension
+                counted from the later of its own month and the end of the
+                first term; approximate) or blank
 extensions      the number of extensions the record describes: sentences that
                 say the instrument was extended or renewed (not "may be
                 extended" or "unless extended"), at least 1 when the status is
                 extended. A floor, not a full history.
 last_extended_on  the latest date in those sentences
 months_in_force from date_enacted_iso to the build date, or to ends_on when
-                that has passed; one decimal. Blank without an enactment month.
+                that has passed; one decimal. Blank without an enactment month,
+                and for a rule that is pending (never adopted).
 drafting        active    the text says the government is drafting, studying
                           or preparing the rules the pause waits for
                 adopted   the text says those rules were adopted
@@ -47,7 +54,7 @@ from __future__ import annotations
 
 import calendar
 import re
-from datetime import date
+from datetime import date, timedelta
 
 PAUSE_TYPES = ("moratorium", "ban", "ban_or_moratorium")
 FIELDS = ("term", "ends_on", "ends_on_basis", "extensions", "last_extended_on", "months_in_force",
@@ -66,9 +73,19 @@ _END_MONTH_RE = re.compile(rf"\b(?:through|until|runs? (?:to|through|until)|expi
                            rf"(?:the end of\s+)?(?:{_MONTH_RE})\.?\s+\d{{4}}\b(?!\s*-)", re.I)
 _NUM = {"one": 1, "two": 2, "three": 3, "four": 4, "six": 6, "nine": 9, "twelve": 12, "eighteen": 18,
         "twenty-four": 24}
-_TERM_RE = re.compile(r"\b(\d{1,2}|one|two|three|four|six|nine|twelve|eighteen|twenty-four)[- ](year|month)s?\b"
-                      r"(?=[^.;]{0,40}\bmoratori)|\bmoratori(?:um|a)\b[^.;]{0,30}\bfor (?:a period of )?"
-                      r"(\d{1,2}|one|two|three|four|six|nine|twelve|eighteen|twenty-four) (year|month)s?\b", re.I)
+_N = r"(\d{1,3}|one|two|three|four|six|nine|twelve|eighteen|twenty-four)"
+_UNIT = r"(year|month|week|day)s?\b"
+_TERM_RE = re.compile(rf"\b{_N}[- ]{_UNIT}(?=[^.;]{{0,40}}\bmoratori)"
+                      rf"|\bmoratori(?:um|a)\b[^.;]{{0,100}}\bfor (?:a period of )?{_N}[- ]{_UNIT}", re.I)
+# "expiration of 2026-07-31"; "extended by 60 days to August 15, 2023".
+_EXPIRATION_RE = re.compile(rf"\bexpiration(?: date)?(?: of| is| on)?\s+{_DATE}", re.I)
+_EXTENDED_TO_RE = re.compile(rf"\b(?:extended|renewed|extension)\b(?:\s+(?:it|by|for|an?|the|moratorium|further|"
+                             rf"additional|{_N}[- ]{_UNIT})){{0,6}}\s+(?:to|through|until)\s+{_DATE}", re.I)
+# The term an extension adds: "a 180-day extension", "extended by 90 days".
+_EXTENSION_TERM_RE = re.compile(rf"\b{_N}[- ]{_UNIT}\s+extension\b|\b(?:extended|renewed)\b[^.;]{{0,40}}?"
+                                rf"\b(?:by|for)\s+(?:an?\s+)?(?:additional\s+|another\s+)?{_N}[- ]{_UNIT}", re.I)
+_ACTIVE_AS_OF = re.compile(r"\bactive\b[^.;]{0,40}?\bas of (\d{4}-\d{2}-\d{2})", re.I)
+_THROUGH_YEAR = re.compile(r"\b(?:through|until) (\d{4})\b(?!-)", re.I)
 _SENTENCE = re.compile(r"(?<=[.;])\s+")
 _EXTENDED = re.compile(r"\b(extended|renewed|extends|renews|extension of|re-?adopted)\b", re.I)
 _CONDITIONAL = re.compile(r"\b(may be|can be|could be|unless|if|or it is|would be|to be|if not)\s+"
@@ -133,7 +150,7 @@ def _end(v: str) -> date | None:
     return date(y, mo, int(m.group(3) or calendar.monthrange(y, mo)[1]))
 
 
-_MONTH_YEAR = re.compile(rf"\b({_MONTH_RE})\.?\s+(\d{{4}})\b(?!\s*-)", re.I)
+_MONTH_YEAR = re.compile(rf"\b({_MONTH_RE})\.?\s+(?:\d{{1,2}},?\s+)?(\d{{4}})\b(?!\s*-)", re.I)
 
 
 def _text_start(text: str) -> str:
@@ -157,19 +174,64 @@ def _term_end(enacted: str, text: str) -> str:
     m = _TERM_RE.search(text)
     if not m:
         return ""
+    n, unit = [g for g in m.groups() if g]
     if not re.fullmatch(r"\d{4}-\d{2}(-\d{2})?", enacted):
         enacted = _text_start(text)
         if not enacted:
             return ""
-    n, unit = (m.group(1), m.group(2)) if m.group(1) else (m.group(3), m.group(4))
+    return _add_term(enacted, n, unit)
+
+
+def _add_term(start_iso: str, n: str, unit: str) -> str:
+    """start_iso plus n units, at the precision of start_iso. Days and weeks
+    added to a month run from its last day, so the end is never early."""
     n = int(n) if n.isdigit() else _NUM[n.lower()]
+    if unit.lower() in ("day", "week"):
+        end = _end(start_iso) + timedelta(days=n * (7 if unit.lower() == "week" else 1))
+        return end.isoformat()[:len(start_iso)]
     months = n * 12 if unit.lower() == "year" else n
-    start = _start(enacted)
+    enacted, start = start_iso, _start(start_iso)
     y, mo = divmod(start.month - 1 + months, 12)
     y, mo = start.year + y, mo + 1
     if len(enacted) == 7:
         return f"{y:04d}-{mo:02d}"
     return date(y, mo, min(start.day, calendar.monthrange(y, mo)[1])).isoformat()
+
+
+def _extended_end(enacted: str, text: str) -> str:
+    """The end of the last extension that states its own term and month ("a
+    180-day extension in June 2023"), counted from the later of that month and
+    the end of the first term; '' when any later extension states no term."""
+    end = ""
+    for sentence in _SENTENCE.split(text):
+        if not _EXTENDED.search(sentence) and not _EXTENSION_TERM_RE.search(sentence) \
+                or _CONDITIONAL.search(sentence):
+            continue
+        m = _EXTENSION_TERM_RE.search(sentence)
+        made = _text_start(sentence[m.start():]) or _text_start(sentence) if m else ""
+        if not made:
+            return ""
+        n, unit = [g for g in m.groups() if g]
+        first = (end or _term_end(enacted, text))[:7]
+        end = _add_term(max(made, first), n, unit)
+    return end
+
+
+def _stated_end(text: str) -> str:
+    """The latest date the text gives as an expiration or as the date the
+    pause was extended to; '' when it names none."""
+    ends = [_iso(m.group(m.lastindex)) for rx in (_EXPIRATION_RE, _EXTENDED_TO_RE) for m in rx.finditer(text)]
+    return max(ends, default="")
+
+
+def _known_later(end: str, text: str) -> bool:
+    """True when the text shows the restriction outlived this end date: it was
+    active later, it runs through a later year, or a sentence that is not about
+    the pause says the use is prohibited (a ban that followed the pause)."""
+    later = _ACTIVE_AS_OF.findall(text) + [f"{y}-12-31" for y in _THROUGH_YEAR.findall(text)]
+    return any(d[:len(end)] > end for d in later) or any(
+        _PROHIBITED.search(s) and not re.search(r"\bmoratori|\btemporar", s, re.I)
+        for s in _SENTENCE.split(_LABEL.sub(" ", text)))
 
 
 def term(row: dict, text: str) -> str:
@@ -200,7 +262,7 @@ def extensions(row: dict, text: str) -> tuple[int, str]:
         # Dates the extension runs to are end dates, and the enactment date
         # is the original adoption, so neither is a date an extension was made.
         acted = re.sub(rf"\b(?:to|through|until|from|as of)\s+(?:approximately\s+|about\s+|its\s+)?{_DATE}", " ",
-                       _END_RE.sub(" ", sentence), flags=re.I)
+                       _EXPIRATION_RE.sub(" ", _END_RE.sub(" ", sentence)), flags=re.I)
         for d in _DATE_RE.findall(acted):
             iso = _iso(d)
             if iso and iso != enacted:
@@ -243,6 +305,11 @@ def derive(row: dict, today: date | None = None) -> dict:
                 # end the text names, read as the end of that month.
                 ends = [_text_start(x.group(0)) for x in _END_MONTH_RE.finditer(text)]
                 iso = max((e for e in ends if e), default="")
+            if not iso:
+                iso = _stated_end(text)
+                # An expiration on or before the enactment month is a tracker's slip.
+                if _known_later(iso, text) or iso[:7] <= _s(row.get("date_enacted_iso"))[:7]:
+                    iso = ""
             if iso:
                 out["ends_on"], out["ends_on_basis"] = iso, "text"
         n, last = extensions(row, text)
@@ -250,14 +317,18 @@ def derive(row: dict, today: date | None = None) -> dict:
         # that date says nothing about today.
         if not out["ends_on"] and not n and _s(row.get("status")) != "extended":
             iso = _term_end(_s(row.get("date_enacted_iso")), text)
-            if iso:
+            if iso and not _known_later(iso, text):
+                out["ends_on"], out["ends_on_basis"] = iso, "term"
+        elif not out["ends_on"]:
+            iso = _extended_end(_s(row.get("date_enacted_iso")), text)
+            if iso and not _known_later(iso, text):
                 out["ends_on"], out["ends_on_basis"] = iso, "term"
         out["extensions"] = str(n)
         out["last_extended_on"] = last
         out["drafting"], out["drafting_note"] = drafting(text)
     start = _start(row.get("date_enacted_iso")) or (
         _start(_text_start(text)) if out["ends_on_basis"] == "term" else None)
-    if start and start <= today:
+    if start and start <= today and _s(row.get("status")) != "pending":
         stop = today
         end = _end(out["ends_on"])
         if end and end < today:

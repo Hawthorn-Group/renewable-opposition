@@ -32,8 +32,8 @@ SOURCES = {
                    "path": "https://www.eia.gov/electricity/data/eia860m/",
                    "license": "U.S. government work, public domain"},
     "legiscan": {"title": "LegiScan bill records", "path": "https://legiscan.com/legiscan", "license": "CC-BY-4.0"},
-    "review": {"title": "This repository's reviewed rows (data/review/), each with its own evidence URL",
-               "path": "https://github.com/Hawthorn-Group/renewable-opposition", "license": "see each evidence URL"},
+    "review": {"title": "Hawthorn's reviewed rows, each with its own evidence URL",
+               "path": "https://hawthorn-group.github.io/renewable-opposition/", "license": "see each evidence URL"},
     "census": {"title": "U.S. Census Bureau 2024 county boundaries", "path": "https://www.census.gov/",
                "license": "U.S. government work, public domain"},
 }
@@ -434,7 +434,7 @@ def build(processed: Path) -> dict:
                         "each row traceable to its source. Count instrument_id, not rows; restrictions that "
                         "also cover data centers are a separate figure. The numbers to quote are in "
                         "headline_metrics.json."),
-        "homepage": "https://github.com/Hawthorn-Group/renewable-opposition",
+        "homepage": "https://hawthorn-group.github.io/renewable-opposition/",
         "sources": list(SOURCES.values()),
         "resources": resources,
     }
