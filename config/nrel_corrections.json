@@ -196,6 +196,184 @@
       "ordinance_url": "https://www.normanmn.gov/Documents%20Center/Department/Environmental%20Services/2020%20%20NC%20Renewable%20Energy%20Ordinance.pdf?t=202305051002290",
       "checked_on": "2026-12-27",
       "why": "Table 801 sets 750 feet from dwellings, and enough distance to meet the state noise standard, with no multiple of height for commercial turbines. The 1.1 times total height applies to other structures."
+    },
+    {
+      "standard_id": "nrel:wind:27039:property_line_non_participating",
+      "nrel_value": "5",
+      "applies_to": "on the north-south axis and 3 on the east-west axis, for commercial turbines under 5 MW",
+      "ordinance_url": "https://www.co.dodge.mn.us/Chapter%2016%20%20Performance%20Standards_10_13_26.pdf",
+      "checked_on": "2026-12-27",
+      "why": "NREL read this from the state site permit for one 252 MW wind project, not from a county ordinance. Section 16.51.4 of the county ordinance sets 5 rotor diameters on the predominant wind axis (typically north-south) and 3 on the secondary axis (typically east-west) for commercial turbines of 40 kW to under 5,000 kW. The state sites larger projects."
+    },
+    {
+      "standard_id": "nrel:wind:27039:structures_non_participating",
+      "nrel_value": "1000",
+      "min_setback_ft": "",
+      "applies_to": "for commercial turbines under 5 MW",
+      "ordinance_url": "https://www.co.dodge.mn.us/Chapter%2016%20%20Performance%20Standards_10_13_26.pdf",
+      "checked_on": "2026-12-27",
+      "why": "NREL read this from the state site permit for one 252 MW wind project, not from a county ordinance. Section 16.51.4 sets the same 1,000-foot minimum, or the distance that meets the state noise standard if greater, for commercial turbines of 40 kW to under 5,000 kW."
+    },
+    {
+      "standard_id": "nrel:wind:27039:maximum_height",
+      "nrel_value": "98",
+      "not_a_rule": true,
+      "ordinance_url": "https://www.co.dodge.mn.us/Chapter%2016%20%20Performance%20Standards_10_13_26.pdf",
+      "checked_on": "2026-12-27",
+      "why": "NREL read this from the state site permit for one 252 MW wind project, not from a county ordinance. Section 16.51.4 sets no height limit for commercial turbines and exempts turbines with a conditional use permit from the zoning district's height standards."
+    },
+    {
+      "standard_id": "nrel:wind:27039:maximum_project_size",
+      "nrel_value": "252000",
+      "not_a_rule": true,
+      "ordinance_url": "https://www.co.dodge.mn.us/Chapter%2016%20%20Performance%20Standards_10_13_26.pdf",
+      "checked_on": "2026-12-27",
+      "why": "NREL read this from the state site permit for one 252 MW wind project, not from a county ordinance. 252 MW is the size of that project. The county ordinance sets no cap; it covers turbines under 5 MW and leaves larger projects to the state."
+    },
+    {
+      "standard_id": "nrel:wind:27039:shadow_flicker",
+      "nrel_value": "30",
+      "not_a_rule": true,
+      "ordinance_url": "https://www.co.dodge.mn.us/Chapter%2016%20%20Performance%20Standards_10_13_26.pdf",
+      "checked_on": "2026-12-27",
+      "why": "NREL read this from the state site permit for one 252 MW wind project, not from a county ordinance. Section 16.51 sets no shadow flicker limit."
+    },
+    {
+      "standard_id": "nrel:wind:27039:roads",
+      "nrel_value": "250",
+      "applies_to": "or 1.1 times total height if greater, for commercial turbines under 5 MW",
+      "ordinance_url": "https://www.co.dodge.mn.us/Chapter%2016%20%20Performance%20Standards_10_13_26.pdf",
+      "checked_on": "2026-12-27",
+      "why": "NREL read this from the state site permit for one 252 MW wind project, not from a county ordinance. Section 16.51.4 sets 250 feet or 1.1 times total height, whichever is greater, for commercial turbines of 40 kW to under 5,000 kW."
+    },
+    {
+      "standard_id": "nrel:wind:27039:tower_density",
+      "nrel_value": "3",
+      "applies_to": "crosswind and 5 downwind",
+      "ordinance_url": "https://www.co.dodge.mn.us/Chapter%2016%20%20Performance%20Standards_10_13_26.pdf",
+      "checked_on": "2026-12-27",
+      "why": "NREL read this from the state site permit for one 252 MW wind project, not from a county ordinance. Section 16.51.4 sets the same spacing: 3 rotor diameters crosswind and 5 downwind."
+    },
+    {
+      "standard_id": "nrel:wind:27039:decommissioning",
+      "nrel_value": "",
+      "not_a_rule": true,
+      "ordinance_url": "https://www.co.dodge.mn.us/Chapter%2016%20%20Performance%20Standards_10_13_26.pdf",
+      "checked_on": "2026-12-27",
+      "why": "NREL read this text from the state site permit for one 252 MW wind project, not from a county ordinance."
+    },
+    {
+      "standard_id": "nrel:wind:27039:lighting",
+      "nrel_value": "",
+      "not_a_rule": true,
+      "ordinance_url": "https://www.co.dodge.mn.us/Chapter%2016%20%20Performance%20Standards_10_13_26.pdf",
+      "checked_on": "2026-12-27",
+      "why": "NREL read this text from the state site permit for one 252 MW wind project, not from a county ordinance."
+    },
+    {
+      "standard_id": "nrel:wind:27039:soil",
+      "nrel_value": "",
+      "not_a_rule": true,
+      "ordinance_url": "https://www.co.dodge.mn.us/Chapter%2016%20%20Performance%20Standards_10_13_26.pdf",
+      "checked_on": "2026-12-27",
+      "why": "NREL read this text from the state site permit for one 252 MW wind project, not from a county ordinance."
+    },
+    {
+      "standard_id": "nrel:wind:27099:structures_non_participating",
+      "nrel_value": "1000",
+      "value": "750",
+      "applies_to": "for turbines under 5 MW",
+      "ordinance_year": "2008",
+      "ordinance_url": "https://www.co.mower.mn.us/DocumentCenter/View/5257/Mower-County-Zoning-Ordinance-updated-10092026-",
+      "checked_on": "2026-12-27",
+      "why": "NREL read this from the state site permit for the 17.4 MW Rose Creek Wind project, not from a county ordinance. Section 14-18.6 of the county ordinance sets 750 feet from a residence or previously platted subdivision for turbines of more than 100 kW and less than 5 MW. The wind sections were last amended June 10, 2008."
+    },
+    {
+      "standard_id": "nrel:wind:27099:property_line_non_participating",
+      "nrel_value": "5",
+      "value": "1",
+      "units": "tip-height-multiplier",
+      "min_setback_ft": "400",
+      "applies_to": "for turbines under 5 MW",
+      "ordinance_year": "2008",
+      "ordinance_url": "https://www.co.mower.mn.us/DocumentCenter/View/5257/Mower-County-Zoning-Ordinance-updated-10092026-",
+      "checked_on": "2026-12-27",
+      "why": "NREL read this from the state site permit for the 17.4 MW Rose Creek Wind project, not from a county ordinance. Section 14-18.6 sets 400 feet or one total height, whichever is greater, for turbines of more than 100 kW and less than 5 MW. A signed wind easement or a joint venture between neighbors can reduce it."
+    },
+    {
+      "standard_id": "nrel:wind:27099:roads",
+      "nrel_value": "250",
+      "value": "1",
+      "units": "tip-height-multiplier",
+      "min_setback_ft": "400",
+      "applies_to": "for turbines under 5 MW",
+      "ordinance_year": "2008",
+      "ordinance_url": "https://www.co.mower.mn.us/DocumentCenter/View/5257/Mower-County-Zoning-Ordinance-updated-10092026-",
+      "checked_on": "2026-12-27",
+      "why": "NREL read this from the state site permit for the 17.4 MW Rose Creek Wind project, not from a county ordinance. Section 14-18.6 sets 400 feet or one total height for turbines of more than 100 kW and less than 5 MW."
+    },
+    {
+      "standard_id": "nrel:wind:27099:maximum_height",
+      "nrel_value": "100",
+      "not_a_rule": true,
+      "ordinance_year": "2008",
+      "ordinance_url": "https://www.co.mower.mn.us/DocumentCenter/View/5257/Mower-County-Zoning-Ordinance-updated-10092026-",
+      "checked_on": "2026-12-27",
+      "why": "NREL read this from the state site permit for the 17.4 MW Rose Creek Wind project, not from a county ordinance. The county's wind sections set no turbine height limit."
+    },
+    {
+      "standard_id": "nrel:wind:27099:maximum_project_size",
+      "nrel_value": "17400",
+      "not_a_rule": true,
+      "ordinance_year": "2008",
+      "ordinance_url": "https://www.co.mower.mn.us/DocumentCenter/View/5257/Mower-County-Zoning-Ordinance-updated-10092026-",
+      "checked_on": "2026-12-27",
+      "why": "NREL read this from the state site permit for the 17.4 MW Rose Creek Wind project, not from a county ordinance. 17.4 MW is the size of that project. The county ordinance sets no cap; projects over 5 MW are regulated by the state."
+    },
+    {
+      "standard_id": "nrel:wind:27099:tower_density",
+      "nrel_value": "3",
+      "not_a_rule": true,
+      "ordinance_year": "2008",
+      "ordinance_url": "https://www.co.mower.mn.us/DocumentCenter/View/5257/Mower-County-Zoning-Ordinance-updated-10092026-",
+      "checked_on": "2026-12-27",
+      "why": "NREL read this from the state site permit for the 17.4 MW Rose Creek Wind project, not from a county ordinance. The county's wind sections set no turbine spacing."
+    },
+    {
+      "standard_id": "nrel:wind:27099:water",
+      "nrel_value": "50",
+      "not_a_rule": true,
+      "ordinance_year": "2008",
+      "ordinance_url": "https://www.co.mower.mn.us/DocumentCenter/View/5257/Mower-County-Zoning-Ordinance-updated-10092026-",
+      "checked_on": "2026-12-27",
+      "why": "NREL read this from the state site permit for the 17.4 MW Rose Creek Wind project, not from a county ordinance. Section 14-18.6 bars turbines from public waters and wetlands and sets no 50-foot buffer."
+    },
+    {
+      "standard_id": "nrel:wind:27099:decommissioning",
+      "nrel_value": "",
+      "not_a_rule": true,
+      "ordinance_year": "2008",
+      "ordinance_url": "https://www.co.mower.mn.us/DocumentCenter/View/5257/Mower-County-Zoning-Ordinance-updated-10092026-",
+      "checked_on": "2026-12-27",
+      "why": "NREL read this from the state site permit for the 17.4 MW Rose Creek Wind project, not from a county ordinance."
+    },
+    {
+      "standard_id": "nrel:wind:27099:lighting",
+      "nrel_value": "",
+      "not_a_rule": true,
+      "ordinance_year": "2008",
+      "ordinance_url": "https://www.co.mower.mn.us/DocumentCenter/View/5257/Mower-County-Zoning-Ordinance-updated-10092026-",
+      "checked_on": "2026-12-27",
+      "why": "NREL read this from the state site permit for the 17.4 MW Rose Creek Wind project, not from a county ordinance."
+    },
+    {
+      "standard_id": "nrel:wind:27099:soil",
+      "nrel_value": "",
+      "not_a_rule": true,
+      "ordinance_year": "2008",
+      "ordinance_url": "https://www.co.mower.mn.us/DocumentCenter/View/5257/Mower-County-Zoning-Ordinance-updated-10092026-",
+      "checked_on": "2026-12-27",
+      "why": "NREL read this from the state site permit for the 17.4 MW Rose Creek Wind project, not from a county ordinance."
     }
   ],
   "places": [

@@ -1334,7 +1334,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 27033,MN,Cottonwood,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,0,hybrid,yes,11458,17.9
 27035,MN,Crow Wing,yes,severe_rules_in_force,2,1,1,0,0,1,0,solar;wind,,0,0,0,0,1,,4,3,hybrid,yes,67686,67.79
 27037,MN,Dakota,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,7,4,hybrid,yes,445771,792.4
-27039,MN,Dodge,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,0,0,0,0,2,,5,2,hybrid,yes,21045,47.9
+27039,MN,Dodge,yes,restrictions_status_unknown,2,0,0,0,0,2,0,,,0,0,0,0,2,,5,2,hybrid,yes,21045,47.9
 27041,MN,Douglas,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,5,2,hybrid,yes,39575,62.14
 27043,MN,Faribault,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,1,0,1,0,1,,6,4,hybrid,yes,13914,19.53
 27045,MN,Fillmore,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,3,hybrid,yes,21414,24.86
