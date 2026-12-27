@@ -3,14 +3,13 @@ all,AL,Baldwin County,01003,01003,adopted,0,0,res_36446296c4
 all,AL,Fort Payne,0127616,01049,adopted,1,1,res_38e1be9a2f
 all,AR,Carroll County,05015,05015,adopted,0,0,res_83371d0298;res_bdff8bd6ce
 all,AR,Madison County,05087,05087,expired,0,0,res_301dbef327
-all,AZ,Coolidge City,0415500,04021,adopted,0,0,res_8d00325b8b
 all,AZ,Mohave County,04015,04015,adopted,1,0,res_6dcb5d629d
 all,CA,Butte County,06007,06007,adopted,0,0,res_3d2697c595
 all,CA,City of Escondido,0622804,06073,adopted,1,0,res_2664c17668
+all,CA,City of Tehama,0678106,06103,adopted,0,0,res_9f7bf166b3
 all,CA,Covina,0616742,06037,expired,0,0,res_564ec0928d
 all,CA,Del Norte,06015,06015,adopted,0,0,res_67d3f2f323
 all,CA,El Dorado County,06017,06017,adopted,0,0,res_462f28c13d
-all,CA,Glenn County,06021,06021,adopted,0,0,res_00f526ba73
 all,CA,Imperial,0636280,06025,adopted,0,1,res_683dbf36c2
 all,CA,Los Angeles County,06037,06037,adopted,0,0,res_fa9c2da73d
 all,CA,Merced County,06047,06047,adopted,0,0,res_8c1d271bb8
@@ -22,7 +21,6 @@ all,CA,San Juan Capistrano,0668028,06059,adopted,0,0,res_d15e0601e4
 all,CA,Santa Clara County,06085,06085,adopted,0,0,res_f1c5e0efea
 all,CA,Shasta County,06089,06089,unknown,0,0,res_f7d31163a7
 all,CA,Solano County,06095,06095,expired,0,0,res_189d88156c
-all,CA,Tehama County,06103,06103,adopted,0,0,res_6d42599e04
 all,CA,Vacaville,0681554,06095,expired,0,0,res_8a08b27bc3
 all,CA,Yolo County,06113,06113,adopted,0,0,res_ab74425b91;res_e385419ae4
 all,CO,Delta County,08029,08029,expired,0,0,res_1da1452443;res_6add6f98b5
@@ -35,14 +33,11 @@ all,CO,Montrose County,08085,08085,adopted,1,0,res_c719b6987c;res_ec49ac6c1c
 all,CO,Phillips County,08095,08095,expired,0,0,res_7eaa797b51
 all,CO,Rio Blanco County,08103,08103,expired,0,0,res_eebdb8afdc;res_fccc72031a
 all,CO,Washington County,08121,08121,expired,0,0,res_4e199e131c;res_f2396050e2
-all,CT,Goshen,0916032290,09160,adopted,0,0,res_3abcad32ef
 all,CT,Harwinton Town,0916037280,09160,unknown,0,0,res_dac3865dec
-all,CT,Ledyard,0918042600,09180,adopted,0,0,res_ed5aac821a
 all,CT,Morris,0916049460,09160,adopted,0,1,res_695eb1b7c2
 all,DE,Kent County,10001,10001,adopted,0,0,res_1c4d4c1596;res_5924f64e1c;res_87dc76db64
 all,DE,Town of Bethany Beach,1005690,10005,adopted,0,0,res_c11c72e2ee
 all,GA,Butts County,13035,13035,unknown,0,0,res_b5a52ec12e
-all,GA,Crisp County,13081,13081,adopted,0,0,res_8381472cd6
 all,GA,Dougherty County,13095,13095,adopted,0,0,res_e607a22b2e
 all,GA,Franklin County,13119,13119,adopted,0,0,res_26c515f5c6;res_a5cfd53f39
 all,GA,Grady County,13131,13131,expired,0,0,res_112da066a2
@@ -63,7 +58,6 @@ all,IA,Floyd County,19067,19067,adopted,0,0,res_1321979d78;res_8760f2ed84;res_9a
 all,IA,Hardin County,19083,19083,adopted,0,0,res_e998c83519
 all,IA,Henry County,19087,19087,adopted,0,0,res_55a77dd03c;res_5d11452623;res_d534ffce1b
 all,IA,Humboldt County,19091,19091,expired,0,0,res_40e1036395;res_54712ccfe6
-all,IA,Ida County,19093,19093,adopted,0,0,res_18cf366297
 all,IA,Jackson County,19097,19097,adopted,0,0,res_3d9daa14e1;res_b9d79a84ed
 all,IA,Johnson County,19103,19103,expired,0,0,res_a8ea9ee1a8
 all,IA,Jones County,19105,19105,expired,0,1,res_908c5012c9
@@ -82,36 +76,25 @@ all,IA,Sioux County,19167,19167,adopted,0,1,res_8b95e71a93;res_a75c15c7aa;res_d8
 all,IA,Story County,19169,19169,adopted,0,1,res_527a1dc866
 all,IA,Tama County,19171,19171,adopted,1,0,res_a3d035aa67
 all,IA,Taylor County,19173,19173,adopted,0,1,res_ab4f6055cb;res_da8d7392d2
-all,IA,Webster County,19187,19187,adopted,0,0,res_01e17b238f
-all,IA,Woodbury County,19193,19193,adopted,0,0,res_0fc228bc67
 all,ID,Bannock County,16005,16005,adopted,0,0,res_724b4611bd
 all,ID,Bonneville County,16019,16019,expired,0,0,res_535e702462
 all,ID,Cassia County,16031,16031,adopted,0,0,res_9949166272
-all,ID,Elmore County,16039,16039,adopted,0,0,res_105df9a533;res_61767e0d02
 all,ID,Gooding County,16047,16047,adopted,0,0,res_9bf35c3ae7;res_a4f2eb7ffa
 all,ID,Lincoln County,16063,16063,unknown,0,0,res_484728bfd5;res_8dc636409d
 all,ID,Twin Falls County,16083,16083,adopted,0,0,res_408cf3b71b;res_9b5445e998
 all,IL,Assumption,1702609,17021,adopted,0,0,res_2ec4bd8184;res_5fa622c192
-all,IL,Bond County,17005,17005,adopted,0,0,res_e88bb9b2cc
 all,IL,Catlin,1711774,17183,expired,0,0,res_0d53565dff;res_995fae9b50
 all,IL,City of West Chicago,1780060,17031,adopted,0,1,res_5003f748a1
 all,IL,Effingham County,17049,17049,adopted,0,0,res_28cbb8fa9b
 all,IL,"Effingham County, Village of Teutopolis",,17049,adopted,0,0,res_3eafc600af
-all,IL,Iroquois County,17075,17075,adopted,0,0,res_2f53e931b2;res_fcf7371efe
 all,IL,Kankakee County,17091,17091,adopted,0,0,res_1033731403
 all,IL,Kendall County,17093,17093,adopted,0,0,res_1b4783e35a;res_a18f13df0d
 all,IL,Lee County,17103,17103,adopted,0,0,res_3bc38c9382;res_c0d909e774;res_c44e287124
-all,IL,McHenry County,17111,17111,adopted,0,0,res_47286448ab;res_67a25cc8b7
-all,IL,Moultrie County,17139,17139,adopted,0,0,res_507d2220a4;res_887927dab1
-all,IL,Randolph County,17157,17157,adopted,0,0,res_0b4ade857e
 all,IL,Robinson,1764707,17033,adopted,0,0,res_e569d3c6f0
-all,IL,Sangamon County,17167,17167,adopted,0,0,res_ceb3f8cf9e
 all,IL,Shelby County,17173,17173,proposed,0,0,res_c30c5a7b7d;res_e8848a908a
 all,IL,Sterling,1772546,17195,adopted,0,1,res_c71cadf8a3
 all,IL,Tazewell County,17179,17179,adopted,1,0,res_770f894a32
 all,IL,Utica,1709977096,17099,adopted,0,0,res_2e44b5dd8f;res_aa0244cd30
-all,IL,Vermilion County,17183,17183,adopted,0,0,res_8c28e3d4a3
-all,IN,Blackford County,18009,18009,adopted,0,0,res_6bc3727b6b;res_7d7e0f65e7
 all,IN,Boone County,18011,18011,expired,0,0,res_68926cd45b;res_ed803baac5;res_f1c1a99827
 all,IN,Clinton,18023,18023,adopted,0,0,res_7eba1b3b6f
 all,IN,Dearborn County,18029,18029,adopted,0,1,res_3b1b9e57c3;res_7f59df981c
@@ -157,10 +140,8 @@ all,KS,Wabaunsee County,20197,20197,adopted,0,0,res_fef7abd18a
 all,KS,Woodson County,20207,20207,adopted,1,0,res_70c4695157;res_89925635c6
 all,KY,Boyle County,21021,21021,adopted,0,0,res_7d3d4b6533
 all,KY,Henderson County,21101,21101,adopted,1,0,res_357bbf6c40
-all,KY,McCracken County,21145,21145,adopted,0,0,res_98648f17ab
 all,KY,Nicholas County,21181,21181,adopted,0,0,res_6c30dff453;res_96ea8a1174
 all,LA,Bossier Parish,22015,22015,expired,0,0,res_76a16a0a20
-all,LA,Iberia Parish,22045,22045,adopted,0,0,res_cc8e3e105c
 all,LA,Iberville Parish,22047,22047,adopted,0,0,res_83d055e0a7
 all,MA,Chesterfield,2501513590,25015,adopted,1,0,res_935ea2a72c
 all,MA,Chicopee,2513660,25013,adopted,0,0,res_9129869fff;res_dba0c9428e
@@ -176,12 +157,9 @@ all,MA,Town of Charlton,2502712715,25027,adopted,0,0,res_e5fdd8491b
 all,MA,Town of Dartmouth,2500516425,25005,adopted,0,0,res_f9a83e0cbc
 all,MA,Town of Pelham,2501552560,25015,adopted,0,0,res_448ef71099
 all,MA,Town of Shutesbury,2501161905,25011,adopted,0,0,res_2929477ff8;res_71f91ec240
-all,MA,West Tisbury,2500778235,25007,adopted,0,0,res_6a96c06018
-all,MA,Wilbraham,2501379740,25013,adopted,0,0,res_751b08a24e
 all,MD,Anne Arundel,24003,24003,adopted,0,0,res_293dbc7028;res_58ea69e9ee
 all,MD,Caroline County,24011,24011,expired,0,0,res_2f5a6db6f3
 all,MD,Garrett County,24023,24023,adopted,0,0,res_48ef407514
-all,MD,Harford County,24025,24025,adopted,0,0,res_550e5adbac;res_f4c056e1c6
 all,MD,Somerset,24039,24039,adopted,0,0,res_3496259453
 all,MD,Talbot County,24041,24041,adopted,0,0,res_0f83cbd20d;res_192d6d6d0a
 all,ME,Albion,2301100590,23011,adopted,1,0,res_1531765a2c;res_f4d4403e34
@@ -218,7 +196,6 @@ all,MI,Conway Township,2609317920,,adopted,0,0,res_30670cc7f1;res_ac43fff92c
 all,MI,Dallas Township,2603719620,26037,unknown,0,0,res_b4d856d2b4
 all,MI,Elmwood Township,2608925700,26089,adopted,1,0,res_47dc719881
 all,MI,Fayette Township (Hillsdale County),2605927580,26059,proposed,0,1,res_0a3624cb01;res_eabd8ef980
-all,MI,Frenchtown Township,2611530820,26115,adopted,0,0,res_5555bea294
 all,MI,Gun Plain,2600535720,26005,adopted,0,0,res_500949e068;res_afc4608b28
 all,MI,Hazelton Township,2615537440,26155,expired,0,0,res_859f0f6eb4
 all,MI,Hillsdale Township (Hillsdale County),2605938480,26059,adopted,0,1,res_17332b412a;res_47f6518d82;res_c2a43ef06b
@@ -228,29 +205,19 @@ all,MI,Iosco County,26069,26069,unknown,0,0,res_11df46c8be
 all,MI,Iosco Township,2609340900,26093,adopted,1,0,res_9405ea9316;res_9b22c847ab
 all,MI,Kalamazoo,2642160,26077,adopted,0,1,res_daead303c0
 all,MI,Kalamazoo Township,2607742180,26077,adopted,0,0,res_20b5316c49
-all,MI,Keene,2606742520,26067,adopted,0,0,res_3e34367324
 all,MI,LaSalle Township,,26115,adopted,0,0,res_a8c7e25317
-all,MI,Lincoln charter township,2602147600,26021,adopted,0,0,res_bd86945e35
 all,MI,Locke Township,2606549040,26065,expired,0,0,res_7100d840cd;res_9e9f541dd3
 all,MI,Marion Township,2615151720,26151,expired,0,0,res_d1463f17da
 all,MI,Milan Township,2611553900,26115,adopted,0,0,res_3222d5d48a
-all,MI,Monroe Charter Township,2611555040,26115,adopted,0,0,res_902cb2ee4a
-all,MI,Monroe County,26115,26115,adopted,0,0,res_acaf801cac;res_e610f35d58;res_ffa22ac8eb
-all,MI,Monterey,2600555200,26005,adopted,0,0,res_30a94902f4
 all,MI,Montrose City,2655280,26049,adopted,0,0,res_56074b5856;res_c82c927541
 all,MI,Ogden Township,2609160260,26091,expired,0,0,res_e61b009909
 all,MI,Oshtemo Charter Township,2607761400,26077,adopted,0,0,res_78310c4fca
 all,MI,Plainfield,2606964640,26069,adopted,0,0,res_48626b4873
 all,MI,Portage,2665560,26077,adopted,0,1,res_bc38ac7804
-all,MI,Richmond,2613368440,26133,adopted,0,0,res_e0086e4283
 all,MI,Riley Township,2614768620,26147,expired,0,0,res_f6bee2cd3c
-all,MI,Sands Township,2610371460,26103,adopted,0,0,res_d7f539181b
 all,MI,Sanilac Township,2615171580,26151,adopted,0,0,res_594aefeac0
-all,MI,South Lyon,2675100,26125,adopted,0,0,res_2febdfab02
-all,MI,St. Clair County,26147,26147,adopted,0,0,res_2751e6b3c2
 all,MI,Stanton Township,2606176200,26061,expired,0,0,res_dd690b5df7
-all,MI,Summerfield Township,2611577140,26115,adopted,0,0,res_46c8b04bc8
-all,MI,Tyrone Township,2609381160,26093,adopted,0,0,res_09fab41a0f;res_48de1475fc;res_7f808a7482;res_8416a115f9
+all,MI,Tyrone Township,2609381160,26093,expired,0,0,res_09fab41a0f
 all,MI,Wales Township,2614782900,26147,expired,0,0,res_75ef5f38f6;res_9c712ceb39;res_e48b4190ac
 all,MI,Weare Township,2612785040,26127,expired,0,0,res_0fc5b828bd
 all,MI,Webster Township,2616185100,26161,adopted,0,1,res_7c97b89755
@@ -270,20 +237,14 @@ all,MO,City of New Bloomfield,2951680,29027,adopted,0,0,res_ba4ac4fe8e
 all,MO,Clinton County,29049,29049,adopted,0,0,res_39ae18ef47;res_c5fa94dc25
 all,MO,Jackson County,29095,29095,adopted,1,1,res_1ac7711660
 all,MO,Monroe County,29137,29137,expired,0,0,res_9190e01f7e
-all,MO,Ralls County,29173,29173,adopted,0,0,res_d19370cd1c
 all,MO,Stone County,29209,29209,adopted,0,1,res_06095f1a6a;res_c0e713e505;res_fb095cb6d9
 all,MO,Webster County,29225,29225,adopted,0,1,res_1464729221;res_90075f68f1;res_f7ec40763c
-all,NC,Alexander County,37003,37003,adopted,0,0,res_8bcf7ba34a
-all,NC,Brunswick County,37019,37019,adopted,0,0,res_b8a93180b6
 all,NC,City of Wilson,3774540,37195,adopted,0,1,res_75251bd006
-all,NC,Cleveland County,37045,37045,adopted,0,0,res_89dee5a206;res_e0e7101a1a
-all,NC,Henderson County,37089,37089,adopted,0,0,res_5c17c63f13
 all,NC,Herndon,,37091,expired,0,0,res_634e7b90cf
-all,NC,Hertford County,37091,37091,adopted,0,0,res_8df7070b1b;res_8f590fe71e;res_ca1fbba848
+all,NC,Hertford County,37091,37091,expired,0,0,res_8f590fe71e
 all,NC,Johnston County,37101,37101,adopted,0,0,res_157feaf244
 all,NC,Onslow County,37133,37133,adopted,0,0,res_2da2e371fb;res_ad3ebd6986;res_e1118cf25d
-all,NC,Pasquotank County,37139,37139,adopted,0,0,res_121f280a3c;res_604d849ab4
-all,NC,Perquimans County,37143,37143,adopted,0,0,res_82a4c0dad1
+all,NC,Pasquotank County (solar),37139,37139,adopted,0,1,res_121f280a3c
 all,NC,Rowan County,37159,37159,expired,0,0,res_c08639a160
 all,NC,Town of Mayodan,3742060,37157,expired,0,1,res_735e93485f
 all,NC,Town of Woodland,3775340,37131,expired,0,0,res_3dd6098c5f
@@ -296,9 +257,6 @@ all,ND,Mercer County,38057,38057,expired,0,0,res_00e8750d07
 all,NE,Adams County,31001,31001,adopted,0,0,res_2951e005c4
 all,NE,Butler County,31023,31023,adopted,1,1,res_c559f680e0;res_cb62666be7;res_da68be2daf
 all,NE,City of Gretna,3120260,31153,expired,0,0,res_4f400d0005
-all,NE,Colfax County,31037,31037,adopted,0,0,res_e34c1156f7
-all,NE,Cuming County,31039,31039,adopted,0,0,res_7a5d5a8d01
-all,NE,Dodge County,31053,31053,adopted,0,0,res_8e41120cfe
 all,NE,Fillmore County,31059,31059,adopted,1,0,res_e843ecae6e
 all,NE,Furnas County,31065,31065,adopted,0,1,res_522547f218;res_d6473e9e31
 all,NE,Greeley County,31077,31077,adopted,0,0,res_21b64ad370;res_978e990261
@@ -306,12 +264,10 @@ all,NE,Hitchcock County,31087,31087,proposed,0,1,res_357aae4988;res_af4ea77fbd;r
 all,NE,Lincoln County,31111,31111,adopted,1,0,res_229c3ab473;res_7e46c6479c
 all,NE,Madison County,31119,31119,expired,0,0,res_ed7af9cfc2
 all,NE,McPherson County,31117,31117,adopted,0,1,res_67731ac7c4;res_844a301e31;res_d94d5862e5
-all,NE,Phelps County,31137,31137,adopted,0,0,res_678c547143;res_739ce502e5
 all,NE,Sarpy County,31153,31153,expired,0,0,res_aebaa31d24
 all,NE,Scotts Bluff County,31157,31157,adopted,0,0,res_a80c206acd
 all,NE,Seward County,31159,31159,expired,0,1,res_4ede468ab4;res_a1cc1c1c0d;res_fdd5a827a8
 all,NH,New Ipswich Town,3301151940,33011,unknown,0,0,res_4679bb9175
-all,NH,Town of Fitzwilliam,3300526500,33005,adopted,0,0,res_6139a06696
 all,NH,Westmoreland,3300582660,33005,adopted,0,0,res_920920ea7e;res_ff6b84fcb8
 all,NJ,Atlantic County,34001,34001,adopted,0,0,res_9f60f3f636
 all,NJ,Middletown Township,3402545990,34025,adopted,0,0,res_9936732268
@@ -488,7 +444,6 @@ all,OH,Wayne County,39169,39169,unknown,0,0,res_b4e7540e53
 all,OH,Wyandot County,39175,39175,adopted,0,0,res_49c197a27e;res_dc546ff59a
 all,OR,City of Hillsboro,4134100,41067,adopted,1,1,res_cf0a4c6640
 all,OR,Crook County,41013,41013,proposed,0,0,res_7b8bbb9162
-all,OR,Wallowa County,41063,41063,adopted,0,0,res_e7e2b82ca0
 all,PA,Bensalem Township,4201705616,42017,adopted,0,1,res_243cf763f3;res_91dd06320d
 all,PA,Carroll,4209911416,42099,adopted,0,0,res_1f482ae3bc
 all,PA,Charleroi Borough,4212704,42125,unknown,0,0,res_c7aa709344
@@ -510,7 +465,6 @@ all,PA,Warminster,4201780952,42017,adopted,0,0,res_a823ff0ec1
 all,PA,West Mahanoy Township,4210783408,42107,adopted,0,1,res_dfb0e7fab7
 all,PA,West Reading,4283928,42011,adopted,0,0,res_022a0cc9d6
 all,RI,Charlestown Town,4400914500,44009,unknown,0,0,res_15cfa53d80
-all,RI,City of Cranston,4419180,44007,adopted,0,0,res_518c358211
 all,RI,Foster,4400727460,44007,proposed,0,0,res_97a3ac0647
 all,RI,Town of North Kingstown,4400951580,44009,adopted,0,0,res_77a29c706c
 all,SC,Calhoun County,45017,45017,adopted,1,0,res_52055abc58
@@ -550,16 +504,12 @@ all,VA,Charloje County,,,expired,0,0,res_c8100509a7
 all,VA,Charlotte County,51037,51037,expired,0,0,res_de044634fc
 all,VA,City of Roanoke,5168000,51770,adopted,0,0,res_3a93f71ddd
 all,VA,Clarke County,51043,51043,adopted,0,0,res_a4c76b1606
-all,VA,Giles County,51071,51071,adopted,0,0,res_4514b6fb3f
 all,VA,Grayson County,51077,51077,unknown,0,0,res_187179c7dd
-all,VA,James City County,51095,51095,adopted,0,0,res_0c383d2f20
-all,VA,King William County,51101,51101,adopted,0,0,res_3e4fcdffc6;res_9798220fbf
+all,VA,James City County,51095,51095,expired,0,0,res_0c383d2f20
 all,VA,Lunenburg County,51111,51111,adopted,0,0,res_15a9fe1d2f
 all,VA,Madison County,51113,51113,adopted,0,0,res_527b0bf3ed
 all,VA,Pittsylvania County,51143,51143,adopted,0,0,res_a46ed46d5a
-all,VA,Stafford County,51179,51179,adopted,0,0,res_ff9c673588
 all,VT,Barton Town,5001903550,50019,unknown,0,0,res_c1417dec75
-all,VT,Caledonia County; Essex County; Orleans County,,50005;50009;50019,adopted,0,0,res_f749f7a0be
 all,VT,"Caledonia, Essex, Orleans Counties",,50005;50009;50019,proposed,0,0,res_b982467594
 all,VT,Cornwall Town,5000116000,50001,unknown,0,0,res_bdd6801fbc
 all,VT,Fayston Town,5002325825,50023,unknown,0,0,res_5fe0c2d808
@@ -568,7 +518,6 @@ all,VT,Milton Town,5000745250,50007,unknown,0,0,res_00d036fc58
 all,VT,Morgan Town,5001946450,50019,unknown,0,0,res_86dda1e415
 all,VT,Salisbury Town,5000162575,50001,adopted,0,0,res_605ab0f3ef
 all,VT,Shrewsbury Town,5002165275,50021,unknown,0,0,res_2ae09cc7bc
-all,VT,Stockbridge,5002770375,50027,adopted,0,0,res_2f8b669f99;res_a7cebac1d7
 all,VT,West Rutland Town,5002182300,50021,unknown,0,0,res_8cad145ac8
 all,VT,Windham Town,5002584850,50025,unknown,0,0,res_cf36043f5d
 all,WA,Black Diamond,5306330,53033,adopted,0,0,res_238bbaf8f5
@@ -589,12 +538,8 @@ all,WA,Yakima County,53077,53077,adopted,0,0,res_46f245f04d
 all,WI,Door County,55029,55029,adopted,0,1,res_fbc32b9a1a
 all,WI,Kenosha County,55059,55059,adopted,0,0,res_00bfa1cd5a
 all,WI,Monroe County,55081,55081,adopted,0,1,res_14d759540f
-all,WI,Sawyer County,55113,55113,adopted,0,0,res_9dd806d766
 all,WI,Town of Lincoln,5503544350,55035,expired,0,0,res_666c61bd3c
-all,WI,Town of Springfield,5502575875,55025,adopted,0,0,res_e9185a1856
-all,WI,Town of Westport,5502586125,55025,adopted,0,0,res_4b4a1c0e00
 all,WI,Vilas County,55125,55125,proposed,0,1,res_21dfae7129;res_403ca1c405
-all,WY,Sheridan County,56033,56033,adopted,0,0,res_b8af971d6a
 battery_storage,AL,Fort Payne,0127616,01049,adopted,1,1,res_38e1be9a2f
 battery_storage,CA,City of Escondido,0622804,06073,adopted,1,0,res_2664c17668
 battery_storage,CA,Covina,0616742,06037,expired,0,0,res_564ec0928d
@@ -669,10 +614,8 @@ battery_storage,MI,Howard Charter Township (Cass County),2602739480,26027,propos
 battery_storage,MI,Huron County (solar and battery storage),26063,26063,adopted,0,0,res_56fcf2fc81
 battery_storage,MI,Kalamazoo,2642160,26077,adopted,0,1,res_daead303c0
 battery_storage,MI,Kalamazoo Township,2607742180,26077,adopted,0,0,res_20b5316c49
-battery_storage,MI,Monroe County,26115,26115,adopted,0,0,res_ffa22ac8eb
 battery_storage,MI,Portage,2665560,26077,adopted,0,1,res_bc38ac7804
 battery_storage,MI,Riley Township,2614768620,26147,expired,0,0,res_f6bee2cd3c
-battery_storage,MI,Tyrone Township,2609381160,26093,adopted,0,0,res_7f808a7482
 battery_storage,MI,Wales Township,2614782900,26147,expired,0,0,res_e48b4190ac
 battery_storage,MI,Webster Township,2616185100,26161,adopted,0,1,res_7c97b89755
 battery_storage,MI,Zeeland Charter Township,2613989280,26139,adopted,0,1,res_c4c80a20c4
@@ -684,7 +627,6 @@ battery_storage,MO,Jackson County,29095,29095,adopted,1,1,res_1ac7711660
 battery_storage,MO,Stone County,29209,29209,adopted,0,1,res_c0e713e505
 battery_storage,MO,Webster County,29225,29225,adopted,0,1,res_1464729221
 battery_storage,NC,City of Wilson,3774540,37195,adopted,0,1,res_75251bd006
-battery_storage,NC,Cleveland County,37045,37045,adopted,0,0,res_e0e7101a1a
 battery_storage,ND,Dunn County,38025,38025,adopted,0,1,res_a75112e36b
 battery_storage,ND,Harmony Township,3801735580,38017,proposed,0,1,res_59db9dabc5
 battery_storage,NE,Butler County,31023,31023,adopted,1,1,res_c559f680e0
@@ -809,7 +751,6 @@ battery_storage,TN,Roane County,47145,47145,proposed,0,1,res_36113eb9b6
 battery_storage,TX,Austin County,48015,48015,adopted,1,1,res_b3fc1c63e7
 battery_storage,TX,League City,4841980,48167,expired,0,0,res_c9a49ef2c4
 battery_storage,TX,Pasadena,4856000,48201,expired,0,0,res_19a328607d
-battery_storage,VA,King William County,51101,51101,adopted,0,0,res_3e4fcdffc6
 battery_storage,WA,Black Diamond,5306330,53033,adopted,0,0,res_238bbaf8f5
 battery_storage,WA,Duvall,5319035,53033,adopted,0,0,res_31ac77819c
 battery_storage,WA,Enumclaw,5322045,53033,adopted,0,0,res_2b9a846f42
@@ -825,9 +766,7 @@ battery_storage,WI,Door County,55029,55029,adopted,0,1,res_fbc32b9a1a
 battery_storage,WI,Monroe County,55081,55081,adopted,0,1,res_14d759540f
 battery_storage,WI,Vilas County,55125,55125,proposed,0,1,res_403ca1c405
 solar,AR,Carroll County,05015,05015,adopted,0,0,res_bdff8bd6ce
-solar,AZ,Coolidge City,0415500,04021,adopted,0,0,res_8d00325b8b
 solar,AZ,Mohave County,04015,04015,adopted,1,0,res_6dcb5d629d
-solar,CA,Glenn County,06021,06021,adopted,0,0,res_00f526ba73
 solar,CA,San Bernardino County,06071,06071,adopted,0,0,res_cad04f041f
 solar,CA,Santa Clara County,06085,06085,adopted,0,0,res_f1c5e0efea
 solar,CA,Yolo County,06113,06113,adopted,0,0,res_ab74425b91
@@ -839,10 +778,8 @@ solar,CO,Logan County,08075,08075,expired,0,1,res_c7fe639245
 solar,CO,Montrose County,08085,08085,adopted,1,0,res_ec49ac6c1c
 solar,CO,Rio Blanco County,08103,08103,expired,0,0,res_fccc72031a
 solar,CO,Washington County,08121,08121,expired,0,0,res_f2396050e2
-solar,CT,Ledyard,0918042600,09180,adopted,0,0,res_ed5aac821a
 solar,DE,Kent County,10001,10001,adopted,0,0,res_5924f64e1c;res_87dc76db64
 solar,DE,Town of Bethany Beach,1005690,10005,adopted,0,0,res_c11c72e2ee
-solar,GA,Crisp County,13081,13081,adopted,0,0,res_8381472cd6
 solar,GA,Franklin County,13119,13119,adopted,0,0,res_26c515f5c6
 solar,GA,Grady County,13131,13131,expired,0,0,res_112da066a2
 solar,GA,Jeff Davis County,13161,13161,adopted,0,0,res_7709004e33
@@ -863,24 +800,17 @@ solar,IA,Scott County,19163,19163,adopted,0,0,res_7897aef78b
 solar,IA,Shelby County,19165,19165,adopted,0,0,res_2e86541afe
 solar,IA,Sioux County,19167,19167,expired,0,1,res_8b95e71a93
 solar,IA,Taylor County,19173,19173,adopted,0,1,res_ab4f6055cb
-solar,IA,Woodbury County,19193,19193,adopted,0,0,res_0fc228bc67
 solar,ID,Cassia County,16031,16031,adopted,0,0,res_9949166272
-solar,ID,Elmore County,16039,16039,adopted,0,0,res_105df9a533
 solar,ID,Gooding County,16047,16047,adopted,0,0,res_a4f2eb7ffa
 solar,ID,Lincoln County,16063,16063,unknown,0,0,res_8dc636409d
 solar,ID,Twin Falls County,16083,16083,adopted,0,0,res_408cf3b71b
 solar,IL,Assumption,1702609,17021,adopted,0,0,res_5fa622c192
-solar,IL,Bond County,17005,17005,adopted,0,0,res_e88bb9b2cc
 solar,IL,Catlin,1711774,17183,expired,0,0,res_0d53565dff
-solar,IL,Iroquois County,17075,17075,adopted,0,0,res_2f53e931b2
 solar,IL,Kendall County,17093,17093,adopted,0,0,res_a18f13df0d
 solar,IL,Lee County,17103,17103,expired,0,0,res_c44e287124
-solar,IL,McHenry County,17111,17111,adopted,0,0,res_67a25cc8b7
-solar,IL,Moultrie County,17139,17139,adopted,0,0,res_507d2220a4
 solar,IL,Robinson,1764707,17033,adopted,0,0,res_e569d3c6f0
 solar,IL,Shelby County,17173,17173,proposed,0,0,res_c30c5a7b7d
 solar,IL,Utica,1709977096,17099,adopted,0,0,res_aa0244cd30
-solar,IN,Blackford County,18009,18009,adopted,0,0,res_7d7e0f65e7
 solar,IN,Boone County,18011,18011,expired,0,0,res_68926cd45b
 solar,IN,Dearborn County,18029,18029,adopted,0,1,res_7f59df981c
 solar,IN,Decatur County,18031,18031,adopted,0,0,res_9d6702d6f8
@@ -908,19 +838,15 @@ solar,KS,Pottawatomie County,20149,20149,adopted,1,0,res_4e8540171c
 solar,KS,Wabaunsee County,20197,20197,adopted,0,0,res_fef7abd18a
 solar,KS,Woodson County,20207,20207,adopted,1,0,res_70c4695157
 solar,KY,Boyle County,21021,21021,adopted,0,0,res_7d3d4b6533
-solar,KY,McCracken County,21145,21145,adopted,0,0,res_98648f17ab
 solar,KY,Nicholas County,21181,21181,adopted,0,0,res_96ea8a1174
 solar,LA,Bossier Parish,22015,22015,expired,0,0,res_76a16a0a20
-solar,LA,Iberia Parish,22045,22045,adopted,0,0,res_cc8e3e105c
 solar,MA,City of Waltham,2572600,25017,adopted,0,0,res_1fde4b16c2
 solar,MA,Franklin County,25011,25011,expired,0,0,res_41b4741a48
 solar,MA,Town of Charlton,2502712715,25027,adopted,0,0,res_e5fdd8491b
 solar,MA,Town of Dartmouth,2500516425,25005,adopted,0,0,res_f9a83e0cbc
 solar,MA,Town of Shutesbury,2501161905,25011,adopted,0,0,res_71f91ec240
-solar,MA,Wilbraham,2501379740,25013,adopted,0,0,res_751b08a24e
 solar,MD,Anne Arundel,24003,24003,adopted,0,0,res_293dbc7028
 solar,MD,Garrett County,24023,24023,adopted,0,0,res_48ef407514
-solar,MD,Harford County,24025,24025,adopted,0,0,res_550e5adbac
 solar,MD,Talbot County,24041,24041,adopted,0,0,res_0f83cbd20d;res_192d6d6d0a
 solar,ME,Bridgton,2300507170,23005,expired,0,0,res_1dfdd33bd9
 solar,ME,City of Ellsworth,2323200,23009,expired,0,0,res_79a3907444
@@ -944,28 +870,18 @@ solar,MI,Comstock Charter Township,2607717680,26077,adopted,0,0,res_18eeb625cc
 solar,MI,Conway Township,2609317920,,adopted,0,0,res_ac43fff92c
 solar,MI,Dallas Township,2603719620,26037,unknown,0,0,res_b4d856d2b4
 solar,MI,Elmwood Township,2608925700,26089,adopted,1,0,res_47dc719881
-solar,MI,Frenchtown Township,2611530820,26115,adopted,0,0,res_5555bea294
 solar,MI,Gun Plain,2600535720,26005,adopted,0,0,res_500949e068
 solar,MI,Hazelton Township,2615537440,26155,expired,0,0,res_859f0f6eb4
 solar,MI,Hillsdale Township (Hillsdale County),2605938480,26059,adopted,0,1,res_17332b412a
 solar,MI,Huron County (solar and battery storage),26063,26063,adopted,0,0,res_2a180b4ea5
 solar,MI,Iosco Township,2609340900,26093,adopted,1,0,res_9b22c847ab
-solar,MI,Keene,2606742520,26067,adopted,0,0,res_3e34367324
 solar,MI,LaSalle Township,,26115,adopted,0,0,res_a8c7e25317
-solar,MI,Lincoln charter township,2602147600,26021,adopted,0,0,res_bd86945e35
 solar,MI,Locke Township,2606549040,26065,expired,0,0,res_9e9f541dd3
 solar,MI,Milan Township,2611553900,26115,adopted,0,0,res_3222d5d48a
-solar,MI,Monroe Charter Township,2611555040,26115,adopted,0,0,res_902cb2ee4a
-solar,MI,Monroe County,26115,26115,adopted,0,0,res_e610f35d58
-solar,MI,Monterey,2600555200,26005,adopted,0,0,res_30a94902f4
 solar,MI,Montrose City,2655280,26049,adopted,0,0,res_56074b5856
 solar,MI,Oshtemo Charter Township,2607761400,26077,adopted,0,0,res_78310c4fca
 solar,MI,Plainfield,2606964640,26069,adopted,0,0,res_48626b4873
-solar,MI,Richmond,2613368440,26133,adopted,0,0,res_e0086e4283
-solar,MI,South Lyon,2675100,26125,adopted,0,0,res_2febdfab02
-solar,MI,St. Clair County,26147,26147,adopted,0,0,res_2751e6b3c2
-solar,MI,Summerfield Township,2611577140,26115,adopted,0,0,res_46c8b04bc8
-solar,MI,Tyrone Township,2609381160,26093,adopted,0,0,res_09fab41a0f;res_8416a115f9
+solar,MI,Tyrone Township,2609381160,26093,expired,0,0,res_09fab41a0f
 solar,MI,Wales Township,2614782900,26147,expired,0,0,res_75ef5f38f6
 solar,MI,Weare Township,2612785040,26127,expired,0,0,res_0fc5b828bd
 solar,MI,Zeeland Charter Township,2613989280,26139,adopted,0,1,res_66ae09c41d
@@ -976,17 +892,12 @@ solar,MN,Traverse County,27155,27155,adopted,1,0,res_6afa58c33d
 solar,MO,Cedar County,29039,29039,adopted,0,1,res_a986d9d2c2
 solar,MO,City of New Bloomfield,2951680,29027,adopted,0,0,res_ba4ac4fe8e
 solar,MO,Clinton County,29049,29049,unknown,0,0,res_39ae18ef47
-solar,MO,Ralls County,29173,29173,adopted,0,0,res_d19370cd1c
 solar,MO,Stone County,29209,29209,adopted,0,1,res_06095f1a6a
 solar,MO,Webster County,29225,29225,adopted,0,1,res_f7ec40763c
-solar,NC,Alexander County,37003,37003,adopted,0,0,res_8bcf7ba34a
-solar,NC,Cleveland County,37045,37045,adopted,0,0,res_89dee5a206
-solar,NC,Henderson County,37089,37089,adopted,0,0,res_5c17c63f13
 solar,NC,Herndon,,37091,expired,0,0,res_634e7b90cf
-solar,NC,Hertford County,37091,37091,adopted,0,0,res_8df7070b1b;res_8f590fe71e
+solar,NC,Hertford County,37091,37091,expired,0,0,res_8f590fe71e
 solar,NC,Onslow County,37133,37133,adopted,0,0,res_2da2e371fb
-solar,NC,Pasquotank County,37139,37139,adopted,0,0,res_121f280a3c;res_604d849ab4
-solar,NC,Perquimans County,37143,37143,adopted,0,0,res_82a4c0dad1
+solar,NC,Pasquotank County (solar),37139,37139,adopted,0,1,res_121f280a3c
 solar,NC,Rowan County,37159,37159,expired,0,0,res_c08639a160
 solar,NC,Town of Mayodan,3742060,37157,expired,0,1,res_735e93485f
 solar,NC,Town of Woodland,3775340,37131,expired,0,0,res_3dd6098c5f
@@ -1001,10 +912,8 @@ solar,NE,Greeley County,31077,31077,adopted,0,0,res_978e990261
 solar,NE,Hitchcock County,31087,31087,proposed,0,1,res_d1e80919ed
 solar,NE,Lincoln County,31111,31111,adopted,1,0,res_7e46c6479c
 solar,NE,McPherson County,31117,31117,adopted,0,1,res_67731ac7c4
-solar,NE,Phelps County,31137,31137,adopted,0,0,res_739ce502e5
 solar,NE,Sarpy County,31153,31153,expired,0,0,res_aebaa31d24
 solar,NE,Seward County,31159,31159,expired,0,1,res_4ede468ab4
-solar,NH,Town of Fitzwilliam,3300526500,33005,adopted,0,0,res_6139a06696
 solar,NM,Silver City,3573260,35017,expired,0,0,res_3b9d6fb9c3
 solar,NV,Lander County,32015,32015,adopted,0,0,res_2ee3e093cc;res_498eb58fa1
 solar,NV,Nye County,32023,32023,expired,0,0,res_550af16fdc
@@ -1093,7 +1002,6 @@ solar,PA,Londonderry,4204344464,42043,adopted,0,0,res_bf41de051d
 solar,PA,North Beaver Township,4207354768,42073,adopted,0,0,res_5bb6ce28b0
 solar,PA,Ralpho Township,4209763328,42097,adopted,0,0,res_0f241db752
 solar,PA,West Mahanoy Township,4210783408,42107,adopted,0,1,res_dfb0e7fab7
-solar,RI,City of Cranston,4419180,44007,adopted,0,0,res_518c358211
 solar,SC,Calhoun County,45017,45017,adopted,1,0,res_52055abc58
 solar,SC,Sumter County,45085,45085,adopted,0,1,res_a433db3007
 solar,SD,Turner County,46125,46125,adopted,0,0,res_feb8d9a2ca
@@ -1108,33 +1016,27 @@ solar,UT,Milford,4950040,49001,adopted,0,1,res_02f577b0a1
 solar,VA,Charloje County,,,expired,0,0,res_c8100509a7
 solar,VA,Charlotte County,51037,51037,expired,0,0,res_de044634fc
 solar,VA,Clarke County,51043,51043,adopted,0,0,res_a4c76b1606
-solar,VA,Giles County,51071,51071,adopted,0,0,res_4514b6fb3f
-solar,VA,James City County,51095,51095,adopted,0,0,res_0c383d2f20
-solar,VA,King William County,51101,51101,adopted,0,0,res_9798220fbf
+solar,VA,James City County,51095,51095,expired,0,0,res_0c383d2f20
 solar,VA,Lunenburg County,51111,51111,adopted,0,0,res_15a9fe1d2f
 solar,VA,Madison County,51113,51113,adopted,0,0,res_527b0bf3ed
 solar,VA,Pittsylvania County,51143,51143,adopted,0,0,res_a46ed46d5a
-solar,VA,Stafford County,51179,51179,adopted,0,0,res_ff9c673588
 solar,WA,Grant County,53025,53025,adopted,1,0,res_a61c658822
 solar,WA,Kittitas County,53037,53037,expired,0,0,res_dd241ab0e7
 solar,WA,Whitman County,53075,53075,expired,0,0,res_b41b663c1d
 solar,WA,Yakima County,53077,53077,adopted,0,0,res_46f245f04d
 solar,WI,Kenosha County,55059,55059,adopted,0,0,res_00bfa1cd5a
-solar,WI,Town of Springfield,5502575875,55025,adopted,0,0,res_e9185a1856
-solar,WI,Town of Westport,5502586125,55025,adopted,0,0,res_4b4a1c0e00
 solar,WI,Vilas County,55125,55125,proposed,0,1,res_21dfae7129
-solar,WY,Sheridan County,56033,56033,adopted,0,0,res_b8af971d6a
 wind,AL,Baldwin County,01003,01003,adopted,0,0,res_36446296c4
 wind,AR,Carroll County,05015,05015,adopted,0,0,res_83371d0298
 wind,AR,Madison County,05087,05087,expired,0,0,res_301dbef327
 wind,CA,Butte County,06007,06007,adopted,0,0,res_3d2697c595
+wind,CA,City of Tehama,0678106,06103,adopted,0,0,res_9f7bf166b3
 wind,CA,Del Norte,06015,06015,adopted,0,0,res_67d3f2f323
 wind,CA,El Dorado County,06017,06017,adopted,0,0,res_462f28c13d
 wind,CA,Los Angeles County,06037,06037,adopted,0,0,res_fa9c2da73d
 wind,CA,Merced County,06047,06047,adopted,0,0,res_8c1d271bb8
 wind,CA,San Bernardino County,06071,06071,adopted,0,0,res_12abf8da73
 wind,CA,Shasta County,06089,06089,unknown,0,0,res_f7d31163a7
-wind,CA,Tehama County,06103,06103,adopted,0,0,res_6d42599e04
 wind,CA,Yolo County,06113,06113,adopted,0,0,res_e385419ae4
 wind,CO,Delta County,08029,08029,expired,0,0,res_1da1452443
 wind,CO,Dolores County,08033,08033,adopted,0,0,res_64857937d1
@@ -1144,7 +1046,6 @@ wind,CO,Montrose County,08085,08085,adopted,1,0,res_c719b6987c
 wind,CO,Phillips County,08095,08095,expired,0,0,res_7eaa797b51
 wind,CO,Rio Blanco County,08103,08103,expired,0,0,res_eebdb8afdc
 wind,CO,Washington County,08121,08121,expired,0,0,res_4e199e131c
-wind,CT,Goshen,0916032290,09160,adopted,0,0,res_3abcad32ef
 wind,CT,Harwinton Town,0916037280,09160,unknown,0,0,res_dac3865dec
 wind,DE,Kent County,10001,10001,expired,0,0,res_1c4d4c1596
 wind,GA,Butts County,13035,13035,unknown,0,0,res_b5a52ec12e
@@ -1157,15 +1058,12 @@ wind,IA,Floyd County,19067,19067,expired,0,0,res_1321979d78;res_9a872ba7a7
 wind,IA,Hardin County,19083,19083,adopted,0,0,res_e998c83519
 wind,IA,Henry County,19087,19087,expired,0,0,res_5d11452623
 wind,IA,Humboldt County,19091,19091,expired,0,0,res_40e1036395
-wind,IA,Ida County,19093,19093,adopted,0,0,res_18cf366297
 wind,IA,Montgomery County,19137,19137,adopted,0,0,res_9eebe7e720
 wind,IA,Muscatine County,19139,19139,expired,0,0,res_e95a9877c3
 wind,IA,Shelby County,19165,19165,adopted,0,0,res_2ba4ec788f
 wind,IA,Sioux County,19167,19167,expired,0,1,res_a75c15c7aa
-wind,IA,Webster County,19187,19187,adopted,0,0,res_01e17b238f
 wind,ID,Bannock County,16005,16005,adopted,0,0,res_724b4611bd
 wind,ID,Bonneville County,16019,16019,expired,0,0,res_535e702462
-wind,ID,Elmore County,16039,16039,adopted,0,0,res_61767e0d02
 wind,ID,Gooding County,16047,16047,adopted,0,0,res_9bf35c3ae7
 wind,ID,Lincoln County,16063,16063,unknown,0,0,res_484728bfd5
 wind,ID,Twin Falls County,16083,16083,adopted,0,0,res_9b5445e998
@@ -1173,19 +1071,12 @@ wind,IL,Assumption,1702609,17021,adopted,0,0,res_2ec4bd8184
 wind,IL,Catlin,1711774,17183,expired,0,0,res_995fae9b50
 wind,IL,Effingham County,17049,17049,adopted,0,0,res_28cbb8fa9b
 wind,IL,"Effingham County, Village of Teutopolis",,17049,adopted,0,0,res_3eafc600af
-wind,IL,Iroquois County,17075,17075,adopted,0,0,res_fcf7371efe
 wind,IL,Kankakee County,17091,17091,adopted,0,0,res_1033731403
 wind,IL,Kendall County,17093,17093,adopted,0,0,res_1b4783e35a
 wind,IL,Lee County,17103,17103,expired,0,0,res_3bc38c9382
-wind,IL,McHenry County,17111,17111,adopted,0,0,res_47286448ab
-wind,IL,Moultrie County,17139,17139,adopted,0,0,res_887927dab1
-wind,IL,Randolph County,17157,17157,adopted,0,0,res_0b4ade857e
-wind,IL,Sangamon County,17167,17167,adopted,0,0,res_ceb3f8cf9e
 wind,IL,Shelby County,17173,17173,proposed,0,0,res_e8848a908a
 wind,IL,Tazewell County,17179,17179,adopted,1,0,res_770f894a32
 wind,IL,Utica,1709977096,17099,adopted,0,0,res_2e44b5dd8f
-wind,IL,Vermilion County,17183,17183,adopted,0,0,res_8c28e3d4a3
-wind,IN,Blackford County,18009,18009,adopted,0,0,res_6bc3727b6b
 wind,IN,Boone County,18011,18011,expired,0,0,res_f1c1a99827
 wind,IN,Clinton,18023,18023,adopted,0,0,res_7eba1b3b6f
 wind,IN,Decatur County,18031,18031,adopted,0,0,res_521e6961da
@@ -1215,9 +1106,7 @@ wind,MA,Colrain Town,2501114885,25011,unknown,0,0,res_13ee225041
 wind,MA,Heath Town,2501129650,25011,adopted,0,0,res_6281861dc1
 wind,MA,Methuen Town,2540675,25009,adopted,0,0,res_4bc18e9dbe
 wind,MA,Peru Town,2500353050,25003,unknown,0,0,res_aea227b6ca
-wind,MA,West Tisbury,2500778235,25007,adopted,0,0,res_6a96c06018
 wind,MD,Anne Arundel,24003,24003,adopted,0,0,res_58ea69e9ee
-wind,MD,Harford County,24025,24025,adopted,0,0,res_f4c056e1c6
 wind,MD,Somerset,24039,24039,adopted,0,0,res_3496259453
 wind,ME,Albion,2301100590,23011,adopted,1,0,res_1531765a2c
 wind,ME,Ashland,2300301710,23003,expired,0,0,res_18b54ff252;res_bda69234f4
@@ -1237,13 +1126,10 @@ wind,MI,Iosco County,26069,26069,unknown,0,0,res_11df46c8be
 wind,MI,Iosco Township,2609340900,26093,adopted,1,0,res_9405ea9316
 wind,MI,Locke Township,2606549040,26065,expired,0,0,res_7100d840cd
 wind,MI,Marion Township,2615151720,26151,expired,0,0,res_d1463f17da
-wind,MI,Monroe County,26115,26115,adopted,0,0,res_acaf801cac
 wind,MI,Montrose City,2655280,26049,adopted,0,0,res_c82c927541
 wind,MI,Ogden Township,2609160260,26091,expired,0,0,res_e61b009909
-wind,MI,Sands Township,2610371460,26103,adopted,0,0,res_d7f539181b
 wind,MI,Sanilac Township,2615171580,26151,adopted,0,0,res_594aefeac0
 wind,MI,Stanton Township,2606176200,26061,expired,0,0,res_dd690b5df7
-wind,MI,Tyrone Township,2609381160,26093,adopted,0,0,res_48de1475fc
 wind,MI,Wales Township,2614782900,26147,expired,0,0,res_9c712ceb39
 wind,MI,Zeeland Charter Township,2613989280,26139,adopted,0,1,res_b32fa63fd5
 wind,MN,Anoka County,27003,27003,adopted,0,0,res_11210e6c12
@@ -1260,8 +1146,6 @@ wind,MO,Clinton County,29049,29049,adopted,0,0,res_c5fa94dc25
 wind,MO,Monroe County,29137,29137,expired,0,0,res_9190e01f7e
 wind,MO,Stone County,29209,29209,adopted,0,1,res_fb095cb6d9
 wind,MO,Webster County,29225,29225,adopted,0,1,res_90075f68f1
-wind,NC,Brunswick County,37019,37019,adopted,0,0,res_b8a93180b6
-wind,NC,Hertford County,37091,37091,adopted,0,0,res_ca1fbba848
 wind,NC,Johnston County,37101,37101,adopted,0,0,res_157feaf244
 wind,NC,Onslow County,37133,37133,adopted,0,0,res_ad3ebd6986;res_e1118cf25d
 wind,NC,Warren County,37185,37185,unknown,0,0,res_4ec5fa9fa2
@@ -1270,16 +1154,12 @@ wind,ND,Grand Forks County,38035,38035,adopted,1,0,res_fd7a5036d8
 wind,ND,Harmony Township,3801735580,38017,proposed,0,1,res_94b14d4688
 wind,ND,Mercer County,38057,38057,expired,0,0,res_00e8750d07
 wind,NE,Butler County,31023,31023,adopted,1,1,res_da68be2daf
-wind,NE,Colfax County,31037,31037,adopted,0,0,res_e34c1156f7
-wind,NE,Cuming County,31039,31039,adopted,0,0,res_7a5d5a8d01
-wind,NE,Dodge County,31053,31053,adopted,0,0,res_8e41120cfe
 wind,NE,Furnas County,31065,31065,adopted,0,1,res_522547f218
 wind,NE,Greeley County,31077,31077,adopted,0,0,res_21b64ad370
 wind,NE,Hitchcock County,31087,31087,proposed,0,1,res_357aae4988
 wind,NE,Lincoln County,31111,31111,adopted,1,0,res_229c3ab473
 wind,NE,Madison County,31119,31119,expired,0,0,res_ed7af9cfc2
 wind,NE,McPherson County,31117,31117,adopted,0,1,res_844a301e31
-wind,NE,Phelps County,31137,31137,adopted,0,0,res_678c547143
 wind,NE,Scotts Bluff County,31157,31157,adopted,0,0,res_a80c206acd
 wind,NE,Seward County,31159,31159,expired,0,1,res_a1cc1c1c0d
 wind,NH,New Ipswich Town,3301151940,33011,unknown,0,0,res_4679bb9175
@@ -1350,7 +1230,6 @@ wind,OH,Richland County,39139,39139,adopted,0,0,res_a26caa37c0
 wind,OH,"Shalersville, Nelson, Rootstown Townships",,39133,expired,0,0,res_fd696f96b7
 wind,OH,Wayne County,39169,39169,unknown,0,0,res_b4e7540e53
 wind,OH,Wyandot County,39175,39175,adopted,0,0,res_dc546ff59a
-wind,OR,Wallowa County,41063,41063,adopted,0,0,res_e7e2b82ca0
 wind,PA,Bensalem Township,4201705616,42017,adopted,0,1,res_91dd06320d
 wind,PA,Carroll,4209911416,42099,adopted,0,0,res_1f482ae3bc
 wind,PA,Charleroi Borough,4212704,42125,unknown,0,0,res_c7aa709344
@@ -1390,7 +1269,6 @@ wind,VA,Accomack County,51001,51001,adopted,0,0,res_4428a6481d
 wind,VA,City of Roanoke,5168000,51770,adopted,0,0,res_3a93f71ddd
 wind,VA,Grayson County,51077,51077,unknown,0,0,res_187179c7dd
 wind,VT,Barton Town,5001903550,50019,unknown,0,0,res_c1417dec75
-wind,VT,Caledonia County; Essex County; Orleans County,,50005;50009;50019,adopted,0,0,res_f749f7a0be
 wind,VT,"Caledonia, Essex, Orleans Counties",,50005;50009;50019,proposed,0,0,res_b982467594
 wind,VT,Cornwall Town,5000116000,50001,unknown,0,0,res_bdd6801fbc
 wind,VT,Fayston Town,5002325825,50023,unknown,0,0,res_5fe0c2d808
@@ -1399,11 +1277,9 @@ wind,VT,Milton Town,5000745250,50007,unknown,0,0,res_00d036fc58
 wind,VT,Morgan Town,5001946450,50019,unknown,0,0,res_86dda1e415
 wind,VT,Salisbury Town,5000162575,50001,adopted,0,0,res_605ab0f3ef
 wind,VT,Shrewsbury Town,5002165275,50021,unknown,0,0,res_2ae09cc7bc
-wind,VT,Stockbridge,5002770375,50027,adopted,0,0,res_2f8b669f99;res_a7cebac1d7
 wind,VT,West Rutland Town,5002182300,50021,unknown,0,0,res_8cad145ac8
 wind,VT,Windham Town,5002584850,50025,unknown,0,0,res_cf36043f5d
 wind,WA,Grant County,53025,53025,adopted,0,0,res_8a5367a2b0
 wind,WA,Pacific County,53049,53049,adopted,0,0,res_8e79b2a59b
 wind,WA,Whitman County,53075,53075,expired,0,0,res_fb96efa43e
-wind,WI,Sawyer County,55113,55113,adopted,0,0,res_9dd806d766
 wind,WI,Town of Lincoln,5503544350,55035,expired,0,0,res_666c61bd3c

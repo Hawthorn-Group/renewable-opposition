@@ -21,7 +21,6 @@ NY,Municipality,Skaneateles,36067,ambiguous,2,"Skaneateles town (3606767521, cou
 NY,Town,Victory,36091,county_differs,1,"Victory town (3601177420, county 36011); Victory village (3677431, county 36091)",1
 OK,Municipality,Ponca,40071,no_match,0,,1
 PA,Municipality,Athens,42015,ambiguous,2,"Athens borough (4203392, county 42015); Athens township (4201503400, county 42015); Athens township (4203903408, county 42039)",1
-VT,County,Caledonia County; Essex County; Orleans County,50005;50009;50019,no_match,0,,1
 VT,County,"Caledonia, Essex, Orleans Counties",50005;50009;50019,no_match,0,,1
 VT,Municipality,Woodstock,50027,ambiguous,2,"Woodstock town (5002785975, county 50027); Woodstock village (5085900, county 50027)",1
 WI,Municipality,Deerfield,55025,ambiguous,2,"Deerfield town (5502519275, county 55025); Deerfield town (5513719300, county 55137); Deerfield village (5519250, county 55025)",1
