@@ -8842,8 +8842,8 @@
    "status_detail": "Passed into law",
    "quiet": "",
    "dies_on": "",
-   "law_checked": "",
-   "state_policy_id": "",
+   "law_checked": "yes",
+   "state_policy_id": "VA-siting_authority-1",
    "bill_url": "https://lis.virginia.gov/bill-details/20261/HB895",
    "session_source_url": "https://history.house.virginia.gov/sessions/273"
   },
@@ -9121,8 +9121,8 @@
    "status_detail": "Passed into law",
    "quiet": "",
    "dies_on": "",
-   "law_checked": "",
-   "state_policy_id": "",
+   "law_checked": "yes",
+   "state_policy_id": "VA-siting_authority-1",
    "bill_url": "https://lis.virginia.gov/bill-details/20261/SB448",
    "session_source_url": "https://history.house.virginia.gov/sessions/273"
   },

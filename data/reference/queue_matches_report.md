@@ -14,8 +14,8 @@ Written by `scripts/queue_matches.py`. Do not edit by hand.
 |---|---:|---:|---:|---:|
 | advanced_confirmed | 43 | 43 | 8 | 17 |
 | advanced_unverified | 14 | 14 | 2 | 5 |
-| blocked_confirmed | 31 | 31 | 25 | 0 |
-| blocked_unverified | 18 | 18 | 6 | 0 |
+| blocked_confirmed | 32 | 32 | 26 | 0 |
+| blocked_unverified | 17 | 17 | 5 | 0 |
 | pending | 38 | 38 | 3 | 1 |
 
 A match never changes an outcome; a conflict is a prompt to review the project, not a correction.

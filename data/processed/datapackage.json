@@ -48,7 +48,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Local and state laws that constrain renewable deployment, one row per technology of one instrument.",
-      "rows": 3347,
+      "rows": 3335,
       "schema": {
         "fields": [
           {
@@ -673,6 +673,16 @@
             "description": "How county_fips_all was found: name, names, point, place, place_text, override."
           },
           {
+            "name": "date_checked_on",
+            "type": "string",
+            "description": "The date two reviewers dated an instrument the source left undated, from the instrument or the minutes that adopted it (data/review/date_resolutions.csv); blank otherwise."
+          },
+          {
+            "name": "date_evidence_url",
+            "type": "string",
+            "description": "The document an agreed enactment date rests on; blank when the date came from the source."
+          },
+          {
             "name": "primary_source_verdict",
             "type": "string",
             "description": "confirmed or contradicts: what the reviewer found when reading the primary source."
@@ -741,16 +751,6 @@
             "name": "primary_source_checked_on",
             "type": "string",
             "description": "The date the reviewer checked the primary source."
-          },
-          {
-            "name": "date_checked_on",
-            "type": "string",
-            "description": "The date two reviewers dated an instrument the source left undated, from the instrument or the minutes that adopted it (data/review/date_resolutions.csv); blank otherwise."
-          },
-          {
-            "name": "date_evidence_url",
-            "type": "string",
-            "description": "The document an agreed enactment date rests on; blank when the date came from the source."
           },
           {
             "name": "placement_url",
@@ -1644,7 +1644,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "State siting law rows held for review, with the reason.",
-      "rows": 7,
+      "rows": 8,
       "schema": {
         "fields": [
           {
