@@ -80,11 +80,12 @@
         "R5",
         "R1"
       ],
-      "status": "queued",
+      "status": "ported",
       "priority": 1,
-      "target": "",
-      "reason": "From 2026-10-20 to 2026-12-22 the search address refused 22 of our 45 weekly news queries (data/raw/manifest.csv).",
-      "decided_on": "2026-12-27"
+      "target": "scripts/gdelt_article_list.py, scripts/extractors/gdelt_article_list.py, config/sources.yaml",
+      "reason": "Reads the files each week beside the five searches. A trial on 2026-12-27 read 15 days in 26 seconds and gave 62 leads.",
+      "decided_on": "2026-12-27",
+      "ported_in": "#408"
     },
     {
       "id": "silent-source-alarm",
