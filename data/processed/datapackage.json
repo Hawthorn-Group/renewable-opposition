@@ -48,7 +48,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Local and state laws that constrain renewable deployment, one row per technology of one instrument.",
-      "rows": 3344,
+      "rows": 3343,
       "schema": {
         "fields": [
           {
@@ -2072,7 +2072,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "One row per cited source document, with its Internet Archive snapshot.",
-      "rows": 114,
+      "rows": 115,
       "schema": {
         "fields": [
           {
