@@ -219,7 +219,6 @@ all,MI,Dallas Township,2603719620,26037,unknown,0,0,res_b4d856d2b4
 all,MI,Elmwood Township,2608925700,26089,adopted,1,0,res_47dc719881
 all,MI,Fayette Township (Hillsdale County),2605927580,26059,proposed,0,1,res_0a3624cb01;res_eabd8ef980
 all,MI,Frenchtown Township,2611530820,26115,adopted,0,0,res_5555bea294
-all,MI,Grant Township,2605534240,26055,adopted,0,0,res_e34ec4c552
 all,MI,Gun Plain,2600535720,26005,adopted,0,0,res_500949e068;res_afc4608b28
 all,MI,Hazelton Township,2615537440,26155,expired,0,0,res_859f0f6eb4
 all,MI,Hillsdale Township (Hillsdale County),2605938480,26059,adopted,0,1,res_17332b412a;res_47f6518d82;res_c2a43ef06b
@@ -542,7 +541,6 @@ all,PA,Middle Paxton,4204349040,42043,adopted,0,0,res_fc487a60be
 all,PA,North Beaver Township,4207354768,42073,adopted,0,0,res_5bb6ce28b0
 all,PA,North Cornwall Township,4207554928,42075,unknown,0,0,res_77f3e42af2
 all,PA,Ralpho Township,4209763328,42097,adopted,0,0,res_0f241db752
-all,PA,South Abington Township,4206971872,42069,unknown,0,0,res_cba5e7527b
 all,PA,South Fayette,4200372160,42003,adopted,0,0,res_3b03d3bcdc
 all,PA,Tuscarora,4209977960,42099,adopted,0,0,res_a831f5e0f5
 all,PA,Union,4201178280,42011,adopted,0,0,res_3316e9c5e6
@@ -993,7 +991,6 @@ solar,MI,Conway Township,2609317920,,adopted,0,0,res_ac43fff92c
 solar,MI,Dallas Township,2603719620,26037,unknown,0,0,res_b4d856d2b4
 solar,MI,Elmwood Township,2608925700,26089,adopted,1,0,res_47dc719881
 solar,MI,Frenchtown Township,2611530820,26115,adopted,0,0,res_5555bea294
-solar,MI,Grant Township,2605534240,26055,adopted,0,0,res_e34ec4c552
 solar,MI,Gun Plain,2600535720,26005,adopted,0,0,res_500949e068
 solar,MI,Hazelton Township,2615537440,26155,expired,0,0,res_859f0f6eb4
 solar,MI,Hillsdale Township (Hillsdale County),2605938480,26059,adopted,0,1,res_17332b412a
@@ -1459,7 +1456,6 @@ wind,PA,Jackson Township,4213337488,42133,unknown,0,0,res_749df35f79
 wind,PA,Londonderry,4204344464,42043,adopted,0,0,res_68cf6e41bf
 wind,PA,Middle Paxton,4204349040,42043,adopted,0,0,res_fc487a60be
 wind,PA,North Cornwall Township,4207554928,42075,unknown,0,0,res_77f3e42af2
-wind,PA,South Abington Township,4206971872,42069,unknown,0,0,res_cba5e7527b
 wind,PA,South Fayette,4200372160,42003,adopted,0,0,res_3b03d3bcdc
 wind,PA,Tuscarora,4209977960,42099,adopted,0,0,res_a831f5e0f5
 wind,PA,Union,4201178280,42011,adopted,0,0,res_3316e9c5e6

@@ -2527,7 +2527,7 @@ eia:59978:operating,plant,,59978,"Adapture CA2, LLC",CA,06021,solar,1.5,,operati
 q:caiso:1844,queue_request,caiso:1844,,KANOA SOLAR,CA,06021,battery_storage;solar,319.797,2021-04-15,withdrawn,2024-11-26,,,,
 q:caiso:642,queue_request,caiso:642,,THUNDERHILL SOLAR POWER,CA,06021,solar,20,2010-07-30,withdrawn,2012-07-09,,,,
 q:caiso:773,queue_request,caiso:773,,THUNDERHILL SOLAR POWER UNIT 2,CA,06021,solar,18,2011-03-31,withdrawn,2012-04-17,,,,
-c:con_7ed568f048,contested_only,,,Terra-Gen Wind Project,CA,06023,wind,,2018-05,,,,,con_7ed568f048,blocked_unverified
+c:con_7ed568f048,contested_only,,,Terra-Gen Wind Project,CA,06023,wind,,2018-05,,,,,con_7ed568f048,blocked_confirmed
 c:con_a4b18d7090,contested_only,,,Humboldt Wind Energy Area,CA,06023,wind,,2018-09-11,,,,,con_a4b18d7090,pending
 eia:64766:operating,plant,,64766,Redwood Coast Airport Microgrid,CA,06023,battery_storage;solar,4.4,,operating,,,2021,,
 eia:67288:operating,plant,,67288,Foster Clean Power A,CA,06023,battery_storage;solar,4.3,,operating,,,2025,,
@@ -11820,7 +11820,7 @@ q:miso:j3997,queue_request,miso:j3997,,,IN,18125,solar,200,2025-05-01,withdrawn,
 q:miso:r1011,queue_request,miso:r1011,,Replace 250MW of the existing Petersburg coal unit with PV and DC-coupled battery storage; Petersburg 2,IN,18125,battery_storage;solar,250,2021-10-04,active,,,,,
 q:miso:s1022,queue_request,miso:s1022,,Surplus; Petersburg,IN,18125,solar,3,2022-05-02,active,,,,,
 q:miso:s1112,queue_request,miso:s1112,,,IN,18125,battery_storage,130,2025-08-11,active,,,,,
-c:con_64db4c3f35,contested_only,,,Malden Solar,IN,18127,solar,200,2023-02-10,,,,,con_64db4c3f35,blocked_unverified
+c:con_64db4c3f35,contested_only,,,Malden Solar,IN,18127,solar,200,2023-02-10,,,,,con_64db4c3f35,blocked_confirmed
 eia:58797:operating,plant,,58797,"Valparaiso Solar, LLC",IN,18127,solar,1,,operating,,,2012,,
 eia:60046:operating,plant,,60046,Portage Solar,IN,18127,solar,1.5,,operating,,,2012,,
 q:miso:e0039,queue_request,miso:e0039,,Malden BESS,IN,18127,battery_storage,630.42,2025-08-13,active,,,,,
@@ -14714,7 +14714,7 @@ eia:58463:operating,plant,,58463,Herbert Farm Solar,MD,24017,solar,5.5,,operatin
 eia:59811:operating,plant,,59811,Rockfish Solar LLC,MD,24017,solar,10.3,,operating,,,2015,,
 q:pjm:ac2-013,queue_request,pjm:ac2-013,,,MD,24017,solar,27.5,2016-12-28,withdrawn,2017-01-24,,,,
 q:pjm:ac2-014,queue_request,pjm:ac2-014,,,MD,24017,solar,32.5,2016-12-28,withdrawn,2017-01-24,,,,
-q:pjm:ac2-101,queue_request,pjm:ac2-101,,Shugart Solar,MD,24017,solar,32.5,2017-03-10,withdrawn,2020-12-03,,,con_98fac8819a,blocked_unverified
+q:pjm:ac2-101,queue_request,pjm:ac2-101,,Shugart Solar,MD,24017,solar,32.5,2017-03-10,withdrawn,2020-12-03,,,con_98fac8819a,blocked_confirmed
 q:pjm:ac2-120,queue_request,pjm:ac2-120,,Ripley Solar,MD,24017,solar,27.5,2017-03-24,operational,,2023-06-23,,con_345f560f77,advanced_confirmed
 q:pjm:ae1-082,queue_request,pjm:ae1-082,,,MD,24017,solar,1.25,2018-08-28,withdrawn,2018-09-13,,,,
 q:pjm:ae1-231,queue_request,pjm:ae1-231,,,MD,24017,battery_storage;solar,20,2018-09-28,withdrawn,2021-09-03,,,,
@@ -23147,7 +23147,7 @@ q:nve:company-qx,queue_request,nve:company-qx,,,NV,32001,battery_storage;solar,2
 q:nve:company-qy,queue_request,nve:company-qy,,,NV,32001,battery_storage;solar,500,2024-03-28,withdrawn,,,,,
 c:con_37a3a8f59f,contested_only,,,Bajle Born Solar Project,NV,32003,solar,850 MW,2020-10-13,,,,,con_37a3a8f59f,blocked_confirmed
 c:con_52e9891bae,contested_only,,,Crescent Peak Wind Project,NV,32003,wind,500,2015-11-16,,,,,con_52e9891bae,blocked_confirmed
-c:con_c4c440d3b4,contested_only,,,Battle Born Solar,NV,32003,solar,850,,,,,,con_c4c440d3b4,blocked_unverified
+c:con_c4c440d3b4,contested_only,,,Battle Born Solar,NV,32003,solar,850,,,,,,con_c4c440d3b4,blocked_confirmed
 c:con_cc2bf1270e,contested_only,,,Kulning Wind Energy Project,NV,32003,wind,,,,,,,con_cc2bf1270e,pending
 c:con_ddfbb50c84,contested_only,,,Angora Solar Project,NV,32003,solar,400,,,,,,con_ddfbb50c84,needs_review
 c:con_e809c1e5b7,contested_only,,,Clark County Solar Development,NV,32003,solar,,,,,,,con_e809c1e5b7,pending
@@ -25379,7 +25379,7 @@ q:nyiso:c24-148,queue_request,nyiso:c24-148,,Willard Storage,NY,36083,battery_st
 q:nyiso:c24-186,queue_request,nyiso:c24-186,,THOR SOLAR,NY,36083,solar,36.6,2024-09-18,withdrawn,,,,,
 q:nyiso:c24-222,queue_request,nyiso:c24-222,,Knickerbocker Energy Storage,NY,36083,battery_storage,300,2024-09-20,withdrawn,,,,,
 q:nyiso:c24-277,queue_request,nyiso:c24-277,,Tierken Storage,NY,36083,battery_storage,50,2024-09-24,withdrawn,,,,,
-c:con_b238b9afce,contested_only,,,Bulls Head Battery Storage Project,NY,36085,battery_storage,20,,,,,,con_b238b9afce,blocked_unverified
+c:con_b238b9afce,contested_only,,,Bulls Head Battery Storage Project,NY,36085,battery_storage,20,,,,,,con_b238b9afce,blocked_confirmed
 eia:58647:operating,plant,,58647,Port Richmond WWT Solar,NY,36085,solar,1,,operating,,,2015,,
 eia:64235:canceled_or_postponed,plant,,64235,Swiftsure,NY,36085,battery_storage,121,,canceled_or_postponed,,,,,
 eia:65035:operating,plant,,65035,Fox Hills Battery Station,NY,36085,battery_storage,7.5,,operating,,,2023,,
