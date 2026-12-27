@@ -371,6 +371,34 @@ sources:
     active: true
     notes: Companion to sabin_web_database_restrictions.
 
+  # GDELT's Article List: every headline, as plain files with no rate limit.
+  # The five searches below stay for the weeks they answer; parse.py drops
+  # a story both find.
+  - source_id: gdelt_article_list
+    url: https://data.gdeltproject.org/gdeltv3/gal/{stamp}00.gal.json.gz
+    publisher: The GDELT Project (Article List)
+    document_type: news
+    jurisdiction_type: national
+    state: US
+    fetch_method: gdelt_article_list
+    schedule: weekly
+    expect: json
+    compress: true
+    # What the stored copy keeps. Wider than the extractor's own words, so a
+    # better rule can be run on the stored copies later.
+    keep_lang: en
+    keep_title: '\b(?:solar|wind|wind ?farms?|turbines?|batter(?:y|ies)|(?:energy|power)[ -]+storage|bess)\b'
+    parser_hint: >
+      Articles: date (a crawl date, never an event date), url, domain, title,
+      desc, lang. No country: scripts/extractors/gdelt_article_list.py drops
+      what it can tell is foreign, then reads headlines by the rules of
+      gdelt_renewable_news.
+    active: true
+    notes: >
+      Discovery only: a headline locates a story; the article must be opened
+      before anything is promoted. Practice from data-centers
+      gdelt_articles.py.
+
   # Last on purpose: GDELT is the slowest source and the one most often
   # throttled, and fetch.py takes sources in file order under a time budget,
   # so a throttled week can only cost GDELT's own queries.

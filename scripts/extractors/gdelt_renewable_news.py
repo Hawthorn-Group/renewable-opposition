@@ -765,7 +765,14 @@ def extract(raw_path: Path, source: dict) -> list[dict]:
     articles = payload.get("articles") if isinstance(payload, dict) else None
     if not isinstance(articles, list):
         return []
-    label = query_label(source.get("url", ""))
+    return leads(articles, f"GDELT {query_label(source.get('url', ''))} query")
+
+
+def leads(articles: list, origin: str, place_of=None) -> list[dict]:
+    """The leads in ArtList articles. `origin` opens each lead's note.
+    `place_of(article, headline)` places a headline when the source says more
+    than the headline does (gdelt_article_list); the default is
+    news_place.locate."""
     kept: dict[str, dict] = {}        # folded title -> lead
     seen_urls: set[str] = set()
     for art in articles:
@@ -795,14 +802,15 @@ def extract(raw_path: Path, source: dict) -> list[dict]:
         if folded in kept:
             kept[folded]["_also"].append(url)
             continue
-        place = locate(description_of(title))
+        headline = description_of(title)
+        place = place_of(art, headline) if place_of else locate(headline)
         name = project_name(title)
         etype = entity_type(title, name)
         if etype == "restriction":
             name = ""
         hint_note = ", ".join(found) if found else "none; opposition words: " + ", ".join(opposition_words(title))
         notes = [
-            f"GDELT {label} query",
+            origin,
             f"seen {seen_date(_text(art, 'seendate'))} (crawl date)",
             domain,
             f"place {place.confidence}: {place.reason}",

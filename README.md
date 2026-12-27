@@ -542,8 +542,10 @@ renewable-opposition/
 │   ├── build_sabin_seeds.py                ← Sabin rows of restrictions + contested projects, review files
 │   ├── coverage_audit.py                   ← writes docs/coverage_audit.md + coverage_gaps.csv
 │   ├── fetch.py                            ← crawler: sources.yaml -> data/raw/ (--intake: the live sources)
+│   ├── gdelt_article_list.py               ← fetch.py's reader for GDELT's open news files
 │   ├── parse.py                            ← runs scripts/extractors/<source_id>.py -> review/queue.csv leads
-│   ├── extractors/                         ← one per live source: courtlistener_renewables, gdelt_renewable_news,
+│   ├── extractors/                         ← one per live source: courtlistener_renewables, gdelt_article_list,
+│   │                                         gdelt_renewable_news,
 │   │                                         ny_ores_permit_applications, legistar_renewable_matters,
 │   │                                         ny_dos_local_laws
 │   ├── news_place.py                       ← places a headline in a county only when it names one (after data-center-map)
@@ -776,6 +778,7 @@ The national database also gives each record the Census GEOID of the government 
 
 | Source | What it reads | What becomes a lead |
 |---|---|---|
+| `gdelt_article_list` | GDELT's Article List: small open files that name every online news story GDELT saw (`scripts/gdelt_article_list.py`). Each run starts where the last one ended, less six hours, and stores the English headlines with a solar, wind or battery word in one copy. | A headline that passes the rules of `gdelt_renewable_news`, from an outlet that is not known to be foreign. When the headline names no state and GDELT's one-line description names exactly one, the headline is placed with that state, at medium confidence at most. |
 | `gdelt_renewable_news` | GDELT DOC 2.0 news search, five queries (moratoria and bans, zoning and setbacks, denials, litigation, organizing), the last fifteen days (two weekly runs overlap, so one failed run loses nothing) | A headline that names a renewable technology and an opposition mechanism. It is placed in a county only when the headline names the county (and its state, unless the name is unique). A crawl date is never recorded as an event date. |
 | `courtlistener_renewables` | CourtListener's opinion search for wind, solar and storage siting cases | An opinion that names a renewable technology (a case candidate). |
 | `ny_ores_permit_applications` | New York ORES's permit application tables | A denied or withdrawn application, and any application whose project is already a contested project here (its ORES status may update the outcome). |

@@ -14,8 +14,10 @@ Design constraints:
   - Raw files are never overwritten; each fetch produces a new file only if
     the content changed (hash differs from the last fetch of the same
     source_id and URL).
-  - Only 'static' and 'api' fetch_method sources run. 'js_render' sources are
-    skipped with a logged warning.
+  - 'static' and 'api' sources make the requests their entry lists.
+    'gdelt_article_list' reads a series of files (scripts/gdelt_article_list.py)
+    and stores one copy per run. 'js_render' sources are skipped with a logged
+    warning.
   - No parsing or extraction happens here; that is the parser layer's job.
   - A failed request is recorded in the manifest with its error and never
     stops the run: one throttled source must not cost the others their run.
@@ -26,7 +28,7 @@ a source with an extractor in scripts/extractors/<source_id>.py, or one marked
 copy last changed). Sources with neither are not fetched on a schedule, since
 nothing would read what they store.
 
-Optional fields in a sources.yaml entry (all fetch_method static or api):
+Optional fields in a sources.yaml entry (fetch_method static or api):
   requests       a list of {label, url} or {label, params}: one stored copy
                  per request. `params` are added to the entry's `url`.
   params         query parameters for the entry's single request.
@@ -83,6 +85,8 @@ from urllib.parse import urlencode, urlsplit, urlunsplit
 import requests
 import yaml
 
+import gdelt_article_list
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = REPO_ROOT / "config" / "sources.yaml"
 RAW_DIR = REPO_ROOT / "data" / "raw"
@@ -94,7 +98,10 @@ MANIFEST_FIELDS = [
     "status_code", "content_hash", "local_path", "error",
 ]
 
-RUNNABLE_METHODS = ("static", "api")
+# A method that reads many files into one stored copy: it takes (source,
+# manifest, deadline, clock) and returns (url, the copy or None, error).
+SERIES_METHODS = {"gdelt_article_list": gdelt_article_list.fetch_window}
+RUNNABLE_METHODS = ("static", "api", *SERIES_METHODS)
 DEFAULT_RETRY = {"statuses": [429, 502, 503, 504], "backoff_s": [15, 45]}
 MAX_RETRY_AFTER_S = 120
 TIMEOUT_S = 60
@@ -346,6 +353,24 @@ def skipped_row(sid: str, url: str, why: str) -> dict:
             "content_type": "", "status_code": "", "content_hash": "", "local_path": "", "error": why}
 
 
+def fetch_series(source: dict, manifest: list[dict], deadline: Optional[float] = None,
+                 clock=time.monotonic) -> dict:
+    """One run of a series source: read its files, store one copy. Returns
+    its manifest row."""
+    sid = source["source_id"]
+    record = skipped_row(sid, source["url"], "")
+    record["url"], data, record["error"] = SERIES_METHODS[source["fetch_method"]](
+        source, manifest, deadline=deadline, clock=clock)
+    if data is None:
+        log.error(f"  {sid}: {record['error']}")
+        return record
+    record.update(content_type="application/json", status_code="200", content_hash=content_hash(data))
+    dest = store_raw(data, sid, ".json", compress=bool(source.get("compress")))
+    record["local_path"] = dest.relative_to(REPO_ROOT).as_posix()
+    log.info(f"  {sid}: stored {dest.name}")
+    return record
+
+
 def process_source(source: dict, manifest: list[dict], dry_run: bool = False,
                    delay: float = 2.0, sleep=time.sleep, deadline: Optional[float] = None,
                    clock=time.monotonic) -> list[dict]:
@@ -356,6 +381,14 @@ def process_source(source: dict, manifest: list[dict], dry_run: bool = False,
     if method not in RUNNABLE_METHODS:
         log.warning(f"{sid}: fetch_method='{method}' not yet implemented, skipping.")
         return [skipped_row(sid, source.get("url", ""), f"skipped: {method} not implemented")]
+    if method in SERIES_METHODS:
+        if dry_run:
+            log.info(f"[dry-run] would read {sid}: {source['url']}")
+            return []
+        log.info(f"Fetching {sid}")
+        rec = fetch_series(source, manifest, deadline=deadline, clock=clock)
+        manifest.append(rec)
+        return [rec]
     reqs = build_requests(source)
     interval = float(source.get("min_interval_s", delay))
     rows = []
