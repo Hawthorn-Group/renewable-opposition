@@ -1,14 +1,14 @@
 {
   "restrictions": {
     "rows": 3343,
-    "instruments": 3176,
+    "instruments": 3177,
     "by_scope": {
       "renewables_only": {
-        "instruments": 3102,
-        "severe_instruments": 1174,
+        "instruments": 3103,
+        "severe_instruments": 1172,
         "states": 51,
         "by_status": {
-          "active": 885,
+          "active": 886,
           "extended": 46,
           "pending": 7,
           "unknown": 2164
@@ -19,22 +19,22 @@
           "wind": 1560
         },
         "by_evidence_level": {
-          "compiled_flagged": 2014,
+          "compiled_flagged": 2013,
           "compiled_record": 47,
-          "primary_source": 337,
-          "report_citation": 704
+          "primary_source": 340,
+          "report_citation": 703
         },
         "by_verification": {
-          "unverified": 2765,
-          "verified": 337
+          "unverified": 2763,
+          "verified": 340
         },
         "by_currency": {
-          "in_force": 903,
-          "lapsed_unconfirmed": 28,
+          "in_force": 888,
+          "lapsed_unconfirmed": 44,
           "pending": 7,
           "unknown": 2164
         },
-        "severe_where_state_limits_local": 806
+        "severe_where_state_limits_local": 804
       },
       "multi_sector_data_centers": {
         "instruments": 74,
@@ -60,8 +60,8 @@
           "verified": 12
         },
         "by_currency": {
-          "in_force": 60,
-          "lapsed_unconfirmed": 6,
+          "in_force": 59,
+          "lapsed_unconfirmed": 7,
           "pending": 8
         },
         "severe_where_state_limits_local": 28
@@ -69,10 +69,10 @@
     },
     "by_source": {
       "Sabin 2026": {
-        "instruments": 697,
-        "severe_instruments": 474,
+        "instruments": 696,
+        "severe_instruments": 473,
         "by_verification": {
-          "unverified": 657,
+          "unverified": 656,
           "verified": 40
         }
       },
@@ -86,10 +86,10 @@
       },
       "NREL": {
         "instruments": 2209,
-        "severe_instruments": 553,
+        "severe_instruments": 552,
         "by_verification": {
-          "unverified": 2003,
-          "verified": 206
+          "unverified": 2002,
+          "verified": 207
         }
       },
       "Moratorium Nation": {
@@ -101,17 +101,17 @@
         }
       },
       "review queue": {
-        "instruments": 56,
+        "instruments": 58,
         "severe_instruments": 23,
         "by_verification": {
           "unverified": 4,
-          "verified": 52
+          "verified": 54
         }
       }
     },
     "by_verification": {
-      "unverified": 2827,
-      "verified": 349
+      "unverified": 2825,
+      "verified": 352
     }
   },
   "contested_projects": {
@@ -251,7 +251,7 @@
       "unverified": 23643,
       "verified": 135
     },
-    "restricting_rows": 7315
+    "restricting_rows": 7310
   },
   "state_policies": {
     "rows": 125,

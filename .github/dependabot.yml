@@ -2,6 +2,9 @@
 # pricephillips/data-center-map .github/dependabot.yml (spec 004, FR-008).
 # Every workflow runs CPython 3.11; if a pinned package later needs 3.12, add
 # an `ignore` for it here until the workflows move.
+# cooldown: a routine update waits until the release is a week old, because a
+# hijacked package is usually found and pulled within days. Security updates
+# are not held back.
 version: 2
 updates:
   - package-ecosystem: github-actions
@@ -9,6 +12,8 @@ updates:
     schedule:
       interval: weekly
       day: monday
+    cooldown:
+      default-days: 7
     groups:
       all:
         patterns: ["*"]
@@ -17,6 +22,8 @@ updates:
     schedule:
       interval: weekly
       day: monday
+    cooldown:
+      default-days: 7
     groups:
       all:
         patterns: ["*"]

@@ -6,7 +6,7 @@ all,AR,Madison County,05087,05087,expired,0,0,res_301dbef327
 all,AZ,Coolidge City,0415500,04021,adopted,0,0,res_8d00325b8b
 all,AZ,Mohave County,04015,04015,adopted,1,0,res_6dcb5d629d
 all,CA,Butte County,06007,06007,adopted,0,0,res_3d2697c595
-all,CA,City of Escondido,0622804,06073,adopted,0,0,res_2664c17668
+all,CA,City of Escondido,0622804,06073,adopted,1,0,res_2664c17668
 all,CA,Covina,0616742,06037,expired,0,0,res_564ec0928d
 all,CA,Del Norte,06015,06015,adopted,0,0,res_67d3f2f323
 all,CA,El Dorado County,06017,06017,adopted,0,0,res_462f28c13d
@@ -31,7 +31,7 @@ all,CO,Fremont County (Unincorporated),08043,08043,expired,0,0,res_144e86d455;re
 all,CO,Grand County,08049,08049,adopted,0,0,res_1ba648b44c;res_b0a803b9a1;res_e9f1af5f5d
 all,CO,La Plata County,08067,08067,expired,0,0,res_35b574f2da
 all,CO,Logan County,08075,08075,expired,0,1,res_06bcebafd3;res_66267edff5;res_c7fe639245
-all,CO,Montrose County,08085,08085,adopted,0,0,res_c719b6987c;res_ec49ac6c1c
+all,CO,Montrose County,08085,08085,adopted,1,0,res_c719b6987c;res_ec49ac6c1c
 all,CO,Phillips County,08095,08095,expired,0,0,res_7eaa797b51
 all,CO,Rio Blanco County,08103,08103,expired,0,0,res_eebdb8afdc;res_fccc72031a
 all,CO,Washington County,08121,08121,expired,0,0,res_4e199e131c;res_f2396050e2
@@ -108,7 +108,7 @@ all,IL,Robinson,1764707,17033,adopted,0,0,res_e569d3c6f0
 all,IL,Sangamon County,17167,17167,adopted,0,0,res_ceb3f8cf9e
 all,IL,Shelby County,17173,17173,proposed,0,0,res_c30c5a7b7d;res_e8848a908a
 all,IL,Sterling,1772546,17195,adopted,0,1,res_c71cadf8a3
-all,IL,Tazewell County,17179,17179,adopted,0,0,res_770f894a32
+all,IL,Tazewell County,17179,17179,adopted,1,0,res_770f894a32
 all,IL,Utica,1709977096,17099,adopted,0,0,res_2e44b5dd8f;res_aa0244cd30
 all,IL,Vermilion County,17183,17183,adopted,0,0,res_8c28e3d4a3
 all,IN,Blackford County,18009,18009,adopted,0,0,res_6bc3727b6b;res_7d7e0f65e7
@@ -122,7 +122,7 @@ all,IN,Fulton County,18049,18049,adopted,0,0,res_6b9a22ee13
 all,IN,Hamilton County,18057,18057,adopted,0,0,res_27d129af33
 all,IN,Henry County,18065,18065,adopted,0,0,res_d11b77c189
 all,IN,Huntington County,18069,18069,adopted,1,1,res_7b36d14b7f
-all,IN,Kosciusko County,18085,18085,adopted,0,0,res_8d1fe5890b;res_d5a397855b;res_f8492fefd6
+all,IN,Kosciusko County,18085,18085,adopted,1,0,res_8d1fe5890b;res_d5a397855b;res_f8492fefd6
 all,IN,LaGrange County,18087,18087,expired,0,0,res_c929362241
 all,IN,Lake County,18089,18089,adopted,0,0,res_d6ee950cf2
 all,IN,Madison County,18095,18095,adopted,0,0,res_39256eb74e
@@ -190,7 +190,7 @@ all,ME,Bridgton,2300507170,23005,expired,0,0,res_1dfdd33bd9
 all,ME,Carmel Town,2301910670,23019,unknown,0,0,res_9c2eba1c4b
 all,ME,City of Ellsworth,2323200,23009,expired,0,0,res_79a3907444
 all,ME,Cutler Town,2302915920,23029,unknown,0,0,res_0cf94c07b9
-all,ME,Dexter,2301917530,23019,adopted,0,0,res_1763d8603c
+all,ME,Dexter,2301917530,23019,adopted,1,0,res_1763d8603c
 all,ME,Durham,2300119105,23001,expired,0,0,res_633cc8eb7a
 all,ME,Hancock County,23009,23009,expired,0,0,res_3659cef09a
 all,ME,Hope Town,2301333840,23013,unknown,0,0,res_30c8822db8
@@ -266,7 +266,6 @@ all,MN,Freeborn County,27047,27047,adopted,0,0,res_6d8bfe3478;res_f5525d524f
 all,MN,Le Sueur County,27079,27079,adopted,0,0,res_2575588708;res_5b541e38f4
 all,MN,Meeker County,27093,27093,expired,0,0,res_017369a983;res_64153e1277
 all,MN,Morrison County,27097,27097,adopted,0,0,res_8b69fcaf8c;res_afc5f75bd6
-all,MN,Mower County,27099,27099,adopted,0,0,res_79e2c6f3b3;res_acbf5a7980
 all,MN,Nicollet County,27103,27103,adopted,0,0,res_d31047b952
 all,MN,Olmsted County,27109,27109,adopted,0,0,res_7190f49951
 all,MN,Pine County,27115,27115,adopted,0,0,res_a31002c3ce
@@ -274,7 +273,7 @@ all,MN,Pope County,27121,27121,adopted,0,0,res_d33ca1adad
 all,MN,Ramsey County,27123,27123,adopted,0,0,res_1031863e9d;res_8fb833cc50
 all,MN,St. Louis County,27137,27137,adopted,0,0,res_5d760d4249;res_f626d0d3c7
 all,MN,Stevens County,27149,27149,adopted,0,0,res_ebe2d6e2b0;res_fd605ce144
-all,MN,Traverse County,27155,27155,adopted,0,0,res_4f803fd80e;res_6afa58c33d;res_98f6d481cb;res_ccff39fb66
+all,MN,Traverse County,27155,27155,adopted,1,0,res_4f803fd80e;res_6afa58c33d;res_98f6d481cb;res_ccff39fb66
 all,MN,Wabasha County,27157,27157,adopted,0,0,res_55cea6c381
 all,MN,Wadena County,27159,27159,adopted,0,0,res_005868e676
 all,MN,Yellow Medicine County,27173,27173,adopted,0,0,res_a8ae2805c8
@@ -284,7 +283,7 @@ all,MO,Cedar County,29039,29039,adopted,0,1,res_79b5d401a8;res_937d40a25c;res_a9
 all,MO,City of Independence,2935000,29095,adopted,0,1,res_d9e7cf22f1
 all,MO,City of New Bloomfield,2951680,29027,adopted,0,0,res_ba4ac4fe8e
 all,MO,Clinton County,29049,29049,adopted,0,0,res_39ae18ef47;res_c5fa94dc25
-all,MO,Jackson County,29095,29095,adopted,0,1,res_1ac7711660
+all,MO,Jackson County,29095,29095,adopted,1,1,res_1ac7711660
 all,MO,Monroe County,29137,29137,expired,0,0,res_9190e01f7e
 all,MO,Ralls County,29173,29173,adopted,0,0,res_d19370cd1c
 all,MO,Stone County,29209,29209,adopted,0,1,res_06095f1a6a;res_c0e713e505;res_fb095cb6d9
@@ -306,7 +305,7 @@ all,NC,Town of Woodland,3775340,37131,expired,0,0,res_3dd6098c5f
 all,NC,Warren County,37185,37185,unknown,0,0,res_4ec5fa9fa2
 all,ND,City of Grand Forks,3832060,38035,adopted,0,0,res_1d1d3389a7
 all,ND,Dunn County,38025,38025,adopted,0,1,res_a75112e36b;res_f75f6d74fe
-all,ND,Grand Forks County,38035,38035,adopted,0,0,res_fd7a5036d8
+all,ND,Grand Forks County,38035,38035,adopted,1,0,res_fd7a5036d8
 all,ND,Harmony Township,3801735580,38017,proposed,0,1,res_3f36f4e7b6;res_59db9dabc5;res_94b14d4688
 all,ND,Mercer County,38057,38057,expired,0,0,res_00e8750d07
 all,NE,Adams County,31001,31001,adopted,0,0,res_2951e005c4
@@ -372,7 +371,7 @@ all,NY,De Witt Town,3606720478,36067,unknown,0,0,res_1b609d98aa
 all,NY,DeWitt,,36067,adopted,0,0,res_c78efe6872;res_e460616150
 all,NY,Denmark,3604920214,36049,adopted,0,0,res_016d2de11c;res_018eb34b3d;res_cb60d4b791
 all,NY,Denning,3611120247,36111,adopted,0,0,res_da1fc9cca6
-all,NY,Dunkirk Town,3601321116,36013,adopted,0,0,res_3d0bc74261;res_53ad076814
+all,NY,Dunkirk Town,3601321116,36013,adopted,1,0,res_3d0bc74261;res_53ad076814
 all,NY,East Bloomfield Town,3606921699,36069,unknown,0,0,res_98801297c2
 all,NY,Easton Town,3611522656,36115,unknown,0,0,res_3b53718f61
 all,NY,Eden,3602923415,36029,adopted,1,0,res_b9c1c9eff7
@@ -398,7 +397,7 @@ all,NY,Hempstead,3605934000,36059,adopted,0,0,res_c44a2c3b91
 all,NY,Huntington,3610337000,36103,adopted,1,0,res_5b852970a2
 all,NY,Hurley,3611137143,36111,adopted,0,0,res_52bb0d676e;res_beaaa41e63
 all,NY,Ira Town,3601137660,36011,unknown,0,0,res_1c3f414012
-all,NY,Islip,3610338000,36103,adopted,0,0,res_89a27e52ab
+all,NY,Islip,3610338000,36103,adopted,1,0,res_89a27e52ab
 all,NY,Jerusalem,3612338583,36123,adopted,0,0,res_0d7fa956f4
 all,NY,Johnstown,3603538792,36035,adopted,0,0,res_5153c2641a;res_61b7102c60;res_62143e58fb;res_c0150cb920;res_f99f50f04a
 all,NY,Le Ray,3604542015,36045,expired,0,0,res_e890fc3a03
@@ -408,8 +407,8 @@ all,NY,Long Lake,3604143412,36041,expired,0,0,res_43c7b8a692
 all,NY,Lowville,,36049,adopted,0,0,res_646087fef4
 all,NY,Lysander (Onondaga County),3606744039,36067,adopted,1,0,res_d70061dcc7
 all,NY,Mamaroneck Village,3644831,36119,expired,0,0,res_f896e6a27b
-all,NY,Mentz,3601146602,36011,adopted,0,0,res_8a9ca78001
-all,NY,Milton (Saratoga County),3609147537,36091,adopted,0,0,res_9ef0c42509;res_d2f7cc44db
+all,NY,Mentz,3601146602,36011,adopted,1,0,res_8a9ca78001
+all,NY,Milton (Saratoga County),3609147537,36091,adopted,1,0,res_9ef0c42509;res_d2f7cc44db
 all,NY,Mina,3601347592,36013,adopted,0,0,res_415c0abafe;res_cc44eff7fc
 all,NY,Montgomery,3607148153,36071,expired,0,0,res_302e6d24ed
 all,NY,Mount Kisco,3648890,36119,adopted,0,0,res_209aae28c0;res_309f7abcdc
@@ -428,10 +427,10 @@ all,NY,Perth (Fulton County),3603557353,36035,adopted,0,1,res_1e9a9eba29;res_653
 all,NY,Pompey,3606759036,36067,adopted,0,0,res_5a2a1cf604
 all,NY,Port Chester,3659223,09190,expired,0,0,res_833a965a89
 all,NY,Pound Ridge,3611959685,36119,expired,0,0,res_d675a27355
-all,NY,Preble,3602359773,36023,adopted,0,0,res_4a5e5e4312
+all,NY,Preble,3602359773,36023,adopted,1,0,res_4a5e5e4312
 all,NY,Putnam Valley,3607960147,36079,expired,0,0,res_392b10003a;res_9dba306b29;res_b91eecc52c
 all,NY,Ripley,3601361885,36013,expired,0,0,res_15d6cfe142
-all,NY,Rose,3611763605,36117,adopted,0,0,res_2757b344b6;res_79f9e5b0eb
+all,NY,Rose,3611763605,36117,adopted,1,0,res_2757b344b6;res_79f9e5b0eb
 all,NY,Rotterdam,3609363935,36093,adopted,0,0,res_498c70c08e;res_d0d0a75f26
 all,NY,Royalton,3606364034,36063,expired,0,0,res_6c3f6f0ca1
 all,NY,Salem,3611564782,36115,adopted,0,0,res_6d03ba619a
@@ -439,7 +438,7 @@ all,NY,Schroeppel,3607565618,36075,adopted,0,1,res_3592f44a5f
 all,NY,Sennett Town,3601166443,36011,unknown,0,0,res_8f6dbf4abe
 all,NY,Skaneateles,,36067,adopted,0,0,res_6037708335
 all,NY,Somerset,3606368330,36063,adopted,0,0,res_5152b9691e;res_9117b75fce
-all,NY,Southampton,3610368473,36103,adopted,0,0,res_7409c8afa4;res_b53ecfef95
+all,NY,Southampton,3610368473,36103,adopted,1,0,res_7409c8afa4;res_b53ecfef95
 all,NY,Southold,3610369463,36103,adopted,0,0,res_7c75cd47b3
 all,NY,Southport,3601569617,36015,adopted,1,0,res_468d6495cc;res_d6a569c01f
 all,NY,Spafford,3606770057,36067,adopted,0,0,res_df5a8f6e89
@@ -451,7 +450,7 @@ all,NY,Ticonderoga,3603173891,36031,adopted,1,0,res_7a7feac939
 all,NY,Tonawanda Town,3602975000,36029,adopted,0,0,res_fecf9339c6
 all,NY,Town of Ballston,3609104220,36091,adopted,0,0,res_ebd5b17c2c
 all,NY,Town of Chautauqua,3601314069,36013,adopted,0,0,res_029be09f37;res_62e82faaff;res_f41b585b29
-all,NY,Town of Clifton Park,3609116353,36091,adopted,0,0,res_a830ee38a5;res_e2803a4c0c
+all,NY,Town of Clifton Park,3609116353,36091,adopted,1,0,res_a830ee38a5;res_e2803a4c0c
 all,NY,Town of Coxsackie,3603918729,36039,adopted,0,0,res_c51d54df7b
 all,NY,Town of Day,3609119807,36091,adopted,0,0,res_ddb63a058c
 all,NY,Town of Dryden,3610920962,36109,adopted,1,0,res_b8e468ccab
@@ -642,7 +641,7 @@ all,WI,Town of Westport,5502586125,55025,adopted,0,0,res_4b4a1c0e00
 all,WI,Vilas County,55125,55125,proposed,0,1,res_21dfae7129;res_403ca1c405
 all,WY,Sheridan County,56033,56033,adopted,0,0,res_b8af971d6a
 battery_storage,AL,Fort Payne,0127616,01049,adopted,1,1,res_38e1be9a2f
-battery_storage,CA,City of Escondido,0622804,06073,adopted,0,0,res_2664c17668
+battery_storage,CA,City of Escondido,0622804,06073,adopted,1,0,res_2664c17668
 battery_storage,CA,Covina,0616742,06037,expired,0,0,res_564ec0928d
 battery_storage,CA,Imperial,0636280,06025,adopted,0,1,res_683dbf36c2
 battery_storage,CA,Morgan Hill,0649278,06085,adopted,0,1,res_d800b671a0
@@ -723,10 +722,10 @@ battery_storage,MI,Wales Township,2614782900,26147,expired,0,0,res_e48b4190ac
 battery_storage,MI,Webster Township,2616185100,26161,adopted,0,1,res_7c97b89755
 battery_storage,MI,Zeeland Charter Township,2613989280,26139,adopted,0,1,res_c4c80a20c4
 battery_storage,MN,Freeborn County,27047,27047,adopted,0,1,res_f5525d524f
-battery_storage,MN,Traverse County,27155,27155,adopted,0,0,res_4f803fd80e
+battery_storage,MN,Traverse County,27155,27155,adopted,1,0,res_4f803fd80e
 battery_storage,MO,Cedar County,29039,29039,adopted,0,1,res_937d40a25c
 battery_storage,MO,City of Independence,2935000,29095,adopted,0,1,res_d9e7cf22f1
-battery_storage,MO,Jackson County,29095,29095,adopted,0,1,res_1ac7711660
+battery_storage,MO,Jackson County,29095,29095,adopted,1,1,res_1ac7711660
 battery_storage,MO,Stone County,29209,29209,adopted,0,1,res_c0e713e505
 battery_storage,MO,Webster County,29225,29225,adopted,0,1,res_1464729221
 battery_storage,NC,City of Wilson,3774540,37195,adopted,0,1,res_75251bd006
@@ -778,7 +777,7 @@ battery_storage,NY,Harrison,3611932413,36119,expired,0,0,res_30fed81ee0
 battery_storage,NY,Hempstead,3605934000,36059,adopted,0,0,res_c44a2c3b91
 battery_storage,NY,Huntington,3610337000,36103,adopted,1,0,res_5b852970a2
 battery_storage,NY,Hurley,3611137143,36111,adopted,0,0,res_beaaa41e63
-battery_storage,NY,Islip,3610338000,36103,adopted,0,0,res_89a27e52ab
+battery_storage,NY,Islip,3610338000,36103,adopted,1,0,res_89a27e52ab
 battery_storage,NY,Johnstown,3603538792,36035,adopted,0,0,res_61b7102c60;res_62143e58fb
 battery_storage,NY,Le Ray,3604542015,36045,expired,0,0,res_e890fc3a03
 battery_storage,NY,Leyden (Lewis County),3604942213,36049,expired,0,0,res_f0c9f39b12
@@ -786,8 +785,8 @@ battery_storage,NY,Livingston (Columbia County),3602142917,36021,adopted,0,0,res
 battery_storage,NY,Long Lake,3604143412,36041,expired,0,0,res_43c7b8a692
 battery_storage,NY,Lysander (Onondaga County),3606744039,36067,adopted,1,0,res_d70061dcc7
 battery_storage,NY,Mamaroneck Village,3644831,36119,expired,0,0,res_f896e6a27b
-battery_storage,NY,Mentz,3601146602,36011,adopted,0,0,res_8a9ca78001
-battery_storage,NY,Milton (Saratoga County),3609147537,36091,adopted,0,0,res_d2f7cc44db
+battery_storage,NY,Mentz,3601146602,36011,adopted,1,0,res_8a9ca78001
+battery_storage,NY,Milton (Saratoga County),3609147537,36091,adopted,1,0,res_d2f7cc44db
 battery_storage,NY,Mina,3601347592,36013,adopted,0,0,res_415c0abafe
 battery_storage,NY,Montgomery,3607148153,36071,expired,0,0,res_302e6d24ed
 battery_storage,NY,Mount Kisco,3648890,36119,adopted,0,0,res_209aae28c0;res_309f7abcdc
@@ -805,12 +804,12 @@ battery_storage,NY,Port Chester,3659223,09190,expired,0,0,res_833a965a89
 battery_storage,NY,Pound Ridge,3611959685,36119,expired,0,0,res_d675a27355
 battery_storage,NY,Putnam Valley,3607960147,36079,expired,0,0,res_b91eecc52c
 battery_storage,NY,Ripley,3601361885,36013,expired,0,0,res_15d6cfe142
-battery_storage,NY,Rose,3611763605,36117,adopted,0,0,res_79f9e5b0eb
+battery_storage,NY,Rose,3611763605,36117,adopted,1,0,res_79f9e5b0eb
 battery_storage,NY,Rotterdam,3609363935,36093,adopted,0,0,res_498c70c08e;res_d0d0a75f26
 battery_storage,NY,Royalton,3606364034,36063,expired,0,0,res_6c3f6f0ca1
 battery_storage,NY,Salem,3611564782,36115,adopted,0,0,res_6d03ba619a
 battery_storage,NY,Somerset,3606368330,36063,expired,0,0,res_5152b9691e
-battery_storage,NY,Southampton,3610368473,36103,adopted,0,0,res_7409c8afa4;res_b53ecfef95
+battery_storage,NY,Southampton,3610368473,36103,adopted,1,0,res_7409c8afa4;res_b53ecfef95
 battery_storage,NY,Southold,3610369463,36103,adopted,0,0,res_7c75cd47b3
 battery_storage,NY,Southport,3601569617,36015,adopted,1,0,res_d6a569c01f
 battery_storage,NY,Spafford,3606770057,36067,adopted,0,0,res_df5a8f6e89
@@ -820,10 +819,10 @@ battery_storage,NY,Syracuse,3673000,36067,adopted,0,0,res_32ee6ac456
 battery_storage,NY,Ticonderoga,3603173891,36031,adopted,1,0,res_7a7feac939
 battery_storage,NY,Town of Cairo,3603911649,36039,expired,0,0,res_e81dd800f2
 battery_storage,NY,Town of Chautauqua,3601314069,36013,adopted,0,0,res_029be09f37
-battery_storage,NY,Town of Clifton Park,3609116353,36091,adopted,0,0,res_a830ee38a5;res_e2803a4c0c
+battery_storage,NY,Town of Clifton Park,3609116353,36091,adopted,1,0,res_a830ee38a5;res_e2803a4c0c
 battery_storage,NY,Town of Day,3609119807,36091,adopted,0,0,res_ddb63a058c
 battery_storage,NY,Town of Duanesburg,3609321006,36093,adopted,0,0,res_f876bbc080
-battery_storage,NY,Town of Dunkirk (Chautauqua County),3601321116,36013,adopted,0,0,res_53ad076814
+battery_storage,NY,Town of Dunkirk (Chautauqua County),3601321116,36013,adopted,1,0,res_53ad076814
 battery_storage,NY,Town of Florida,3605726308,36057,adopted,0,0,res_5344351abb
 battery_storage,NY,Town of Lewis (Lewis County),3604942125,36049,adopted,0,0,res_af396eff30
 battery_storage,NY,Town of Marcellus,3606745491,36067,adopted,0,0,res_253610cf32
@@ -882,7 +881,7 @@ solar,CO,Dolores County,08033,08033,adopted,0,0,res_2c17943249
 solar,CO,Fremont County (Unincorporated),08043,08043,expired,0,0,res_144e86d455
 solar,CO,Grand County,08049,08049,adopted,0,0,res_1ba648b44c
 solar,CO,Logan County,08075,08075,expired,0,1,res_c7fe639245
-solar,CO,Montrose County,08085,08085,adopted,0,0,res_ec49ac6c1c
+solar,CO,Montrose County,08085,08085,adopted,1,0,res_ec49ac6c1c
 solar,CO,Rio Blanco County,08103,08103,expired,0,0,res_fccc72031a
 solar,CO,Washington County,08121,08121,expired,0,0,res_f2396050e2
 solar,CT,Ledyard,0918042600,09180,adopted,0,0,res_ed5aac821a
@@ -933,7 +932,7 @@ solar,IN,Decatur County,18031,18031,adopted,0,0,res_9d6702d6f8
 solar,IN,Delaware County,18035,18035,adopted,0,0,res_409b23f822
 solar,IN,Hamilton County,18057,18057,adopted,0,0,res_27d129af33
 solar,IN,Henry County,18065,18065,adopted,0,0,res_d11b77c189
-solar,IN,Kosciusko County,18085,18085,adopted,0,0,res_d5a397855b
+solar,IN,Kosciusko County,18085,18085,adopted,1,0,res_d5a397855b
 solar,IN,LaGrange County,18087,18087,expired,0,0,res_c929362241
 solar,IN,Lake County,18089,18089,adopted,0,0,res_d6ee950cf2
 solar,IN,Marshall County,18099,18099,expired,0,1,res_5aaf805f5a
@@ -970,7 +969,7 @@ solar,MD,Harford County,24025,24025,adopted,0,0,res_550e5adbac
 solar,MD,Talbot County,24041,24041,adopted,0,0,res_0f83cbd20d;res_192d6d6d0a
 solar,ME,Bridgton,2300507170,23005,expired,0,0,res_1dfdd33bd9
 solar,ME,City of Ellsworth,2323200,23009,expired,0,0,res_79a3907444
-solar,ME,Dexter,2301917530,23019,adopted,0,0,res_1763d8603c
+solar,ME,Dexter,2301917530,23019,adopted,1,0,res_1763d8603c
 solar,ME,Hancock County,23009,23009,expired,0,0,res_3659cef09a
 solar,ME,Penobscot County,23019,23019,expired,0,0,res_e3331402d9
 solar,ME,Town of Belgrade,2301104020,23011,adopted,0,0,res_bd2bc405d2
@@ -1021,11 +1020,10 @@ solar,MN,Crow Wing County,27035,27035,adopted,0,0,res_2169260bbd
 solar,MN,Le Sueur County,27079,27079,adopted,0,0,res_2575588708
 solar,MN,Meeker County,27093,27093,expired,0,0,res_64153e1277
 solar,MN,Morrison County,27097,27097,adopted,0,0,res_afc5f75bd6
-solar,MN,Mower County,27099,27099,adopted,0,0,res_acbf5a7980
 solar,MN,Olmsted County,27109,27109,adopted,0,0,res_7190f49951
 solar,MN,St. Louis County,27137,27137,adopted,0,0,res_f626d0d3c7
 solar,MN,Stevens County,27149,27149,adopted,0,0,res_ebe2d6e2b0
-solar,MN,Traverse County,27155,27155,adopted,0,0,res_6afa58c33d
+solar,MN,Traverse County,27155,27155,adopted,1,0,res_6afa58c33d
 solar,MN,Wadena County,27159,27159,adopted,0,0,res_005868e676
 solar,MO,Cedar County,29039,29039,adopted,0,1,res_a986d9d2c2
 solar,MO,City of New Bloomfield,2951680,29027,adopted,0,0,res_ba4ac4fe8e
@@ -1065,7 +1063,7 @@ solar,NV,Nye County,32023,32023,expired,0,0,res_550af16fdc
 solar,NY,Albion,3607301044,36073,expired,0,0,res_05ae95603b
 solar,NY,Angelica,3600302187,36003,expired,0,0,res_657613b0ae
 solar,NY,Berne,3600106211,36001,adopted,0,0,res_db4c9ecfa0
-solar,NY,Broome County,36007,36007,adopted,0,0,res_bf2650c977
+solar,NY,Broome County,36007,36007,adopted,1,0,res_bf2650c977
 solar,NY,Byron,3603711572,36037,adopted,0,0,res_b0e70bce37
 solar,NY,Campbell,3610111946,36101,expired,0,0,res_efea1539ac
 solar,NY,Cattaraugus County,36009,36009,expired,0,0,res_67765abdcd
@@ -1089,7 +1087,7 @@ solar,NY,Hurley,3611137143,36111,adopted,0,0,res_52bb0d676e
 solar,NY,Jerusalem,3612338583,36123,adopted,0,0,res_0d7fa956f4
 solar,NY,Johnstown,3603538792,36035,adopted,0,0,res_c0150cb920;res_f99f50f04a
 solar,NY,Leyden (Lewis County),3604942213,36049,expired,0,0,res_8a3db9e130
-solar,NY,Milton (Saratoga County),3609147537,36091,adopted,0,0,res_9ef0c42509
+solar,NY,Milton (Saratoga County),3609147537,36091,adopted,1,0,res_9ef0c42509
 solar,NY,Newstead,3602950716,36029,expired,0,0,res_c28cdfd78d
 solar,NY,North Harmony,3601352155,36013,adopted,0,0,res_00590a079b
 solar,NY,Ossian Town,3605155508,36051,unknown,0,0,res_10b9a27c6c
@@ -1097,7 +1095,7 @@ solar,NY,Oswego City,3655574,36075,adopted,0,0,res_c7a491e45b
 solar,NY,Perth (Fulton County),3603557353,36035,adopted,0,1,res_6534152404
 solar,NY,Pompey,3606759036,36067,adopted,0,0,res_5a2a1cf604
 solar,NY,Putnam Valley,3607960147,36079,expired,0,0,res_9dba306b29
-solar,NY,Rose,3611763605,36117,adopted,0,0,res_2757b344b6
+solar,NY,Rose,3611763605,36117,adopted,1,0,res_2757b344b6
 solar,NY,Schroeppel,3607565618,36075,adopted,0,1,res_3592f44a5f
 solar,NY,Southport,3601569617,36015,adopted,1,0,res_468d6495cc
 solar,NY,Town of Ballston,3609104220,36091,adopted,0,0,res_ebd5b17c2c
@@ -1205,7 +1203,7 @@ wind,CO,Delta County,08029,08029,expired,0,0,res_1da1452443
 wind,CO,Dolores County,08033,08033,adopted,0,0,res_64857937d1
 wind,CO,Grand County,08049,08049,adopted,0,0,res_b0a803b9a1
 wind,CO,Logan County,08075,08075,expired,0,1,res_06bcebafd3
-wind,CO,Montrose County,08085,08085,adopted,0,0,res_c719b6987c
+wind,CO,Montrose County,08085,08085,adopted,1,0,res_c719b6987c
 wind,CO,Phillips County,08095,08095,expired,0,0,res_7eaa797b51
 wind,CO,Rio Blanco County,08103,08103,expired,0,0,res_eebdb8afdc
 wind,CO,Washington County,08121,08121,expired,0,0,res_4e199e131c
@@ -1247,7 +1245,7 @@ wind,IL,Moultrie County,17139,17139,adopted,0,0,res_887927dab1
 wind,IL,Randolph County,17157,17157,adopted,0,0,res_0b4ade857e
 wind,IL,Sangamon County,17167,17167,adopted,0,0,res_ceb3f8cf9e
 wind,IL,Shelby County,17173,17173,proposed,0,0,res_e8848a908a
-wind,IL,Tazewell County,17179,17179,adopted,0,0,res_770f894a32
+wind,IL,Tazewell County,17179,17179,adopted,1,0,res_770f894a32
 wind,IL,Utica,1709977096,17099,adopted,0,0,res_2e44b5dd8f
 wind,IL,Vermilion County,17183,17183,adopted,0,0,res_8c28e3d4a3
 wind,IN,Blackford County,18009,18009,adopted,0,0,res_6bc3727b6b
@@ -1255,7 +1253,7 @@ wind,IN,Boone County,18011,18011,expired,0,0,res_f1c1a99827
 wind,IN,Clinton,18023,18023,adopted,0,0,res_7eba1b3b6f
 wind,IN,Decatur County,18031,18031,adopted,0,0,res_521e6961da
 wind,IN,Fulton County,18049,18049,adopted,0,0,res_6b9a22ee13
-wind,IN,Kosciusko County,18085,18085,adopted,0,0,res_8d1fe5890b;res_f8492fefd6
+wind,IN,Kosciusko County,18085,18085,adopted,1,0,res_8d1fe5890b;res_f8492fefd6
 wind,IN,Madison County,18095,18095,adopted,0,0,res_39256eb74e
 wind,IN,Marshall County,18099,18099,adopted,0,0,res_b9745d9a4b
 wind,IN,Pulaski County,18131,18131,adopted,0,0,res_220fd1ea53
@@ -1322,7 +1320,6 @@ wind,MN,Freeborn County,27047,27047,adopted,0,0,res_6d8bfe3478
 wind,MN,Le Sueur County,27079,27079,adopted,0,0,res_5b541e38f4
 wind,MN,Meeker County,27093,27093,expired,0,0,res_017369a983
 wind,MN,Morrison County,27097,27097,adopted,0,0,res_8b69fcaf8c
-wind,MN,Mower County,27099,27099,adopted,0,0,res_79e2c6f3b3
 wind,MN,Nicollet County,27103,27103,adopted,0,0,res_d31047b952
 wind,MN,Pine County,27115,27115,adopted,0,0,res_a31002c3ce
 wind,MN,Pope County,27121,27121,adopted,0,0,res_d33ca1adad
@@ -1345,7 +1342,7 @@ wind,NC,Johnston County,37101,37101,adopted,0,0,res_157feaf244
 wind,NC,Onslow County,37133,37133,adopted,0,0,res_ad3ebd6986;res_e1118cf25d
 wind,NC,Warren County,37185,37185,unknown,0,0,res_4ec5fa9fa2
 wind,ND,City of Grand Forks,3832060,38035,adopted,0,0,res_1d1d3389a7
-wind,ND,Grand Forks County,38035,38035,adopted,0,0,res_fd7a5036d8
+wind,ND,Grand Forks County,38035,38035,adopted,1,0,res_fd7a5036d8
 wind,ND,Harmony Township,3801735580,38017,proposed,0,1,res_94b14d4688
 wind,ND,Mercer County,38057,38057,expired,0,0,res_00e8750d07
 wind,NE,Butler County,31023,31023,adopted,1,1,res_da68be2daf
@@ -1397,7 +1394,7 @@ wind,NY,Newfane Town,3606350232,36063,unknown,0,0,res_56b9f11ed2
 wind,NY,Oneida City,3654837,36053,unknown,0,0,res_d8347e11de
 wind,NY,Oswego City,3655574,36075,adopted,0,0,res_2048a509c2
 wind,NY,Perth (Fulton County),3603557353,36035,adopted,0,1,res_8b74f390ed
-wind,NY,Preble,3602359773,36023,adopted,0,0,res_4a5e5e4312
+wind,NY,Preble,3602359773,36023,adopted,1,0,res_4a5e5e4312
 wind,NY,Putnam Valley,3607960147,36079,expired,0,0,res_392b10003a
 wind,NY,Sennett Town,3601166443,36011,unknown,0,0,res_8f6dbf4abe
 wind,NY,Skaneateles,,36067,adopted,0,0,res_6037708335
