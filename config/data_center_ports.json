@@ -131,11 +131,12 @@
         "R2",
         "R4"
       ],
-      "status": "queued",
+      "status": "ported",
       "priority": 1,
-      "target": "",
-      "reason": "docs/coverage_audit.md compares two trackers with each other. It cannot say what both miss.",
-      "decided_on": "2026-12-27"
+      "target": "scripts/detection_audit.py, docs/detection_audit.md, .claude/agents/detection-auditor.md",
+      "reason": "Searches randomly drawn counties without looking at the record, then compares. In the first 98 counties the record held 30 of 112 confirmed rules, or 27 percent when weighted to all counties.",
+      "decided_on": "2026-12-27",
+      "ported_in": "#PENDING"
     },
     {
       "id": "cited-page-check",
