@@ -422,6 +422,7 @@
       "files": [],
       "reason": "cards --out writes the blind cards for unread bills to the folder the caller names, a packet folder under .packets/, which git ignores."
     },
+    "scripts/silent_sources.py": {"files": [], "reason": "--report and --github-output name files in the workflow runner's own folders; nothing in the repository is written."},
     "scripts/agent_rotation.py": {"files": ["data/review/agent_rotation_log.csv"], "reason": "append_log takes the log path so its test can write a temporary file; the command line passes only data/review/agent_rotation_log.csv."},
     "scripts/swarm.py": {"files": [], "reason": "The swarm harness, the same bytes as data-centers swarm.py (pinned by config/swarm_format.lock). It writes job state, logs and boards under work/swarm/<job>/, which git ignores, and runs each job's own worker, validator and merge commands from config/swarm_jobs.json. Its selftest writes to a temporary directory only."},
     "scripts/lsage_coverage.py": {"files": ["data/reference/lsage_county_coverage.csv", "data/reference/lsage_county_years.csv"], "reason": "The (L)SAGE worker, the same bytes as data-centers lsage_coverage.py (pinned by config/swarm_format.lock). Per-state files go to the swarm job's git-ignored out/ folder; merge writes the two tables that config/lsage.json names. Its selftest writes to a temporary directory only."},

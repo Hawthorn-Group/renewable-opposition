@@ -543,6 +543,7 @@ renewable-opposition/
 │   ├── coverage_audit.py                   ← writes docs/coverage_audit.md + coverage_gaps.csv
 │   ├── fetch.py                            ← crawler: sources.yaml -> data/raw/ (--intake: the live sources)
 │   ├── gdelt_article_list.py               ← fetch.py's reader for GDELT's open news files
+│   ├── silent_sources.py                   ← live sources that refused every request in their last two runs
 │   ├── parse.py                            ← runs scripts/extractors/<source_id>.py -> review/queue.csv leads
 │   ├── extractors/                         ← one per live source: courtlistener_renewables, gdelt_article_list,
 │   │                                         gdelt_renewable_news,
@@ -775,6 +776,7 @@ The national database also gives each record the Census GEOID of the government 
 
 1. `scripts/fetch.py --intake` fetches every active source in `config/sources.yaml` that something reads: one with an extractor in `scripts/extractors/<source_id>.py`, or one marked `watch: true`. Each response is stored gzipped in `data/raw/<source_id>/` under the SHA-256 of its content, with a row in `data/raw/manifest.csv`; a response identical to the last one for the same request stores nothing. Requests are paced per source (GDELT asks for one every 5 seconds), retried on throttling, and refused when the body is not what the source promises (GDELT answers a malformed query with HTTP 200 and a line of text). A failed request is recorded with its error and never stops the run. Sources are fetched in file order, and GDELT, the slowest and the most often throttled, comes last, so a throttled week costs only its own queries.
 2. `scripts/parse.py` runs each new raw file through its extractor and appends what it finds to `data/review/queue.csv` as **leads**: `review_status` `lead`, `access` `snippet` (an API record or a headline is not a read document), each with its own `queue_id`. A raw file whose extractor raised is recorded with its error and tried again next week, up to three times; after that it is skipped and reported until the extractor is fixed and the source re-parsed (`parse.py --reparse <source_id>`). The fetch stops starting new requests after 10 minutes and records each one it skipped, so the job commits well inside its 15-minute cap, and the job checks the fresh queue (`tests/test_intake_registry.py`) before it commits.
+3. `scripts/silent_sources.py` names each source that got nothing in its last two runs. The workflow keeps one open issue (label `silent-source`) while there is one, and closes it when every source answers again. Earlier copies and leads are kept.
 
 | Source | What it reads | What becomes a lead |
 |---|---|---|

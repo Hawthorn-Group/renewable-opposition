@@ -96,11 +96,12 @@
       "goals": [
         "R5"
       ],
-      "status": "queued",
+      "status": "ported",
       "priority": 1,
-      "target": "",
-      "reason": "Legistar has answered 403 to all 33 of our requests since 2026-12-08, and every one of those intake runs reported success.",
-      "decided_on": "2026-12-27"
+      "target": "scripts/silent_sources.py, .github/workflows/intake.yml",
+      "reason": "Names each source that got nothing in its last two runs and keeps one open issue while there is one. On the record it names Legistar, silent since 2026-12-08.",
+      "decided_on": "2026-12-27",
+      "ported_in": "#409"
     },
     {
       "id": "later-news-follow-up",
