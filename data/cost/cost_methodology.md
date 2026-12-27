@@ -1,6 +1,6 @@
 # Cost ledger: methodology
 
-Generated 2026-12-23 by `scripts/cost_ledger.py`. **Internal, not client-facing.**
+Generated 2026-12-27 by `scripts/cost_ledger.py`. **Internal, not client-facing.**
 The ledger prices the observed span of each contested project from published figures and
 Hawthorn's stated assumptions (the anchors in `config/cost_anchors.json`). It does not
 estimate what opposition did to any project and makes no comparison with a project that saw
@@ -11,40 +11,40 @@ is due.
 ## The ledger
 
 `data/cost/cost_ledger.csv` holds one row per contested project in
-`data/processed/contested_projects.csv`: 599 rows, 89 priced and
-510 withheld.
+`data/processed/contested_projects.csv`: 599 rows, 92 priced and
+507 withheld.
 
 | Priced by span | Rows |
 |---|---|
 | `accrued_to_date` | 33 |
-| `request_to_decision` | 56 |
+| `request_to_decision` | 59 |
 
 | Priced by technology | Rows |
 |---|---|
-| `solar` | 55 |
-| `wind` | 30 |
+| `solar` | 56 |
+| `wind` | 32 |
 | `battery_storage` | 4 |
 
 | Priced by span start | Rows |
 |---|---|
-| `queue_request` | 89 |
+| `queue_request` | 92 |
 
 | Priced by MW source | Rows |
 |---|---|
 | `federal_plant_inventory` | 5 |
 | `queue_request` | 6 |
-| `record` | 78 |
+| `record` | 81 |
 
 | Withheld reason | Rows |
 |---|---|
 | `technology_not_priced` | 46 |
-| `outcome_needs_review` | 26 |
-| `outcome_unverified` | 121 |
+| `outcome_needs_review` | 24 |
+| `outcome_unverified` | 111 |
 | `no_start_date` | 4 |
-| `start_year_precision` | 229 |
-| `start_from_possible_queue_match` | 66 |
-| `queue_match_conflict` | 7 |
-| `no_end_date` | 4 |
+| `start_year_precision` | 236 |
+| `start_from_possible_queue_match` | 67 |
+| `queue_match_conflict` | 6 |
+| `no_end_date` | 6 |
 | `nonpositive_span` | 1 |
 | `no_capacity_mw` | 6 |
 
@@ -89,18 +89,18 @@ is due.
 
 ## Components
 
-Low ends use every anchor's low value (the high value of fixed operation and maintenance (O&M)
-cost, which lowers net revenue)
-and the shortest span; high ends use the opposite. Components 1 to 3 rise with span and with
-each anchor, so those bounds are exact; component 4 is not monotone in the cost of capital (the
-annual rate used to discount future revenue, `carrying_rate`), so
-each of its bounds takes the extreme over both ends of that range.
+Components 1 and 4 are in present dollars at the start date, discounted at the cost of capital
+(`carrying_rate`). They share inputs, so each of their bounds, and the bounds of their total, is
+the extreme over every combination of the anchors' values (`cost_core.delay_cost`). Net revenue
+pairs low prices with high fixed operation and maintenance (O&M) cost, and the reverse. Low ends of
+components 2 and 3 use every anchor's low value and the shortest span; high ends use the opposite.
 
 A `blocked_confirmed` project is never built and never earns, so it carries capital at risk
 only (component 2). Every other priced row carries components 1, 3 and 4.
 
 **1. Construction-cost escalation (a cost).**
-`capital_basis x construction_escalation x (span_months / 12)`.
+`capital_basis x ((1 + g)^t - 1) x (1 + r)^-t`, with `t` the span in years, `g` the escalation rate
+(`construction_escalation`) and `r` the cost of capital. The higher price is paid later.
 
 **2. Development capital at risk on a block (a cost estimate, assumption-based).**
 `capital_basis x predevelopment_share`, on `blocked_confirmed` rows only.
@@ -113,13 +113,19 @@ exposure is never added to the total.
 
 **4. Economic cost of deferral.**
 `net = annual gross revenue - MW x 1000 kW x fixed_om_kw_year` (floored at 0);
-`value = net x (1 - (1 + r)^-L) / r`; `cost = value x (1 - (1 + r)^-(span_months / 12))`, with
-`L` the project life (`project_life_years`) and `r` the cost of capital (`carrying_rate`). It is
-the present value given up when the project's net revenue stream starts later.
+`value = net x (1 - (1 + r)^-L) / r`; `cost = max(0, value - capital_basis) x (1 - (1 + r)^-t)`,
+with `L` the project life (`project_life_years`). It is the time value of the project's net gain,
+which arrives later. The construction money is also spent later, so only the gain above it is
+deferred. A revenue stream that does not recover the capital on these anchors is read as breaking
+even (0), never as a gain from waiting.
 
-**Total economic cost.** Components 1 and 4, or component 2 for a block; low ends added to low
-ends and high ends to high ends. Gross deferred revenue is never in it. For a pending row it is
-the cost of the span so far.
+Until 2026-12-27 this component deferred the whole net revenue stream and gave no credit for the
+construction money spent later, and escalation was not discounted. Both overstated the total.
+
+**Total economic cost.** Components 1 and 4 ranged together, or component 2 for a block. The range
+of 1 and 4 together is narrower than the sum of their own ends: a higher capital cost raises
+escalation and lowers the gain deferred. Gross deferred revenue is never in it. For a pending row it
+is the cost of the span so far.
 
 Not yet in the ledger: carrying cost on capital already deployed (the data center ledger fills
 it from public records of land purchases and deposits), and the federal tax credit deadlines,
@@ -173,4 +179,4 @@ Sources:
 - `project_life_years_solar`: NLR 2025 ATB, financial cases and methods: cost recovery period '30 years for all technologies' (low). LBNL Utility-Scale Solar 2026 Edition, slide 45: 'Project design life increases from 21.5 years in 2007 to 35 years in 2021 and thereafter' (high). https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf
 - `project_life_years_wind`: NLR 2025 ATB, land-based wind and financial cases and methods: technical life and cost recovery period of 30 years. https://atb.nlr.gov/electricity/2025/financial_cases_&_methods
 
-No anchor was past its re-verify-by date on 2026-12-23.
+No anchor was past its re-verify-by date on 2026-12-27.

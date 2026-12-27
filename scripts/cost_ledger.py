@@ -175,26 +175,20 @@ def revenue_anchor_ids(tech: str) -> set[str]:
     return {f"{b}_{tech}" for b in bases}
 
 
-def escalation(anchors: dict, tech: str, c: tuple[float, float],
-               months: tuple[float, float]) -> tuple[float, float]:
-    """capital basis x annual escalation x months / 12."""
-    return core.escalation(c, core.pair(anchor(anchors, "construction_escalation", tech)), months)
-
-
-def deferral_npv(anchors: dict, tech: str, mw: float,
-                 months: tuple[float, float]) -> tuple[float, float]:
-    """Present value given up when the project's net revenue stream starts
-    `months` later. Net revenue = gross revenue - fixed O&M (MW x 1000 kW x
-    $/kW-year), floored at 0; stream value = net x (1 - (1 + r)^-L) / r over
-    the project life L; cost = value x (1 - (1 + r)^-(months / 12)), r the
-    cost of capital (carrying_rate). The cost rises with revenue, life and
-    delay and falls with O&M, but is not monotone in r, so each bound takes
-    the extreme over both ends of the r range."""
+def delay_costs(anchors: dict, tech: str, mw: float, months: tuple[float, float]) -> dict:
+    """Escalation, deferral and their total (cost_core.delay_cost) for a
+    project of `mw` that starts `months` later. Net revenue = gross revenue -
+    fixed O&M (MW x 1000 kW x $/kW-year), floored at 0, received over the
+    project life and discounted at the cost of capital (carrying_rate). The
+    deferral is the time value of the net gain: the value of that stream less
+    the cost to build, since the construction money is also spent later."""
     rev = annual_revenue(anchors, tech, mw)
     om = anchor(anchors, "fixed_om_kw_year", tech)
     net = (max(0.0, rev[0] - mw * 1000 * om["value_high"]), max(0.0, rev[1] - mw * 1000 * om["value_low"]))
-    return core.deferral_cost(net, core.pair(anchor(anchors, "project_life_years", tech)),
-                              core.pair(anchors["carrying_rate"]), months)
+    return core.delay_cost(capex(anchors, tech, mw),
+                           core.pair(anchor(anchors, "construction_escalation", tech)),
+                           core.pair(anchors["carrying_rate"]), months,
+                           net, core.pair(anchor(anchors, "project_life_years", tech)))
 
 
 def deferral_anchor_ids(tech: str, anchors: dict) -> set[str]:
@@ -361,14 +355,13 @@ def ledger_row(r: dict, qm: dict | None, anchors: dict, stale: set[str], as_of: 
         notes.append("blocked: never built and never earns, so escalation and deferral do not apply")
     else:
         used.add(anchor(anchors, "construction_escalation", tech)["anchor_id"])
-        e = escalation(anchors, tech, c, months)
-        _rng(row, "escalation_cost", *e)
+        d = delay_costs(anchors, tech, mw, months)
+        _rng(row, "escalation_cost", *d["escalation"])
         rev = annual_revenue(anchors, tech, mw)
         used |= deferral_anchor_ids(tech, anchors)
         _rng(row, "deferred_revenue_exposure", rev[0] * months[0] / 12, rev[1] * months[1] / 12)
-        n = deferral_npv(anchors, tech, mw, months)
-        _rng(row, "deferral_npv_cost", *n)
-        total = (e[0] + n[0], e[1] + n[1])
+        _rng(row, "deferral_npv_cost", *d["deferral"])
+        total = d["total"]
     _rng(row, "total_economic_cost", *total)
 
     row["stale_anchors"] = ";".join(sorted(used & stale))
@@ -493,18 +486,18 @@ def methodology(anchors: dict, ledger: list[dict], stale: set[str], as_of: date)
         "",
         "## Components",
         "",
-        "Low ends use every anchor's low value (the high value of fixed operation and maintenance (O&M)",
-        "cost, which lowers net revenue)",
-        "and the shortest span; high ends use the opposite. Components 1 to 3 rise with span and with",
-        "each anchor, so those bounds are exact; component 4 is not monotone in the cost of capital (the",
-        "annual rate used to discount future revenue, `carrying_rate`), so",
-        "each of its bounds takes the extreme over both ends of that range.",
+        "Components 1 and 4 are in present dollars at the start date, discounted at the cost of capital",
+        "(`carrying_rate`). They share inputs, so each of their bounds, and the bounds of their total, is",
+        "the extreme over every combination of the anchors' values (`cost_core.delay_cost`). Net revenue",
+        "pairs low prices with high fixed operation and maintenance (O&M) cost, and the reverse. Low ends of",
+        "components 2 and 3 use every anchor's low value and the shortest span; high ends use the opposite.",
         "",
         "A `blocked_confirmed` project is never built and never earns, so it carries capital at risk",
         "only (component 2). Every other priced row carries components 1, 3 and 4.",
         "",
         "**1. Construction-cost escalation (a cost).**",
-        "`capital_basis x construction_escalation x (span_months / 12)`.",
+        "`capital_basis x ((1 + g)^t - 1) x (1 + r)^-t`, with `t` the span in years, `g` the escalation rate",
+        "(`construction_escalation`) and `r` the cost of capital. The higher price is paid later.",
         "",
         "**2. Development capital at risk on a block (a cost estimate, assumption-based).**",
         "`capital_basis x predevelopment_share`, on `blocked_confirmed` rows only.",
@@ -517,13 +510,19 @@ def methodology(anchors: dict, ledger: list[dict], stale: set[str], as_of: date)
         "",
         "**4. Economic cost of deferral.**",
         "`net = annual gross revenue - MW x 1000 kW x fixed_om_kw_year` (floored at 0);",
-        "`value = net x (1 - (1 + r)^-L) / r`; `cost = value x (1 - (1 + r)^-(span_months / 12))`, with",
-        "`L` the project life (`project_life_years`) and `r` the cost of capital (`carrying_rate`). It is",
-        "the present value given up when the project's net revenue stream starts later.",
+        "`value = net x (1 - (1 + r)^-L) / r`; `cost = max(0, value - capital_basis) x (1 - (1 + r)^-t)`,",
+        "with `L` the project life (`project_life_years`). It is the time value of the project's net gain,",
+        "which arrives later. The construction money is also spent later, so only the gain above it is",
+        "deferred. A revenue stream that does not recover the capital on these anchors is read as breaking",
+        "even (0), never as a gain from waiting.",
         "",
-        "**Total economic cost.** Components 1 and 4, or component 2 for a block; low ends added to low",
-        "ends and high ends to high ends. Gross deferred revenue is never in it. For a pending row it is",
-        "the cost of the span so far.",
+        "Until 2026-12-27 this component deferred the whole net revenue stream and gave no credit for the",
+        "construction money spent later, and escalation was not discounted. Both overstated the total.",
+        "",
+        "**Total economic cost.** Components 1 and 4 ranged together, or component 2 for a block. The range",
+        "of 1 and 4 together is narrower than the sum of their own ends: a higher capital cost raises",
+        "escalation and lowers the gain deferred. Gross deferred revenue is never in it. For a pending row it",
+        "is the cost of the span so far.",
         "",
         "Not yet in the ledger: carrying cost on capital already deployed (the data center ledger fills",
         "it from public records of land purchases and deposits), and the federal tax credit deadlines,",
