@@ -1,4 +1,4 @@
-"""cost_core.py: the cost model's shared core, format version 1.
+"""cost_core.py: the cost model's shared core, format version 2.
 
 One file, kept byte for byte the same in two repositories:
 pricephillips/data-centers (cost_core.py) and
@@ -13,8 +13,8 @@ It holds the parts of the cost ledger that do not depend on the industry:
     (per-technology anchors and per-market figures), anchor, anchor_range,
     county_key, county_names and stale_ids;
   - dates: parse_partial and span_range (day, month or year precision);
-  - range arithmetic on (low, high) pairs: escalation, capital_at_risk,
-    carrying and deferral_cost;
+  - range arithmetic on (low, high) pairs: delay_cost (escalation plus the
+    deferral of a project's net value), capital_at_risk and carrying;
   - the wording guard: BANNED and banned_hits;
   - the lock check: sha256_file, lock_problems and compare_locks.
 
@@ -22,9 +22,13 @@ What a project is, its capital basis, its revenue model, the anchor values,
 the ledger columns and every text stay in each repository's own modules.
 
 The core is standard library only. It reads no repository file and names no
-repository path, and it imports nothing from either repository. Version 1
-keeps the order of every arithmetic operation exactly as the two ledgers had
-it, so a rounded dollar figure does not move.
+repository path, and it imports nothing from either repository.
+
+Version 2 (2026-12-27) corrects the cost of a delay. Version 1 added
+undiscounted escalation to the present value given up on the whole net income
+stream. It never credited that the construction money is also spent later, so
+it overstated the cost. delay_cost replaces version 1's escalation and
+deferral_cost.
 
 Changing anything in this file changes the format: copy the same bytes to
 both repositories and update both locks in the same week.
@@ -48,7 +52,7 @@ import re
 import sys
 from datetime import date
 
-FORMAT_VERSION = 1
+FORMAT_VERSION = 2
 LOCK_KEYS = ("format_version", "core_sha256")
 
 DAYS_PER_MONTH = 30.44
@@ -225,11 +229,6 @@ def span_range(start: date, start_precision: str, end: date, end_precision: str)
 # Range arithmetic: every argument and result is a (low, high) pair
 # ---------------------------------------------------------------------------
 
-def escalation(capital, rate, months) -> tuple[float, float]:
-    """Construction-cost escalation: capital x annual rate x months / 12."""
-    return capital[0] * rate[0] * months[0] / 12, capital[1] * rate[1] * months[1] / 12
-
-
 def capital_at_risk(capital, share) -> tuple[float, float]:
     """Development capital at risk on a block: capital x predevelopment share."""
     return capital[0] * share[0], capital[1] * share[1]
@@ -247,21 +246,62 @@ def carrying(deployed, rate, *, months=None, days=None) -> tuple[float, float]:
     return deployed[0] * rate[0] * months[0] / 12, deployed[1] * rate[1] * months[1] / 12
 
 
-def deferral_cost(net, term, rate, months) -> tuple[float, float]:
-    """Economic cost of deferral: the present value given up when a yearly
-    net stream starts `months` later. value = net x (1 - (1 + r)^-L) / r over
-    the term L; cost = value x (1 - (1 + r)^-(months / 12)), r the cost of
-    capital. The caller computes the yearly net stream (low, high). The cost
-    is not monotone in r, so each bound takes the extreme over both ends of
-    the r range. With r <= 0 nothing is discounted and the cost is 0."""
-    def cost(n, years, r, mo):
-        if r <= 0:
-            return 0.0
-        value = n * (1 - (1 + r) ** -years) / r
-        return value * (1 - (1 + r) ** -(mo / 12))
-    lows = [cost(net[0], term[0], r, months[0]) for r in rate]
-    highs = [cost(net[1], term[1], r, months[1]) for r in rate]
-    return min(lows), max(highs)
+def stream_value(net: float, years: float, r: float) -> float:
+    """Present value, at the start date, of `net` a year for `years` years."""
+    return net * years if r <= 0 else net * (1 - (1 + r) ** -years) / r
+
+
+def delay_at(capital: float, g: float, r: float, months: float, value: float | None) -> tuple[float, float]:
+    """(escalation, deferral) at single values, in present dollars at the
+    original start date.
+
+    A project worth `value` at its start costs `capital` to build. Started t
+    years later, its present value is ((value - capital x (1 + g)^t) x D) with
+    D = (1 + r)^-t. The fall in value splits exactly into
+      escalation  capital x ((1 + g)^t - 1) x D, the higher price of the same
+                  building, paid later;
+      deferral    (value - capital) x (1 - D), the time value of the net gain.
+    The net gain is floored at 0: a project worth building recovers at least
+    its cost, so a stream that falls short of it (a first lease term, say) is
+    read as breaking even, never as a gain from waiting. With no `value` the
+    deferral is 0 and only escalation is priced."""
+    t = months / 12
+    d = 1.0 if r <= 0 else (1 + r) ** -t
+    gain = 0.0 if value is None else max(0.0, value - capital)
+    return capital * ((1 + g) ** t - 1) * d, gain * (1 - d)
+
+
+RATE_STEPS = 20
+
+
+def delay_cost(capital, escalation_rate, discount, months, net=None, term=None) -> dict:
+    """Cost of starting a project `months` later: ranges for `escalation`,
+    `deferral` and their `total`. Every argument is a (low, high) pair. `net`
+    (net income a year) and `term` (years) may both be left out, which prices
+    escalation alone.
+
+    Each range is the extreme over every combination of the inputs, so the
+    total is not the sum of the two components' ends: a higher capital cost
+    raises escalation and lowers the net gain deferred. The total has its
+    minimum in capital where the net gain reaches 0, so that point is tried
+    when it lies inside the capital range, and the discount rate, in which the
+    cost is not monotone, is stepped across its range."""
+    if (net is None) != (term is None):
+        raise ValueError("delay_cost: give both net and term, or neither")
+    r0, r1 = discount
+    rates = sorted({r0 + (r1 - r0) * i / RATE_STEPS for i in range(RATE_STEPS + 1)})
+    points = []
+    for r in rates:
+        values = {None} if net is None else {stream_value(net[0], term[0], r), stream_value(net[1], term[1], r)}
+        for v in values:
+            capitals = {capital[0], capital[1]}
+            if v is not None:
+                capitals.add(min(max(v, capital[0]), capital[1]))
+            points += [delay_at(c, g, r, mo, v) for c in capitals
+                       for g in set(escalation_rate) for mo in set(months)]
+    esc, dfr = [p[0] for p in points], [p[1] for p in points]
+    tot = [p[0] + p[1] for p in points]
+    return {"escalation": (min(esc), max(esc)), "deferral": (min(dfr), max(dfr)), "total": (min(tot), max(tot))}
 
 
 # ---------------------------------------------------------------------------
@@ -430,10 +470,6 @@ def selftest() -> int:
           span_range(date(2026, 3, 1), "month", date(2026, 3, 10), "day") == (1, 9)
           and span_range(date(2026, 1, 1), "day", date(2026, 2, 1), "month") == (31, 58))
 
-    mo = 180 / DAYS_PER_MONTH
-    check("escalation: capital x rate x months / 12, low with low",
-          escalation((1e9, 1.2e9), (0.05, 0.06), (mo, mo))
-          == (1e9 * 0.05 * mo / 12, 1.2e9 * 0.06 * mo / 12))
     check("capital at risk: capital x share", capital_at_risk((1e9, 1.2e9), (0.01, 0.03)) == (1e9 * 0.01, 1.2e9 * 0.03))
     check("carrying: by days and by months",
           carrying((1e6, 2e6), (0.07, 0.10), days=(91, 91)) == (1e6 * 0.07 * 91 / DAYS_PER_MONTH / 12,
@@ -446,15 +482,54 @@ def selftest() -> int:
         both_missing = True
     check("carrying: refuses a call with no span", both_missing)
 
-    def hand(n, years, r, m):
-        return n * (1 - (1 + r) ** -years) / r * (1 - (1 + r) ** -(m / 12))
-    lo, hi = deferral_cost((7.2e6, 1.2e7), (10, 15), (0.07, 0.10), (mo, mo))
-    check("deferral: each bound is the extreme over both cost-of-capital ends",
-          lo == min(hand(7.2e6, 10, r, mo) for r in (0.07, 0.10))
-          and hi == max(hand(1.2e7, 15, r, mo) for r in (0.07, 0.10)))
-    check("deferral: below the gross stream deferred", hi < 1.2e7 * mo / 12)
-    check("deferral: a zero cost of capital costs nothing", deferral_cost((1e6, 1e6), (10, 10), (0, 0), (6, 6))
-          == (0.0, 0.0))
+    def near(x, y, tol=1e-9):
+        return abs(x - y) <= tol * max(1.0, abs(x), abs(y))
+
+    # Hand case: $1.0B to build, $160M a year for 15 years, 10% cost of
+    # capital, 5% escalation, 12 months late.
+    one = delay_cost((1e9, 1e9), (0.05, 0.05), (0.1, 0.1), (12, 12), (1.6e8, 1.6e8), (15, 15))
+    v = 1.6e8 * (1 - 1.1 ** -15) / 0.1
+    check("delay: escalation is the higher price, paid a year later", near(one["escalation"][0], 1e9 * 0.05 / 1.1))
+    check("delay: deferral is the time value of the net gain", near(one["deferral"][0], (v - 1e9) * (1 - 1 / 1.1)))
+    check("delay: the two add up to the fall in the project's present value",
+          near(one["total"][0], (v - 1e9) - (v - 1e9 * 1.05) / 1.1))
+    check("delay: far below the version 1 figure, which deferred the whole stream",
+          one["total"][0] < 0.7 * (1e9 * 0.05 + v * (1 - 1 / 1.1)))
+    check("delay: a stream below the capital cost breaks even, never gains from waiting",
+          delay_cost((1e9, 1e9), (0.0, 0.0), (0.1, 0.1), (12, 12), (1e7, 1e7), (10, 10))["total"] == (0.0, 0.0))
+    check("delay: no slip and no discounting cost what they should",
+          delay_cost((1e9, 1e9), (0.05, 0.05), (0.1, 0.1), (0, 0), (1.6e8, 1.6e8), (15, 15))["total"] == (0.0, 0.0)
+          and near(delay_cost((1e9, 1e9), (0.05, 0.05), (0, 0), (12, 12), (1.6e8, 1.6e8), (15, 15))["total"][0], 5e7))
+    alone = delay_cost((1e9, 1.2e9), (0.04, 0.06), (0.07, 0.10), (6, 9))
+    check("delay: without income, escalation alone",
+          alone["deferral"] == (0.0, 0.0) and alone["total"] == alone["escalation"]
+          and near(alone["total"][0], 1e9 * (1.04 ** 0.5 - 1) * 1.1 ** -0.5)
+          and near(alone["total"][1], 1.2e9 * (1.06 ** 0.75 - 1) * 1.07 ** -0.75))
+    try:
+        delay_cost((1, 1), (0, 0), (0, 0), (1, 1), net=(1, 1))
+        half_given = False
+    except ValueError:
+        half_given = True
+    check("delay: refuses net income without a term", half_given)
+    args = ((1.0e9, 1.6e9), (0.03, 0.07), (0.06, 0.12), (10, 14), (1.1e8, 2.2e8), (10, 15))
+    out = delay_cost(*args)
+    grid = [[lo + (hi - lo) * i / 6 for i in range(7)] for lo, hi in args]
+    inside = []
+    for c in grid[0]:
+        for g in grid[1][::3]:
+            for r in grid[2]:
+                for t in grid[3][::3]:
+                    for n in grid[4]:
+                        for y in grid[5][::3]:
+                            e, d = delay_at(c, g, r, t, stream_value(n, y, r))
+                            inside.append((e, d, e + d))
+    check("delay: the ranges hold every combination inside them (9,261 tried)",
+          len(inside) == 9261 and all(
+              out[k][0] - 1 <= min(p[i] for p in inside) and max(p[i] for p in inside) <= out[k][1] + 1
+              for i, k in enumerate(("escalation", "deferral", "total"))))
+    check("delay: the total lies within the sum of the components' ends",
+          out["escalation"][0] + out["deferral"][0] <= out["total"][0] <= out["total"][1]
+          <= out["escalation"][1] + out["deferral"][1])
 
     check("wording: scorekeeping, attribution and 'due to opposition' are caught, one hit per line",
           banned_hits({"x": "a cost attributable to opposition\nthe county lost\nfine\n"

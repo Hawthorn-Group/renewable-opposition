@@ -81,10 +81,9 @@ SENS_COLS = ["technology", "anchor_id", "confidence", "delay_cost_at_anchor_low"
 
 def slip_costs(anchors: dict, tech: str, mw: float, months: float) -> dict:
     c = cl.capex(anchors, tech, mw)
-    e = cl.escalation(anchors, tech, c, (months, months))
-    n = cl.deferral_npv(anchors, tech, mw, (months, months))
+    d = cl.delay_costs(anchors, tech, mw, (months, months))
     g = cl.annual_revenue(anchors, tech, mw)
-    return {"escalation": e, "deferral": n, "delay": (e[0] + n[0], e[1] + n[1]),
+    return {"escalation": d["escalation"], "deferral": d["deferral"], "delay": d["total"],
             "gross": (g[0] * months / 12, g[1] * months / 12), "capex": c}
 
 
@@ -260,9 +259,12 @@ def brief(anchors: dict, rate: list[dict], scen: list[dict], sens: list[dict],
         "## One month of slip, per MW (national rates)",
         "",
         "National rates means every anchor is a national figure; none is regional yet. Delay cost is construction",
-        "escalation plus the economic cost of deferring the project's net revenue (gross revenue less fixed",
-        "operation and maintenance (O&M) cost), discounted at the cost of capital (the annual rate used to",
-        "discount future revenue). Capital at risk (development spending before construction, estimated as",
+        "escalation plus the economic cost of deferring the project's net gain (the present value of gross",
+        "revenue less fixed operation and maintenance (O&M) cost, less the cost to build it). Both are",
+        "discounted at the cost of capital (the annual rate used to discount future dollars). A project whose",
+        "revenue does not recover its build cost on these figures carries escalation only, so the deferral",
+        "range can start at $0. The two parts are ranged together, so the delay cost is not the sum of their",
+        "ends. Capital at risk (development spending before construction, estimated as",
         f"an assumed {pct(sh['value_low'])} to {pct(sh['value_high'])} of installed cost) is what a blocked "
         "project would not recover.",
         "",
@@ -360,8 +362,8 @@ def brief(anchors: dict, rate: list[dict], scen: list[dict], sens: list[dict],
     L += ["## Applying these to a site", "",
           "1. Pick the technology and the site's MW. Multiply the per-MW figures by the MW.",
           "2. Choose the slip you want to price (months) and multiply the per-month delay cost by it; for a",
-          "   long slip, read `data/cost/cost_scenarios.csv` instead: the deferral cost grows a little less",
-          "   than in proportion to the slip, so months times the monthly figure overstates it.",
+          "   long slip, read `data/cost/cost_scenarios.csv` instead: escalation compounds and later dollars are",
+          "   discounted, so months times the monthly figure is only close.",
           "3. If the site could be blocked, the development capital at risk is the per-MW figure times the MW.",
           "4. For solar and wind, check the slip against the tax credit deadlines above: a slip that crosses",
           "   one puts the credit at stake, whatever its length.",

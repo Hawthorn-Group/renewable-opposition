@@ -1,6 +1,6 @@
 # Cost of a siting slip: solar, wind and storage
 
-Generated December 23, 2026 by `scripts/cost_cfo.py`. **Internal, not for client delivery.** No
+Generated December 27, 2026 by `scripts/cost_cfo.py`. **Internal, not for client delivery.** No
 decision has been made about quoting these figures outside the company. (Price decided on
 October 27, 2026 how the data center rate card may be quoted.) Until Price decides for this brief,
 every section stays internal.
@@ -15,16 +15,19 @@ midpoints. Apply your own slip scenario to your own site.
 ## One month of slip, per MW (national rates)
 
 National rates means every anchor is a national figure; none is regional yet. Delay cost is construction
-escalation plus the economic cost of deferring the project's net revenue (gross revenue less fixed
-operation and maintenance (O&M) cost), discounted at the cost of capital (the annual rate used to
-discount future revenue). Capital at risk (development spending before construction, estimated as
+escalation plus the economic cost of deferring the project's net gain (the present value of gross
+revenue less fixed operation and maintenance (O&M) cost, less the cost to build it). Both are
+discounted at the cost of capital (the annual rate used to discount future dollars). A project whose
+revenue does not recover its build cost on these figures carries escalation only, so the deferral
+range can start at $0. The two parts are ranged together, so the delay cost is not the sum of their
+ends. Capital at risk (development spending before construction, estimated as
 an assumed 2.6% to 6.8% of installed cost) is what a blocked project would not recover.
 
 | Technology | Delay cost per MW per month | of which escalation | of which deferral | Capital at risk per MW if blocked |
 |---|---|---|---|---|
-| Solar PV | $5K to $13K | $2K to $3K | $3K to $10K | $44K to $120K |
-| Land-based wind | $2K to $17K | $0 to $3K | $2K to $14K | $44K to $131K |
-| Battery storage | $11K to $28K | $0 to $5K | $11K to $23K | $28K to $99K |
+| Solar PV | $2K to $4K | $2K to $3K | $0 to $1K | $44K to $120K |
+| Land-based wind | $0 to $7K | $0 to $3K | $0 to $4K | $44K to $131K |
+| Battery storage | $3K to $19K | $0 to $5K | $3K to $16K | $28K to $99K |
 
 Gross revenue deferred, for comparison only (revenue that arrives later, not a cost, and never added to the delay cost): solar PV $6K to $12K per MW per month; land-based wind $6K to $19K per MW per month; battery storage $22K to $31K per MW per month.
 
@@ -34,31 +37,31 @@ Gross revenue deferred, for comparison only (revenue that arrives later, not a c
 
 | Slip | Escalation | Deferral | Delay cost |
 |---|---|---|---|
-| 3 months | $718K to $885K | $853K to $2.9M | $1.6M to $3.8M |
-| 6 months | $1.4M to $1.8M | $1.7M to $5.8M | $3.1M to $7.5M |
-| 12 months | $2.9M to $3.5M | $3.3M to $11.3M | $6.2M to $14.9M |
-| 18 months | $4.3M to $5.3M | $4.9M to $16.6M | $9.3M to $21.9M |
-| 24 months | $5.7M to $7.1M | $6.5M to $21.7M | $12.3M to $28.8M |
+| 3 months | $699K to $867K | $0 to $381K | $699K to $1.2M |
+| 6 months | $1.4M to $1.7M | $0 to $757K | $1.4M to $2.4M |
+| 12 months | $2.6M to $3.4M | $0 to $1.5M | $2.6M to $4.7M |
+| 18 months | $3.8M to $4.9M | $0 to $2.2M | $3.8M to $6.9M |
+| 24 months | $4.9M to $6.4M | $0 to $2.9M | $4.9M to $9.0M |
 
 **Land-based wind**
 
 | Slip | Escalation | Deferral | Delay cost |
 |---|---|---|---|
-| 3 months | $0 to $960K | $591K to $4.1M | $591K to $5.0M |
-| 6 months | $0 to $1.9M | $1.2M to $8.1M | $1.2M to $10.0M |
-| 12 months | $0 to $3.8M | $2.3M to $15.8M | $2.3M to $19.7M |
-| 18 months | $0 to $5.8M | $3.4M to $23.2M | $3.4M to $29.0M |
-| 24 months | $0 to $7.7M | $4.5M to $30.3M | $4.5M to $38.0M |
+| 3 months | $0 to $940K | $0 to $1.3M | $0 to $2.2M |
+| 6 months | $0 to $1.9M | $0 to $2.6M | $0 to $4.3M |
+| 12 months | $0 to $3.6M | $0 to $5.2M | $0 to $8.4M |
+| 18 months | $0 to $5.3M | $0 to $7.7M | $0 to $12.4M |
+| 24 months | $0 to $7.0M | $0 to $10.1M | $0 to $16.3M |
 
 **Battery storage**
 
 | Slip | Escalation | Deferral | Delay cost |
 |---|---|---|---|
-| 3 months | $0 to $1.5M | $3.1M to $6.9M | $3.1M to $8.4M |
-| 6 months | $0 to $2.9M | $6.2M to $13.7M | $6.2M to $16.7M |
-| 12 months | $0 to $5.8M | $12.3M to $26.9M | $12.3M to $32.7M |
-| 18 months | $0 to $8.8M | $18.2M to $39.5M | $18.2M to $48.3M |
-| 24 months | $0 to $11.7M | $24.0M to $51.6M | $24.0M to $63.3M |
+| 3 months | $0 to $1.4M | $891K to $4.6M | $891K to $5.7M |
+| 6 months | $0 to $2.8M | $1.8M to $9.2M | $1.8M to $11.2M |
+| 12 months | $0 to $5.5M | $3.5M to $18.0M | $3.5M to $22.0M |
+| 18 months | $0 to $8.2M | $5.1M to $26.5M | $5.1M to $32.3M |
+| 24 months | $0 to $10.7M | $6.6M to $34.6M | $6.6M to $42.2M |
 
 Every component scales with MW; `data/cost/cost_scenarios.csv` has each technology.
 
@@ -90,36 +93,36 @@ A 100 MW project slipping 12 months, national rates, every anchor at its midpoin
 
 | Anchor | Confidence | At its low | At its high | Swing |
 |---|---|---|---|---|
-| `ppa_price_mwh_solar` | published | $7.7M | $13.0M | $5.3M |
-| `fixed_om_kw_year_solar` | published | $10.9M | $9.8M | $1.1M |
-| `capacity_factor_solar` | published | $10.0M | $10.7M | $721K |
-| `carrying_rate` | assumption | $9.9M | $10.6M | $648K |
-| `construction_escalation_solar` | published | $10.1M | $10.6M | $519K |
-| `project_life_years_solar` | published | $10.2M | $10.5M | $286K |
-| `capex_per_mw_solar` | published | $10.3M | $10.4M | $148K |
+| `construction_escalation_solar` | published | $2.7M | $3.2M | $484K |
+| `capex_per_mw_solar` | published | $2.9M | $3.1M | $138K |
+| `carrying_rate` | assumption | $3.0M | $2.9M | $95K |
+| `capacity_factor_solar` | published | $3.0M | $3.0M | $0 |
+| `fixed_om_kw_year_solar` | published | $3.0M | $3.0M | $0 |
+| `ppa_price_mwh_solar` | published | $3.0M | $3.0M | $0 |
+| `project_life_years_solar` | published | $3.0M | $3.0M | $0 |
 
 **Land-based wind**
 
 | Anchor | Confidence | At its low | At its high | Swing |
 |---|---|---|---|---|
-| `ppa_price_mwh_wind` | published | $4.8M | $15.9M | $11.1M |
-| `construction_escalation_wind` | assumption | $8.5M | $12.1M | $3.6M |
-| `capacity_factor_wind` | published | $9.5M | $11.1M | $1.6M |
-| `carrying_rate` | assumption | $9.7M | $10.6M | $894K |
-| `capex_per_mw_wind` | published | $10.2M | $10.4M | $220K |
-| `fixed_om_kw_year_wind` | published | $10.4M | $10.3M | $90K |
-| `project_life_years_wind` | published | $10.3M | $10.3M | $0 |
+| `construction_escalation_wind` | assumption | $0 | $3.4M | $3.4M |
+| `ppa_price_mwh_wind` | published | $1.7M | $3.5M | $1.8M |
+| `capex_per_mw_wind` | published | $1.6M | $1.8M | $205K |
+| `carrying_rate` | assumption | $1.7M | $1.7M | $53K |
+| `capacity_factor_wind` | published | $1.7M | $1.7M | $0 |
+| `fixed_om_kw_year_wind` | published | $1.7M | $1.7M | $0 |
+| `project_life_years_wind` | published | $1.7M | $1.7M | $0 |
 
 **Battery storage**
 
 | Anchor | Confidence | At its low | At its high | Swing |
 |---|---|---|---|---|
-| `capacity_price_kw_month_battery_storage` | assumption | $18.5M | $25.6M | $7.1M |
-| `construction_escalation_battery_storage` | assumption | $19.5M | $24.6M | $5.1M |
-| `carrying_rate` | assumption | $19.7M | $23.6M | $3.9M |
-| `project_life_years_battery_storage` | published | $20.5M | $23.3M | $2.8M |
-| `fixed_om_kw_year_battery_storage` | published | $22.5M | $21.5M | $1.1M |
-| `capex_per_mw_battery_storage` | published | $21.6M | $22.4M | $760K |
+| `capacity_price_kw_month_battery_storage` | assumption | $9.6M | $16.8M | $7.1M |
+| `construction_escalation_battery_storage` | assumption | $10.8M | $15.6M | $4.7M |
+| `project_life_years_battery_storage` | published | $11.7M | $14.5M | $2.8M |
+| `capex_per_mw_battery_storage` | published | $14.1M | $12.3M | $1.9M |
+| `fixed_om_kw_year_battery_storage` | published | $13.7M | $12.7M | $1.1M |
+| `carrying_rate` | assumption | $12.8M | $12.9M | $78K |
 
 ## How long these spans have run (observed, descriptive)
 
@@ -131,8 +134,8 @@ contested projects have no dated first request and are not in it.
 
 | Technology | Projects | First quartile | Median | Third quartile |
 |---|---|---|---|---|
-| Solar PV | 25 | 4.5 years | 6.0 years | 7.3 years |
-| Land-based wind | 29 | 4.3 years | 7.0 years | 9.7 years |
+| Solar PV | 26 | 4.3 years | 6.0 years | 7.2 years |
+| Land-based wind | 31 | 4.3 years | 6.8 years | 9.6 years |
 | Battery storage | 2 (few projects) | 5.0 years | 5.3 years | 5.6 years |
 
 ## Assumptions and sources
@@ -162,14 +165,14 @@ contested projects have no dated first request and are not in it.
 
 Hawthorn's assumptions, not published figures, each with its basis in the methodology: `capacity_price_kw_month_battery_storage`, `carrying_rate`, `construction_escalation_battery_storage`, `construction_escalation_wind`, `predevelopment_share`. Sources and what each figure includes: `data/cost/cost_methodology.md`.
 
-No anchor was past its re-verify date on December 23, 2026. The next one due is `capex_per_mw_wind`, on December 31, 2026.
+No anchor was past its re-verify date on December 27, 2026. The next one due is `capex_per_mw_wind`, on December 31, 2026.
 
 ## Applying these to a site
 
 1. Pick the technology and the site's MW. Multiply the per-MW figures by the MW.
 2. Choose the slip you want to price (months) and multiply the per-month delay cost by it; for a
-   long slip, read `data/cost/cost_scenarios.csv` instead: the deferral cost grows a little less
-   than in proportion to the slip, so months times the monthly figure overstates it.
+   long slip, read `data/cost/cost_scenarios.csv` instead: escalation compounds and later dollars are
+   discounted, so months times the monthly figure is only close.
 3. If the site could be blocked, the development capital at risk is the per-MW figure times the MW.
 4. For solar and wind, check the slip against the tax credit deadlines above: a slip that crosses
    one puts the credit at stake, whatever its length.
