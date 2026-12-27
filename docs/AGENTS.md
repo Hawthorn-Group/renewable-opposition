@@ -269,6 +269,7 @@ step.
 |---|---|
 | the lane hook | a reader writing a review file, a reviewer opening a draft, a commit from an agent, a local report read |
 | `review_packets.py check` | a reading claimed without a document, quote or comparison; a verdict that contradicts its own fields |
+| `cited_page_check.py` | a quote that is not on the page the packet or row cites, a page that does not show the date or name the place; a page it cannot read is listed as unread, never as wrong |
 | the blind second reading | a misread document, a misread field value, a confirmation the document does not support |
 | `review_packets.py reconcile` | two readings that differ; a self-review |
 | `review_lint.py` | an access raised with no note, a self-review, an unsigned confirmation, triage with no note, an unknown mechanism, a bad date, a file outside the lane, a generated file committed |
