@@ -124,6 +124,46 @@ jobs:
           done
           echo "::error::push failed after 3 attempts"; exit 1
 
+      # A refused request never fails the run, so a source that refuses every
+      # one is reported here (scripts/silent_sources.py).
+      - name: Check for sources that have stopped answering
+        id: silent
+        if: always() && steps.intake.outcome != 'skipped'
+        run: |
+          python scripts/silent_sources.py --report "$RUNNER_TEMP/silent.md" --github-output "$GITHUB_OUTPUT"
+          cat "$RUNNER_TEMP/silent.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Open or update the silent-source issue (main only)
+        if: always() && github.ref == 'refs/heads/main' && steps.silent.outputs.status == 'silent'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          COUNT: ${{ steps.silent.outputs.count }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          body="$RUNNER_TEMP/silent.md"
+          printf '\nRun: %s\n\nThis issue closes itself once every source answers again.\n' "$RUN_URL" >> "$body"
+          title="Live intake sources not answering: $COUNT"
+          gh label create silent-source --color D93F0B \
+            --description "A live intake source refused every request in its last two runs" 2>/dev/null || true
+          num=$(gh issue list --label silent-source --state open --json number --jq '.[0].number')
+          if [ -n "$num" ]; then
+            gh issue edit "$num" --title "$title" --body-file "$body"
+          else
+            gh issue create --title "$title" --body-file "$body" --label silent-source
+          fi
+
+      - name: Close the silent-source issue once every source answers (main only)
+        if: always() && github.ref == 'refs/heads/main' && steps.silent.outputs.status == 'ok'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          for num in $(gh issue list --label silent-source --state open --json number --jq '.[].number'); do
+            gh issue close "$num" --comment "Every live intake source answered. Run: $RUN_URL"
+          done
+
       - name: Open an issue on failure (main only)
         # A job that hits timeout-minutes ends cancelled, not failed.
         if: (failure() || cancelled()) && github.ref == 'refs/heads/main'
