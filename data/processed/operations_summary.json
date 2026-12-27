@@ -2,11 +2,11 @@
  "generated": "2026-12-27",
  "note": "Every number counts rows another module wrote; check it against the file named in the key.",
  "headline": {
-  "restriction_instruments": 3039,
-  "severe": 1076,
-  "verified": 416,
+  "restriction_instruments": 3042,
+  "severe": 1077,
+  "verified": 419,
   "lapsed_unconfirmed": 44,
-  "severe_where_state_limits_local": 730,
+  "severe_where_state_limits_local": 731,
   "projects": 599,
   "projects_confirmed": 258,
   "decided": {
@@ -48,13 +48,13 @@
   "cases": 39,
   "county_coverage": {
    "counties": 3144,
-   "with_any_record": 1414,
-   "with_restriction": 1169,
+   "with_any_record": 1417,
+   "with_restriction": 1172,
    "with_contested_project": 464,
    "with_siting_standard": 1158,
    "with_negative_check": 1,
    "with_negative_check_and_no_record": 1,
-   "with_neither": 1729
+   "with_neither": 1726
   }
  },
  "quarantine": {
@@ -99,13 +99,13 @@
    "flagged": 420
   },
   "negative_checks": {
-   "rows": 25,
+   "rows": 38,
    "by_reason": {
-    "no check on record": 25
+    "no check on record": 38
    }
   },
   "adjacency": {
-   "rows": 256
+   "rows": 261
   },
   "fips_misses": {
    "rows": 61,
@@ -117,16 +117,16 @@
   }
  },
  "promotion_trail": {
-  "decisions": 293,
+  "decisions": 303,
   "by_action": {
-   "promoted": 185,
+   "promoted": 188,
    "rejected": 48,
-   "held": 42,
-   "awaiting_review": 17,
+   "held": 45,
+   "awaiting_review": 21,
    "unpublished": 1
   },
   "by_file": {
-   "queue.csv": 245,
+   "queue.csv": 255,
    "cases_candidates.csv": 48
   },
   "first": "2026-10-13",
@@ -136,71 +136,71 @@
     "date": "2026-12-27",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "AZ City of Coolidge",
+    "what": "OH Albany",
     "reason": ""
    },
    {
     "date": "2026-12-27",
     "file": "queue.csv",
-    "action": "promoted",
-    "what": "ID Elmore County",
-    "reason": ""
+    "action": "awaiting_review",
+    "what": "VA Montgomery County",
+    "reason": "awaiting review by someone other than its drafter"
    },
    {
     "date": "2026-12-27",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "WI Town of Westport",
+    "what": "SC Lancaster County",
     "reason": ""
    },
    {
     "date": "2026-12-27",
     "file": "queue.csv",
-    "action": "promoted",
-    "what": "CA City of Tehama",
-    "reason": ""
+    "action": "held",
+    "what": "GA Thomas County",
+    "reason": "status lifted: the instrument is no longer in force, so it is not published"
    },
    {
     "date": "2026-12-27",
     "file": "queue.csv",
-    "action": "promoted",
-    "what": "NC Pasquotank County",
-    "reason": ""
+    "action": "held",
+    "what": "GA Thomas County",
+    "reason": "status lifted: the instrument is no longer in force, so it is not published"
    },
    {
     "date": "2026-12-27",
     "file": "queue.csv",
-    "action": "promoted",
-    "what": "NC Brunswick County",
-    "reason": ""
+    "action": "awaiting_review",
+    "what": "GA Thomas County",
+    "reason": "awaiting review by someone other than its drafter"
    },
    {
     "date": "2026-12-27",
     "file": "queue.csv",
-    "action": "promoted",
-    "what": "IL Sangamon County",
-    "reason": ""
+    "action": "held",
+    "what": "GA Bacon County",
+    "reason": "status expired: the instrument is no longer in force, so it is not published"
    },
    {
     "date": "2026-12-27",
     "file": "queue.csv",
-    "action": "promoted",
-    "what": "IL Randolph County",
-    "reason": ""
+    "action": "awaiting_review",
+    "what": "KY Logan County",
+    "reason": "awaiting review by someone other than its drafter"
    }
   ]
  },
  "review": {
   "queue_by_status": {
-   "promoted": 144,
+   "promoted": 147,
    "rejected": 48,
-   "confirmed": 29,
+   "confirmed": 32,
    "pending": 5,
-   "awaiting_review": 12,
+   "awaiting_review": 16,
    "lead": 168
   },
   "queue_by_entity": {
-   "restriction": 327,
+   "restriction": 337,
    "contested_project": 65,
    "case": 14
   },
@@ -209,15 +209,15 @@
   "case_candidates_promoted": 40
  },
  "history": {
-  "snapshot_rows": 313,
+  "snapshot_rows": 316,
   "snapshot_files": 5,
   "headline_history_rows": 37,
   "headline_first_change": "2026-09-29",
   "headline_last_change": "2026-12-27",
   "latest": {
-   "restrictions": "3039",
-   "severe_restrictions": "1076",
-   "verified_restrictions": "416",
+   "restrictions": "3042",
+   "severe_restrictions": "1077",
+   "verified_restrictions": "419",
    "multi_sector_restrictions": "74",
    "contested_projects": "599",
    "confirmed_outcomes": "258",
@@ -225,14 +225,14 @@
    "cases": "39",
    "siting_standard_rows": "23778",
    "state_policies": "125",
-   "counties_with_records": "1414",
-   "counties_not_examined": "1729"
+   "counties_with_records": "1417",
+   "counties_not_examined": "1726"
   }
  },
  "source_archive": {
-  "sources": 165,
+  "sources": 168,
   "archived": 62,
-  "archived_share": 0.376
+  "archived_share": 0.369
  },
  "evidence_checks": {
   "restriction_sources": {

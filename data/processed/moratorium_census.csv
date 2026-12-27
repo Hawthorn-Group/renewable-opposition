@@ -1,9 +1,9 @@
 technology,state,jurisdictions,adopted,expired,proposed,not_adopted,unknown,lapsed_unconfirmed,multi_sector,unmatched
-all,US,541,363,118,13,0,47,47,77,11
+all,US,542,364,118,13,0,47,47,77,11
 all,NY,139,90,36,1,0,12,19,4,3
 all,MI,39,24,11,2,0,2,2,8,1
+all,OH,30,28,1,0,0,1,0,2,3
 all,IA,29,22,7,0,0,0,1,9,0
-all,OH,29,27,1,0,0,1,0,2,3
 all,KS,23,18,4,0,0,1,2,8,0
 all,ME,21,7,8,1,0,5,3,1,0
 all,IN,20,15,5,0,0,0,2,4,0
@@ -71,10 +71,10 @@ battery_storage,LA,1,1,0,0,0,0,0,0,0
 battery_storage,MD,1,0,1,0,0,0,0,0,0
 battery_storage,NC,1,1,0,0,0,0,0,1,0
 battery_storage,OR,1,1,0,0,0,0,1,1,0
-solar,US,261,176,71,6,0,8,22,35,7
+solar,US,262,177,71,6,0,8,22,35,7
 solar,NY,50,29,16,1,0,4,6,2,1
+solar,OH,27,26,1,0,0,0,0,1,3
 solar,MI,26,19,6,0,0,1,2,3,1
-solar,OH,26,25,1,0,0,0,0,1,3
 solar,IA,14,7,6,0,0,1,0,2,0
 solar,IN,13,7,6,0,0,0,1,3,0
 solar,KS,13,12,1,0,0,0,2,5,0

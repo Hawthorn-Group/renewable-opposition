@@ -4,7 +4,7 @@ Generated 2026-12-27 by `scripts/operations_summary.py`. Every number counts row
 
 ## Published
 
-3039 renewables-only restriction instruments (1076 severe, 416 verified, 44 past their end date with no confirmed extension, 730 severe ones in states whose siting law limits local reach); 599 contested projects (258 confirmed); 39 cases.
+3042 renewables-only restriction instruments (1077 severe, 419 verified, 44 past their end date with no confirmed extension, 731 severe ones in states whose siting law limits local reach); 599 contested projects (258 confirmed); 39 cases.
 
 Decided projects (events older than 90 days): 369, of which 227 blocked; confirmed outcomes only: 256, 149 blocked. Conditional on opposition being tracked; see headline_metrics.md.
 
@@ -18,26 +18,26 @@ Decided projects (events older than 90 days): 369, of which 227 blocked; confirm
 |---|---:|---|
 | outcome_worklist.csv | 318 | 118 overdue, 8 with decision language in their text, 2 with a located source |
 | restriction_worklist.csv | 2709 | 51 lapsed, 194 sole severe in a county, 45 with a located source |
-| negative_check_worklist.csv | 25 | 25 no check on record |
-| adjacency_worklist.csv | 256 | neighbours of blocked projects not yet examined |
+| negative_check_worklist.csv | 38 | 38 no check on record |
+| adjacency_worklist.csv | 261 | neighbours of blocked projects not yet examined |
 | fips_misses.csv | 61 | 49 several_counties, 9 not_a_2024_county, 3 not_in_lookup |
 
 ## Review and promotion
 
-Queue: 144 promoted, 48 rejected, 29 confirmed, 5 pending, 12 awaiting_review, 168 lead. Case candidates: 230 (40 promoted, 8 started by a reviewer).
+Queue: 147 promoted, 48 rejected, 32 confirmed, 5 pending, 16 awaiting_review, 168 lead. Case candidates: 230 (40 promoted, 8 started by a reviewer).
 
-Promotion trail: 293 decisions from 2026-10-13 to 2026-12-27 (new or changed decisions only): 185 promoted, 48 rejected, 42 held, 17 awaiting_review, 1 unpublished.
+Promotion trail: 303 decisions from 2026-10-13 to 2026-12-27 (new or changed decisions only): 188 promoted, 48 rejected, 45 held, 21 awaiting_review, 1 unpublished.
 
 | Date | File | Action | What | Reason |
 |---|---|---|---|---|
-| 2026-12-27 | queue.csv | promoted | AZ City of Coolidge |  |
-| 2026-12-27 | queue.csv | promoted | ID Elmore County |  |
-| 2026-12-27 | queue.csv | promoted | WI Town of Westport |  |
-| 2026-12-27 | queue.csv | promoted | CA City of Tehama |  |
-| 2026-12-27 | queue.csv | promoted | NC Pasquotank County |  |
-| 2026-12-27 | queue.csv | promoted | NC Brunswick County |  |
-| 2026-12-27 | queue.csv | promoted | IL Sangamon County |  |
-| 2026-12-27 | queue.csv | promoted | IL Randolph County |  |
+| 2026-12-27 | queue.csv | promoted | OH Albany |  |
+| 2026-12-27 | queue.csv | awaiting_review | VA Montgomery County | awaiting review by someone other than its drafter |
+| 2026-12-27 | queue.csv | promoted | SC Lancaster County |  |
+| 2026-12-27 | queue.csv | held | GA Thomas County | status lifted: the instrument is no longer in force, so it is not published |
+| 2026-12-27 | queue.csv | held | GA Thomas County | status lifted: the instrument is no longer in force, so it is not published |
+| 2026-12-27 | queue.csv | awaiting_review | GA Thomas County | awaiting review by someone other than its drafter |
+| 2026-12-27 | queue.csv | held | GA Bacon County | status expired: the instrument is no longer in force, so it is not published |
+| 2026-12-27 | queue.csv | awaiting_review | KY Logan County | awaiting review by someone other than its drafter |
 
 ## What checking found
 
@@ -78,4 +78,4 @@ Last error by source: gdelt_renewable_news (2026-12-22: 429 Client Error: Too Ma
 
 ## History and archive
 
-313 snapshot rows over 5 published files; 37 headline changes recorded (2026-09-29 to 2026-12-27). Sources: 165, of which 62 have an Internet Archive snapshot.
+316 snapshot rows over 5 published files; 37 headline changes recorded (2026-09-29 to 2026-12-27). Sources: 168, of which 62 have an Internet Archive snapshot.

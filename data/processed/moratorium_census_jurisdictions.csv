@@ -414,6 +414,7 @@ all,NY,Wilson Town,3606382370,36063,unknown,0,0,res_b91ec19f1b
 all,NY,Wilton,3609182403,36091,adopted,0,0,res_430b703492
 all,NY,Yorktown,3611984077,36119,expired,0,0,res_1cacb34b15
 all,OH,Adams County,39001,39001,adopted,0,0,res_093e887131
+all,OH,Albany,3901042,39009,adopted,0,0,res_4d8bde38b4
 all,OH,Allen County,39003,39003,adopted,0,0,res_70a9395801;res_71a0eb71ef
 all,OH,Auglaize County,39011,39011,adopted,0,0,res_31b2a2e1c4;res_46a2e0ecd6
 all,OH,Brown County,39015,39015,adopted,0,0,res_478c794426;res_fde1d506e4
@@ -968,6 +969,7 @@ solar,NY,Town of Root,3605763561,36057,expired,0,0,res_fb0c524dfc
 solar,NY,Town of Westerlo,3600179851,36001,expired,0,0,res_cb241f565b
 solar,NY,Walworth,3611778102,36117,expired,0,0,res_2edd5b87b6
 solar,OH,Adams County,39001,39001,adopted,0,0,res_093e887131
+solar,OH,Albany,3901042,39009,adopted,0,0,res_4d8bde38b4
 solar,OH,Allen County,39003,39003,adopted,0,0,res_71a0eb71ef
 solar,OH,Auglaize County,39011,39011,adopted,0,0,res_46a2e0ecd6
 solar,OH,Brown County,39015,39015,adopted,0,0,res_fde1d506e4
