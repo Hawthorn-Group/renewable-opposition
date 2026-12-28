@@ -17,22 +17,22 @@
       "blocked_share_with": 0.0
     },
     "pause_long": {
-      "coef": 0.336,
+      "coef": 0.288,
       "min": 0.0,
-      "median": 0.333,
-      "max": 0.343,
+      "median": 0.289,
+      "max": 0.294,
       "sign_stable": false,
       "cases_with": 1,
       "blocked_share_with": 1.0
     },
     "pause_drafting": {
-      "coef": 0.0,
+      "coef": 0.288,
       "min": 0.0,
-      "median": 0.0,
-      "max": 0.0,
+      "median": 0.289,
+      "max": 0.294,
       "sign_stable": false,
-      "cases_with": 0,
-      "blocked_share_with": 0.0
+      "cases_with": 1,
+      "blocked_share_with": 1.0
     },
     "ban": {
       "coef": 0.0,
@@ -44,19 +44,19 @@
       "blocked_share_with": 0.0
     },
     "standards": {
-      "coef": -0.781,
+      "coef": -0.779,
       "min": -0.79,
-      "median": -0.777,
+      "median": -0.774,
       "max": 0.0,
       "sign_stable": false,
       "cases_with": 2,
       "blocked_share_with": 0.0
     },
     "organized": {
-      "coef": -0.607,
+      "coef": -0.606,
       "min": -0.943,
-      "median": -0.546,
-      "max": -0.212,
+      "median": -0.545,
+      "max": -0.211,
       "sign_stable": true,
       "cases_with": 13,
       "blocked_share_with": 0.385
@@ -68,14 +68,14 @@
     "base_rate": 0.5714,
     "brier": 0.2429,
     "brier_baseline": 0.2449,
-    "brier_skill_score": 0.0083,
-    "ece": 0.0007,
+    "brier_skill_score": 0.0082,
+    "ece": 0.0005,
     "reliability": [
       {
         "lo": 0.4,
         "hi": 0.6,
         "count": 217,
-        "mean_pred": 0.5722,
+        "mean_pred": 0.5719,
         "observed": 0.5714
       }
     ],
