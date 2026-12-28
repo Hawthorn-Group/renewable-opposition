@@ -74,7 +74,7 @@ ordinance that replaced it are two rows.
    read the rule itself or the minutes that adopted it. A news report is enough
    only when neither can be reached; use `source_kind` `news`.
 
-Read with WebFetch, or `curl -sSL -m 60 -A 'Mozilla/5.0' -o /tmp/<name> <url>`
+Read with WebFetch, or `curl -sSL -m 60 -A 'renewable-opposition' -o /tmp/<name> <url>`
 and `pdftotext`. Never get past a refusal, a bot check or a sign-in: once a page
 answers with one, note it and move on, and do not try the same page through
 another tool or a copy service. A search snippet is never evidence. Spend

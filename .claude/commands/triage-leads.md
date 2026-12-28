@@ -24,7 +24,7 @@ Before changing anything, read `README.md` ("Live intake", "Reviewing candidates
 
 You orchestrate; the agents read and write (`docs/AGENTS.md`). Name the run `<today>-triage`; packets go in `.packets/<run>/lead/`.
 
-1. **Draft.** Split the leads into batches of about ten, by source. For each batch start a `lead-triager` with the rows (their JSON), a signature `agent:lead-triager-<n> (Claude Code, <today>)` and a packet path `.packets/<run>/lead/batch-<n>.draft.json`. Batches can run in parallel; send them in one message.
+1. **Draft.** Split the leads into batches of about ten, by source. For each batch start a `lead-triager` with the rows (their JSON), a signature `agent:lead-triager-<n> (Claude Code, <today>)` and a packet path `.packets/<run>/lead/batch-<n>.draft.json`. Batches can run in parallel; send them in one message. Give each reader the search seed of its item (`python scripts/search_seed.py <id> ...`), and give the second reader the one from `--second` (`docs/web_searching.md`, section 9).
 2. **Second reading.** For each lead the triager drafted as `pending` from a source it read (`read` true, `access` `opened` or `archived`): `python scripts/review_packets.py blind-row lead <queue_id> > .packets/<run>/lead/<queue_id>.blind.json`, and start a `blind-reviewer` with that card only, a different signature, and `<queue_id>.review.json`. It triages independently.
 3. **Compare.** The readings agree when the decision, the state, the county or municipality, and every value either put in `set` match. Off-topic and headline-only decisions get no second reading.
 4. **Write.** Start the `record-editor` with the triage packet and the review packets. It writes, for each lead (its "Triage decisions" section):

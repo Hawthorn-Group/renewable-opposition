@@ -54,7 +54,7 @@ or the contested decision.
    windaction and the like) as the source: use it only to find a primary
    document. `source_kind` is `instrument`, `minutes`, `official_copy`,
    `court_record` or `news`.
-3. Read with WebFetch or `curl -sSL -A 'Mozilla/5.0' <url> -o /tmp/<name>`;
+3. Read with WebFetch or `curl -sSL -A 'renewable-opposition' <url> -o /tmp/<name>`;
    on 403 or a challenge, the Internet Archive
    (`https://archive.org/wayback/available?url=<url>`) or a syndicated copy.
    Never try to get past a bot check, CAPTCHA or sign-in. Keep files in /tmp
@@ -121,6 +121,38 @@ error.
 - Edit a review file, seed, published file, code or config; stage, commit or
   push. Read or mention reports from local contacts or private people.
 - Write an em dash in any field.
+
+## Finding pages
+
+Read `docs/web_searching.md` before your first search and work the way it
+says. It carries two guides Price chose (https://gwern.net/search and
+https://blog.clew.se/posts/secret-web/) into our tools and access rules. Read
+the two guides themselves first when your job is to discover something new,
+and after your second miss when it is to find one known record. Several agents
+often work at once, and they are worth running only if they do not all read the
+same well-known pages:
+
+- Start from your seed (section 2 of the guide): a starting path, an unusual
+  document and an unusual setting. Use the one you were given, or draw it with
+  `python3 scripts/search_seed.py <item id>`. Spend your first searches there,
+  before the obvious query, and join the seed to your own item.
+- Leave the middle on purpose. Note the sites on top of a search, run it again
+  with them in `blocked_domains`, and open at least one result you would
+  normally skip.
+- Use the words of the record itself and of more than one kind of writer. When
+  a search misses, change one thing at a time.
+- From a good page, follow the links forward, backward and beside it. Lists
+  that people keep and small local sites are leads, not evidence.
+- Before you report that nothing was found, make at least three different
+  kinds of change, one of them a new path or a followed link.
+- Pages that restate each other are one source. Trace a claim to the page that
+  said it first, and prefer the exhibit or report nobody links to.
+- Report your seed, the queries you ran, how you reached each page you used,
+  the least known source you found, and anything odd that belongs to someone
+  else ("Also seen").
+
+This file's own steps, evidence rules, and limits on searches and pages win
+over the guide.
 
 ## Web access rules
 

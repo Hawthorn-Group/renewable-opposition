@@ -112,6 +112,17 @@ last build wrote (`data/processed/negative_checks.csv`), not from
 `data/review/negative_checks.csv`, so the two count the same checks. The
 build on main rewrites both after the merge.
 
+## Searching apart
+
+Readers that type the same query read the same pages, so more readers add cost
+and no coverage. Each reader starts from its own seed, which
+`scripts/search_seed.py` draws from the item's id: one of the eight starting
+paths in `docs/web_searching.md`, an unusual kind of document and an unusual
+setting (`config/search_seeds.json`). The session draws the seeds, and draws
+the second reader's with `--second`. A seed says where to begin and nothing
+about what the first reader found. A find that only one reader made is checked
+at its source and kept.
+
 ## Packets
 
 Agents pass JSON packets, never free text. A run keeps them under
