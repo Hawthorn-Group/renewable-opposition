@@ -312,7 +312,7 @@ all,NY,Denning,3611120247,36111,adopted,0,0,res_da1fc9cca6
 all,NY,Dunkirk Town,3601321116,36013,adopted,1,0,res_3d0bc74261;res_53ad076814
 all,NY,East Bloomfield Town,3606921699,36069,unknown,0,0,res_98801297c2
 all,NY,Easton Town,3611522656,36115,unknown,0,0,res_3b53718f61
-all,NY,Eden,3602923415,36029,adopted,1,0,res_b9c1c9eff7
+all,NY,Eden,3602923415,36029,adopted,0,0,res_b9c1c9eff7
 all,NY,Elba,3603723756,36037,adopted,0,0,res_533ec0969c;res_6cf52bebf8;res_b4bc4c55f3
 all,NY,Essex County,36031,36031,adopted,0,0,res_c3106f7774
 all,NY,Florida,3605726308,36057,adopted,0,0,res_5344351abb;res_a400f633e0;res_d05eb227e2
@@ -660,7 +660,7 @@ battery_storage,NY,Concord,3602917585,36029,adopted,0,0,res_37c3bfed00
 battery_storage,NY,Corning,3610118267,36101,adopted,0,0,res_718ec32d7b
 battery_storage,NY,Cortlandt,3611918410,36119,adopted,0,0,res_b32907bff7
 battery_storage,NY,Denmark (Lewis County),3604920214,36049,adopted,0,0,res_018eb34b3d
-battery_storage,NY,Eden,3602923415,36029,adopted,1,0,res_b9c1c9eff7
+battery_storage,NY,Eden,3602923415,36029,adopted,0,0,res_b9c1c9eff7
 battery_storage,NY,Elba,3603723756,36037,adopted,0,0,res_b4bc4c55f3
 battery_storage,NY,Essex County,36031,36031,adopted,0,0,res_c3106f7774
 battery_storage,NY,Frankfort,3604327199,36043,proposed,0,0,res_d0b2ef55cd

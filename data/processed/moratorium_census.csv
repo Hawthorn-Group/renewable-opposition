@@ -1,6 +1,6 @@
 technology,state,jurisdictions,adopted,expired,proposed,not_adopted,unknown,lapsed_unconfirmed,multi_sector,unmatched
-all,US,542,364,118,13,0,47,47,77,11
-all,NY,139,90,36,1,0,12,19,4,3
+all,US,542,364,118,13,0,47,46,77,11
+all,NY,139,90,36,1,0,12,18,4,3
 all,MI,39,24,11,2,0,2,2,8,1
 all,OH,30,28,1,0,0,1,0,2,3
 all,IA,29,22,7,0,0,0,1,9,0
@@ -42,8 +42,8 @@ all,OR,2,1,0,1,0,0,1,1,0
 all,AZ,1,1,0,0,0,0,1,0,0
 all,NM,1,0,1,0,0,0,0,0,0
 all,SD,1,1,0,0,0,0,0,0,0
-battery_storage,US,225,155,60,10,0,0,29,73,2
-battery_storage,NY,104,72,31,1,0,0,16,3,1
+battery_storage,US,225,155,60,10,0,0,28,73,2
+battery_storage,NY,104,72,31,1,0,0,15,3,1
 battery_storage,IA,17,15,2,0,0,0,1,10,0
 battery_storage,MI,13,9,2,2,0,0,1,8,0
 battery_storage,KS,11,8,3,0,0,0,0,9,0

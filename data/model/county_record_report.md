@@ -8,8 +8,8 @@ Written by `scripts/county_record_score.py` from `config/county_record_score.jso
 
 | Tier | Counties | Meaning |
 |---|---:|---|
-| closed | 55 | Closed: a moratorium or ban in force, or rules that act as one, county-wide |
-| severe | 232 | Severe: rules likely to block most projects |
+| closed | 54 | Closed: a moratorium or ban in force, or rules that act as one, county-wide |
+| severe | 233 | Severe: rules likely to block most projects |
 | restrictive | 304 | Restrictive: material rules, or blocked projects |
 | regulated | 718 | Regulated but open: rules in force, projects approved under them |
 | open | 559 | Open: nothing restrictive on record |
@@ -20,7 +20,7 @@ Written by `scripts/county_record_score.py` from `config/county_record_score.jso
 | County | Tier | Combined (U.S. percentile) | Record points | Instruments | Zoning | Blocked | Approval credit | Headwind score (decile) | Top instrument |
 |---|---|---|---:|---:|---:|---:|---:|---|---|
 | Nicholas, KY | closed | 43.3 (98.8) | 43.3 | 43.3 | 0.0 | 0 | 0.0 | 0.0317 (1) | queue:q_ef439d5e2f (setback, severity 3, in_force, Nicholas County) |
-| Cherokee, KS | closed | 57.3 (100.0) | 57.3 | 48.3 | 9.0 | 0 | 0.0 | 0.2385 (7) | queue:q_011039b3ee (moratorium, severity 4, in_force, Cherokee County) |
+| Cherokee, KS | closed | 55.33 (99.9) | 55.33 | 46.33 | 9.0 | 0 | 0.0 | 0.2385 (7) | queue:q_011039b3ee (moratorium, severity 4, in_force, Cherokee County) |
 | Harris, TX | restrictive | 16.5 (86.1) | 16.5 | 15.0 | 0.0 | 5 | 7.5 | 0.2735 (8) | queue:q_bbb012a590-2 (setback, severity 3, in_force, Pasadena) |
 | Linn, IA | restrictive | 16.0 (84.5) | 16.0 | 18.0 | 0.0 | 0 | 9.0 | 0.6705 (10) | queue:q_67a202417a (setback, severity 2, in_force, Linn County) |
 
@@ -60,8 +60,8 @@ Each rule in `state_preemption` caps the severity a local instrument counts at (
 
 | Tier with no cap | closed | severe | restrictive | regulated | open | no_record |
 |---|---:|---:|---:|---:|---:|---:|
-| closed | 55 | 10 | 10 | 6 | 1 | 0 |
-| severe | 0 | 222 | 41 | 53 | 3 | 0 |
+| closed | 54 | 10 | 10 | 6 | 1 | 0 |
+| severe | 0 | 223 | 41 | 53 | 3 | 0 |
 | restrictive | 0 | 0 | 253 | 60 | 19 | 0 |
 | regulated | 0 | 0 | 0 | 599 | 44 | 0 |
 | open | 0 | 0 | 0 | 0 | 492 | 0 |
@@ -135,9 +135,9 @@ Deciles of U.S. counties ranked by combined score, ties broken by Headwind score
 | County | Tier | Combined | Top instrument |
 |---|---|---:|---|
 | Henry, IN | closed | 62.55 | nrel:solar:18065 (ban, severity 4, in_force, Henry County) |
-| Cherokee, KS | closed | 57.3 | queue:q_011039b3ee (moratorium, severity 4, in_force, Cherokee County) |
 | Crawford, OH | closed | 57.0 | sabin:REC-0346 (ban, severity 4, in_force, Crawford County) |
 | Rush, IN | closed | 55.88 | nrel:solar:18139 (setback, severity 3, in_force, Rush County) |
+| Cherokee, KS | closed | 55.33 | queue:q_011039b3ee (moratorium, severity 4, in_force, Cherokee County) |
 | Allen, OH | closed | 54.0 | sabin:REC-0340 (ban, severity 4, in_force, Allen County) |
 | Auglaize, OH | closed | 54.0 | sabin:REC-0341 (ban_or_moratorium, severity 4, in_force, Auglaize County) |
 | Adams, NE | closed | 53.88 | sabin:S26R-5809 (ban, severity 4, in_force, Adams County) |
@@ -145,10 +145,10 @@ Deciles of U.S. counties ranked by combined score, ties broken by Headwind score
 | Mason, KY | closed | 53.0 | nrel:wind:21161 (setback, severity 3, in_force, Mason County) |
 | Lancaster, PA | closed | 53.0 | nrel:wind:4207121344 (moratorium, severity 4, in_force, East Lampeter Township) |
 | Lackawanna, PA | closed | 50.0 | nrel:wind:4206911240 (setback, severity 3, unknown, Carbondale Township) |
+| Crawford, KS | closed | 49.1 | queue:q_c0783bb26d (moratorium, severity 4, in_force, Crawford County) |
 | Osage, KS | closed | 49.0 | sabin:REC-0133 (ban, severity 4, in_force, Osage County) |
 | Marshall, IN | closed | 47.55 | sabin:REC-0099 (ban, severity 4, in_force, Marshall County) |
-| Crawford, KS | closed | 47.38 | queue:q_c0783bb26d (moratorium, severity 4, in_force, Crawford County) |
-| Fulton, NY | closed | 47.36 | sabin:S26R-5738 (ban, severity 4, in_force, Fulton County) |
+| Fulton, NY | closed | 47.35 | sabin:S26R-5738 (ban, severity 4, in_force, Fulton County) |
 ## Build-out
 
 773 counties have at least one uncontested plant counted as an approval (1790 plants); for 394 of them it is the only evidence on record.
