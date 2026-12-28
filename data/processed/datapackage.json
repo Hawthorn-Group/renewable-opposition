@@ -48,7 +48,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Local and state laws that constrain renewable deployment, one row per technology of one instrument.",
-      "rows": 3262,
+      "rows": 3261,
       "schema": {
         "fields": [
           {
@@ -429,7 +429,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Local restrictions that were enacted and no longer apply (lifted, expired, replaced or rescinded), one row per technology of one instrument, scored as they stood while in force. Not counted as in force anywhere; the Renewable Headwind Model's labels read them to date a county's first severe rule.",
-      "rows": 201,
+      "rows": 209,
       "schema": {
         "fields": [
           {
@@ -578,9 +578,54 @@
             "description": "The ordinance, resolution or statute the source cites."
           },
           {
-            "name": "ended_status",
+            "name": "primary_source_verdict",
             "type": "string",
-            "description": "ended_restrictions only: how the instrument stopped applying, in its source's word (expired, lifted, replaced or rescinded; a status reading's lifted or expired)."
+            "description": "confirmed or contradicts: what the reviewer found when reading the primary source."
+          },
+          {
+            "name": "queue_id",
+            "type": "string",
+            "description": "The review-queue row a promoted record came from."
+          },
+          {
+            "name": "source_kind",
+            "type": "string",
+            "description": "What source_url is: instrument, minutes, official_copy, court_record, news, tracker or other."
+          },
+          {
+            "name": "primary_source_access",
+            "type": "string",
+            "description": "How the primary source was seen: opened, archived or snippet."
+          },
+          {
+            "name": "primary_source_url",
+            "type": "string",
+            "description": "The instrument or its minutes, from a reviewer's restriction_sources.csv row."
+          },
+          {
+            "name": "nrel_id",
+            "type": "string",
+            "description": "NREL's identifier for the ordinance (technology and FIPS code)."
+          },
+          {
+            "name": "ordinance_url",
+            "type": "string",
+            "description": "The ordinance text NREL links to."
+          },
+          {
+            "name": "nrel_jurisdiction_type",
+            "type": "string",
+            "description": "NREL's own jurisdiction type for the ordinance."
+          },
+          {
+            "name": "conflicts_with",
+            "type": "string",
+            "description": "Another source's instrument for the same jurisdiction and technology whose values disagree."
+          },
+          {
+            "name": "primary_source_archived_url",
+            "type": "string",
+            "description": "The Internet Archive copy the reviewer read, when access is archived."
           },
           {
             "name": "source_id",
@@ -658,6 +703,26 @@
             "description": "verified (the instrument, minutes, a read news article or a court record backs it), located (primary source found, not yet read) or unverified."
           },
           {
+            "name": "status_checked_on",
+            "type": "string",
+            "description": "The date two reviewers settled the instrument's status from its code, the instrument or the minutes that acted on it (data/review/status_resolutions.csv); blank when no status reading has been made."
+          },
+          {
+            "name": "status_evidence_url",
+            "type": "string",
+            "description": "The document the status reading rests on; blank when no status reading has been made."
+          },
+          {
+            "name": "status_note",
+            "type": "string",
+            "description": "The agreed status reading's note: what the code or minutes say about the instrument today."
+          },
+          {
+            "name": "ended_status",
+            "type": "string",
+            "description": "ended_restrictions only: how the instrument stopped applying, in its source's word (expired, lifted, replaced or rescinded; a status reading's lifted or expired)."
+          },
+          {
             "name": "county_fips",
             "type": "integer",
             "description": "The one county a county-level record covers; the county the map paints."
@@ -683,74 +748,9 @@
             "description": "The document an agreed enactment date rests on; blank when the date came from the source."
           },
           {
-            "name": "primary_source_verdict",
-            "type": "string",
-            "description": "confirmed or contradicts: what the reviewer found when reading the primary source."
-          },
-          {
-            "name": "queue_id",
-            "type": "string",
-            "description": "The review-queue row a promoted record came from."
-          },
-          {
-            "name": "source_kind",
-            "type": "string",
-            "description": "What source_url is: instrument, minutes, official_copy, court_record, news, tracker or other."
-          },
-          {
-            "name": "primary_source_access",
-            "type": "string",
-            "description": "How the primary source was seen: opened, archived or snippet."
-          },
-          {
-            "name": "primary_source_url",
-            "type": "string",
-            "description": "The instrument or its minutes, from a reviewer's restriction_sources.csv row."
-          },
-          {
-            "name": "nrel_id",
-            "type": "string",
-            "description": "NREL's identifier for the ordinance (technology and FIPS code)."
-          },
-          {
-            "name": "ordinance_url",
-            "type": "string",
-            "description": "The ordinance text NREL links to."
-          },
-          {
-            "name": "nrel_jurisdiction_type",
-            "type": "string",
-            "description": "NREL's own jurisdiction type for the ordinance."
-          },
-          {
-            "name": "conflicts_with",
-            "type": "string",
-            "description": "Another source's instrument for the same jurisdiction and technology whose values disagree."
-          },
-          {
-            "name": "primary_source_archived_url",
-            "type": "string",
-            "description": "The Internet Archive copy the reviewer read, when access is archived."
-          },
-          {
             "name": "primary_source_checked_on",
             "type": "string",
             "description": "The date the reviewer checked the primary source."
-          },
-          {
-            "name": "status_checked_on",
-            "type": "string",
-            "description": "The date two reviewers settled the instrument's status from its code, the instrument or the minutes that acted on it (data/review/status_resolutions.csv); blank when no status reading has been made."
-          },
-          {
-            "name": "status_evidence_url",
-            "type": "string",
-            "description": "The document the status reading rests on; blank when no status reading has been made."
-          },
-          {
-            "name": "status_note",
-            "type": "string",
-            "description": "The agreed status reading's note: what the code or minutes say about the instrument today."
           },
           {
             "name": "placement_url",
@@ -2072,7 +2072,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "One row per cited source document, with its Internet Archive snapshot.",
-      "rows": 168,
+      "rows": 183,
       "schema": {
         "fields": [
           {
@@ -2193,7 +2193,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Votes by local bodies (county boards, councils, planning commissions) on solar, wind and storage, quoted from a published record's text, one row per vote (scripts/local_body_votes.py, docs/local_body_votes.md). A county with no row may still have voted.",
-      "rows": 293,
+      "rows": 292,
       "schema": {
         "fields": [
           {

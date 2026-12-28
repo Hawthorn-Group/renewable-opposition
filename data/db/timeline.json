@@ -1,5 +1,5 @@
 {"columns":["year","basis","scope","instruments","severe_instruments"],"rows":[
-[2024,"enacted","multi_sector_data_centers",2,2],
+[2024,"enacted","multi_sector_data_centers",1,1],
 [2025,"enacted","multi_sector_data_centers",5,5],
 [2026,"enacted","multi_sector_data_centers",59,59],
 [null,"undated","multi_sector_data_centers",8,0],
@@ -65,13 +65,13 @@
 [2023,"enacted","renewables_only",19,10],
 [2023,"ordinance_year","renewables_only",197,23],
 [2023,"year_reported","renewables_only",108,76],
-[2024,"enacted","renewables_only",40,30],
+[2024,"enacted","renewables_only",39,29],
 [2024,"ordinance_year","renewables_only",207,49],
 [2024,"year_reported","renewables_only",73,34],
-[2025,"enacted","renewables_only",44,36],
+[2025,"enacted","renewables_only",40,32],
 [2025,"ordinance_year","renewables_only",163,34],
 [2025,"year_reported","renewables_only",39,22],
-[2026,"enacted","renewables_only",61,46],
+[2026,"enacted","renewables_only",67,51],
 [2026,"ordinance_year","renewables_only",1,1],
-[null,"undated","renewables_only",983,231]
+[null,"undated","renewables_only",982,230]
 ]}

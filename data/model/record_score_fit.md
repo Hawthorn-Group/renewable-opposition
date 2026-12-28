@@ -13,11 +13,11 @@ Calibration gate: HOLD (NO_SKILL: Brier skill 0.008 < 0.05).
 | Feature | Cases with it | Share blocked | Coefficient | Fold range | Same sign in every fold |
 |---|---:|---:|---:|---|---|
 | a new moratorium (under a year, never extended) | 0 | 0.0 | 0.0 | 0.0 to 0.0 | no |
-| a long-running or extended moratorium | 1 | 1.0 | 0.336 | 0.0 to 0.343 | no |
-| a moratorium while rules are being drafted | 0 | 0.0 | 0.0 | 0.0 to 0.0 | no |
+| a long-running or extended moratorium | 1 | 1.0 | 0.288 | 0.0 to 0.294 | no |
+| a moratorium while rules are being drafted | 1 | 1.0 | 0.288 | 0.0 to 0.294 | no |
 | a ban (no pause described) | 0 | 0.0 | 0.0 | 0.0 to 0.0 | no |
-| siting standards only (severity 1 or 2) | 2 | 0.0 | -0.781 | -0.79 to 0.0 | no |
-| a named opposition group | 13 | 0.385 | -0.607 | -0.943 to -0.212 | yes |
+| siting standards only (severity 1 or 2) | 2 | 0.0 | -0.779 | -0.79 to 0.0 | no |
+| a named opposition group | 13 | 0.385 | -0.606 | -0.943 to -0.211 | yes |
 
 ## How this bears on the hand weights
 

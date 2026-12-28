@@ -4,40 +4,40 @@ Generated 2026-12-28 by `scripts/operations_summary.py`. Every number counts row
 
 ## Published
 
-3042 renewables-only restriction instruments (1077 severe, 419 verified, 43 past their end date with no confirmed extension, 731 severe ones in states whose siting law limits local reach); 599 contested projects (258 confirmed); 39 cases.
+3042 renewables-only restriction instruments (1076 severe, 453 verified, 41 past their end date with no confirmed extension, 730 severe ones in states whose siting law limits local reach); 599 contested projects (258 confirmed); 39 cases.
 
 Decided projects (events older than 90 days): 369, of which 227 blocked; confirmed outcomes only: 256, 149 blocked. Conditional on opposition being tracked; see headline_metrics.md.
 
 ## Held back
 
-467 rows quarantined by the QC gate (`data/processed/qc_report.md` lists each with what releases it): 459 PRIMARY_SOURCE_CONTRADICTS, 8 SCOPE_DATA_CENTER_ONLY.
+481 rows quarantined by the QC gate (`data/processed/qc_report.md` lists each with what releases it): 473 PRIMARY_SOURCE_CONTRADICTS, 8 SCOPE_DATA_CENTER_ONLY.
 
 ## Worklists
 
 | Worklist | Rows | Notes |
 |---|---:|---|
 | outcome_worklist.csv | 318 | 118 overdue, 8 with decision language in their text, 2 with a located source |
-| restriction_worklist.csv | 2708 | 50 lapsed, 194 sole severe in a county, 45 with a located source |
+| restriction_worklist.csv | 2673 | 48 lapsed, 194 sole severe in a county, 45 with a located source |
 | negative_check_worklist.csv | 38 | 38 no check on record |
 | adjacency_worklist.csv | 258 | neighbours of blocked projects not yet examined |
 | fips_misses.csv | 61 | 49 several_counties, 9 not_a_2024_county, 3 not_in_lookup |
 
 ## Review and promotion
 
-Queue: 147 promoted, 49 rejected, 32 confirmed, 5 pending, 16 awaiting_review, 167 lead. Case candidates: 230 (40 promoted, 8 started by a reviewer).
+Queue: 162 promoted, 53 rejected, 32 confirmed, 5 pending, 16 awaiting_review, 158 lead. Case candidates: 230 (40 promoted, 8 started by a reviewer).
 
-Promotion trail: 304 decisions from 2026-10-13 to 2026-12-28 (new or changed decisions only): 188 promoted, 49 rejected, 45 held, 21 awaiting_review, 1 unpublished.
+Promotion trail: 323 decisions from 2026-10-13 to 2026-12-28 (new or changed decisions only): 203 promoted, 53 rejected, 45 held, 21 awaiting_review, 1 unpublished.
 
 | Date | File | Action | What | Reason |
 |---|---|---|---|---|
-| 2026-12-28 | queue.csv | rejected | NY Town of Boston |  |
-| 2026-12-27 | queue.csv | promoted | OH Albany |  |
-| 2026-12-27 | queue.csv | awaiting_review | VA Montgomery County | awaiting review by someone other than its drafter |
-| 2026-12-27 | queue.csv | promoted | SC Lancaster County |  |
-| 2026-12-27 | queue.csv | held | GA Thomas County | status lifted: the instrument is no longer in force, so it is not published |
-| 2026-12-27 | queue.csv | held | GA Thomas County | status lifted: the instrument is no longer in force, so it is not published |
-| 2026-12-27 | queue.csv | awaiting_review | GA Thomas County | awaiting review by someone other than its drafter |
-| 2026-12-27 | queue.csv | held | GA Bacon County | status expired: the instrument is no longer in force, so it is not published |
+| 2026-12-28 | queue.csv | promoted | NY Town of Chautauqua |  |
+| 2026-12-28 | queue.csv | promoted | NY Town of Chautauqua |  |
+| 2026-12-28 | queue.csv | promoted | NY Town of Chautauqua |  |
+| 2026-12-28 | queue.csv | promoted | NY Perth |  |
+| 2026-12-28 | queue.csv | promoted | NY Mina |  |
+| 2026-12-28 | queue.csv | promoted | NY Freedom |  |
+| 2026-12-28 | queue.csv | promoted | NY North Harmony |  |
+| 2026-12-28 | queue.csv | promoted | NY Hurley |  |
 
 ## What checking found
 
@@ -45,7 +45,7 @@ Reviewers' verdicts on primary sources, by the source family of the instrument c
 
 | Source family | Instruments checked | Confirmed | Contradicted | Opened | Archived | Snippet |
 |---|---:|---:|---:|---:|---:|---:|
-| Moratorium Nation | 89 | 50 | 39 | 86 | 3 | 0 |
+| Moratorium Nation | 118 | 70 | 48 | 115 | 3 | 0 |
 | NREL | 398 | 220 | 178 | 395 | 3 | 0 |
 | Sabin | 227 | 52 | 175 | 222 | 5 | 0 |
 | review queue | 5 | 1 | 4 | 5 | 0 | 0 |
@@ -64,7 +64,7 @@ Per source in `data/raw/manifest.csv`: requests made, new content stored, unchan
 | moratorium_nation_upstream | 10 | 3 | 6 | 1 | 2026-12-22 | 2026-11-17 |  |  |
 | nrel_solar_ordinances_2025 | 1 | 1 | 0 | 0 | 2026-10-09 | 2026-10-09 |  |  |
 | nrel_wind_ordinances_2025 | 1 | 1 | 0 | 0 | 2026-10-09 | 2026-10-09 |  |  |
-| ny_dos_local_laws | 7 | 7 | 0 | 0 | 2026-12-22 | 2026-12-22 | 165 | 7 awaiting_review, 157 lead, 1 rejected |
+| ny_dos_local_laws | 7 | 7 | 0 | 0 | 2026-12-22 | 2026-12-22 | 165 | 7 awaiting_review, 148 lead, 5 promoted, 5 rejected |
 | ny_ores_permit_applications | 10 | 9 | 1 | 0 | 2026-12-22 | 2026-12-22 | 9 | 1 lead, 8 rejected |
 | sabin_2026_09_landing_html | 1 | 1 | 0 | 0 | 2026-10-09 | 2026-10-09 |  |  |
 | sabin_2026_09_projects_csv | 2 | 1 | 1 | 0 | 2026-10-09 | 2026-10-09 |  |  |
@@ -78,4 +78,4 @@ Last error by source: gdelt_renewable_news (2026-12-22: 429 Client Error: Too Ma
 
 ## History and archive
 
-318 snapshot rows over 5 published files; 37 headline changes recorded (2026-09-29 to 2026-12-27). Sources: 168, of which 62 have an Internet Archive snapshot.
+322 snapshot rows over 5 published files; 38 headline changes recorded (2026-09-29 to 2026-12-28). Sources: 183, of which 62 have an Internet Archive snapshot.
