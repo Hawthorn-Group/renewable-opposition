@@ -24,7 +24,7 @@ Two published records were also corrected. The Union County, South Dakota, wind 
 | CA | Mono County | solar, wind | zoning restriction | not stated | in force, will be published |
 | CO | Fremont County | wind, battery storage | noise limit (wind), zoning restriction (battery storage) | 2024-12-10 | in force, will be published |
 | GA | Chattahoochee Hills city, Fulton County | solar, wind | setback, cap on project area | 2021-10-05 | in force, will be published |
-| GA | Commerce city, Jackson County | solar | primary use prohibition, setback, height limit | 2026-06-15 | in force, will be published |
+| GA | Commerce city, Jackson County | solar | zoning restriction, setback, height limit | 2026-06-15 | in force, will be published |
 | IA | Lamoni city, Decatur County | solar, wind | zoning restriction | 2018-01-25 | in force, will be published |
 | IA | O'Brien County | wind | setback | 2010-05-25 | in force, will be published |
 | IA | O'Brien County | solar, wind | zoning restriction | 2016-04-26 | in force, will be published |
@@ -79,7 +79,7 @@ Two published records were also corrected. The Union County, South Dakota, wind 
 
 ## Rules a person would have to open by hand
 
-These sites bar or refuse automated readers, or the only source is a news report. Nothing was drafted for them.
+These sites bar or refuse automated readers, or the only source is a news report. None of these rules was added.
 
 | State | Government | Technology | Why | Address |
 |---|---|---|---|---|
@@ -107,6 +107,8 @@ These sites bar or refuse automated readers, or the only source is a news report
 | NM | Chaves County, and the Roswell-Chaves zone | wind (two rules), solar and battery storage | the site refuses automated readers | https://chavescounty.gov/ |
 
 The Franklin County, Iowa, rows were drafted and then dropped. That site refuses plain requests, and the reader had got in by sending a browser's name, which the web access rules forbid.
+
+The audit's 27% result does not change. It compares the audit with the record as it stood on 2026-12-27, and it still counts the Franklin County, Iowa, rules.
 
 ## Leads
 
