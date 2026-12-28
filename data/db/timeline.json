@@ -1,6 +1,6 @@
 {"columns":["year","basis","scope","instruments","severe_instruments"],"rows":[
-[2024,"enacted","multi_sector_data_centers",1,1],
-[2025,"enacted","multi_sector_data_centers",6,6],
+[2024,"enacted","multi_sector_data_centers",2,2],
+[2025,"enacted","multi_sector_data_centers",5,5],
 [2026,"enacted","multi_sector_data_centers",59,59],
 [null,"undated","multi_sector_data_centers",8,0],
 [1987,"year_reported","renewables_only",1,1],

@@ -3,7 +3,7 @@
  "format": "county_brief",
  "format_version": 1,
  "product": "renewables",
- "as_of": "2026-12-27",
+ "as_of": "2026-12-28",
  "sections": [
   "renewables",
   "state_rules",
@@ -155,76 +155,6 @@
    }
   },
   {
-   "as_of": "2026-12-23",
-   "facts_digest": "f52e8e244ad9c46bad156aec780540ec918b371384c667803ebf6e33324aaaf2",
-   "fips": "20021",
-   "format": "county_brief",
-   "format_version": 1,
-   "headline": [
-    {
-     "facts": [
-      "queue:q_011039b3ee"
-     ],
-     "text": "Cherokee County has a moratorium in force on battery storage systems and commercial wind and solar projects. It bars building them in the unincorporated county and halts approval of requests to use county roads, resources, or infrastructure for them."
-    },
-    {
-     "facts": [
-      "sabin:REC-0122"
-     ],
-     "text": "A 2022 county resolution, also in force, sets a setback of 5,250 feet from the nearest property line for industrial-scale wind turbines, a 440-foot height limit, and a noise limit of 39 dBA from 10 p.m. to 7 a.m."
-    },
-    {
-     "facts": [
-      "KS-siting_authority-1"
-     ],
-     "text": "Kansas cities and counties decide wind and solar siting through planning and zoning. No state body sites a merchant generator built after 2001 if it is outside a regulated rate base and opts out of Kansas Corporation Commission jurisdiction."
-    },
-    {
-     "facts": [
-      "con_b6d7252c8a"
-     ],
-     "text": "Clearway Energy's proposed Rainbow Springs Solar project in the county is pending."
-    },
-    {
-     "facts": [
-      "queue:q_011039b3ee"
-     ],
-     "text": "The moratorium runs to March 31, 2027. The county first adopted it on December 22, 2025, and re-adopted it on June 8, 2026."
-    }
-   ],
-   "made_by": {
-    "commit": "848adb8",
-    "config_version": "2026-11-24",
-    "drafted_on": "2026-12-24",
-    "drafter": "agent:brief-drafter-1 (Claude Code, 2026-12-24)",
-    "reviewed_on": "2026-12-24",
-    "reviewer": "agent:blind-reviewer-9 (Claude Code, 2026-12-24)"
-   },
-   "product": "renewables",
-   "sections": {
-    "renewable_projects": {
-     "facts": [
-      "con_b6d7252c8a"
-     ],
-     "text": "One contested project is on record: Clearway Energy's proposed Rainbow Springs Solar, which is pending. The county adopted a moratorium on new large-scale energy projects in December 2025."
-    },
-    "renewables": {
-     "facts": [
-      "queue:q_011039b3ee",
-      "sabin:REC-0122"
-     ],
-     "text": "Two county rules are in force: a moratorium on battery storage systems and commercial wind and solar projects that runs to March 31, 2027, and wind turbine limits adopted on October 3, 2022. The moratorium's construction ban applies in the unincorporated county."
-    },
-    "state_rules": {
-     "facts": [
-      "KS-siting_authority-1",
-      "KS-other-1"
-     ],
-     "text": "Kansas cities and counties decide wind and solar siting through planning and zoning. Neither utilities nor developers may condemn land for wind turbines or solar generating equipment."
-    }
-   }
-  },
-  {
    "as_of": "2026-12-18",
    "facts_digest": "74367259edb9b1c4927069f6faa92109abcd2ec4300f5c4b9832aa52b61d0176",
    "fips": "21181",
@@ -300,6 +230,9 @@
   }
  ],
  "held": {
+  "20021": [
+   "stale: the fact sheet changed after the brief was drafted"
+  ],
   "36029": [
    "stale: the fact sheet changed after the brief was drafted"
   ]

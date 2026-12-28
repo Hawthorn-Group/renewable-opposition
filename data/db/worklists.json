@@ -1,5 +1,5 @@
 {"columns":["worklist","description","rows"],"rows":[
-["adjacency_worklist","Counties next to a recent restriction that nobody has checked",261],
+["adjacency_worklist","Counties next to a recent restriction that nobody has checked",258],
 ["cases_candidates","Litigated projects waiting for a court record",190],
 ["coverage_gaps","Moratoria found in only one of the two compiled sources",177],
 ["examination_worklist","Counties to examine, check again, or whose drafted check awaits review",1726],
@@ -8,5 +8,5 @@
 ["negative_check_worklist","Profiled counties with no restriction and no documented check",38],
 ["outcome_worklist","Contested-project outcomes not yet confirmed by a source someone read",318],
 ["queue","Candidate records waiting for a reviewer",5],
-["restriction_worklist","Restrictions whose instrument or adopting minutes nobody has read yet",2709]
+["restriction_worklist","Restrictions whose instrument or adopting minutes nobody has read yet",2708]
 ]}

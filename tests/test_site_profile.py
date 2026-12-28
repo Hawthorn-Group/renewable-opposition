@@ -167,10 +167,17 @@ def test_harney_or_lists_published_cases_once_and_does_not_hold_them_back(data):
     assert all(r.get("review_status") != "promoted" for r in p["not_published"]["case_candidates"])
 
 
-def test_chautauqua_ny_flags_a_multi_technology_instrument_once(data):
-    p = run(data, "NY", "Chautauqua")
+def test_a_multi_technology_instrument_is_flagged_once(data, monkeypatch):
+    # One instrument is published as a row per technology. The test marks both rows itself, so it
+    # does not depend on a real record staying flagged after its source is read.
+    rows = {}
+    for r in data.restrictions:
+        if len(sp.fips_set(r)) == 1 and r["jurisdiction_type"] != "County":
+            rows.setdefault(r["instrument_id"], []).append(r)
+    pair = next(g for g in rows.values() if len(g) > 1)
+    for r in pair:
+        monkeypatch.setitem(r, "needs_verification", "yes")
+    p = sp.profile(data, *sp.resolve(data, fips=next(iter(sp.fips_set(pair[0])))))
     assert len(p["flags"]) == len(set(p["flags"]))
-    # North Harmony's moratorium is published as two rows (solar, battery storage). The test
-    # used Ellery until 2026-12-03, when a read of its source contradicted the record and the
-    # QC gate quarantined it.
-    assert sum(f.startswith("North Harmony moratorium") for f in p["flags"]) == 1
+    flag = f"{pair[0]['jurisdiction']} {pair[0]['restriction_type']}: source marks it needs verification"
+    assert p["flags"].count(flag) == 1

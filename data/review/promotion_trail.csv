@@ -302,3 +302,4 @@ decided_on,file,key,entity_type,state,place,action,reason
 2026-12-27,queue.csv,q_870a4b2238,restriction,SC,Lancaster County,promoted,
 2026-12-27,queue.csv,q_f900c1674c,restriction,VA,Montgomery County,awaiting_review,awaiting review by someone other than its drafter
 2026-12-27,queue.csv,q_3cc249e255,restriction,OH,Albany,promoted,
+2026-12-28,queue.csv,q_7e8c7f710b,restriction,NY,Town of Boston,rejected,

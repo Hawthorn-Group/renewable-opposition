@@ -51,7 +51,7 @@ con_f88520098c,contested_project,MI,26049,solar,2022,petition_signatures,200,at_
 con_fadc9fbe4a,contested_project,NE,31155,solar,2021,petition_signatures,500,exact,500 signatures,long_description,https://scholarship.law.columbia.edu/sabin_climate_change/280/
 con_fcb9982674,contested_project,NY,36041,battery_storage,2024,petition_signatures,27000,at_least,"over 27,000 signatures",long_description,https://scholarship.law.columbia.edu/sabin_climate_change/280/
 con_fe6a4f2a28,contested_project,NY,36003,solar,2024,petition_signatures,100,at_least,more than 100 people signed,long_description,https://scholarship.law.columbia.edu/sabin_climate_change/280/
-res_35efeb1fb2,restriction,NY,,battery_storage,2026-03,turnout,160,at_least,more than 160 residents attended,description,https://github.com/mjbommar/moratorium-data-2026/blob/main/data/moratorium_inventory.csv
+res_35efeb1fb2,restriction,NY,,battery_storage,2026-03-19,turnout,160,at_least,more than 160 residents attended,description,https://github.com/mjbommar/moratorium-data-2026/blob/main/data/moratorium_inventory.csv
 res_8c04d9587b,restriction,ME,,battery_storage,2026-07-08,turnout,60,about,roughly 60 residents attended,description,https://github.com/mjbommar/moratorium-data-2026/blob/main/data/moratorium_inventory.csv
 res_a26caa37c0,restriction,OH,39139,wind,2025,petition_signatures,3380,exact,"3,380 signatures",long_description,https://scholarship.law.columbia.edu/sabin_climate_change/280/
 res_d348ad349e,restriction,OH,39139,solar,2025,petition_signatures,3380,exact,"3,380 signatures",long_description,https://scholarship.law.columbia.edu/sabin_climate_change/280/
