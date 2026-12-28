@@ -9,7 +9,7 @@ Before starting, read `docs/project_dates.md` (its "Reading rules" are the agent
 
 1. **List.** `python scripts/project_dates.py` (rebuilds the worklist), then `python scripts/project_dates.py batch $ARGUMENTS`. Stop when it prints nothing.
 2. **Cards.** For each id: `python scripts/project_dates.py card <id> > .packets/<run>/project_date/<id>.card.json`.
-3. **Draft.** Start an `outcome-reader` per batch of cards, signature `agent:outcome-reader-<n> (Claude Code, <today>)`, packets `<id>.draft.json`, with the instruction to follow docs/project_dates.md "Reading rules". Send them in one message.
+3. **Draft.** Start an `outcome-reader` per batch of cards, signature `agent:outcome-reader-<n> (Claude Code, <today>)`, packets `<id>.draft.json`, with the instruction to follow docs/project_dates.md "Reading rules". Send them in one message. Give each reader the search seed of its item (`python scripts/search_seed.py <id> ...`), and give the second reader the one from `--second` (`docs/web_searching.md`, section 9).
 4. **Second reading.** For each card, a `blind-reviewer` with the cards only, a different signature, and `<id>.review.json`. Never give it a draft.
 5. **Apply.** For each id: `python scripts/project_dates.py apply <id>.draft.json <id>.review.json >> data/review/verification_log.csv`.
 6. **Check.** `python scripts/project_dates.py`, `python scripts/review_lint.py`, `python -m pytest -q tests/test_project_dates.py`.
