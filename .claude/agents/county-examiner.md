@@ -48,7 +48,7 @@ siting docket; a news search; the moratoria trackers COUNTY_CHECK.md section 2 n
 `<kind>: <what was searched> (<URL>, <date range>)` with kind `code`,
 `ordinance`, `zoning`, `statute`, `minutes`, `agendas`, `docket`, `hearing`,
 `web search`, `news search` or `tracker`, and say whether it was opened. Read
-with WebFetch or `curl -sSL -A 'Mozilla/5.0'` into /tmp; on 403 try the
+with WebFetch or `curl -sSL -A 'renewable-opposition'` into /tmp; on 403 try the
 Internet Archive. Record every URL that failed in `attempts`.
 
 ## What you can conclude

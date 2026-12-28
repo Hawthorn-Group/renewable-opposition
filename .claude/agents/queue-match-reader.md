@@ -64,7 +64,7 @@ review reads it separately.
    number: the operator's queue page (CAISO, ERCOT, PJM, MISO, NYISO, ISO-NE,
    SPP), the state siting board's docket, the county's planning and board
    minutes, the developer's project page, local newspapers.
-3. Read with WebFetch or `curl -sSL -A 'Mozilla/5.0' <url> -o /tmp/<name>`;
+3. Read with WebFetch or `curl -sSL -A 'renewable-opposition' <url> -o /tmp/<name>`;
    on 403 or a challenge, the Internet Archive
    (`https://archive.org/wayback/available?url=<url>`) or a syndicated copy.
    Never try to get past a bot check. Keep files in /tmp or `.packets/<run>/`.

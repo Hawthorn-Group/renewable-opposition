@@ -87,7 +87,7 @@ lasts. A developer that withdrew or abandoned the project gives
 3. Search: the `search_query`, the project name with the county and state,
    the developer's name, the state siting board's docket, the county's
    minutes for the hearing month, local newspapers.
-4. Read with WebFetch or `curl -sSL -A 'Mozilla/5.0' <url> -o /tmp/<name>`;
+4. Read with WebFetch or `curl -sSL -A 'renewable-opposition' <url> -o /tmp/<name>`;
    on 403 or a challenge, the Internet Archive
    (`https://archive.org/wayback/available?url=<url>`), then a syndicated copy
    of the same article on another masthead. Keep files in /tmp or

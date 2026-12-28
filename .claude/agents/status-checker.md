@@ -100,13 +100,14 @@ ordinance, or `lifted` when the provisions the record describes are gone).
    eCode360, American Legal and General Code for it), its own zoning or
    planning page, and the governing body's minutes since the record's date
    for "solar", "wind", "battery" and the ordinance number.
-3. Read: WebFetch; or `curl -sSL -A 'Mozilla/5.0' <url> -o /tmp/<name>` and
+3. Read: WebFetch; or `curl -sSL -A 'renewable-opposition' <url> -o /tmp/<name>` and
    `pdftotext -layout /tmp/<name>.pdf -` for a PDF. On HTTP 403 or a
    challenge, try the Internet Archive
    (`https://archive.org/wayback/available?url=<url>`) and read the
-   `web.archive.org` copy. Crawl4AI on the pre-installed Chromium reads many
-   pages that refuse curl (README, "Reading sources that block plain
-   fetches").
+   `web.archive.org` copy. Crawl4AI on the pre-installed Chromium reads a
+   page that is empty until its scripts run. Never use it to get past a
+   refusal or a challenge (README, "Reading sources that need a browser or
+   OCR").
 4. Keep downloads in /tmp or `.packets/<run>/`. The lane hook refuses writes
    anywhere else in the repository.
 5. Put every URL that failed in `attempts` with what it returned.

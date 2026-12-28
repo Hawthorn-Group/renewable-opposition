@@ -75,7 +75,7 @@ row, say which row and file it belongs in (`adds_source_to`).
 
 ## Reading the source
 
-Read it if you can (WebFetch, or `curl -sSL -A 'Mozilla/5.0'` into /tmp; the
+Read it if you can (WebFetch, or `curl -sSL -A 'renewable-opposition'` into /tmp; the
 Internet Archive on 403). If you read it, `access` is `opened` or `archived`,
 `source_kind` says what it is (`news` for an article; `instrument`, `minutes`
 or `official_copy` for the ordinance, the minutes or an official copy;

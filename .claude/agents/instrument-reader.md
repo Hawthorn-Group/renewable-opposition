@@ -55,14 +55,15 @@ built on a document you did not open is the worst one.
    for the adoption month, and "<jurisdiction> <technology> moratorium" or
    "ordinance" with the state. A later instrument (an extension, a repeal, a
    permanent ordinance replacing a moratorium) matters as much as the first.
-3. Read: WebFetch; or `curl -sSL -A 'Mozilla/5.0' <url> -o /tmp/<name>` and
+3. Read: WebFetch; or `curl -sSL -A 'renewable-opposition' <url> -o /tmp/<name>` and
    `pdftotext -layout /tmp/<name>.pdf -` for a PDF. On HTTP 403 or a challenge,
    try the Internet Archive (`https://archive.org/wayback/available?url=<url>`,
    or `https://web.archive.org/cdx/search/cdx?url=<url>&output=json&limit=5`)
    and read the `web.archive.org` copy, then an official mirror of the same
    document. For a scanned PDF: `pdftoppm -r 200 -png` and OCR (RapidOCR, if
-   installed). Crawl4AI on the pre-installed Chromium reads many pages that
-   refuse curl (README, "Reading sources that block plain fetches").
+   installed). Crawl4AI on the pre-installed Chromium reads a page that is
+   empty until its scripts run. Never use it to get past a refusal or a
+   challenge (README, "Reading sources that need a browser or OCR").
 4. Keep downloads in /tmp or `.packets/<run>/`. The lane hook refuses writes
    anywhere else in the repository.
 5. Put every URL that failed in `attempts` with what it returned (HTTP status,

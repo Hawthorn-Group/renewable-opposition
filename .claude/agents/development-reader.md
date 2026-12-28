@@ -66,7 +66,7 @@ unless the document says the project is elsewhere, and list the others in
    farm" or "solar" with the county, the state siting board's docket, the
    county's planning commission and board minutes, the developer's project
    page, local newspapers.
-3. Read with WebFetch or `curl -sSL -A 'Mozilla/5.0' <url> -o /tmp/<name>`;
+3. Read with WebFetch or `curl -sSL -A 'renewable-opposition' <url> -o /tmp/<name>`;
    on 403 or a challenge, the Internet Archive
    (`https://archive.org/wayback/available?url=<url>`) or a syndicated copy.
    Never try to get past a bot check. Keep files in /tmp or `.packets/<run>/`.
