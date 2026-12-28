@@ -285,7 +285,7 @@ all,NY,Berne,3600106211,36001,adopted,0,0,res_337e1aa287;res_db4c9ecfa0
 all,NY,Boston (Erie County),3602907454,36029,adopted,0,0,res_f13f600cdc
 all,NY,Broome County,36007,36007,adopted,0,0,res_00d7467877;res_bf2650c977
 all,NY,Busti,3601311451,36013,adopted,0,0,res_c43cbdccc2
-all,NY,Byron,3603711572,36037,adopted,0,0,res_2c3ebcd3e6;res_b0e70bce37
+all,NY,Byron,3603711572,36037,adopted,0,0,res_b0e70bce37;res_b2812cb359
 all,NY,Cairo Town,3603911649,36039,expired,0,0,res_3a11a26923;res_e81dd800f2
 all,NY,Callicoon,3610511759,36105,adopted,0,0,res_71df030995
 all,NY,Camillus,3606711913,36067,adopted,0,0,res_4dceb69d13
@@ -307,17 +307,17 @@ all,NY,Corning,3610118267,36101,adopted,0,0,res_718ec32d7b
 all,NY,Cortlandt,3611918410,36119,adopted,0,0,res_b32907bff7
 all,NY,De Witt Town,3606720478,36067,unknown,0,0,res_1b609d98aa
 all,NY,DeWitt,,36067,adopted,0,0,res_c78efe6872;res_e460616150
-all,NY,Denmark (Lewis County),3604920214,36049,adopted,0,0,res_018eb34b3d;res_cb60d4b791
+all,NY,Denmark,3604920214,36049,adopted,0,0,res_856ff7985d;res_f4c3f2e061
 all,NY,Denning,3611120247,36111,adopted,0,0,res_da1fc9cca6
-all,NY,Dunkirk Town,3601321116,36013,adopted,1,0,res_3d0bc74261;res_53ad076814
+all,NY,Dunkirk Town,3601321116,36013,adopted,0,0,res_3d0bc74261;res_53ad076814
 all,NY,East Bloomfield Town,3606921699,36069,unknown,0,0,res_98801297c2
 all,NY,Easton Town,3611522656,36115,unknown,0,0,res_3b53718f61
 all,NY,Eden,3602923415,36029,adopted,0,0,res_b9c1c9eff7
 all,NY,Elba,3603723756,36037,adopted,0,0,res_533ec0969c;res_6cf52bebf8;res_b4bc4c55f3
-all,NY,Essex County,36031,36031,adopted,0,0,res_c3106f7774
+all,NY,Essex,3603124768,36031,adopted,0,0,res_57c9d5f41f;res_644b866907
 all,NY,Florida,3605726308,36057,adopted,0,0,res_5344351abb;res_a400f633e0;res_d05eb227e2
 all,NY,Frankfort,3604327199,36043,proposed,0,0,res_3612f77e30;res_42692009ee;res_d0b2ef55cd
-all,NY,Freedom (Cattaraugus County),3600927441,36009,adopted,0,0,res_96237745fb
+all,NY,Freedom,3600927441,36009,adopted,0,0,res_4057ac91dc;res_cc1a85c5ca
 all,NY,Fulton County,36035,36035,adopted,0,0,res_3b570c4368
 all,NY,Gainesville,3612127980,36121,adopted,1,0,res_b4d9483faa
 all,NY,Gardiner,3611128255,36111,adopted,0,0,res_4c153b0025
@@ -329,9 +329,9 @@ all,NY,Greig (Lewis County),3604930796,36049,adopted,0,0,res_250a8b4c8d;res_6507
 all,NY,Halfmoon,3609131489,36091,adopted,0,0,res_6595c95c9a
 all,NY,Harrison,3611932413,36119,expired,0,0,res_30fed81ee0
 all,NY,Hartland Town,3606332490,36063,unknown,0,0,res_c8fb1a28b9
-all,NY,Hempstead,3605934000,36059,adopted,0,0,res_c44a2c3b91
+all,NY,Hempstead,3605934000,36059,adopted,0,0,res_2ad63cd7b3
 all,NY,Huntington,3610337000,36103,adopted,1,0,res_5b852970a2
-all,NY,Hurley,3611137143,36111,adopted,0,0,res_52bb0d676e;res_beaaa41e63
+all,NY,Hurley,3611137143,36111,adopted,0,0,res_3763dab376;res_52bb0d676e;res_beaaa41e63
 all,NY,Ira Town,3601137660,36011,unknown,0,0,res_1c3f414012
 all,NY,Islip,3610338000,36103,adopted,1,0,res_89a27e52ab
 all,NY,Jerusalem,3612338583,36123,adopted,0,0,res_0d7fa956f4
@@ -344,21 +344,21 @@ all,NY,Lysander (Onondaga County),3606744039,36067,adopted,1,0,res_d70061dcc7
 all,NY,Mamaroneck Village,3644831,36119,expired,0,0,res_f896e6a27b
 all,NY,Mentz,3601146602,36011,adopted,1,0,res_8a9ca78001
 all,NY,Milton (Saratoga County),3609147537,36091,adopted,1,0,res_9ef0c42509;res_d2f7cc44db
-all,NY,Mina,3601347592,36013,adopted,0,0,res_415c0abafe;res_cc44eff7fc
+all,NY,Mina,3601347592,36013,adopted,0,0,res_c13367e193;res_cc44eff7fc
 all,NY,Montgomery,3607148153,36071,expired,0,0,res_302e6d24ed
 all,NY,Mount Kisco,3648890,36119,adopted,0,0,res_209aae28c0;res_309f7abcdc
 all,NY,Newfane,3606350232,36063,expired,0,0,res_56b9f11ed2;res_ed78bceb1b
 all,NY,Newstead,3602950716,36029,expired,0,0,res_1691ac8806;res_c28cdfd78d
 all,NY,Niagara,3606351033,36063,expired,0,1,res_0168b90060
 all,NY,Norfolk,3608951330,36089,expired,0,0,res_739028e13e
-all,NY,North Harmony,3601352155,36013,adopted,0,0,res_00590a079b;res_757a71f682
+all,NY,North Harmony,3601352155,36013,expired,0,0,res_00590a079b;res_757a71f682
 all,NY,Oneida City,3654837,36053,unknown,0,0,res_d8347e11de
 all,NY,Ossian Town,3605155508,36051,unknown,0,0,res_10b9a27c6c
-all,NY,Oswegatchie,3608955563,36089,adopted,0,0,res_68812808ce
+all,NY,Oswegatchie,3608955563,36089,expired,0,0,res_68812808ce
 all,NY,Oswego City,3655574,36075,adopted,0,0,res_2048a509c2;res_c7a491e45b;res_ec8c140b2a
 all,NY,Oyster Bay,3605956000,36059,adopted,0,0,res_8d6bce7db5
 all,NY,Pendleton,3606357111,36063,expired,0,0,res_234e96cc80
-all,NY,Perth (Fulton County),3603557353,36035,adopted,0,1,res_1e9a9eba29;res_6534152404;res_8b74f390ed
+all,NY,Perth,3603557353,36035,adopted,0,0,res_0964d3e29d;res_0c877ecd05;res_15f595fc43
 all,NY,Port Chester,3659223,09190,expired,0,0,res_833a965a89
 all,NY,Pound Ridge,3611959685,36119,expired,0,0,res_d675a27355
 all,NY,Preble,3602359773,36023,adopted,1,0,res_4a5e5e4312
@@ -367,7 +367,7 @@ all,NY,Ripley,3601361885,36013,expired,0,0,res_15d6cfe142
 all,NY,Rose,3611763605,36117,adopted,1,0,res_2757b344b6;res_79f9e5b0eb
 all,NY,Rotterdam,3609363935,36093,adopted,0,0,res_498c70c08e;res_d0d0a75f26
 all,NY,Royalton,3606364034,36063,expired,0,0,res_6c3f6f0ca1
-all,NY,Salem,3611564782,36115,adopted,0,0,res_6d03ba619a
+all,NY,Salem,3611564782,36115,adopted,0,0,res_6d03ba619a;res_ed7d87043d
 all,NY,Schroeppel,3607565618,36075,adopted,0,1,res_3592f44a5f
 all,NY,Sennett Town,3601166443,36011,unknown,0,0,res_8f6dbf4abe
 all,NY,Skaneateles,,36067,adopted,0,0,res_6037708335
@@ -378,11 +378,11 @@ all,NY,Southport,3601569617,36015,adopted,1,0,res_468d6495cc;res_d6a569c01f
 all,NY,Spafford,3606770057,36067,adopted,0,0,res_df5a8f6e89
 all,NY,Stanford,3602770662,36027,adopted,0,0,res_301b6660ab;res_827ab8c445
 all,NY,Stark Town,3604370794,36043,unknown,0,0,res_15b72aad33
-all,NY,Stockport,3602171443,36021,adopted,0,0,res_688f0e010e
+all,NY,Stockport,3602171443,36021,expired,0,0,res_688f0e010e
 all,NY,Syracuse,3673000,36067,adopted,0,0,res_32ee6ac456
 all,NY,Ticonderoga,3603173891,36031,adopted,1,0,res_7a7feac939
 all,NY,Tonawanda Town,3602975000,36029,adopted,0,0,res_fecf9339c6
-all,NY,Town of Chautauqua,3601314069,36013,adopted,0,0,res_029be09f37;res_62e82faaff;res_f41b585b29
+all,NY,Town of Chautauqua,3601314069,36013,adopted,0,0,res_114b552eb2;res_3de35160bc;res_789bd65f87
 all,NY,Town of Clifton Park,3609116353,36091,adopted,1,0,res_a830ee38a5;res_e2803a4c0c
 all,NY,Town of Coxsackie,3603918729,36039,adopted,0,0,res_c51d54df7b
 all,NY,Town of Day,3609119807,36091,adopted,0,0,res_ddb63a058c
@@ -399,12 +399,12 @@ all,NY,Town of Orangetown,3608755211,36087,adopted,0,1,res_98610a30d4
 all,NY,Town of Poughkeepsie,3602759652,36027,expired,0,0,res_27941647eb
 all,NY,Town of Riverhead,3610361984,36103,expired,0,0,res_cc11a47ed2;res_eee3a1e78b
 all,NY,Town of Root,3605763561,36057,expired,0,0,res_fb0c524dfc
-all,NY,Town of Sherburne,3601766894,36017,adopted,0,0,res_13585c4d9b
+all,NY,Town of Sherburne,3601766894,36017,expired,0,0,res_13585c4d9b
 all,NY,Turin,3604975693,36049,expired,0,0,res_55d7ca8487
-all,NY,Victory,,36091,adopted,0,0,res_72227f0bb2
+all,NY,Victory,,36091,expired,0,0,res_72227f0bb2
 all,NY,Village of Mayville,3646239,36013,adopted,0,0,res_215875f89d
 all,NY,Village of Wilson,3682359,36063,expired,0,0,res_5a67b47415
-all,NY,Virgil,3602377596,36023,adopted,1,0,res_4921cbf856
+all,NY,Virgil,3602377596,36023,adopted,0,0,res_5a602e0bb7;res_dbb3d5aa58
 all,NY,Walworth,3611778102,36117,expired,0,0,res_2edd5b87b6;res_46937880cc
 all,NY,Warwick,3607178366,36071,expired,0,0,res_58ee8d4e12
 all,NY,Westerlo Town,3600179851,36001,expired,0,0,res_5c56cdcfeb;res_97a62034cb;res_b7ed984fbd;res_cb241f565b
@@ -647,7 +647,7 @@ battery_storage,NY,Berne,3600106211,36001,adopted,0,0,res_337e1aa287
 battery_storage,NY,Boston (Erie County),3602907454,36029,adopted,0,0,res_f13f600cdc
 battery_storage,NY,Broome County,36007,36007,adopted,0,0,res_00d7467877
 battery_storage,NY,Busti,3601311451,36013,adopted,0,0,res_c43cbdccc2
-battery_storage,NY,Byron,3603711572,36037,adopted,0,0,res_2c3ebcd3e6
+battery_storage,NY,Byron,3603711572,36037,adopted,0,0,res_b2812cb359
 battery_storage,NY,Camillus,3606711913,36067,adopted,0,0,res_4dceb69d13
 battery_storage,NY,Campbell,3610111946,36101,adopted,0,0,res_2e66e33e75
 battery_storage,NY,Carlton,3607312496,36073,adopted,1,0,res_e1d2224c2a
@@ -659,12 +659,12 @@ battery_storage,NY,Clymer,3601316595,36013,adopted,0,0,res_f225823338
 battery_storage,NY,Concord,3602917585,36029,adopted,0,0,res_37c3bfed00
 battery_storage,NY,Corning,3610118267,36101,adopted,0,0,res_718ec32d7b
 battery_storage,NY,Cortlandt,3611918410,36119,adopted,0,0,res_b32907bff7
-battery_storage,NY,Denmark (Lewis County),3604920214,36049,adopted,0,0,res_018eb34b3d
+battery_storage,NY,Denmark,3604920214,36049,adopted,0,0,res_856ff7985d
 battery_storage,NY,Eden,3602923415,36029,adopted,0,0,res_b9c1c9eff7
 battery_storage,NY,Elba,3603723756,36037,adopted,0,0,res_b4bc4c55f3
-battery_storage,NY,Essex County,36031,36031,adopted,0,0,res_c3106f7774
+battery_storage,NY,Essex,3603124768,36031,adopted,0,0,res_57c9d5f41f
 battery_storage,NY,Frankfort,3604327199,36043,proposed,0,0,res_d0b2ef55cd
-battery_storage,NY,Freedom (Cattaraugus County),3600927441,36009,adopted,0,0,res_96237745fb
+battery_storage,NY,Freedom,3600927441,36009,adopted,0,0,res_cc1a85c5ca
 battery_storage,NY,Gainesville,3612127980,36121,adopted,1,0,res_b4d9483faa
 battery_storage,NY,Gardiner,3611128255,36111,adopted,0,0,res_4c153b0025
 battery_storage,NY,Glen Cove,3629113,36059,adopted,0,0,res_810c008942
@@ -672,9 +672,9 @@ battery_storage,NY,Gloversville,3629443,36035,expired,0,0,res_3e04eb20d2
 battery_storage,NY,Greig (Lewis County),3604930796,36049,adopted,0,0,res_65076926b6
 battery_storage,NY,Halfmoon,3609131489,36091,adopted,0,0,res_6595c95c9a
 battery_storage,NY,Harrison,3611932413,36119,expired,0,0,res_30fed81ee0
-battery_storage,NY,Hempstead,3605934000,36059,adopted,0,0,res_c44a2c3b91
+battery_storage,NY,Hempstead,3605934000,36059,adopted,0,0,res_2ad63cd7b3
 battery_storage,NY,Huntington,3610337000,36103,adopted,1,0,res_5b852970a2
-battery_storage,NY,Hurley,3611137143,36111,adopted,0,0,res_beaaa41e63
+battery_storage,NY,Hurley,3611137143,36111,adopted,0,0,res_3763dab376;res_beaaa41e63
 battery_storage,NY,Islip,3610338000,36103,adopted,1,0,res_89a27e52ab
 battery_storage,NY,Johnstown,3603538792,36035,adopted,0,0,res_61b7102c60;res_62143e58fb
 battery_storage,NY,Le Ray,3604542015,36045,expired,0,0,res_e890fc3a03
@@ -685,19 +685,19 @@ battery_storage,NY,Lysander (Onondaga County),3606744039,36067,adopted,1,0,res_d
 battery_storage,NY,Mamaroneck Village,3644831,36119,expired,0,0,res_f896e6a27b
 battery_storage,NY,Mentz,3601146602,36011,adopted,1,0,res_8a9ca78001
 battery_storage,NY,Milton (Saratoga County),3609147537,36091,adopted,1,0,res_d2f7cc44db
-battery_storage,NY,Mina,3601347592,36013,adopted,0,0,res_415c0abafe
+battery_storage,NY,Mina,3601347592,36013,adopted,0,0,res_c13367e193
 battery_storage,NY,Montgomery,3607148153,36071,expired,0,0,res_302e6d24ed
 battery_storage,NY,Mount Kisco,3648890,36119,adopted,0,0,res_209aae28c0;res_309f7abcdc
 battery_storage,NY,Newfane,3606350232,36063,expired,0,0,res_ed78bceb1b
 battery_storage,NY,Newstead,3602950716,36029,expired,0,0,res_1691ac8806
 battery_storage,NY,Niagara,3606351033,36063,expired,0,1,res_0168b90060
 battery_storage,NY,Norfolk,3608951330,36089,expired,0,0,res_739028e13e
-battery_storage,NY,North Harmony,3601352155,36013,adopted,0,0,res_757a71f682
-battery_storage,NY,Oswegatchie,3608955563,36089,adopted,0,0,res_68812808ce
+battery_storage,NY,North Harmony,3601352155,36013,expired,0,0,res_757a71f682
+battery_storage,NY,Oswegatchie,3608955563,36089,expired,0,0,res_68812808ce
 battery_storage,NY,Oswego City,3655574,36075,adopted,0,0,res_ec8c140b2a
 battery_storage,NY,Oyster Bay,3605956000,36059,adopted,0,0,res_8d6bce7db5
 battery_storage,NY,Pendleton,3606357111,36063,expired,0,0,res_234e96cc80
-battery_storage,NY,Perth (Fulton County),3603557353,36035,adopted,0,1,res_1e9a9eba29
+battery_storage,NY,Perth,3603557353,36035,adopted,0,0,res_15f595fc43
 battery_storage,NY,Port Chester,3659223,09190,expired,0,0,res_833a965a89
 battery_storage,NY,Pound Ridge,3611959685,36119,expired,0,0,res_d675a27355
 battery_storage,NY,Putnam Valley,3607960147,36079,expired,0,0,res_b91eecc52c
@@ -705,22 +705,22 @@ battery_storage,NY,Ripley,3601361885,36013,expired,0,0,res_15d6cfe142
 battery_storage,NY,Rose,3611763605,36117,adopted,1,0,res_79f9e5b0eb
 battery_storage,NY,Rotterdam,3609363935,36093,adopted,0,0,res_498c70c08e;res_d0d0a75f26
 battery_storage,NY,Royalton,3606364034,36063,expired,0,0,res_6c3f6f0ca1
-battery_storage,NY,Salem,3611564782,36115,adopted,0,0,res_6d03ba619a
+battery_storage,NY,Salem,3611564782,36115,adopted,0,0,res_6d03ba619a;res_ed7d87043d
 battery_storage,NY,Somerset,3606368330,36063,expired,0,0,res_5152b9691e
 battery_storage,NY,Southampton,3610368473,36103,adopted,1,0,res_7409c8afa4;res_b53ecfef95
 battery_storage,NY,Southold,3610369463,36103,adopted,0,0,res_7c75cd47b3
 battery_storage,NY,Southport,3601569617,36015,adopted,1,0,res_d6a569c01f
 battery_storage,NY,Spafford,3606770057,36067,adopted,0,0,res_df5a8f6e89
 battery_storage,NY,Stanford,3602770662,36027,adopted,0,0,res_827ab8c445
-battery_storage,NY,Stockport,3602171443,36021,adopted,0,0,res_688f0e010e
+battery_storage,NY,Stockport,3602171443,36021,expired,0,0,res_688f0e010e
 battery_storage,NY,Syracuse,3673000,36067,adopted,0,0,res_32ee6ac456
 battery_storage,NY,Ticonderoga,3603173891,36031,adopted,1,0,res_7a7feac939
 battery_storage,NY,Town of Cairo,3603911649,36039,expired,0,0,res_e81dd800f2
-battery_storage,NY,Town of Chautauqua,3601314069,36013,adopted,0,0,res_029be09f37
+battery_storage,NY,Town of Chautauqua,3601314069,36013,adopted,0,0,res_3de35160bc
 battery_storage,NY,Town of Clifton Park,3609116353,36091,adopted,1,0,res_a830ee38a5;res_e2803a4c0c
 battery_storage,NY,Town of Day,3609119807,36091,adopted,0,0,res_ddb63a058c
 battery_storage,NY,Town of Duanesburg,3609321006,36093,adopted,0,0,res_f876bbc080
-battery_storage,NY,Town of Dunkirk (Chautauqua County),3601321116,36013,adopted,1,0,res_53ad076814
+battery_storage,NY,Town of Dunkirk (Chautauqua County),3601321116,36013,adopted,0,0,res_53ad076814
 battery_storage,NY,Town of Florida,3605726308,36057,adopted,0,0,res_5344351abb
 battery_storage,NY,Town of Lewis (Lewis County),3604942125,36049,adopted,0,0,res_af396eff30
 battery_storage,NY,Town of Marcellus,3606745491,36067,adopted,0,0,res_253610cf32
@@ -728,13 +728,13 @@ battery_storage,NY,Town of Northampton,3603551407,36035,adopted,0,0,res_35efeb1f
 battery_storage,NY,Town of Orangetown,3608755211,36087,adopted,0,1,res_98610a30d4
 battery_storage,NY,Town of Poughkeepsie,3602759652,36027,expired,0,0,res_27941647eb
 battery_storage,NY,Town of Riverhead,3610361984,36103,expired,0,0,res_eee3a1e78b
-battery_storage,NY,Town of Sherburne,3601766894,36017,adopted,0,0,res_13585c4d9b
+battery_storage,NY,Town of Sherburne,3601766894,36017,expired,0,0,res_13585c4d9b
 battery_storage,NY,Town of Westerlo,3600179851,36001,expired,0,0,res_b7ed984fbd
 battery_storage,NY,Turin,3604975693,36049,expired,0,0,res_55d7ca8487
-battery_storage,NY,Victory,,36091,adopted,0,0,res_72227f0bb2
+battery_storage,NY,Victory,,36091,expired,0,0,res_72227f0bb2
 battery_storage,NY,Village of Mayville,3646239,36013,adopted,0,0,res_215875f89d
 battery_storage,NY,Village of Wilson,3682359,36063,expired,0,0,res_5a67b47415
-battery_storage,NY,Virgil,3602377596,36023,adopted,1,0,res_4921cbf856
+battery_storage,NY,Virgil,3602377596,36023,adopted,0,0,res_5a602e0bb7
 battery_storage,NY,Walworth,3611778102,36117,expired,0,0,res_46937880cc
 battery_storage,NY,Warwick,3607178366,36071,expired,0,0,res_58ee8d4e12
 battery_storage,NY,Westfield,3601379950,36013,adopted,0,0,res_7e763cc34f
@@ -931,11 +931,13 @@ solar,NY,Cochecton,3610516661,36105,adopted,0,0,res_ed78758d58
 solar,NY,Concord,3602917585,36029,adopted,0,0,res_9ad9908322
 solar,NY,De Witt Town,3606720478,36067,unknown,0,0,res_1b609d98aa
 solar,NY,DeWitt,,36067,adopted,0,0,res_c78efe6872
-solar,NY,Denmark (Lewis County),3604920214,36049,adopted,0,0,res_cb60d4b791
+solar,NY,Denmark,3604920214,36049,adopted,0,0,res_f4c3f2e061
 solar,NY,East Bloomfield Town,3606921699,36069,unknown,0,0,res_98801297c2
 solar,NY,Elba,3603723756,36037,adopted,0,0,res_6cf52bebf8
+solar,NY,Essex,3603124768,36031,adopted,0,0,res_644b866907
 solar,NY,Florida,3605726308,36057,adopted,0,0,res_d05eb227e2
 solar,NY,Frankfort,3604327199,36043,proposed,0,0,res_3612f77e30
+solar,NY,Freedom,3600927441,36009,adopted,0,0,res_4057ac91dc
 solar,NY,Fulton County,36035,36035,adopted,0,0,res_3b570c4368
 solar,NY,Gloversville,3629443,36035,expired,0,0,res_60e3b70b25
 solar,NY,Gorham Town,3606929531,36069,expired,0,0,res_840472510c
@@ -947,15 +949,15 @@ solar,NY,Johnstown,3603538792,36035,adopted,0,0,res_c0150cb920;res_f99f50f04a
 solar,NY,Leyden (Lewis County),3604942213,36049,expired,0,0,res_8a3db9e130
 solar,NY,Milton (Saratoga County),3609147537,36091,adopted,1,0,res_9ef0c42509
 solar,NY,Newstead,3602950716,36029,expired,0,0,res_c28cdfd78d
-solar,NY,North Harmony,3601352155,36013,adopted,0,0,res_00590a079b
+solar,NY,North Harmony,3601352155,36013,expired,0,0,res_00590a079b
 solar,NY,Ossian Town,3605155508,36051,unknown,0,0,res_10b9a27c6c
 solar,NY,Oswego City,3655574,36075,adopted,0,0,res_c7a491e45b
-solar,NY,Perth (Fulton County),3603557353,36035,adopted,0,1,res_6534152404
+solar,NY,Perth,3603557353,36035,adopted,0,0,res_0c877ecd05
 solar,NY,Putnam Valley,3607960147,36079,expired,0,0,res_9dba306b29
 solar,NY,Rose,3611763605,36117,adopted,1,0,res_2757b344b6
 solar,NY,Schroeppel,3607565618,36075,adopted,0,1,res_3592f44a5f
 solar,NY,Southport,3601569617,36015,adopted,1,0,res_468d6495cc
-solar,NY,Town of Chautauqua,3601314069,36013,adopted,0,0,res_f41b585b29
+solar,NY,Town of Chautauqua,3601314069,36013,adopted,0,0,res_789bd65f87
 solar,NY,Town of Coxsackie,3603918729,36039,adopted,0,0,res_c51d54df7b
 solar,NY,Town of Dryden,3610920962,36109,adopted,1,0,res_b8e468ccab
 solar,NY,Town of Glen,3605729047,36057,expired,0,0,res_307d629075
@@ -967,6 +969,7 @@ solar,NY,Town of New Castle,3611950078,36119,adopted,0,0,res_7eaaaa6f5c
 solar,NY,Town of Riverhead,3610361984,36103,expired,0,0,res_cc11a47ed2
 solar,NY,Town of Root,3605763561,36057,expired,0,0,res_fb0c524dfc
 solar,NY,Town of Westerlo,3600179851,36001,expired,0,0,res_cb241f565b
+solar,NY,Virgil,3602377596,36023,adopted,0,0,res_dbb3d5aa58
 solar,NY,Walworth,3611778102,36117,expired,0,0,res_2edd5b87b6
 solar,OH,Adams County,39001,39001,adopted,0,0,res_093e887131
 solar,OH,Albany,3901042,39009,adopted,0,0,res_4d8bde38b4
@@ -1192,7 +1195,7 @@ wind,NY,Mina Town,3601347592,36013,unknown,0,0,res_cc44eff7fc
 wind,NY,Newfane Town,3606350232,36063,unknown,0,0,res_56b9f11ed2
 wind,NY,Oneida City,3654837,36053,unknown,0,0,res_d8347e11de
 wind,NY,Oswego City,3655574,36075,adopted,0,0,res_2048a509c2
-wind,NY,Perth (Fulton County),3603557353,36035,adopted,0,1,res_8b74f390ed
+wind,NY,Perth,3603557353,36035,adopted,0,0,res_0964d3e29d
 wind,NY,Preble,3602359773,36023,adopted,1,0,res_4a5e5e4312
 wind,NY,Putnam Valley,3607960147,36079,expired,0,0,res_392b10003a
 wind,NY,Sennett Town,3601166443,36011,unknown,0,0,res_8f6dbf4abe
@@ -1200,7 +1203,7 @@ wind,NY,Skaneateles,,36067,adopted,0,0,res_6037708335
 wind,NY,Stanford,3602770662,36027,adopted,0,0,res_301b6660ab
 wind,NY,Stark Town,3604370794,36043,unknown,0,0,res_15b72aad33
 wind,NY,Tonawanda Town,3602975000,36029,adopted,0,0,res_fecf9339c6
-wind,NY,Town of Chautauqua,3601314069,36013,adopted,0,0,res_62e82faaff
+wind,NY,Town of Chautauqua,3601314069,36013,adopted,0,0,res_114b552eb2
 wind,NY,Town of Lewis (Lewis County),3604942125,36049,adopted,0,0,res_9f3308cab1
 wind,NY,Town of Middleburgh,3609546855,36095,adopted,0,0,res_c876541efd
 wind,NY,Town of Somerset,3606368330,36063,adopted,0,0,res_9117b75fce

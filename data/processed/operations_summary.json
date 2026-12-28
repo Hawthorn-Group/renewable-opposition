@@ -3,10 +3,10 @@
  "note": "Every number counts rows another module wrote; check it against the file named in the key.",
  "headline": {
   "restriction_instruments": 3042,
-  "severe": 1077,
-  "verified": 419,
-  "lapsed_unconfirmed": 43,
-  "severe_where_state_limits_local": 731,
+  "severe": 1076,
+  "verified": 453,
+  "lapsed_unconfirmed": 41,
+  "severe_where_state_limits_local": 730,
   "projects": 599,
   "projects_confirmed": 258,
   "decided": {
@@ -58,12 +58,12 @@
   }
  },
  "quarantine": {
-  "rows": 467,
+  "rows": 481,
   "by_entity": {
-   "restrictions": 467
+   "restrictions": 481
   },
   "by_blocking_code": {
-   "PRIMARY_SOURCE_CONTRADICTS": 459,
+   "PRIMARY_SOURCE_CONTRADICTS": 473,
    "SCOPE_DATA_CENTER_ONLY": 8
   }
  },
@@ -82,21 +82,21 @@
    "with_located_url": 2
   },
   "restrictions": {
-   "rows": 2708,
+   "rows": 2673,
    "by_tier": {
-    "compiled_flagged": 2001,
-    "compiled_record": 100,
+    "compiled_flagged": 1993,
+    "compiled_record": 72,
     "report_citation": 584,
-    "primary_source": 23
+    "primary_source": 24
    },
-   "lapsed": 50,
+   "lapsed": 48,
    "by_county_impact": {
-    "none": 2247,
+    "none": 2212,
     "sole_severe": 194,
     "sole_record": 267
    },
    "with_located_url": 45,
-   "flagged": 419
+   "flagged": 416
   },
   "negative_checks": {
    "rows": 38,
@@ -117,16 +117,16 @@
   }
  },
  "promotion_trail": {
-  "decisions": 304,
+  "decisions": 323,
   "by_action": {
-   "promoted": 188,
-   "rejected": 49,
+   "promoted": 203,
+   "rejected": 53,
    "held": 45,
    "awaiting_review": 21,
    "unpublished": 1
   },
   "by_file": {
-   "queue.csv": 256,
+   "queue.csv": 275,
    "cases_candidates.csv": 48
   },
   "first": "2026-10-13",
@@ -135,72 +135,72 @@
    {
     "date": "2026-12-28",
     "file": "queue.csv",
-    "action": "rejected",
-    "what": "NY Town of Boston",
+    "action": "promoted",
+    "what": "NY Town of Chautauqua",
     "reason": ""
    },
    {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "OH Albany",
+    "what": "NY Town of Chautauqua",
     "reason": ""
    },
    {
-    "date": "2026-12-27",
-    "file": "queue.csv",
-    "action": "awaiting_review",
-    "what": "VA Montgomery County",
-    "reason": "awaiting review by someone other than its drafter"
-   },
-   {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "SC Lancaster County",
+    "what": "NY Town of Chautauqua",
     "reason": ""
    },
    {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "file": "queue.csv",
-    "action": "held",
-    "what": "GA Thomas County",
-    "reason": "status lifted: the instrument is no longer in force, so it is not published"
+    "action": "promoted",
+    "what": "NY Perth",
+    "reason": ""
    },
    {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "file": "queue.csv",
-    "action": "held",
-    "what": "GA Thomas County",
-    "reason": "status lifted: the instrument is no longer in force, so it is not published"
+    "action": "promoted",
+    "what": "NY Mina",
+    "reason": ""
    },
    {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "file": "queue.csv",
-    "action": "awaiting_review",
-    "what": "GA Thomas County",
-    "reason": "awaiting review by someone other than its drafter"
+    "action": "promoted",
+    "what": "NY Freedom",
+    "reason": ""
    },
    {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "file": "queue.csv",
-    "action": "held",
-    "what": "GA Bacon County",
-    "reason": "status expired: the instrument is no longer in force, so it is not published"
+    "action": "promoted",
+    "what": "NY North Harmony",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-28",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "NY Hurley",
+    "reason": ""
    }
   ]
  },
  "review": {
   "queue_by_status": {
-   "promoted": 147,
-   "rejected": 49,
+   "promoted": 162,
+   "rejected": 53,
    "confirmed": 32,
    "pending": 5,
    "awaiting_review": 16,
-   "lead": 167
+   "lead": 158
   },
   "queue_by_entity": {
-   "restriction": 337,
+   "restriction": 347,
    "contested_project": 65,
    "case": 14
   },
@@ -209,16 +209,16 @@
   "case_candidates_promoted": 40
  },
  "history": {
-  "snapshot_rows": 318,
+  "snapshot_rows": 322,
   "snapshot_files": 5,
-  "headline_history_rows": 37,
+  "headline_history_rows": 38,
   "headline_first_change": "2026-09-29",
-  "headline_last_change": "2026-12-27",
+  "headline_last_change": "2026-12-28",
   "latest": {
    "restrictions": "3042",
-   "severe_restrictions": "1077",
-   "verified_restrictions": "419",
-   "multi_sector_restrictions": "74",
+   "severe_restrictions": "1076",
+   "verified_restrictions": "453",
+   "multi_sector_restrictions": "73",
    "contested_projects": "599",
    "confirmed_outcomes": "258",
    "verified_projects": "295",
@@ -230,18 +230,18 @@
   }
  },
  "source_archive": {
-  "sources": 168,
+  "sources": 183,
   "archived": 62,
-  "archived_share": 0.369
+  "archived_share": 0.339
  },
  "evidence_checks": {
   "restriction_sources": {
    "Moratorium Nation": {
     "access_archived": 3,
-    "access_opened": 86,
-    "checked": 89,
-    "confirmed": 50,
-    "contradicts": 39
+    "access_opened": 115,
+    "checked": 118,
+    "confirmed": 70,
+    "contradicts": 48
    },
    "NREL": {
     "access_archived": 3,
@@ -368,8 +368,9 @@
    "leads_queued": 165,
    "queue_by_status": {
     "awaiting_review": 7,
-    "lead": 157,
-    "rejected": 1
+    "lead": 148,
+    "promoted": 5,
+    "rejected": 5
    }
   },
   "ny_ores_permit_applications": {

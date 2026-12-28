@@ -1832,21 +1832,21 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 36001,NY,Albany,yes,moratorium_in_force,6,1,1,1,0,5,0,solar;battery_storage,2025,0,0,0,0,6,,5,4,hybrid,yes,317018,606.28
 36003,NY,Allegany,yes,restrictions_status_unknown,3,0,0,0,0,3,0,,,1,0,1,0,3,,6,2,hybrid,yes,47159,45.81
 36005,NY,Bronx,yes,rules_in_force,1,1,0,0,0,0,0,solar;wind;battery_storage,,0,0,0,0,0,,4,3,hybrid,yes,1404779,33307.54
-36007,NY,Broome,yes,moratorium_in_force,8,2,1,1,0,6,0,wind;battery_storage,,2,0,1,1,6,,6,2,hybrid,yes,197378,279.71
-36009,NY,Cattaraugus,yes,moratorium_in_force,13,2,2,1,0,11,0,wind;battery_storage,2024,2,1,1,0,12,,6,2,hybrid,yes,76145,58.21
-36011,NY,Cayuga,yes,restrictions_status_unknown,13,0,0,0,0,13,0,,2025,1,0,0,1,13,,6,3,hybrid,yes,75102,108.59
-36013,NY,Chautauqua,yes,moratorium_in_force,32,8,8,7,0,24,0,solar;wind;battery_storage,2025,3,1,1,0,24,,4,2,hybrid,yes,125544,118.39
+36007,NY,Broome,yes,moratorium_in_force,8,2,1,1,0,6,0,wind;battery_storage,,2,0,1,1,6,,6,3,hybrid,yes,197378,279.71
+36009,NY,Cattaraugus,yes,moratorium_in_force,13,2,2,1,0,11,0,solar;wind;battery_storage,2024,2,1,1,0,12,,6,2,hybrid,yes,76145,58.21
+36011,NY,Cayuga,yes,restrictions_status_unknown,13,0,0,0,0,13,0,,2025,1,0,0,1,13,,6,4,hybrid,yes,75102,108.59
+36013,NY,Chautauqua,yes,moratorium_in_force,34,11,10,9,0,23,0,solar;wind;battery_storage,2026,3,1,1,0,24,,4,2,hybrid,yes,125544,118.39
 36015,NY,Chemung,yes,severe_rules_in_force,10,4,4,0,0,6,0,wind,2025,0,0,0,0,7,,6,5,hybrid,yes,82147,201.67
-36017,NY,Chenango,yes,moratorium_in_force,6,1,1,1,0,5,0,battery_storage,2026,0,0,0,0,5,,5,1,hybrid,yes,46321,51.85
+36017,NY,Chenango,yes,severe_rules_in_force,6,1,1,0,0,5,0,battery_storage,2026,0,0,0,0,5,,5,2,hybrid,yes,46321,51.85
 36019,NY,Clinton,yes,restrictions_status_unknown,5,0,0,0,0,5,0,,,0,0,0,0,5,,4,2,hybrid,yes,78493,75.64
-36021,NY,Columbia,yes,moratorium_in_force,14,2,2,2,0,12,0,battery_storage,2026,1,0,0,1,12,,5,3,hybrid,yes,61100,96.27
-36023,NY,Cortland,yes,restrictions_status_unknown,4,0,0,0,0,4,0,,2025,0,0,0,0,3,,7,5,hybrid,yes,46246,92.72
+36021,NY,Columbia,yes,moratorium_in_force,13,1,1,1,0,12,0,battery_storage,2024,1,0,0,1,12,,5,3,hybrid,yes,61100,96.27
+36023,NY,Cortland,yes,moratorium_in_force,4,1,1,1,0,3,0,solar;battery_storage,2026,0,0,0,0,3,,7,5,hybrid,yes,46246,92.72
 36025,NY,Delaware,yes,restrictions_status_unknown,6,0,0,0,0,6,0,,,0,0,0,0,6,,8,6,hybrid,yes,44487,30.84
 36027,NY,Dutchess,yes,moratorium_in_force,11,2,1,1,0,9,0,wind;battery_storage,2024,1,0,0,1,10,,7,5,hybrid,yes,298220,374.84
 36029,NY,Erie,yes,moratorium_in_force,26,5,5,4,0,21,0,solar;wind;battery_storage,2025,0,0,0,0,23,,5,4,hybrid,yes,950622,911.64
-36031,NY,Essex,yes,moratorium_in_force,5,2,1,1,0,3,0,wind;battery_storage,2026,0,0,0,0,2,,7,4,hybrid,yes,36973,20.61
+36031,NY,Essex,yes,moratorium_in_force,5,2,1,1,0,3,0,solar;wind;battery_storage,2026,0,0,0,0,2,,7,4,hybrid,yes,36973,20.61
 36033,NY,Franklin,yes,restrictions_status_unknown,5,0,0,0,0,5,0,,,0,0,0,0,5,,4,3,hybrid,yes,46696,28.66
-36035,NY,Fulton,yes,moratorium_in_force,5,5,4,3,0,1,1,solar;wind;battery_storage,2026,0,0,0,0,2,,4,3,hybrid,yes,52487,105.94
+36035,NY,Fulton,yes,moratorium_in_force,6,5,4,3,0,1,0,solar;wind;battery_storage,2026,0,0,0,0,2,,4,3,hybrid,yes,52487,105.94
 36037,NY,Genesee,yes,moratorium_in_force,13,3,3,3,0,10,0,solar;wind;battery_storage,2026,0,0,0,0,10,,6,3,hybrid,yes,57787,117.22
 36039,NY,Greene,yes,moratorium_in_force,6,2,2,1,0,4,0,solar;battery_storage,2026,2,0,0,2,4,,5,4,hybrid,yes,47409,73.26
 36041,NY,Hamilton,yes,moratorium_in_force,3,3,2,2,0,0,0,wind;battery_storage,2026,1,1,0,0,1,,7,4,hybrid,yes,5089,2.96
@@ -1855,14 +1855,14 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 36047,NY,Kings,yes,rules_in_force,1,1,0,0,0,0,0,solar;wind;battery_storage,,1,0,0,1,0,,2,2,hybrid,yes,2631580,37931.59
 36049,NY,Lewis,yes,moratorium_in_force,22,10,3,3,0,12,0,solar;wind;battery_storage,2026,0,0,0,0,13,,5,3,hybrid,yes,26607,20.85
 36051,NY,Livingston,yes,restrictions_status_unknown,11,0,0,0,0,11,0,,,0,0,0,0,11,,6,3,hybrid,yes,61498,97.36
-36053,NY,Madison,yes,restrictions_status_unknown,7,0,0,0,0,7,0,,,1,0,1,0,7,,6,4,hybrid,yes,67328,102.81
+36053,NY,Madison,yes,restrictions_status_unknown,7,0,0,0,0,7,0,,,1,0,1,0,7,,6,5,hybrid,yes,67328,102.81
 36055,NY,Monroe,yes,restrictions_status_unknown,10,0,0,0,0,10,0,,,0,0,0,0,10,,5,3,hybrid,yes,753753,1147.36
 36057,NY,Montgomery,yes,severe_rules_in_force,5,2,2,0,0,3,0,solar;wind;battery_storage,,2,1,0,1,3,,6,4,hybrid,yes,49528,122.86
 36059,NY,Nassau,yes,moratorium_in_force,4,3,3,3,0,1,0,battery_storage,2025,2,1,0,1,1,,2,2,hybrid,yes,1389591,4883.57
 36061,NY,New York,yes,rules_in_force,1,1,0,0,0,0,0,solar;wind;battery_storage,,0,0,0,0,0,,5,3,hybrid,yes,1629477,71916.19
 36063,NY,Niagara,yes,severe_rules_in_force,14,2,1,0,0,12,0,solar;wind,2008,3,1,0,2,13,,3,3,hybrid,yes,210721,403.41
 36065,NY,Oneida,yes,rules_in_force,8,1,0,0,0,7,0,solar,,2,2,0,0,7,,5,2,hybrid,yes,229124,188.98
-36067,NY,Onondaga,yes,moratorium_in_force,16,7,7,4,0,9,0,solar;wind;battery_storage,2026,1,1,0,0,9,,4,1,hybrid,yes,471129,605.26
+36067,NY,Onondaga,yes,moratorium_in_force,16,7,7,4,0,9,0,solar;wind;battery_storage,2026,1,1,0,0,9,,4,2,hybrid,yes,471129,605.26
 36069,NY,Ontario,yes,rules_in_force,10,1,0,0,0,9,0,solar,,0,0,0,0,12,,6,2,hybrid,yes,112625,174.86
 36071,NY,Orange,yes,moratorium_in_force,15,1,1,1,0,14,0,battery_storage,2025,0,0,0,0,14,,8,4,hybrid,yes,406616,500.71
 36073,NY,Orleans,yes,severe_rules_in_force,10,1,1,0,0,9,0,wind,2025,1,1,0,0,8,,3,2,hybrid,yes,39608,101.23
@@ -1873,8 +1873,8 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 36083,NY,Rensselaer,yes,restrictions_status_unknown,8,0,0,0,0,8,0,,,1,0,0,1,8,,6,4,hybrid,yes,160332,245.73
 36085,NY,Richmond,yes,rules_in_force,1,1,0,0,0,0,0,solar;wind;battery_storage,,3,2,1,0,0,,3,0,hybrid,yes,494956,8604.49
 36087,NY,Rockland,yes,moratorium_in_force,1,1,1,1,0,1,1,battery_storage,2026,0,0,0,0,1,,5,2,hybrid,yes,341883,1968.41
-36089,NY,St. Lawrence,yes,moratorium_in_force,12,4,4,1,0,8,0,wind;battery_storage,2023,4,1,1,2,11,,5,2,hybrid,yes,107226,40.02
-36091,NY,Saratoga,yes,moratorium_in_force,14,5,4,4,0,9,0,solar;battery_storage,2026,0,0,0,0,7,,8,6,hybrid,yes,238284,294.19
+36089,NY,St. Lawrence,yes,severe_rules_in_force,11,3,3,0,0,8,0,wind,,4,1,1,2,11,,5,2,hybrid,yes,107226,40.02
+36091,NY,Saratoga,yes,moratorium_in_force,13,4,3,3,0,9,0,solar;battery_storage,2026,0,0,0,0,7,,8,6,hybrid,yes,238284,294.19
 36093,NY,Schenectady,yes,moratorium_in_force,6,2,2,1,0,4,0,battery_storage,,1,0,0,1,3,,4,4,hybrid,yes,160369,783.55
 36095,NY,Schoharie,yes,severe_rules_in_force,7,1,1,0,0,6,0,solar;wind,,1,0,0,1,6,,6,4,hybrid,yes,30049,48.32
 36097,NY,Schuyler,yes,severe_rules_in_force,4,2,1,0,0,2,0,wind,,0,0,0,0,3,,5,4,hybrid,yes,17562,53.49
@@ -1882,11 +1882,11 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 36101,NY,Steuben,yes,moratorium_in_force,16,6,5,2,0,10,0,solar;wind;battery_storage,2025,0,0,0,0,12,,8,4,hybrid,yes,92588,66.59
 36103,NY,Suffolk,yes,moratorium_in_force,11,2,2,2,0,9,0,battery_storage,2026,2,0,1,1,6,,1,1,hybrid,yes,1530146,1679.76
 36105,NY,Sullivan,yes,severe_rules_in_force,8,4,2,0,0,4,0,solar;wind,,0,0,0,0,5,,5,2,hybrid,yes,79721,82.34
-36107,NY,Tioga,yes,rules_in_force,3,1,0,0,0,2,0,solar,,0,0,0,0,2,,6,4,hybrid,yes,47864,92.26
-36109,NY,Tompkins,yes,rules_in_force,8,2,0,0,0,6,0,solar;wind,,2,1,0,1,5,,6,3,hybrid,yes,104537,220.24
-36111,NY,Ulster,yes,moratorium_in_force,14,6,4,2,0,8,0,solar;wind;battery_storage,2025,0,0,0,0,8,,6,5,hybrid,yes,182601,162.42
+36107,NY,Tioga,yes,rules_in_force,3,1,0,0,0,2,0,solar,,0,0,0,0,2,,6,5,hybrid,yes,47864,92.26
+36109,NY,Tompkins,yes,rules_in_force,8,2,0,0,0,6,0,solar;wind,,2,1,0,1,5,,6,4,hybrid,yes,104537,220.24
+36111,NY,Ulster,yes,moratorium_in_force,14,6,4,1,0,8,0,solar;wind;battery_storage,2026,0,0,0,0,8,,6,5,hybrid,yes,182601,162.42
 36113,NY,Warren,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,0,0,0,0,2,,4,4,hybrid,yes,65517,75.55
-36115,NY,Washington,yes,moratorium_in_force,6,1,1,1,0,5,0,battery_storage,2025,0,0,0,0,5,,7,3,hybrid,yes,60522,72.81
+36115,NY,Washington,yes,severe_rules_in_force,6,1,1,0,0,5,0,battery_storage,2026,0,0,0,0,5,,7,3,hybrid,yes,60522,72.81
 36117,NY,Wayne,yes,restrictions_status_unknown,6,0,0,0,0,6,0,,2025,0,0,0,0,5,,4,1,hybrid,yes,90929,150.59
 36119,NY,Westchester,yes,moratorium_in_force,11,4,4,2,0,7,0,solar;battery_storage,2024,2,1,0,1,8,,5,3,hybrid,yes,999677,2320.42
 36121,NY,Wyoming,yes,restrictions_status_unknown,4,0,0,0,0,4,0,,2026,2,0,2,0,3,,5,3,hybrid,yes,39753,67.07
