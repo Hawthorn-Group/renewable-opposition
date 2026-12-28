@@ -55,6 +55,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -251,6 +252,30 @@ def validate(entity: str, filename: str, rows: list[dict]) -> list[str]:
     return errors
 
 
+_VERIFY_TAG = re.compile(r"\s*\[VERIFY\b([^\]]*)\]\.?")
+_NREL_UNCHECKED = "and asks that it be validated; not verified against the ordinance."
+
+
+def reader_text(row: dict) -> None:
+    """Keep the text a reader sees free of review state, in place. It runs
+    after every derived field is read from the full text and after the id is
+    set, so it changes neither.
+    - Moratorium Nation's "[VERIFY ...]" tags move from the description to the
+      notes; needs_verification still carries the flag.
+    - An NREL row whose ordinance a reviewer read and confirmed no longer says
+      it was not checked."""
+    tags = _VERIFY_TAG.findall(row.get("description") or "")
+    if tags:
+        text = _VERIFY_TAG.sub(".", row["description"])
+        row["description"] = re.sub(r"\s*\.(\s*\.)+", ".", text).strip()
+        note = "To verify, per the source: " + "; ".join(t.strip(" :") for t in tags) + "."
+        row["notes"] = " ".join(x for x in (row.get("notes"), note) if x)
+    if row.get("primary_source_verdict") == "confirmed" and _NREL_UNCHECKED in (row.get("notes") or ""):
+        on = row.get("primary_source_checked_on")
+        row["notes"] = row["notes"].replace(
+            " " + _NREL_UNCHECKED, "; a reviewer checked it against the ordinance" + (f" on {on}." if on else "."))
+
+
 def build_entity(entity: str, filename: str, fips_lookup: dict[str, str] | None = None,
                  ended: list[dict] | None = None) -> tuple[list[dict] | None, list[str]]:
     """Rows to publish and validation errors. For restrictions, when `ended`
@@ -299,6 +324,8 @@ def build_entity(entity: str, filename: str, fips_lookup: dict[str, str] | None 
         errors += resolutions.apply_date_resolutions(rows, retired=retired)
     for row in rows:
         classify.stamp(entity, row)
+        if entity == "restrictions":
+            reader_text(row)
     if entity == "restrictions":
         # A status reading that found the instrument lifted or expired: it is
         # recorded in status_resolutions.csv and no longer published.

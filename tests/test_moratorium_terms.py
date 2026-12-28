@@ -135,3 +135,8 @@ def test_a_pending_rule_has_no_months_in_force():
            "description": "Solar would be prohibited."}
     assert mt.derive(row, T)["months_in_force"] == ""
     assert mt.derive({**row, "status": "active"}, T)["months_in_force"] == "4.3"
+
+
+def test_drafting_that_is_not_stated_is_not_active():
+    assert mt.drafting("Whether the county is drafting new solar rules is not stated in the minutes.") == ("", "")
+    assert mt.drafting("The county is drafting new solar rules.")[0] == "active"
