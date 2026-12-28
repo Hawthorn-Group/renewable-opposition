@@ -1843,7 +1843,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 36023,NY,Cortland,yes,restrictions_status_unknown,4,0,0,0,0,4,0,,2025,0,0,0,0,3,,7,5,hybrid,yes,46246,92.72
 36025,NY,Delaware,yes,restrictions_status_unknown,6,0,0,0,0,6,0,,,0,0,0,0,6,,8,6,hybrid,yes,44487,30.84
 36027,NY,Dutchess,yes,moratorium_in_force,11,2,1,1,0,9,0,wind;battery_storage,2024,1,0,0,1,10,,7,5,hybrid,yes,298220,374.84
-36029,NY,Erie,yes,moratorium_in_force,26,4,4,3,0,22,0,solar;wind;battery_storage,2025,0,0,0,0,23,,5,4,hybrid,yes,950622,911.64
+36029,NY,Erie,yes,moratorium_in_force,26,5,5,4,0,21,0,solar;wind;battery_storage,2025,0,0,0,0,23,,5,4,hybrid,yes,950622,911.64
 36031,NY,Essex,yes,moratorium_in_force,5,2,1,1,0,3,0,wind;battery_storage,2026,0,0,0,0,2,,7,4,hybrid,yes,36973,20.61
 36033,NY,Franklin,yes,restrictions_status_unknown,5,0,0,0,0,5,0,,,0,0,0,0,5,,4,3,hybrid,yes,46696,28.66
 36035,NY,Fulton,yes,moratorium_in_force,5,5,4,3,0,1,1,solar;wind;battery_storage,2026,0,0,0,0,2,,4,3,hybrid,yes,52487,105.94

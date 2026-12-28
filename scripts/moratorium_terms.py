@@ -90,6 +90,12 @@ _SENTENCE = re.compile(r"(?<=[.;])\s+")
 _EXTENDED = re.compile(r"\b(extended|renewed|extends|renews|extension of|re-?adopted)\b", re.I)
 _CONDITIONAL = re.compile(r"\b(may be|can be|could be|unless|if|or it is|would be|to be|if not)\s+"
                           r"(further\s+)?(extended|renewed)\b|\bunless\b[^.]*\bextended\b", re.I)
+# "suggests it has been repeatedly extended" infers an extension; it records none.
+_INFERRED = re.compile(r"\b(suggest(s|ing)?|impl(y|ies|ying)|consistent with)\b[^.;]*\b(extended|renewed|extension)\b", re.I)
+# A status reading lists what its readers found: "Extensions: 2024-12-10,
+# Resolution 2024-042, 12 months; 2025-12-12, Resolution 2025-034. Runs to: ..."
+_EXTENSION_LIST = re.compile(r"\bExtensions(?: or renewals)?:\s*(.+?)(?=\.\s+[A-Z]|\.?\s*$)", re.S)
+_NO_EXTENSION = re.compile(r"^(none|no|not stated)\b", re.I)
 _TEMPORARY = re.compile(r"\b(moratori(um|a)|temporar(y|ily)|pause|\d+[- ]month|one[- ]year|six[- ]month|"
                         r"twelve[- ]month|expires?|until (the )?(adoption|county|city|town|board))\b", re.I)
 _PROHIBITED = re.compile(r"\b(prohibit(s|ed|ing)?|banned|bans|not (be )?(permitted|allowed)|"
@@ -108,6 +114,12 @@ _DRAFT_DONE = re.compile(
     r"standards)\b[^.;]{0,80}\b(end(ing|ed|s)?|lift(ed|ing)?|replac(ed|ing)|superseding|official(ly)?)\b"
     r"|\b(moratorium|it) (was|were) (lifted|repealed|rescinded|replaced)\b", re.I)
 
+# A status reading gives the end under "Runs to:". The other dates in its note
+# say which minutes were read ("minutes from 2025-09-09 through 2026-12-08").
+_RUNS_TO = re.compile(r"\bRuns to:.*?(?=\.\s+[A-Z]|$)", re.S)
+
+_NOT_STATED = re.compile(r"\bwhether\b[^.;]*\b(is|was) not (stated|known|recorded|clear)\b", re.I)
+
 
 def _s(v) -> str:
     return "" if v is None else str(v).strip()
@@ -115,6 +127,12 @@ def _s(v) -> str:
 
 def _text(row: dict) -> str:
     return " ".join(_s(row.get(f)) for f in TEXT_FIELDS if _s(row.get(f)))
+
+
+def _end_text(row: dict) -> str:
+    """The text an end date may be read from: all of it, but of a status
+    reading's note only what it says the instrument runs to."""
+    return _text({**row, "status_note": " ".join(_RUNS_TO.findall(_s(row.get("status_note")))).replace("uns to:", "uns to")})
 
 
 def _iso(token: str) -> str:
@@ -247,14 +265,30 @@ def term(row: dict, text: str) -> str:
     return "permanent" if _PROHIBITED.search(cues) else "unclear"
 
 
+def _listed_extensions(items: str, enacted: str) -> tuple[int, str]:
+    """(count, latest date) from the extension list of a status reading: one
+    extension per item, dated by the first date in it that is not an end."""
+    if _NO_EXTENSION.search(items.strip()):
+        return 0, ""
+    found = [x for x in items.split(";") if x.strip()]
+    made = [_iso(d) for x in found
+            for d in _DATE_RE.findall(re.sub(rf"\b(?:to|through|until)\s+{_DATE}", " ", x, flags=re.I))[:1]]
+    return len(found), max((d for d in made if d and d != enacted), default="")
+
+
 def extensions(row: dict, text: str) -> tuple[int, str]:
     """(count, latest date) of the extensions the text describes. The count
     is the number of distinct dates on which an extension was made, or 1 when
-    an extension is described without a date (or the status is extended)."""
+    an extension is described without a date (or the status is extended). A
+    status reading that lists the extensions settles the count."""
     enacted = _s(row.get("date_enacted_iso"))
+    listed = _EXTENSION_LIST.search(_s(row.get("status_note")))
+    if listed:
+        return _listed_extensions(listed.group(1), enacted)
     dates: set[str] = set()
     described = False
     for sentence in _SENTENCE.split(text):
+        sentence = _INFERRED.split(sentence)[0]  # what follows is a guess
         if not _EXTENDED.search(sentence) or _CONDITIONAL.search(sentence) and not re.search(
                 r"\b(was|were|has been|have been) (further )?(extended|renewed)\b", sentence, re.I):
             continue
@@ -279,7 +313,8 @@ def drafting(text: str) -> tuple[str, str]:
         if _DRAFT_DONE.search(s):
             return "adopted", s.strip()[:240]
     for s in sentences:
-        if _DRAFT_ACTIVE.search(s):
+        # "Whether the county is drafting new rules is not stated" reports no drafting.
+        if _DRAFT_ACTIVE.search(s) and not _NOT_STATED.search(s):
             return "active", s.strip()[:240]
     return "", ""
 
@@ -294,21 +329,22 @@ def derive(row: dict, today: date | None = None) -> dict:
     text = _text(row)
     out["term"] = term(row, text)
     if out["term"] == "temporary":
+        ends_text = _end_text(row)
         end = _s(row.get("current_end_date_iso"))
         if end:
             out["ends_on"], out["ends_on_basis"] = end, "record"
         else:
-            m = _END_RE.search(text)
+            m = _END_RE.search(ends_text)
             iso = _iso(m.group(1)) if m else ""
             if not iso:
                 # "extended ... until September 2024": the latest month-precision
                 # end the text names, read as the end of that month.
-                ends = [_text_start(x.group(0)) for x in _END_MONTH_RE.finditer(text)]
+                ends = [_text_start(x.group(0)) for x in _END_MONTH_RE.finditer(ends_text)]
                 iso = max((e for e in ends if e), default="")
             if not iso:
-                iso = _stated_end(text)
+                iso = _stated_end(ends_text)
                 # An expiration on or before the enactment month is a tracker's slip.
-                if _known_later(iso, text) or iso[:7] <= _s(row.get("date_enacted_iso"))[:7]:
+                if _known_later(iso, ends_text) or iso[:7] <= _s(row.get("date_enacted_iso"))[:7]:
                     iso = ""
             if iso:
                 out["ends_on"], out["ends_on_basis"] = iso, "text"
@@ -316,12 +352,12 @@ def derive(row: dict, today: date | None = None) -> dict:
         # A stated term says when the first pause ends; once it was extended,
         # that date says nothing about today.
         if not out["ends_on"] and not n and _s(row.get("status")) != "extended":
-            iso = _term_end(_s(row.get("date_enacted_iso")), text)
-            if iso and not _known_later(iso, text):
+            iso = _term_end(_s(row.get("date_enacted_iso")), ends_text)
+            if iso and not _known_later(iso, ends_text):
                 out["ends_on"], out["ends_on_basis"] = iso, "term"
         elif not out["ends_on"]:
-            iso = _extended_end(_s(row.get("date_enacted_iso")), text)
-            if iso and not _known_later(iso, text):
+            iso = _extended_end(_s(row.get("date_enacted_iso")), ends_text)
+            if iso and not _known_later(iso, ends_text):
                 out["ends_on"], out["ends_on_basis"] = iso, "term"
         out["extensions"] = str(n)
         out["last_extended_on"] = last

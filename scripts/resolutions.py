@@ -55,8 +55,8 @@ data/review/date_resolutions.csv         restrictions, keyed on instrument_id
   access, archived_url  how the document was seen (above); only opened or
                    archived dates a record
   -> date_enacted_iso, date_checked_on, date_evidence_url on every row of the
-     instrument that has no date_enacted_iso. A row that already has one must
-     agree with the reading (the same year, month and day as far as both go):
+     instrument that has no date_enacted_iso, or a less precise one. A row that
+     already has one must agree with the reading (the same year, month and day as far as both go):
      a published date the instrument contradicts is a restriction_sources.csv
      verdict, not a dating. Written for the rules the Renewable Headwind Model
      cannot place in time (docs/model_program.md, stage four).
@@ -341,8 +341,9 @@ def _dates_agree(a: str, b: str) -> bool:
 def apply_date_resolutions(rows: list[dict], path: Path | None = None,
                            retired: set[str] | None = None) -> list[str]:
     """Lay agreed enactment dates (data/review/date_resolutions.csv) on the
-    rows of an instrument that carry none: two readers of the instrument or
-    the minutes that adopted it agree when the body adopted it. Sets
+    rows of an instrument that carry none, or only the year or month of the
+    same date: two readers of the instrument or the minutes that adopted it
+    agree when the body adopted it. Sets
     `date_enacted_iso`, `date_checked_on` and `date_evidence_url`. Only a read
     source (opened or archived) dates a record, and a reading never
     overwrites a published date it disagrees with."""
@@ -387,7 +388,7 @@ def apply_date_resolutions(rows: list[dict], path: Path | None = None,
                           f"({when}) contradicts; record that as a restriction_sources.csv verdict")
             continue
         for row in by_iid.get(iid, []):
-            if _s(row.get("date_enacted_iso")):
+            if len(_s(row.get("date_enacted_iso"))) >= len(when):
                 continue
             row["date_enacted_iso"] = when
             row["date_checked_on"] = checked

@@ -97,7 +97,7 @@ county_fips,state,county,check,route,instrument_id,detail
 16047,ID,Gooding,BAN_OR_PAUSE_UNCLEAR,restriction,sabin:S26R-6178,Gooding County (solar;wind): the source files it as 'ban or moratorium' without saying which
 16063,ID,Lincoln,PAUSE_NO_START_DATE,restriction,nrel:solar:16063,"Lincoln County (solar): no enactment date, so its time in force is unknown"
 16063,ID,Lincoln,PAUSE_NO_START_DATE,restriction,nrel:wind:16063,"Lincoln County (wind): no enactment date, so its time in force is unknown"
-16063,ID,Lincoln,TIER_WITHOUT_INSTRUMENT,issue,,"tier closed (score 41.88, national rank 43 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+16063,ID,Lincoln,TIER_WITHOUT_INSTRUMENT,issue,,"tier closed (score 41.88, national rank 42 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 16081,ID,Teton,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-6176,"Teton County (wind): severity 3 in force, not yet read against its source"
 16083,ID,Twin Falls,PAUSE_NO_END_DATE,status,sabin:REC-0073,Twin Falls County (solar;wind): in force with no end date on record
 16083,ID,Twin Falls,PAUSE_DRAFTING_UNKNOWN,status,sabin:REC-0073,Twin Falls County (solar;wind): the record does not say whether rules are being drafted
@@ -263,8 +263,8 @@ county_fips,state,county,check,route,instrument_id,detail
 20009,KS,Barton,PAUSE_NO_START_DATE,restriction,sabin:REC-0120,"Barton County (solar): no enactment date, so its time in force is unknown"
 20009,KS,Barton,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0120,"Barton County (solar): severity 4 in force, not yet read against its source"
 20011,KS,Bourbon,PAUSE_DRAFTING_UNKNOWN,status,queue:q_46b983bd2f-2,Bourbon County (solar;wind): the record does not say whether rules are being drafted
+20013,KS,Brown,PAUSE_DRAFTING_UNKNOWN,status,mn:ks-brown-county-2026,Brown County (battery_storage;solar): the record does not say whether rules are being drafted
 20015,KS,Butler,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 30.5, national rank 139 of 3144) with no severe instrument in force; a reader will ask what puts it there"
-20037,KS,Crawford,PAUSE_EXTENSIONS_UNKNOWN,status,queue:q_c0783bb26d,"Crawford County (solar;wind): marked extended, with no extension date on record"
 20041,KS,Dickinson,PAUSE_DRAFTING_UNKNOWN,status,mn:ks-dickinson-county-2026,Dickinson County (battery_storage;solar;wind): the record does not say whether rules are being drafted
 20041,KS,Dickinson,UNVERIFIED_IN_HEADLINE,restriction,mn:ks-dickinson-county-2026,"Dickinson County (battery_storage;solar;wind): severity 4 in force, not yet read against its source"
 20059,KS,Franklin,PAUSE_DRAFTING_UNKNOWN,status,sabin:REC-0124,Franklin County (wind): the record does not say whether rules are being drafted
@@ -375,6 +375,7 @@ county_fips,state,county,check,route,instrument_id,detail
 25011,MA,Franklin,PAUSE_NO_START_DATE,restriction,sabin:REC-0189,"Town of Shutesbury (battery_storage;solar): no enactment date, so its time in force is unknown"
 25011,MA,Franklin,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0189,"Town of Shutesbury (battery_storage;solar): severity 4 in force, not yet read against its source"
 25011,MA,Franklin,PAUSE_NO_START_DATE,restriction,nrel:wind:2501114885,"Colrain Town (wind): no enactment date, so its time in force is unknown"
+25011,MA,Franklin,PAUSE_NO_END_DATE,status,nrel:wind:2501129650,Heath Town (wind): in force with no end date on record
 25011,MA,Franklin,PAUSE_DRAFTING_UNKNOWN,status,nrel:wind:2501129650,Heath Town (wind): the record does not say whether rules are being drafted
 25011,MA,Franklin,UNVERIFIED_IN_HEADLINE,restriction,nrel:wind:2501129650,"Heath Town (wind): severity 4 in force, not yet read against its source"
 25013,MA,Hampden,PAUSE_NO_START_DATE,restriction,sabin:S26R-5963,"Chicopee (wind): no enactment date, so its time in force is unknown"
@@ -532,6 +533,7 @@ county_fips,state,county,check,route,instrument_id,detail
 31047,NE,Dawson,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0246,"Dawson County (wind): severity 3 in force, not yet read against its source"
 31059,NE,Fillmore,PAST_END_DATE,status,mn:ne-fillmore-county-2026,"Fillmore County (solar): runs to 2026-12-23 (text); nothing on record says whether it was extended, replaced or lapsed"
 31059,NE,Fillmore,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 25.5, national rank 257 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+31065,NE,Furnas,PAUSE_NO_END_DATE,status,mn:ne-furnas-county-2025,Furnas County (solar;wind): in force with no end date on record
 31065,NE,Furnas,PAUSE_DRAFTING_UNKNOWN,status,mn:ne-furnas-county-2025,Furnas County (solar;wind): the record does not say whether rules are being drafted
 31067,NE,Gage,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 28.03, national rank 205 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 31077,NE,Greeley,PAUSE_DRAFTING_UNKNOWN,status,sabin:REC-0249,Greeley County (solar;wind): the record does not say whether rules are being drafted
@@ -633,14 +635,11 @@ county_fips,state,county,check,route,instrument_id,detail
 36027,NY,Dutchess,PAUSE_NO_END_DATE,status,mn:ny-stanford-2024,Stanford (battery_storage;wind): in force with no end date on record
 36027,NY,Dutchess,PAUSE_EXTENSIONS_UNKNOWN,status,mn:ny-stanford-2024,"Stanford (battery_storage;wind): marked extended, with no extension date on record"
 36027,NY,Dutchess,PAUSE_DRAFTING_UNKNOWN,status,mn:ny-stanford-2024,Stanford (battery_storage;wind): the record does not say whether rules are being drafted
-36029,NY,Erie,PAUSE_NO_END_DATE,status,mn:ny-boston-erie-county-2024,Boston (Erie County) (battery_storage): in force with no end date on record
 36029,NY,Erie,UNVERIFIED_IN_HEADLINE,restriction,mn:ny-boston-erie-county-2024,"Boston (Erie County) (battery_storage): severity 4 in force, not yet read against its source"
 36029,NY,Erie,PAUSE_NO_END_DATE,status,mn:ny-concord-2024,Concord (battery_storage): in force with no end date on record
 36029,NY,Erie,PAUSE_DRAFTING_UNKNOWN,status,mn:ny-concord-2024,Concord (battery_storage): the record does not say whether rules are being drafted
 36029,NY,Erie,PAUSE_NO_END_DATE,status,mn:ny-concord-2024-2,Concord (solar): in force with no end date on record
 36029,NY,Erie,PAUSE_DRAFTING_UNKNOWN,status,mn:ny-concord-2024-2,Concord (solar): the record does not say whether rules are being drafted
-36029,NY,Erie,PAST_END_DATE,status,mn:ny-eden-2025,"Eden (battery_storage): runs to 2026-09-30 (text); nothing on record says whether it was extended, replaced or lapsed"
-36029,NY,Erie,PAUSE_EXTENSIONS_UNKNOWN,status,mn:ny-eden-2025,"Eden (battery_storage): marked extended, with no extension date on record"
 36029,NY,Erie,PAUSE_NO_START_DATE,restriction,nrel:wind:3602975000,"Tonawanda Town (wind): no enactment date, so its time in force is unknown"
 36029,NY,Erie,UNVERIFIED_IN_HEADLINE,restriction,nrel:wind:3602975000,"Tonawanda Town (wind): severity 4 in force, not yet read against its source"
 36031,NY,Essex,PAUSE_NO_END_DATE,status,mn:ny-essex-county-undated,Essex County (battery_storage): in force with no end date on record
@@ -953,7 +952,7 @@ county_fips,state,county,check,route,instrument_id,detail
 42071,PA,Lancaster,UNVERIFIED_IN_HEADLINE,restriction,nrel:wind:4207121344,"East Lampeter Township (wind): severity 4 in force, not yet read against its source"
 42073,PA,Lawrence,PAUSE_NO_START_DATE,restriction,sabin:REC-0378,"North Beaver Township (solar): no enactment date, so its time in force is unknown"
 42073,PA,Lawrence,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0378,"North Beaver Township (solar): severity 4 in force, not yet read against its source"
-42075,PA,Lebanon,TIER_WITHOUT_INSTRUMENT,issue,,"tier closed (score 40.0, national rank 48 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+42075,PA,Lebanon,TIER_WITHOUT_INSTRUMENT,issue,,"tier closed (score 40.0, national rank 47 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 42077,PA,Lehigh,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5547,"Bethlehem (wind): severity 3 in force, not yet read against its source"
 42077,PA,Lehigh,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5546,"Macungie (wind): severity 3 in force, not yet read against its source"
 42077,PA,Lehigh,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5545,"Upper Saucon (wind): severity 3 in force, not yet read against its source"
