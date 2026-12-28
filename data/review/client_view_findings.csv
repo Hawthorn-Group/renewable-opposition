@@ -263,6 +263,7 @@ county_fips,state,county,check,route,instrument_id,detail
 20009,KS,Barton,PAUSE_NO_START_DATE,restriction,sabin:REC-0120,"Barton County (solar): no enactment date, so its time in force is unknown"
 20009,KS,Barton,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0120,"Barton County (solar): severity 4 in force, not yet read against its source"
 20011,KS,Bourbon,PAUSE_DRAFTING_UNKNOWN,status,queue:q_46b983bd2f-2,Bourbon County (solar;wind): the record does not say whether rules are being drafted
+20013,KS,Brown,PAUSE_DRAFTING_UNKNOWN,status,mn:ks-brown-county-2026,Brown County (battery_storage;solar): the record does not say whether rules are being drafted
 20015,KS,Butler,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 30.5, national rank 139 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 20037,KS,Crawford,PAUSE_EXTENSIONS_UNKNOWN,status,queue:q_c0783bb26d,"Crawford County (solar;wind): marked extended, with no extension date on record"
 20041,KS,Dickinson,PAUSE_DRAFTING_UNKNOWN,status,mn:ks-dickinson-county-2026,Dickinson County (battery_storage;solar;wind): the record does not say whether rules are being drafted
@@ -675,7 +676,7 @@ county_fips,state,county,check,route,instrument_id,detail
 36041,NY,Hamilton,UNVERIFIED_IN_HEADLINE,restriction,mn:ny-arietta-2026,"Arietta (battery_storage): severity 4 in force, not yet read against its source"
 36041,NY,Hamilton,PAUSE_DRAFTING_UNKNOWN,status,mn:ny-benson-2026,Benson (battery_storage): the record does not say whether rules are being drafted
 36043,NY,Herkimer,PAUSE_NO_START_DATE,restriction,nrel:wind:3604370794,"Stark Town (wind): no enactment date, so its time in force is unknown"
-36045,NY,Jefferson,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 39.12, national rank 58 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+36045,NY,Jefferson,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 39.12, national rank 59 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 36049,NY,Lewis,UNVERIFIED_IN_HEADLINE,restriction,mn:ny-denmark-lewis-county-2026,"Denmark (Lewis County) (battery_storage;solar): severity 4 in force, not yet read against its source"
 36049,NY,Lewis,PAUSE_DRAFTING_UNKNOWN,status,mn:ny-greig-lewis-county-2026,Greig (Lewis County) (battery_storage;solar;wind): the record does not say whether rules are being drafted
 36049,NY,Lewis,UNVERIFIED_IN_HEADLINE,restriction,mn:ny-greig-lewis-county-2026,"Greig (Lewis County) (battery_storage;solar;wind): severity 4 in force, not yet read against its source"

@@ -38,7 +38,9 @@ Usage:
 from __future__ import annotations
 
 import json
+import re
 import sys
+from collections import Counter
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -58,6 +60,8 @@ ROUTES = {"PAST_END_DATE": "status", "PAUSE_NO_END_DATE": "status", "PAUSE_EXTEN
 PAUSES = ("moratorium", "ban", "ban_or_moratorium")
 LIVE = ("in_force", "unknown")
 REVISIT_DAYS = 30
+# Four letters or digits before the stop, so "adopted Dec. 22" is not an end.
+_SENTENCE_END = re.compile(r"(?<=[a-z0-9)]{4})[.;]\s")
 
 
 def _s(v) -> str:
@@ -133,29 +137,94 @@ def findings(fips: str, rows: list[dict], score: dict | None, today: date) -> li
     return out
 
 
-def profile(fips: str, rows: list[dict], score: dict | None, state_rows: list[dict]) -> str:
+def shorten(text: str, n: int) -> str:
+    """At most about n characters, cut at the end of a sentence where there is
+    one in the second half, otherwise at a word with "..." to show the cut."""
+    if len(text) <= n:
+        return text
+    head = text[:n + 1]
+    stop = max((m.start() + 1 for m in _SENTENCE_END.finditer(head)), default=0)
+    if stop >= n // 2:
+        return head[:stop].rstrip(";")
+    return head[:head.rfind(" ")].rstrip(" ,;:") + " ..."
+
+
+def adopted(i: dict) -> str:
+    """The enactment date; the source's own date text when no checked date is
+    on record; "?" only when the record holds neither."""
+    iso, text = _s(i.get("date_enacted_iso")), _s(i.get("date_text"))
+    if _s(i.get("currency")) == "pending":
+        return f"dated {iso or text or '?'}, not adopted"
+    if iso or not text:
+        return f"adopted {iso or '?'}"
+    return f"adopted {text} (year only)" if re.fullmatch(r"\d{4}", text) else f"adopted, reported date {text}"
+
+
+def terms(i: dict) -> str:
+    """The terms of a moratorium or ban. Only a pause in force or ended has an
+    end, extensions, months in force and drafting to show."""
+    term = _s(i.get("term"))
+    if not term or _s(i.get("currency")) == "pending":
+        return ""
+    if term == "permanent":
+        return "permanent, no end date"
+    if term == "unclear":
+        return "the source does not say ban or pause"
+    n, checked = _s(i.get("extensions")), _s(i.get("status_checked_on"))
+    # 0 is what the text gives when it names no extension. Until someone has
+    # read the status, that is "not known", never "none".
+    ext = n if n not in ("", "0") or (n == "0" and checked) else "?"
+    end = _s(i.get("ends_on")) or ("none set (source says indefinite)" if re.search(
+        r"\bindefinite", _s(i.get("description")), re.I) else "?")
+    return (f"{term}, ends {end}, extensions {ext}, "
+            f"{_s(i.get('months_in_force')) or '?'} months in force, drafting {_s(i.get('drafting')) or '?'}")
+
+
+def _credit(v) -> str:
+    try:
+        return f"-{float(_s(v)):g}" if float(_s(v)) else "0"
+    except ValueError:
+        return "?"
+
+
+def _tied(n) -> str:
+    return f" (tied with {n} other{'s' if n > 1 else ''})" if n else ""
+
+
+def with_ties(scores: dict[str, dict]) -> dict[str, dict]:
+    """Each scored county with the number of others that share its rank."""
+    us = Counter(_s(r.get("us_rank")) for r in scores.values())
+    st = Counter((_s(r.get("state")), _s(r.get("state_rank"))) for r in scores.values())
+    return {f: {**r, "us_ties": us[_s(r.get("us_rank"))] - 1 if _s(r.get("us_rank")) else 0,
+                "state_ties": st[_s(r.get("state")), _s(r.get("state_rank"))] - 1 if _s(r.get("state_rank")) else 0}
+            for f, r in scores.items()}
+
+
+def profile(fips: str, rows: list[dict], score: dict | None, state_rows: list[dict],
+            projects: list[dict] = ()) -> str:
     """The county as the pilot shows it, in plain text, for the reviewer."""
     s = score or {}
     lines = [f"County {fips}: {_s(s.get('county'))}, {_s(s.get('state'))}",
              f"Renewables Record Score {s.get('combined', '?')} ({s.get('tier', 'no record')}); "
-             f"state rank {s.get('state_rank', '?')} of {s.get('state_n', '?')}, national rank "
-             f"{s.get('us_rank', '?')} of {s.get('us_n', '?')}; Renewable Headwind Score {s.get('profile_score', '?')}",
+             f"state rank {s.get('state_rank', '?')} of {s.get('state_n', '?')}{_tied(s.get('state_ties'))}, national "
+             f"rank {s.get('us_rank', '?')} of {s.get('us_n', '?')}{_tied(s.get('us_ties'))}; "
+             f"Renewable Headwind Score {s.get('profile_score', '?')}",
              f"Parts: instruments {s.get('instrument_points')}, zoning {s.get('zoning_points')}, blocked "
-             f"{s.get('blocked_points')}, organizing {s.get('organizing_points')}, approvals -{s.get('approval_credit')}",
+             f"{s.get('blocked_points')}, organizing {s.get('organizing_points')}, "
+             f"approvals {_credit(s.get('approval_credit'))}",
              "", "Local rules:"]
     for i in sorted(instruments(rows), key=lambda r: (-_sev(r), _s(r.get("jurisdiction")))):
-        lines.append(
-            f"- {_s(i.get('jurisdiction'))} | {i['technology']} | {_s(i.get('restriction_type'))} severity {_sev(i)} | "
-            f"{_s(i.get('currency'))} | {_s(i.get('verification'))} | "
-            + (f"dated {_s(i.get('date_enacted_iso')) or '?'}, not adopted" if _s(i.get("currency")) == "pending"
-               else f"adopted {_s(i.get('date_enacted_iso')) or '?'}")
-            + (f" | {_s(i.get('term'))}, ends {_s(i.get('ends_on')) or '?'}, extensions {_s(i.get('extensions'))}, "
-               f"{_s(i.get('months_in_force')) or '?'} months in force, drafting {_s(i.get('drafting')) or '?'}"
-               if _s(i.get("term")) else "")
-            + f" | {_s(i.get('description'))[:220]} | {_s(i.get('source_url'))}")
+        as_of = _s(i.get("status_as_of"))
+        lines.append(" | ".join(x for x in (
+            f"- {_s(i.get('jurisdiction'))}", i["technology"], f"{_s(i.get('restriction_type'))} severity {_sev(i)}",
+            _s(i.get("currency")) + (f" (status as of {as_of})" if as_of else ""), _s(i.get("verification")),
+            adopted(i), terms(i), shorten(_s(i.get("description")), 220), _s(i.get("source_url"))) if x))
+    lines += ["", "Contested projects:"]
+    lines += [f"- {_s(p.get('project_name'))} | {_s(p.get('technology'))} | {_s(p.get('outcome'))}"
+              for p in projects] or ["- none on record"]
     st = _s(s.get("state"))
     lines += ["", f"State siting law ({st}):"]
-    lines += [f"- {_s(r.get('policy_type'))} | {_s(r.get('technology'))} | {_s(r.get('summary'))[:200]}"
+    lines += [f"- {_s(r.get('policy_type'))} | {_s(r.get('technology'))} | {shorten(_s(r.get('summary')), 400)}"
               for r in state_rows if _s(r.get("state")) == st] or ["- none on record"]
     return "\n".join(lines)
 
@@ -186,7 +255,9 @@ def main(argv: list[str]) -> int:
         return 0
     if "--county" in argv:
         f = argv[argv.index("--county") + 1]
-        print(profile(f, rows.get(f, []), scores.get(f), read_csv(PROCESSED_DIR / "state_policies.csv")))
+        projects = by_county(read_csv(PROCESSED_DIR / "contested_projects.csv")).get(f, [])
+        print(profile(f, rows.get(f, []), with_ties(scores).get(f), read_csv(PROCESSED_DIR / "state_policies.csv"),
+                      projects))
         print("\nFindings:")
         print(json.dumps(findings(f, rows.get(f, []), scores.get(f), today), indent=1))
         print("\nReader questions: " + str(QUESTIONS.relative_to(ROOT)))
