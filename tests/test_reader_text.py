@@ -22,3 +22,26 @@ def test_a_confirmed_nrel_row_says_when_it_was_checked():
     unread = {"description": "x", "notes": note, "primary_source_verdict": None}
     bso.reader_text(unread)
     assert unread["notes"] == note
+
+
+def test_a_moratorium_nation_description_opens_with_the_law_and_drops_no_word():
+    text = ("Fires elsewhere; concerns of residents. Active as of 2026-09-23. Extended on December 3, 2025. "
+            "Legal basis: Local Law No. 2-2024, a six-month moratorium.")
+    assert bso.rule_first(text) == (
+        "Local Law No. 2-2024, a six-month moratorium. Active as of 2026-09-23. Extended on December 3, 2025. "
+        "Background: Fires elsewhere; concerns of residents.")
+    # An opening that states the rule is not background.
+    assert bso.rule_first("Town-wide pause on battery storage. Active as of 2026-09-23. Legal basis: Local Law 1.") \
+        == "Local Law 1. Town-wide pause on battery storage. Active as of 2026-09-23."
+    assert bso.rule_first("Reported active; no source was located.") == "Reported active; no source was located."
+
+
+def test_a_later_status_reading_comes_before_the_trackers_account():
+    row = {"instrument_id": "mn:x", "description": "Fires. Reported active, expiring 2026-09-30. Legal basis: Law 1.",
+           "status": "extended", "current_end_date_iso": "2027-06-15", "status_checked_on": "2026-12-28"}
+    bso.reader_text(row)
+    assert row["description"] == ("Law 1. Extended, to 2027-06-15 (status read on 2026-12-28). Earlier report: Reported "
+                                  "active, expiring 2026-09-30. Background: Fires.")
+    other = {"instrument_id": "sabin:x", "description": "Fires. Active. Legal basis: Law 1."}
+    bso.reader_text(other)
+    assert other["description"] == "Fires. Active. Legal basis: Law 1."

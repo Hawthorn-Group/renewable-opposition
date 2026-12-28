@@ -174,7 +174,9 @@ def terms(i: dict) -> str:
     # 0 is what the text gives when it names no extension. Until someone has
     # read the status, that is "not known", never "none".
     ext = n if n not in ("", "0") or (n == "0" and checked) else "?"
-    return (f"{term}, ends {_s(i.get('ends_on')) or '?'}, extensions {ext}, "
+    end = _s(i.get("ends_on")) or ("none set (source says indefinite)" if re.search(
+        r"\bindefinite", _s(i.get("description")), re.I) else "?")
+    return (f"{term}, ends {end}, extensions {ext}, "
             f"{_s(i.get('months_in_force')) or '?'} months in force, drafting {_s(i.get('drafting')) or '?'}")
 
 
