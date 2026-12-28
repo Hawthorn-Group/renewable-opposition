@@ -1,70 +1,70 @@
 {
   "restrictions": {
-    "rows": 3262,
-    "instruments": 3116,
+    "rows": 3261,
+    "instruments": 3115,
     "by_scope": {
       "renewables_only": {
         "instruments": 3042,
-        "severe_instruments": 1077,
+        "severe_instruments": 1076,
         "states": 51,
         "by_status": {
-          "active": 834,
-          "extended": 48,
+          "active": 831,
+          "extended": 51,
           "pending": 7,
           "unknown": 2153
         },
         "by_technology": {
-          "battery_storage": 110,
-          "solar": 1516,
-          "wind": 1524
+          "battery_storage": 108,
+          "solar": 1519,
+          "wind": 1525
         },
         "by_evidence_level": {
-          "compiled_flagged": 1992,
-          "compiled_record": 47,
-          "primary_source": 419,
+          "compiled_flagged": 1985,
+          "compiled_record": 20,
+          "primary_source": 453,
           "report_citation": 584
         },
         "by_verification": {
-          "unverified": 2623,
-          "verified": 419
+          "unverified": 2589,
+          "verified": 453
         },
         "by_currency": {
-          "in_force": 839,
-          "lapsed_unconfirmed": 43,
+          "in_force": 841,
+          "lapsed_unconfirmed": 41,
           "pending": 7,
           "unknown": 2153
         },
-        "severe_where_state_limits_local": 731
+        "severe_where_state_limits_local": 730
       },
       "multi_sector_data_centers": {
-        "instruments": 74,
-        "severe_instruments": 66,
+        "instruments": 73,
+        "severe_instruments": 65,
         "states": 26,
         "by_status": {
-          "active": 57,
+          "active": 56,
           "extended": 9,
           "pending": 8
         },
         "by_technology": {
-          "battery_storage": 65,
-          "solar": 29,
-          "wind": 18
+          "battery_storage": 64,
+          "solar": 28,
+          "wind": 17
         },
         "by_evidence_level": {
-          "compiled_flagged": 9,
-          "compiled_record": 53,
-          "primary_source": 12
+          "compiled_flagged": 8,
+          "compiled_record": 52,
+          "primary_source": 13
         },
         "by_verification": {
-          "unverified": 62,
-          "verified": 12
+          "unverified": 60,
+          "verified": 13
         },
         "by_currency": {
-          "in_force": 59,
+          "in_force": 58,
           "lapsed_unconfirmed": 7,
           "pending": 8
         },
-        "severe_where_state_limits_local": 28
+        "severe_where_state_limits_local": 27
       }
     },
     "by_source": {
@@ -93,25 +93,25 @@
         }
       },
       "Moratorium Nation": {
-        "instruments": 169,
-        "severe_instruments": 158,
+        "instruments": 153,
+        "severe_instruments": 142,
         "by_verification": {
-          "unverified": 120,
-          "verified": 49
+          "unverified": 84,
+          "verified": 69
         }
       },
       "review queue": {
-        "instruments": 118,
-        "severe_instruments": 41,
+        "instruments": 133,
+        "severe_instruments": 55,
         "by_verification": {
           "unverified": 4,
-          "verified": 114
+          "verified": 129
         }
       }
     },
     "by_verification": {
-      "unverified": 2685,
-      "verified": 431
+      "unverified": 2649,
+      "verified": 466
     }
   },
   "contested_projects": {
@@ -223,7 +223,7 @@
       "grid_cost": 2
     },
     "with_no_concern_named": 248,
-    "in_county_with_severe_restriction": 181
+    "in_county_with_severe_restriction": 180
   },
   "cases": {
     "rows": 40,
