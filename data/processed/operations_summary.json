@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "note": "Every number counts rows another module wrote; check it against the file named in the key.",
  "headline": {
   "restriction_instruments": 3042,
@@ -209,7 +209,7 @@
   "case_candidates_promoted": 40
  },
  "history": {
-  "snapshot_rows": 316,
+  "snapshot_rows": 317,
   "snapshot_files": 5,
   "headline_history_rows": 37,
   "headline_first_change": "2026-09-29",

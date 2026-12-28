@@ -297,94 +297,11 @@
      "text": "The Kentucky Court of Appeals held on May 29, 2026 that only planning and zoning commissions can adopt local rules prevailing over siting board certificates, and a Kentucky Supreme Court review request was pending on July 10, 2026. Nicholas County has not adopted county-wide planning and zoning, according to South Fork Solar's siting board application and a county attorney letter."
     }
    }
-  },
-  {
-   "as_of": "2026-12-10",
-   "facts_digest": "b97cb5ebb303a282b8b0f0076742ba7b8b5a37763678d8af3f89e00861322f84",
-   "fips": "36029",
-   "format": "county_brief",
-   "format_version": 1,
-   "headline": [
-    {
-     "facts": [
-      "nrel:wind:3602975000"
-     ],
-     "text": "Tonawanda Town's wind siting ordinance (Unverified lead), as compiled by NREL, bans wind projects, and the record lists it as in force in that town."
-    },
-    {
-     "facts": [
-      "mn:ny-concord-2024",
-      "mn:ny-concord-2024-2",
-      "mn:ny-boston-erie-county-2024"
-     ],
-     "text": "The Concord Town Board extended its battery energy storage moratorium and a separate solar moratorium on June 11, 2026, each for six months, and both are in force in Concord. The Town of Boston's battery storage moratorium (Unverified lead) is in force there. Its Town Board extended it for six months by unanimous vote on December 3, 2025."
-    },
-    {
-     "facts": [
-      "NY-siting_authority-1",
-      "NY-local_preemption-1"
-     ],
-     "text": "New York's Office of Renewable Energy Siting and Electric Transmission (ORES) permits solar and wind facilities of 25 MW or more, while smaller facilities stay under municipal land use control. For facilities under its review, ORES may decline to apply a local law it finds unreasonably burdensome."
-    },
-    {
-     "facts": [
-      "mn:ny-eden-2025"
-     ],
-     "text": "The Town of Eden's battery energy storage moratorium has a record end date of September 30, 2026. That date has passed, and no later extension is on record."
-    }
-   ],
-   "made_by": {
-    "commit": "21198ed",
-    "config_version": "2026-11-24",
-    "drafted_on": "2026-12-12",
-    "drafter": "agent:brief-drafter-1 (Claude Code, 2026-12-12)",
-    "reviewed_on": "2026-12-12",
-    "reviewer": "agent:blind-reviewer-29 (Claude Code, 2026-12-12)"
-   },
-   "product": "renewables",
-   "sections": {
-    "renewables": {
-     "facts": [
-      "mn:ny-boston-erie-county-2024",
-      "mn:ny-concord-2024",
-      "mn:ny-concord-2024-2",
-      "mn:ny-eden-2025",
-      "nrel:solar:3602901099",
-      "nrel:solar:3602902000",
-      "nrel:solar:3602903199",
-      "nrel:solar:3602907454",
-      "nrel:solar:3602917200",
-      "nrel:solar:3602923415",
-      "nrel:solar:3602924130",
-      "nrel:solar:3602924801",
-      "nrel:solar:3602929828",
-      "nrel:solar:3602935122",
-      "nrel:solar:3602941146",
-      "nrel:solar:3602951803",
-      "nrel:solar:3602955277",
-      "nrel:solar:3602965277",
-      "nrel:wind:3602903199",
-      "nrel:wind:3602907894",
-      "nrel:wind:3602911000",
-      "nrel:wind:3602923415",
-      "nrel:wind:3602935122",
-      "nrel:wind:3602945601",
-      "nrel:wind:3602951803",
-      "nrel:wind:3602975000"
-     ],
-     "text": "Battery storage moratoria are on record in Boston (Unverified lead), Concord and Eden, plus a solar moratorium in Concord; Eden's September 30, 2026 end date has passed, and no later extension is on record. NREL compiled siting ordinances (Unverified lead) for towns and the City of Buffalo, including a Tonawanda wind ban, each applying only in its town or city."
-    },
-    "state_rules": {
-     "facts": [
-      "NY-siting_authority-1",
-      "NY-state_setback_standard-1",
-      "NY-local_preemption-1",
-      "NY-other-1"
-     ],
-     "text": "New York's Office of Renewable Energy Siting and Electric Transmission (ORES) permits solar and wind facilities of 25 MW or more, sets uniform setbacks such as 250 feet from non-participating homes for solar, and may decline to apply a local law it finds unreasonably burdensome. New York Power Authority renewable projects may not use agricultural land, with stated exceptions."
-    }
-   }
   }
  ],
- "held": {}
+ "held": {
+  "36029": [
+   "stale: the fact sheet changed after the brief was drafted"
+  ]
+ }
 }

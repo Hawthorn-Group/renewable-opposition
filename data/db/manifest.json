@@ -17,7 +17,7 @@
 ["parquet/opposition_group.parquet","opposition_group","table",812,163092],
 ["parquet/project_group.parquet","project_group","table",30,750],
 ["parquet/record_county.parquet","record_county","table",27454,139395],
-["parquet/restriction.parquet","restriction","table",3262,344217],
+["parquet/restriction.parquet","restriction","table",3262,344305],
 ["parquet/restriction_instrument.parquet","restriction_instrument","table",3116,94890],
 ["parquet/siting_standard.parquet","siting_standard","table",23778,571876],
 ["parquet/source_document.parquet","source_document","table",168,21889],
