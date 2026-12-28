@@ -48,3 +48,7 @@ The first stage ran on 2026-12-27. The auditors for the last 19 counties ran out
 Before the comparison was run, one confirmed rule (St. Croix County, Wisconsin) was marked `unknown` and left out, because its source takes effect on 2026-09-01 and does not show what applied on 2026-06-30.
 
 One auditor read a Maury County, Tennessee, file with a second tool after the first got a bot check. The instructions now forbid this. The agent's rule on `robots.txt` was also added after the first stage, so its auditors did not check that file.
+
+The rules for Franklin County, Iowa, were read by sending a browser's name to a site that refuses automated readers. That is not allowed either. The first-stage result still counts those rules, but none of them was added to the record.
+
+What became of the missed rules is in `docs/county_checks/2026-12-28_detection_audit_rules.md`. Adding them does not change the result, which compares the audit with the record as it stood on 2026-12-27.
