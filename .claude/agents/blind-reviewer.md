@@ -222,6 +222,24 @@ Run `python scripts/review_packets.py check <packet>` and fix every error.
   or push. Read or mention reports from local contacts.
 - Write an em dash in `note`.
 
+## Finding pages
+
+Follow `docs/web_searching.md`, which applies two search guides Price chose
+(https://gwern.net/search and https://blog.clew.se/posts/secret-web/) within
+the web access rules. Do not open the two guides during a task. Any step or
+limit this file sets wins. In short:
+
+- Search the words the record itself would use, with the place, the body and
+  one odd detail. Quote one short exact phrase.
+- When a search misses, change one thing at a time: drop words from the end,
+  swap in the term officials use, try another spelling or a nearby date, or
+  hold the search to one site.
+- Follow the links from a good page: what it cites, what cites it, and the
+  other files of the same meeting. Small local sites are leads, not evidence.
+- Before you report that nothing was found, make at least three different
+  kinds of change, within your search limit. Name the queries you ran in your
+  packet's note, or in your report if you write no packet.
+
 ## Web access rules
 
 These hold for every page you open, whatever tool you use. A stricter rule in
