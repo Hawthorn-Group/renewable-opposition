@@ -14,7 +14,7 @@ The detection audit (`docs/detection_audit_report.md`) confirmed 82 local rules 
 
 The pass wrote 49 rows, because three extensions of moratoria needed their own.
 
-Two published records were also corrected. The Union County, South Dakota, wind setback came from a compiled database. The ordinance applies that setback only to non-commercial turbines and bars commercial ones, so the setback is held back and the ban takes its place. The Red Willow County, Nebraska, solar record showed a 2023 moratorium as in force. It ended on 2023-12-12, when the county board approved solar farm rules.
+Two published records were also corrected. The Union County, South Dakota, wind setback came from a compiled database. The ordinance applies that setback only to non-commercial turbines and bars commercial ones, so the setback is held back and the ban takes its place. The Red Willow County, Nebraska, solar record showed a 2023 moratorium as in force. It ended on 2023-12-12, when the county board approved solar farm rules. A second reader opened both sources and agreed.
 
 ## Rows written
 
