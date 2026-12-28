@@ -140,3 +140,29 @@ def test_a_pending_rule_has_no_months_in_force():
 def test_drafting_that_is_not_stated_is_not_active():
     assert mt.drafting("Whether the county is drafting new solar rules is not stated in the minutes.") == ("", "")
     assert mt.drafting("The county is drafting new solar rules.")[0] == "active"
+
+
+def _read(note, **row):
+    return mt.derive({"restriction_type": "moratorium", "status": "extended", "date_enacted_iso": "2024-05-17",
+                      "description": "A moratorium.", "status_note": note, **row}, date(2026, 12, 27))
+
+
+def test_a_status_readings_list_settles_the_extensions():
+    r = _read("First adopted: 2024-05-17. Extensions: 2024-12-10, Resolution 2024-042, 12 months; 2025-12-12, "
+              "Resolution 2025-034, one year, through 2026-12-31. Runs to: 2026-12-31, as the counselor stated. The "
+              "extension was discussed on 2026-06-16.")
+    assert (r["extensions"], r["last_extended_on"], r["ends_on"]) == ("2", "2025-12-12", "2026-12-31")
+    none = _read("Extensions or renewals: none found in the minutes. The extension was tabled 2025-07-22.",
+                 status="active")
+    assert (none["extensions"], none["last_extended_on"]) == ("0", "")
+
+
+def test_the_span_of_minutes_read_is_not_an_end_date():
+    r = _read("I read the minutes from 2025-09-09 through 2026-12-08. Runs to: not stated.", status="active")
+    assert (r["ends_on"], r["ends_on_basis"]) == ("", "")
+
+
+def test_an_inferred_extension_is_not_counted():
+    r = mt.derive({"restriction_type": "moratorium", "status": "active", "description":
+                   "A hearing on 2026-03-12 suggests the moratorium has been repeatedly extended."}, T)
+    assert (r["extensions"], r["last_extended_on"]) == ("0", "")

@@ -39,10 +39,14 @@ def test_an_agreed_date_lands_on_every_undated_row_and_the_label_reads_it(tmp_pa
 
 
 def test_a_published_date_is_kept_and_a_contradicting_one_is_an_error(tmp_path):
-    dated = row(date_enacted_iso="2019-05")
+    dated = row(date_enacted_iso="2019-05-02")
     f = _write(tmp_path / "d.csv", [f"nrel:wind:13035,2019-05-02,{URL},2026-11-30,a + b,opened,"])
     assert resolutions.apply_date_resolutions([dated], f) == []
-    assert dated["date_enacted_iso"] == "2019-05" and "date_evidence_url" not in dated
+    assert dated["date_enacted_iso"] == "2019-05-02" and "date_evidence_url" not in dated
+    # A month the reading agrees with is refined to the day.
+    month = row(date_enacted_iso="2019-05")
+    assert resolutions.apply_date_resolutions([month], f) == []
+    assert month["date_enacted_iso"] == "2019-05-02" and month["date_evidence_url"] == URL
     g = _write(tmp_path / "e.csv", [f"nrel:wind:13035,2021,{URL},2026-11-30,a + b,opened,"])
     assert "contradicts" in resolutions.apply_date_resolutions([row(date_enacted_iso="2019-05")], g)[0]
 
