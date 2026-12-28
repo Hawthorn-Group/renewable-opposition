@@ -108,6 +108,8 @@ _DRAFT_DONE = re.compile(
     r"standards)\b[^.;]{0,80}\b(end(ing|ed|s)?|lift(ed|ing)?|replac(ed|ing)|superseding|official(ly)?)\b"
     r"|\b(moratorium|it) (was|were) (lifted|repealed|rescinded|replaced)\b", re.I)
 
+_NOT_STATED = re.compile(r"\bwhether\b[^.;]*\b(is|was) not (stated|known|recorded|clear)\b", re.I)
+
 
 def _s(v) -> str:
     return "" if v is None else str(v).strip()
@@ -279,7 +281,8 @@ def drafting(text: str) -> tuple[str, str]:
         if _DRAFT_DONE.search(s):
             return "adopted", s.strip()[:240]
     for s in sentences:
-        if _DRAFT_ACTIVE.search(s):
+        # "Whether the county is drafting new rules is not stated" reports no drafting.
+        if _DRAFT_ACTIVE.search(s) and not _NOT_STATED.search(s):
             return "active", s.strip()[:240]
     return "", ""
 
