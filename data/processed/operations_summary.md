@@ -4,7 +4,7 @@ Generated 2026-12-28 by `scripts/operations_summary.py`. Every number counts row
 
 ## Published
 
-3042 renewables-only restriction instruments (1076 severe, 453 verified, 41 past their end date with no confirmed extension, 730 severe ones in states whose siting law limits local reach); 599 contested projects (258 confirmed); 39 cases.
+3071 renewables-only restriction instruments (1105 severe, 482 verified, 38 past their end date with no confirmed extension, 759 severe ones in states whose siting law limits local reach); 599 contested projects (258 confirmed); 39 cases.
 
 Decided projects (events older than 90 days): 369, of which 227 blocked; confirmed outcomes only: 256, 149 blocked. Conditional on opposition being tracked; see headline_metrics.md.
 
@@ -17,27 +17,27 @@ Decided projects (events older than 90 days): 369, of which 227 blocked; confirm
 | Worklist | Rows | Notes |
 |---|---:|---|
 | outcome_worklist.csv | 318 | 118 overdue, 8 with decision language in their text, 2 with a located source |
-| restriction_worklist.csv | 2673 | 48 lapsed, 194 sole severe in a county, 45 with a located source |
+| restriction_worklist.csv | 2670 | 45 lapsed, 194 sole severe in a county, 50 with a located source |
 | negative_check_worklist.csv | 38 | 38 no check on record |
-| adjacency_worklist.csv | 258 | neighbours of blocked projects not yet examined |
+| adjacency_worklist.csv | 264 | neighbours of blocked projects not yet examined |
 | fips_misses.csv | 61 | 49 several_counties, 9 not_a_2024_county, 3 not_in_lookup |
 
 ## Review and promotion
 
-Queue: 162 promoted, 53 rejected, 32 confirmed, 5 pending, 16 awaiting_review, 158 lead. Case candidates: 230 (40 promoted, 8 started by a reviewer).
+Queue: 192 promoted, 62 rejected, 32 confirmed, 5 pending, 16 awaiting_review, 119 lead. Case candidates: 230 (40 promoted, 8 started by a reviewer).
 
-Promotion trail: 323 decisions from 2026-10-13 to 2026-12-28 (new or changed decisions only): 203 promoted, 53 rejected, 45 held, 21 awaiting_review, 1 unpublished.
+Promotion trail: 362 decisions from 2026-10-13 to 2026-12-28 (new or changed decisions only): 233 promoted, 62 rejected, 45 held, 21 awaiting_review, 1 unpublished.
 
 | Date | File | Action | What | Reason |
 |---|---|---|---|---|
-| 2026-12-28 | queue.csv | promoted | NY Town of Chautauqua |  |
-| 2026-12-28 | queue.csv | promoted | NY Town of Chautauqua |  |
-| 2026-12-28 | queue.csv | promoted | NY Town of Chautauqua |  |
-| 2026-12-28 | queue.csv | promoted | NY Perth |  |
-| 2026-12-28 | queue.csv | promoted | NY Mina |  |
-| 2026-12-28 | queue.csv | promoted | NY Freedom |  |
-| 2026-12-28 | queue.csv | promoted | NY North Harmony |  |
-| 2026-12-28 | queue.csv | promoted | NY Hurley |  |
+| 2026-12-28 | queue.csv | promoted | NY Harpersfield |  |
+| 2026-12-28 | queue.csv | promoted | NY Busti |  |
+| 2026-12-28 | queue.csv | promoted | NY Busti |  |
+| 2026-12-28 | queue.csv | rejected | NY Town of Busti |  |
+| 2026-12-28 | queue.csv | promoted | NY Clifton Park |  |
+| 2026-12-28 | queue.csv | promoted | NY Town of Binghamton |  |
+| 2026-12-28 | queue.csv | rejected | NY Town of Marcellus |  |
+| 2026-12-28 | queue.csv | rejected | NY Town of Halfmoon |  |
 
 ## What checking found
 
@@ -64,7 +64,7 @@ Per source in `data/raw/manifest.csv`: requests made, new content stored, unchan
 | moratorium_nation_upstream | 10 | 3 | 6 | 1 | 2026-12-22 | 2026-11-17 |  |  |
 | nrel_solar_ordinances_2025 | 1 | 1 | 0 | 0 | 2026-10-09 | 2026-10-09 |  |  |
 | nrel_wind_ordinances_2025 | 1 | 1 | 0 | 0 | 2026-10-09 | 2026-10-09 |  |  |
-| ny_dos_local_laws | 7 | 7 | 0 | 0 | 2026-12-22 | 2026-12-22 | 165 | 7 awaiting_review, 148 lead, 5 promoted, 5 rejected |
+| ny_dos_local_laws | 7 | 7 | 0 | 0 | 2026-12-22 | 2026-12-22 | 165 | 7 awaiting_review, 109 lead, 35 promoted, 14 rejected |
 | ny_ores_permit_applications | 10 | 9 | 1 | 0 | 2026-12-22 | 2026-12-22 | 9 | 1 lead, 8 rejected |
 | sabin_2026_09_landing_html | 1 | 1 | 0 | 0 | 2026-10-09 | 2026-10-09 |  |  |
 | sabin_2026_09_projects_csv | 2 | 1 | 1 | 0 | 2026-10-09 | 2026-10-09 |  |  |
@@ -78,4 +78,4 @@ Last error by source: gdelt_renewable_news (2026-12-22: 429 Client Error: Too Ma
 
 ## History and archive
 
-322 snapshot rows over 5 published files; 38 headline changes recorded (2026-09-29 to 2026-12-28). Sources: 183, of which 62 have an Internet Archive snapshot.
+326 snapshot rows over 5 published files; 38 headline changes recorded (2026-09-29 to 2026-12-28). Sources: 213, of which 62 have an Internet Archive snapshot.

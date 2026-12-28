@@ -2,11 +2,11 @@
  "generated": "2026-12-28",
  "note": "Every number counts rows another module wrote; check it against the file named in the key.",
  "headline": {
-  "restriction_instruments": 3042,
-  "severe": 1076,
-  "verified": 453,
-  "lapsed_unconfirmed": 41,
-  "severe_where_state_limits_local": 730,
+  "restriction_instruments": 3071,
+  "severe": 1105,
+  "verified": 482,
+  "lapsed_unconfirmed": 38,
+  "severe_where_state_limits_local": 759,
   "projects": 599,
   "projects_confirmed": 258,
   "decided": {
@@ -82,21 +82,21 @@
    "with_located_url": 2
   },
   "restrictions": {
-   "rows": 2673,
+   "rows": 2670,
    "by_tier": {
     "compiled_flagged": 1993,
     "compiled_record": 72,
     "report_citation": 584,
-    "primary_source": 24
+    "primary_source": 21
    },
-   "lapsed": 48,
+   "lapsed": 45,
    "by_county_impact": {
-    "none": 2212,
+    "none": 2209,
     "sole_severe": 194,
     "sole_record": 267
    },
-   "with_located_url": 45,
-   "flagged": 416
+   "with_located_url": 50,
+   "flagged": 417
   },
   "negative_checks": {
    "rows": 38,
@@ -105,7 +105,7 @@
    }
   },
   "adjacency": {
-   "rows": 258
+   "rows": 264
   },
   "fips_misses": {
    "rows": 61,
@@ -117,16 +117,16 @@
   }
  },
  "promotion_trail": {
-  "decisions": 323,
+  "decisions": 362,
   "by_action": {
-   "promoted": 203,
-   "rejected": 53,
+   "promoted": 233,
+   "rejected": 62,
    "held": 45,
    "awaiting_review": 21,
    "unpublished": 1
   },
   "by_file": {
-   "queue.csv": 275,
+   "queue.csv": 314,
    "cases_candidates.csv": 48
   },
   "first": "2026-10-13",
@@ -136,68 +136,68 @@
     "date": "2026-12-28",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NY Town of Chautauqua",
+    "what": "NY Harpersfield",
     "reason": ""
    },
    {
     "date": "2026-12-28",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NY Town of Chautauqua",
+    "what": "NY Busti",
     "reason": ""
    },
    {
     "date": "2026-12-28",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NY Town of Chautauqua",
+    "what": "NY Busti",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-28",
+    "file": "queue.csv",
+    "action": "rejected",
+    "what": "NY Town of Busti",
     "reason": ""
    },
    {
     "date": "2026-12-28",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NY Perth",
+    "what": "NY Clifton Park",
     "reason": ""
    },
    {
     "date": "2026-12-28",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NY Mina",
+    "what": "NY Town of Binghamton",
     "reason": ""
    },
    {
     "date": "2026-12-28",
     "file": "queue.csv",
-    "action": "promoted",
-    "what": "NY Freedom",
+    "action": "rejected",
+    "what": "NY Town of Marcellus",
     "reason": ""
    },
    {
     "date": "2026-12-28",
     "file": "queue.csv",
-    "action": "promoted",
-    "what": "NY North Harmony",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-28",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "NY Hurley",
+    "action": "rejected",
+    "what": "NY Town of Halfmoon",
     "reason": ""
    }
   ]
  },
  "review": {
   "queue_by_status": {
-   "promoted": 162,
-   "rejected": 53,
+   "promoted": 192,
+   "rejected": 62,
    "confirmed": 32,
    "pending": 5,
    "awaiting_review": 16,
-   "lead": 158
+   "lead": 119
   },
   "queue_by_entity": {
    "restriction": 347,
@@ -209,16 +209,16 @@
   "case_candidates_promoted": 40
  },
  "history": {
-  "snapshot_rows": 322,
+  "snapshot_rows": 326,
   "snapshot_files": 5,
   "headline_history_rows": 38,
   "headline_first_change": "2026-09-29",
   "headline_last_change": "2026-12-28",
   "latest": {
-   "restrictions": "3042",
-   "severe_restrictions": "1076",
-   "verified_restrictions": "453",
-   "multi_sector_restrictions": "73",
+   "restrictions": "3071",
+   "severe_restrictions": "1105",
+   "verified_restrictions": "482",
+   "multi_sector_restrictions": "74",
    "contested_projects": "599",
    "confirmed_outcomes": "258",
    "verified_projects": "295",
@@ -230,9 +230,9 @@
   }
  },
  "source_archive": {
-  "sources": 183,
+  "sources": 213,
   "archived": 62,
-  "archived_share": 0.339
+  "archived_share": 0.291
  },
  "evidence_checks": {
   "restriction_sources": {
@@ -368,9 +368,9 @@
    "leads_queued": 165,
    "queue_by_status": {
     "awaiting_review": 7,
-    "lead": 148,
-    "promoted": 5,
-    "rejected": 5
+    "lead": 109,
+    "promoted": 35,
+    "rejected": 14
    }
   },
   "ny_ores_permit_applications": {

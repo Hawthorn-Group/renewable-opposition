@@ -8,10 +8,10 @@ Written by `scripts/county_record_score.py` from `config/county_record_score.jso
 
 | Tier | Counties | Meaning |
 |---|---:|---|
-| closed | 54 | Closed: a moratorium or ban in force, or rules that act as one, county-wide |
-| severe | 232 | Severe: rules likely to block most projects |
-| restrictive | 306 | Restrictive: material rules, or blocked projects |
-| regulated | 717 | Regulated but open: rules in force, projects approved under them |
+| closed | 56 | Closed: a moratorium or ban in force, or rules that act as one, county-wide |
+| severe | 234 | Severe: rules likely to block most projects |
+| restrictive | 307 | Restrictive: material rules, or blocked projects |
+| regulated | 712 | Regulated but open: rules in force, projects approved under them |
 | open | 559 | Open: nothing restrictive on record |
 | no_record | 1276 | No record and no negative check: scored on the profile prior alone |
 
@@ -21,8 +21,8 @@ Written by `scripts/county_record_score.py` from `config/county_record_score.jso
 |---|---|---|---:|---:|---:|---:|---:|---|---|
 | Nicholas, KY | closed | 43.3 (98.8) | 43.3 | 43.3 | 0.0 | 0 | 0.0 | 0.0317 (1) | queue:q_ef439d5e2f (setback, severity 3, in_force, Nicholas County) |
 | Cherokee, KS | closed | 55.33 (99.9) | 55.33 | 46.33 | 9.0 | 0 | 0.0 | 0.2385 (7) | queue:q_011039b3ee (moratorium, severity 4, in_force, Cherokee County) |
-| Harris, TX | restrictive | 16.5 (86.1) | 16.5 | 15.0 | 0.0 | 5 | 7.5 | 0.2735 (8) | queue:q_bbb012a590-2 (setback, severity 3, in_force, Pasadena) |
-| Linn, IA | restrictive | 16.0 (84.5) | 16.0 | 18.0 | 0.0 | 0 | 9.0 | 0.6705 (10) | queue:q_67a202417a (setback, severity 2, in_force, Linn County) |
+| Harris, TX | restrictive | 16.5 (85.9) | 16.5 | 15.0 | 0.0 | 5 | 7.5 | 0.2735 (8) | queue:q_bbb012a590-2 (setback, severity 3, in_force, Pasadena) |
+| Linn, IA | restrictive | 16.0 (84.3) | 16.0 | 18.0 | 0.0 | 0 | 9.0 | 0.6705 (10) | queue:q_67a202417a (setback, severity 2, in_force, Linn County) |
 
 ## State preemption
 
@@ -51,19 +51,19 @@ Each rule in `state_preemption` caps the severity a local instrument counts at (
 | VT-local_preemption-1 | replaces_local | 1 | all_local | solar: any size, 100 (fallback) MW; wind: any size, 100 (fallback) MW; battery_storage: any size, 100 (fallback) MW | 11 | 180.62 |
 | CA-local_preemption-1 | replaces_local | 1 | all_local | solar: 50 MW, 156.75 MW; wind: 50 MW, 58.85 MW; battery_storage: 200 MWh, 122.3 MW | 29 | 533.87 |
 | WA-local_preemption-1 | discretionary_override | 2 | all_local | solar: any size, 100 (fallback) MW; wind: any size, 100 (fallback) MW; battery_storage: any size, 100 (fallback) MW | 8 | 164.85 |
-| NY-local_preemption-1 | discretionary_override | 2 | all_local | solar: 25 MW, 20.0 MW; wind: 25 MW, 118.6 MW | 46 | 225.75 |
+| NY-local_preemption-1 | discretionary_override | 2 | all_local | solar: 25 MW, 20.0 MW; wind: 25 MW, 118.6 MW | 46 | 154.25 |
 | NM-local_preemption-1 | discretionary_override | 2 | all_local | solar: 300 MW, 193.0 MW; wind: 300 MW, 315.6 MW | 2 | 19.8 |
 | SC-local_preemption-1 | discretionary_override | 2 | all_local | solar: 75 MW, 74.95 MW; wind: 75 MW, 100 (fallback) MW | 3 | 48.6 |
 | OR-local_preemption-1 | replaces_local | 1 | all_local | wind: 300 MW, 100 (fallback) MW | 0 | 0 |
 
-337 counties have record points removed and 71 without a record have their prior lowered by the cap; 247 change tier.
+333 counties have record points removed and 71 without a record have their prior lowered by the cap; 248 change tier.
 
 | Tier with no cap | closed | severe | restrictive | regulated | open | no_record |
 |---|---:|---:|---:|---:|---:|---:|
-| closed | 54 | 10 | 10 | 6 | 1 | 0 |
-| severe | 0 | 222 | 41 | 53 | 3 | 0 |
+| closed | 56 | 10 | 10 | 6 | 1 | 0 |
+| severe | 0 | 224 | 42 | 53 | 3 | 0 |
 | restrictive | 0 | 0 | 255 | 60 | 19 | 0 |
-| regulated | 0 | 0 | 0 | 598 | 44 | 0 |
+| regulated | 0 | 0 | 0 | 593 | 44 | 0 |
 | open | 0 | 0 | 0 | 0 | 492 | 0 |
 | no_record | 0 | 0 | 0 | 0 | 0 | 1276 |
 
@@ -79,7 +79,7 @@ Rows are the tier with no cap, columns the tier scored.
 | Genesee, MI | closed to regulated | 47.42 to 7.92 | 39.5 | MI-local_preemption-1 |
 | Chisago, MN | closed to open | 41.56 to 2.85 | 47.72 | MN-local_preemption-1 |
 | Marathon, WI | closed to regulated | 48.06 to 9.44 | 51.5 | WI-local_preemption-1 |
-| Kalamazoo, MI | closed to regulated | 41.16 to 4.18 | 44.18 | MI-local_preemption-1 |
+| Kalamazoo, MI | closed to regulated | 41.23 to 4.18 | 44.18 | MI-local_preemption-1 |
 | Berrien, MI | closed to regulated | 41.38 to 6.62 | 34.76 | MI-local_preemption-1 |
 | Anoka, MN | severe to regulated | 38.9 to 4.2 | 42.38 | MN-local_preemption-1 |
 | Morrison, MN | severe to regulated | 39.03 to 4.5 | 42.15 | MN-local_preemption-1 |
@@ -124,11 +124,11 @@ Deciles of U.S. counties ranked by combined score, ties broken by Headwind score
 | 3 | 315 | 1.7 to 2.52 | -0.841 to -0.524 |
 | 4 | 314 | 2.52 to 3.75 | -0.523 to -0.253 |
 | 5 | 314 | 3.75 to 5.1 | -0.253 to 0.0 |
-| 6 | 315 | 5.1 to 6.34 | 0.0 to 0.253 |
-| 7 | 314 | 6.37 to 9.27 | 0.254 to 0.524 |
-| 8 | 315 | 9.3 to 12.24 | 0.525 to 0.842 |
-| 9 | 314 | 12.24 to 23.88 | 0.843 to 1.281 |
-| 10 | 314 | 23.96 to 62.55 | 1.283 to 3.542 |
+| 6 | 315 | 5.1 to 6.37 | 0.0 to 0.253 |
+| 7 | 314 | 6.37 to 9.38 | 0.254 to 0.524 |
+| 8 | 315 | 9.44 to 12.24 | 0.525 to 0.842 |
+| 9 | 314 | 12.24 to 24.05 | 0.843 to 1.281 |
+| 10 | 314 | 24.08 to 62.55 | 1.283 to 3.542 |
 
 ## Highest combined scores
 
@@ -151,10 +151,10 @@ Deciles of U.S. counties ranked by combined score, ties broken by Headwind score
 | Marshall, IN | closed | 47.55 | sabin:REC-0099 (ban, severity 4, in_force, Marshall County) |
 ## Build-out
 
-772 counties have at least one uncontested plant counted as an approval (1789 plants); for 394 of them it is the only evidence on record.
+770 counties have at least one uncontested plant counted as an approval (1787 plants); for 394 of them it is the only evidence on record.
 
 
 ## Record against Headwind score
 
-1330 counties have a record. Of those in the top three Headwind deciles, 347 are open or regulated on their record; of those in the bottom three, 18 are closed or severe. These are the counties where the two scores disagree most.
+1330 counties have a record. Of those in the top three Headwind deciles, 342 are open or regulated on their record; of those in the bottom three, 18 are closed or severe. These are the counties where the two scores disagree most.
 
