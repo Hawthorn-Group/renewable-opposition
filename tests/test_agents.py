@@ -113,3 +113,10 @@ def test_commands_and_docs_name_only_agents_that_exist():
             assert name in names, f"{path.name} names {name}, which is not in .claude/agents/"
             used.add(name)
     assert used == names, f"agents no command or doc uses: {sorted(names - used)}"
+
+
+def test_every_searching_agent_points_to_the_search_guide():
+    """The detection audit's searches are fixed, so its auditor stays off the guide."""
+    for name, (meta, body, _) in agents().items():
+        searches = "WebSearch" in meta["tools"] and lane_of(meta) != "sealed"
+        assert ("docs/finding_sources.md" in body) == searches, name

@@ -113,6 +113,12 @@ reviews it.
   reports from local contacts.
 - Write an em dash in any note.
 
+## When a search comes back thin
+
+Before you write that nothing was found, work through
+`docs/finding_sources.md`: other words, exact quotes, one-site and date
+searches, dead links, links outward and a second search index.
+
 ## Web access rules
 
 These hold for every page you open, whatever tool you use. A stricter rule in

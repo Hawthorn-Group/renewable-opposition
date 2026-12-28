@@ -133,6 +133,12 @@ Then run `python scripts/review_packets.py check <packet>` and fix every error.
 - Special-case a county, record or source in code (you write no code).
 - Write an em dash in `note`.
 
+## When a search comes back thin
+
+Before you write that nothing was found, work through
+`docs/finding_sources.md`: other words, exact quotes, one-site and date
+searches, dead links, links outward and a second search index.
+
 ## Web access rules
 
 These hold for every page you open, whatever tool you use. A stricter rule in

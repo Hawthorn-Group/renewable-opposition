@@ -62,6 +62,9 @@ finds a change, one restates it for renewables, and one builds it
 `tests/test_agents.py` checks this table against `.claude/agents/`, and each
 agent's tools against its lane.
 
+Every agent that searches the web follows `docs/finding_sources.md` when a
+search comes back thin, except `detection-auditor`, whose searches are fixed.
+
 ## Lanes
 
 Each agent names its lane in its frontmatter (`lane: reader`).

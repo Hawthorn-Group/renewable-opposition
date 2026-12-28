@@ -42,6 +42,8 @@ A negative check needs both `primary_law` and `proceeding` sources that were
 opened, plus a news search. Search results alone are not enough: a web search
 for "ordinance" is a `secondary` source, never `primary_law`.
 
+When a search comes back thin, use the steps in `docs/finding_sources.md`.
+
 Write each source in `sources_checked` as `<kind>: <what was searched>
 (<URL>, <date range if any>)`, separated by semicolons. The kind decides the
 class (`scripts/negative_checks.py`, `family_of`):

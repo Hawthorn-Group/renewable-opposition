@@ -62,6 +62,12 @@ Never guess a value. Leave a field blank when the text does not state it, and
 say why in the note. Describe what the law says, never why it was passed or
 what it will cause. No em dashes.
 
+## When a search comes back thin
+
+Before you write that nothing was found, work through
+`docs/finding_sources.md`: other words, exact quotes, one-site and date
+searches, dead links, links outward and a second search index.
+
 ## Web access rules
 
 These hold for every page you open, whatever tool you use. A stricter rule in

@@ -130,6 +130,12 @@ adjourned to a date, or adjourned sine die, and the verdict that follows
 citing the calendar entry in `config/legislative_sessions.json` and the
 state's page you read.
 
+## When a search comes back thin
+
+Before you write that nothing was found, work through
+`docs/finding_sources.md`: other words, exact quotes, one-site and date
+searches, dead links, links outward and a second search index.
+
 ## Web access rules
 
 These hold for every page you open, whatever tool you use. A stricter rule in
