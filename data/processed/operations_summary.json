@@ -4,7 +4,7 @@
  "headline": {
   "restriction_instruments": 3097,
   "severe": 1109,
-  "verified": 526,
+  "verified": 527,
   "lapsed_unconfirmed": 41,
   "severe_where_state_limits_local": 767,
   "projects": 599,
@@ -82,16 +82,16 @@
    "with_located_url": 1
   },
   "restrictions": {
-   "rows": 2655,
+   "rows": 2654,
    "by_tier": {
-    "compiled_flagged": 1976,
+    "compiled_flagged": 1975,
     "compiled_record": 72,
     "report_citation": 583,
     "primary_source": 24
    },
    "lapsed": 48,
    "by_county_impact": {
-    "none": 2195,
+    "none": 2194,
     "sole_severe": 194,
     "sole_record": 266
    },
@@ -209,7 +209,7 @@
   "case_candidates_promoted": 46
  },
  "history": {
-  "snapshot_rows": 348,
+  "snapshot_rows": 351,
   "snapshot_files": 5,
   "headline_history_rows": 39,
   "headline_first_change": "2026-09-29",
@@ -217,7 +217,7 @@
   "latest": {
    "restrictions": "3097",
    "severe_restrictions": "1109",
-   "verified_restrictions": "526",
+   "verified_restrictions": "527",
    "multi_sector_restrictions": "77",
    "contested_projects": "599",
    "confirmed_outcomes": "260",
@@ -245,9 +245,9 @@
    },
    "NREL": {
     "access_archived": 3,
-    "access_opened": 412,
-    "checked": 415,
-    "confirmed": 226,
+    "access_opened": 413,
+    "checked": 416,
+    "confirmed": 227,
     "contradicts": 189
    },
    "Sabin": {

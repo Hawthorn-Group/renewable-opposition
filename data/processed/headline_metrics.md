@@ -11,13 +11,13 @@ however many technologies it covers. Quote these, not row counts.
 | Instruments | 3097 | 77 |
 | Severe (severity 3 or 4) | 1109 | 67 |
 | States | 51 | 28 |
-| Evidence: compiled_flagged | 1968 | 8 |
+| Evidence: compiled_flagged | 1967 | 8 |
 | Evidence: compiled_record | 20 | 52 |
-| Evidence: primary_source | 526 | 17 |
+| Evidence: primary_source | 527 | 17 |
 | Evidence: report_citation | 583 | 0 |
-| Verification: verified | 526 | 17 |
+| Verification: verified | 527 | 17 |
 | Verification: located | 0 | 0 |
-| Verification: unverified | 2571 | 60 |
+| Verification: unverified | 2570 | 60 |
 | Currency: in_force | 907 | 62 |
 | Currency: lapsed_unconfirmed | 41 | 7 |
 | Currency: pending | 7 | 8 |
@@ -118,7 +118,7 @@ Instruments (restrictions) and projects by the source they came from, with their
 |---|---|---:|---:|---:|---:|---:|
 | Restrictions | Sabin 2026 | 585 | 363 | 49 | 0 | 536 |
 | Restrictions | Sabin 2025 (not in 2026 edition) | 45 | 32 | 2 | 0 | 43 |
-| Restrictions | NREL | 2187 | 539 | 223 | 0 | 1964 |
+| Restrictions | NREL | 2187 | 539 | 224 | 0 | 1963 |
 | Restrictions | Moratorium Nation | 153 | 142 | 69 | 0 | 84 |
 | Restrictions | review queue | 204 | 100 | 200 | 0 | 4 |
 | Contested projects | Sabin 2026 | 568 |  | 278 | 0 | 290 |
