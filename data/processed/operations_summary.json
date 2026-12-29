@@ -2,9 +2,9 @@
  "generated": "2026-12-29",
  "note": "Every number counts rows another module wrote; check it against the file named in the key.",
  "headline": {
-  "restriction_instruments": 3101,
-  "severe": 1116,
-  "verified": 514,
+  "restriction_instruments": 3104,
+  "severe": 1117,
+  "verified": 517,
   "lapsed_unconfirmed": 38,
   "severe_where_state_limits_local": 769,
   "projects": 599,
@@ -48,13 +48,13 @@
   "cases": 45,
   "county_coverage": {
    "counties": 3144,
-   "with_any_record": 1425,
-   "with_restriction": 1185,
+   "with_any_record": 1428,
+   "with_restriction": 1188,
    "with_contested_project": 464,
    "with_siting_standard": 1158,
    "with_negative_check": 1,
    "with_negative_check_and_no_record": 1,
-   "with_neither": 1718
+   "with_neither": 1715
   }
  },
  "quarantine": {
@@ -99,13 +99,13 @@
    "flagged": 422
   },
   "negative_checks": {
-   "rows": 39,
+   "rows": 41,
    "by_reason": {
-    "no check on record": 39
+    "no check on record": 41
    }
   },
   "adjacency": {
-   "rows": 276
+   "rows": 279
   },
   "fips_misses": {
    "rows": 61,
@@ -117,16 +117,16 @@
   }
  },
  "promotion_trail": {
-  "decisions": 420,
+  "decisions": 426,
   "by_action": {
-   "promoted": 272,
+   "promoted": 277,
    "rejected": 62,
    "held": 61,
-   "awaiting_review": 24,
+   "awaiting_review": 25,
    "unpublished": 1
   },
   "by_file": {
-   "queue.csv": 366,
+   "queue.csv": 372,
    "cases_candidates.csv": 54
   },
   "first": "2026-10-13",
@@ -134,6 +134,48 @@
   "recent": [
    {
     "date": "2026-12-29",
+    "file": "queue.csv",
+    "action": "awaiting_review",
+    "what": "NE Utica",
+    "reason": "awaiting review by someone other than its drafter"
+   },
+   {
+    "date": "2026-12-29",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "NE Milford",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-29",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "NE Seward County",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-29",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "CO Delta County",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-29",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "CO Delta County",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-29",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "VA Hillsville",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-29",
     "file": "cases_candidates.csv",
     "action": "promoted",
     "what": "CA Halus Power Wind Turbine",
@@ -144,64 +186,22 @@
     "file": "cases_candidates.csv",
     "action": "promoted",
     "what": "CA Halus Power Wind Turbine",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-29",
-    "file": "cases_candidates.csv",
-    "action": "promoted",
-    "what": "CA Genesis Solar Energy Project",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-29",
-    "file": "cases_candidates.csv",
-    "action": "promoted",
-    "what": "CA Aramis Solar Project",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-29",
-    "file": "cases_candidates.csv",
-    "action": "promoted",
-    "what": "CA Aramis Solar Project",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-29",
-    "file": "cases_candidates.csv",
-    "action": "promoted",
-    "what": "AL Turkey Heaven Mountain Wind",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-29",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "AL Mobile",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-29",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "GA Putnam County",
     "reason": ""
    }
   ]
  },
  "review": {
   "queue_by_status": {
-   "promoted": 225,
+   "promoted": 230,
    "rejected": 62,
    "confirmed": 48,
    "pending": 5,
-   "awaiting_review": 19,
-   "lead": 119
+   "awaiting_review": 20,
+   "lead": 122
   },
   "queue_by_entity": {
-   "restriction": 399,
-   "contested_project": 65,
+   "restriction": 405,
+   "contested_project": 68,
    "case": 14
   },
   "case_candidates": 233,
@@ -209,30 +209,30 @@
   "case_candidates_promoted": 46
  },
  "history": {
-  "snapshot_rows": 334,
+  "snapshot_rows": 337,
   "snapshot_files": 5,
   "headline_history_rows": 39,
   "headline_first_change": "2026-09-29",
   "headline_last_change": "2026-12-29",
   "latest": {
-   "restrictions": "3101",
-   "severe_restrictions": "1116",
-   "verified_restrictions": "514",
-   "multi_sector_restrictions": "75",
+   "restrictions": "3104",
+   "severe_restrictions": "1117",
+   "verified_restrictions": "517",
+   "multi_sector_restrictions": "77",
    "contested_projects": "599",
    "confirmed_outcomes": "258",
    "verified_projects": "295",
    "cases": "45",
    "siting_standard_rows": "23778",
    "state_policies": "125",
-   "counties_with_records": "1425",
-   "counties_not_examined": "1718"
+   "counties_with_records": "1428",
+   "counties_not_examined": "1715"
   }
  },
  "source_archive": {
-  "sources": 248,
+  "sources": 253,
   "archived": 64,
-  "archived_share": 0.258
+  "archived_share": 0.253
  },
  "evidence_checks": {
   "restriction_sources": {

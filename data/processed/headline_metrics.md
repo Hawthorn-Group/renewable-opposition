@@ -8,17 +8,17 @@ however many technologies it covers. Quote these, not row counts.
 
 | | Renewables only | Also covers data centers |
 |---|---:|---:|
-| Instruments | 3101 | 75 |
-| Severe (severity 3 or 4) | 1116 | 67 |
-| States | 51 | 26 |
+| Instruments | 3104 | 77 |
+| Severe (severity 3 or 4) | 1117 | 67 |
+| States | 51 | 28 |
 | Evidence: compiled_flagged | 1984 | 8 |
 | Evidence: compiled_record | 20 | 52 |
-| Evidence: primary_source | 514 | 15 |
+| Evidence: primary_source | 517 | 17 |
 | Evidence: report_citation | 583 | 0 |
-| Verification: verified | 514 | 15 |
+| Verification: verified | 517 | 17 |
 | Verification: located | 0 | 0 |
 | Verification: unverified | 2587 | 60 |
-| Currency: in_force | 904 | 60 |
+| Currency: in_force | 907 | 62 |
 | Currency: lapsed_unconfirmed | 38 | 7 |
 | Currency: pending | 7 | 8 |
 | Currency: unknown | 2152 | 0 |
@@ -29,7 +29,7 @@ Of the severe instruments, 769 (renewables only) and 28 (also covering data cent
 
 Currency: in_force means the status is active or extended and no end date has passed. lapsed_unconfirmed means the instrument's own end date is before the build date and no reviewer has confirmed an extension; it keeps its source status and severity, so subtract it before quoting what is in force today. unknown is a row with no status (NREL ordinance features).
 
-3340 published rows describe 3176 instruments.
+3348 published rows describe 3181 instruments.
 
 ## Contested projects
 
@@ -120,7 +120,7 @@ Instruments (restrictions) and projects by the source they came from, with their
 | Restrictions | Sabin 2025 (not in 2026 edition) | 45 | 32 | 2 | 0 | 43 |
 | Restrictions | NREL | 2197 | 549 | 217 | 0 | 1980 |
 | Restrictions | Moratorium Nation | 153 | 142 | 69 | 0 | 84 |
-| Restrictions | review queue | 196 | 97 | 192 | 0 | 4 |
+| Restrictions | review queue | 201 | 98 | 197 | 0 | 4 |
 | Contested projects | Sabin 2026 | 568 |  | 275 | 0 | 293 |
 | Contested projects | Sabin 2025 (not in 2026 edition) | 6 |  | 3 | 0 | 3 |
 | Contested projects | review queue | 25 |  | 17 | 0 | 8 |
@@ -139,12 +139,12 @@ Of 3144 counties and county equivalents (50 states and DC):
 
 | | Counties |
 |---|---:|
-| Any published record | 1425 |
-| A restriction | 1185 |
+| Any published record | 1428 |
+| A restriction | 1188 |
 | A contested project | 464 |
 | An NREL siting standard | 1158 |
 | A documented negative check | 1 |
 | A negative check and no record | 1 |
-| Neither a record nor a check | 1718 |
+| Neither a record nor a check | 1715 |
 
 A county with neither has not been looked at; it is not evidence that nothing happened.
