@@ -79,82 +79,6 @@
    }
   },
   {
-   "as_of": "2026-12-18",
-   "facts_digest": "70ec4b497f0b4bd4534f71c34fb00a94d1e6bc43a6b1ed32f8109bf8ab3b7417",
-   "fips": "19113",
-   "format": "county_brief",
-   "format_version": 1,
-   "headline": [
-    {
-     "facts": [
-      "queue:q_82dfad9133",
-      "queue:q_67a202417a",
-      "queue:q_e3bc652e64"
-     ],
-     "text": "Linn County has siting rules in force for solar and battery storage, adopted September 20, 2023, and for wind, adopted July 31, 2024. Unless waived, solar equipment sits 300 feet from dwellings, battery storage 500 feet from property lines with an occupied structure off the site, and wind turbines 2 times turbine height from non-participating property lines."
-    },
-    {
-     "facts": [
-      "IA-siting_authority-1",
-      "IA-local_preemption-1"
-     ],
-     "text": "Under Iowa law, a solar or wind facility of 25 MW or more, or storage of 25 MWh or more, needs a certificate from the Iowa Utilities Commission, and once one issues, no county may require further approval. Projects that need no certificate, including wind projects with less than 25 MW on each gathering line, fall under county zoning."
-    },
-    {
-     "facts": [
-      "con_9df550d5b2",
-      "con_e2cc59f0e7"
-     ],
-     "text": "Two contested solar projects advanced. The 100 MW, 640-acre Coggon Solar project is under construction, and Palo-area residents filed a lawsuit in 2022 opposing the rezoning for the Duane Arnold Solar development, which is operating."
-    },
-    {
-     "facts": [
-      "case_15bb824675"
-     ],
-     "text": "The Iowa Court of Appeals ruled for the developer in Robinson v. Linn County Board of Supervisors, the lawsuit over Coggon Solar."
-    }
-   ],
-   "made_by": {
-    "commit": "5abc282",
-    "config_version": "2026-11-24",
-    "drafted_on": "2026-12-18",
-    "drafter": "agent:brief-drafter-1 (Claude Code, 2026-12-18)",
-    "reviewed_on": "2026-12-18",
-    "reviewer": "agent:blind-reviewer-3 (Claude Code, 2026-12-18)"
-   },
-   "product": "renewables",
-   "sections": {
-    "renewable_cases": {
-     "facts": [
-      "case_15bb824675"
-     ],
-     "text": "In Robinson v. Linn County Board of Supervisors, a case over Coggon Solar, the Iowa Court of Appeals ruled for the developer."
-    },
-    "renewable_projects": {
-     "facts": [
-      "con_9df550d5b2",
-      "con_e2cc59f0e7"
-     ],
-     "text": "Two contested solar projects are on record, and both advanced. Coggon Solar, 100 MW on 640 acres, is under construction, and the Duane Arnold Solar development, whose rezoning Palo-area residents challenged in a 2022 lawsuit, is operating."
-    },
-    "renewables": {
-     "facts": [
-      "queue:q_82dfad9133",
-      "queue:q_67a202417a",
-      "queue:q_e3bc652e64"
-     ],
-     "text": "Linn County's code sets setbacks, noise limits, and Renewable Energy overlay rezoning for solar and battery storage, adopted September 20, 2023, and for wind, adopted July 31, 2024. Noise limits of 55 dBA apply to all three, with 50 dBA at night for solar."
-    },
-    "state_rules": {
-     "facts": [
-      "IA-siting_authority-1",
-      "IA-local_preemption-1"
-     ],
-     "text": "Iowa requires a certificate from the Iowa Utilities Commission for a generating plant of 25 MW or more or a storage unit of 25 MWh or more, and once a certificate issues, no county may require further approval. A project that needs no certificate falls under county or city zoning."
-    }
-   }
-  },
-  {
    "as_of": "2026-12-28",
    "facts_digest": "91247f49e1b9991270329dd2b778e795bd0caca84377c18e7c31b0b78bf58416",
    "fips": "20021",
@@ -297,101 +221,14 @@
      "text": "The Kentucky Court of Appeals held on May 29, 2026 that only planning and zoning commissions can adopt local rules prevailing over siting board certificates, and a Kentucky Supreme Court review request was pending on July 10, 2026. Nicholas County has not adopted county-wide planning and zoning, according to South Fork Solar's siting board application and a county attorney letter."
     }
    }
-  },
-  {
-   "as_of": "2026-12-28",
-   "facts_digest": "91d835dd7eca7098d104ba08dffd3a7bc976e1cc669c3f0e34465df75a88c0b1",
-   "fips": "36029",
-   "format": "county_brief",
-   "format_version": 1,
-   "headline": [
-    {
-     "facts": [
-      "mn:ny-boston-erie-county-2024",
-      "mn:ny-eden-2025"
-     ],
-     "text": "The Towns of Boston and Eden have moratoriums in force on battery energy storage applications. Each applies only in its own town (Boston's runs to June 8, 2027, and Eden's to June 15, 2027)."
-    },
-    {
-     "facts": [
-      "mn:ny-concord-2024",
-      "mn:ny-concord-2024-2"
-     ],
-     "text": "The Town of Concord has two separate moratoriums on record, one on battery energy storage and one on solar energy. The Town Board extended both for six months on June 11, 2026."
-    },
-    {
-     "facts": [
-      "nrel:wind:3602975000",
-      "nrel:wind:3602903199",
-      "nrel:solar:3602955277"
-     ],
-     "text": "NREL's compilation lists a prohibition classed as a ban in the Tonawanda Town wind siting ordinance (Unverified lead). It lists prohibitions classed as zoning restrictions in the Aurora Town wind siting ordinance (Unverified lead) and the Orchard Park Town solar siting ordinance (Unverified lead)."
-    },
-    {
-     "facts": [
-      "NY-siting_authority-1"
-     ],
-     "text": "Under New York law, the Office of Renewable Energy Siting and Electric Transmission (ORES) permits renewable energy facilities of 25 MW or more. Smaller facilities, and battery storage not co-located with a facility of that size, are outside state siting permits. Municipal land use control covers the smaller facilities."
-    },
-    {
-     "facts": [
-      "NY-local_preemption-1"
-     ],
-     "text": "For facilities under its review, ORES may decline to apply a local law it finds unreasonably burdensome in view of the state's climate targets."
-    }
-   ],
-   "made_by": {
-    "commit": "32b04be",
-    "config_version": "2026-11-24",
-    "drafted_on": "2026-12-28",
-    "drafter": "agent:brief-drafter-2 (Claude Code, 2026-12-28)",
-    "reviewed_on": "2026-12-28",
-    "reviewer": "agent:blind-reviewer-61 (Claude Code, 2026-12-28)"
-   },
-   "product": "renewables",
-   "sections": {
-    "renewables": {
-     "facts": [
-      "mn:ny-boston-erie-county-2024",
-      "mn:ny-concord-2024",
-      "mn:ny-concord-2024-2",
-      "mn:ny-eden-2025",
-      "nrel:solar:3602901099",
-      "nrel:solar:3602902000",
-      "nrel:solar:3602903199",
-      "nrel:solar:3602907454",
-      "nrel:solar:3602917200",
-      "nrel:solar:3602923415",
-      "nrel:solar:3602924130",
-      "nrel:solar:3602924801",
-      "nrel:solar:3602929828",
-      "nrel:solar:3602935122",
-      "nrel:solar:3602941146",
-      "nrel:solar:3602951803",
-      "nrel:solar:3602955277",
-      "nrel:solar:3602965277",
-      "nrel:wind:3602903199",
-      "nrel:wind:3602907894",
-      "nrel:wind:3602911000",
-      "nrel:wind:3602923415",
-      "nrel:wind:3602935122",
-      "nrel:wind:3602945601",
-      "nrel:wind:3602951803",
-      "nrel:wind:3602975000"
-     ],
-     "text": "Four moratoriums are on record in three towns: battery storage in Boston, Concord, and Eden, and solar in Concord. NREL also compiled solar and wind siting ordinances (Unverified lead) for towns across the county and the City of Buffalo, with setbacks, height limits, noise limits, one ban, and zoning restrictions, each listed for a single municipality."
-    },
-    "state_rules": {
-     "facts": [
-      "NY-local_preemption-1",
-      "NY-other-1",
-      "NY-siting_authority-1",
-      "NY-state_setback_standard-1"
-     ],
-     "text": "ORES permits renewable facilities of 25 MW or more under uniform state setbacks and noise limits, and may decline to apply a local law it finds unreasonably burdensome. Smaller facilities stay under municipal land use control, and separate land limits apply to New York Power Authority projects."
-    }
-   }
   }
  ],
- "held": {}
+ "held": {
+  "19113": [
+   "stale: the fact sheet changed after the brief was drafted"
+  ],
+  "36029": [
+   "stale: the fact sheet changed after the brief was drafted"
+  ]
+ }
 }

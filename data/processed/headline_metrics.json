@@ -19,14 +19,14 @@
           "wind": 1538
         },
         "by_evidence_level": {
-          "compiled_flagged": 1968,
+          "compiled_flagged": 1967,
           "compiled_record": 20,
-          "primary_source": 526,
+          "primary_source": 527,
           "report_citation": 583
         },
         "by_verification": {
-          "unverified": 2571,
-          "verified": 526
+          "unverified": 2570,
+          "verified": 527
         },
         "by_currency": {
           "in_force": 907,
@@ -88,8 +88,8 @@
         "instruments": 2187,
         "severe_instruments": 539,
         "by_verification": {
-          "unverified": 1964,
-          "verified": 223
+          "unverified": 1963,
+          "verified": 224
         }
       },
       "Moratorium Nation": {
@@ -110,8 +110,8 @@
       }
     },
     "by_verification": {
-      "unverified": 2631,
-      "verified": 543
+      "unverified": 2630,
+      "verified": 544
     }
   },
   "contested_projects": {

@@ -638,7 +638,6 @@ county_fips,state,county,check,route,instrument_id,detail
 36029,NY,Erie,PAUSE_NO_END_DATE,status,mn:ny-concord-2024-2,Concord (solar): in force with no end date on record
 36029,NY,Erie,PAUSE_DRAFTING_UNKNOWN,status,mn:ny-concord-2024-2,Concord (solar): the record does not say whether rules are being drafted
 36029,NY,Erie,PAUSE_NO_START_DATE,restriction,nrel:wind:3602975000,"Tonawanda Town (wind): no enactment date, so its time in force is unknown"
-36029,NY,Erie,UNVERIFIED_IN_HEADLINE,restriction,nrel:wind:3602975000,"Tonawanda Town (wind): severity 4 in force, not yet read against its source"
 36031,NY,Essex,PAST_END_DATE,status,mn:ny-ticonderoga-2026,"Ticonderoga (battery_storage): runs to 2026-11-18 (term); nothing on record says whether it was extended, replaced or lapsed"
 36031,NY,Essex,PAUSE_DRAFTING_UNKNOWN,status,queue:q_938ae4e081,Essex (solar;battery_storage): the record does not say whether rules are being drafted
 36031,NY,Essex,PAUSE_DRAFTING_UNKNOWN,status,queue:q_eb2edb75a9,North Elba (battery_storage): the record does not say whether rules are being drafted
