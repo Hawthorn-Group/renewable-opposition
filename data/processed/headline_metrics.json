@@ -1,35 +1,35 @@
 {
   "restrictions": {
-    "rows": 3428,
-    "instruments": 3243,
+    "rows": 3435,
+    "instruments": 3246,
     "by_scope": {
       "renewables_only": {
-        "instruments": 3165,
-        "severe_instruments": 1130,
+        "instruments": 3168,
+        "severe_instruments": 1131,
         "states": 51,
         "by_status": {
-          "active": 953,
+          "active": 956,
           "extended": 64,
           "pending": 7,
           "unknown": 2141
         },
         "by_technology": {
-          "battery_storage": 144,
-          "solar": 1608,
-          "wind": 1558
+          "battery_storage": 146,
+          "solar": 1610,
+          "wind": 1561
         },
         "by_evidence_level": {
           "compiled_flagged": 1966,
           "compiled_record": 20,
-          "primary_source": 596,
+          "primary_source": 599,
           "report_citation": 583
         },
         "by_verification": {
           "unverified": 2569,
-          "verified": 596
+          "verified": 599
         },
         "by_currency": {
-          "in_force": 976,
+          "in_force": 979,
           "lapsed_unconfirmed": 41,
           "pending": 7,
           "unknown": 2141
@@ -101,17 +101,17 @@
         }
       },
       "review queue": {
-        "instruments": 274,
-        "severe_instruments": 122,
+        "instruments": 277,
+        "severe_instruments": 123,
         "by_verification": {
           "unverified": 4,
-          "verified": 270
+          "verified": 273
         }
       }
     },
     "by_verification": {
       "unverified": 2629,
-      "verified": 614
+      "verified": 617
     }
   },
   "contested_projects": {
@@ -271,12 +271,12 @@
   },
   "county_coverage": {
     "counties": 3144,
-    "with_any_record": 1456,
-    "with_restriction": 1217,
+    "with_any_record": 1458,
+    "with_restriction": 1219,
     "with_contested_project": 464,
     "with_siting_standard": 1158,
     "with_negative_check": 1,
     "with_negative_check_and_no_record": 1,
-    "with_neither": 1687
+    "with_neither": 1685
   }
 }

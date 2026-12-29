@@ -200,11 +200,11 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 06023,CA,Humboldt,yes,contested_projects_only,0,0,0,0,0,0,0,,,2,1,0,1,0,,4,1,hybrid,yes,134541,37.71
 06025,CA,Imperial,yes,moratorium_in_force,0,1,1,1,0,0,1,battery_storage,2026,1,0,0,1,0,,4,0,hybrid,yes,180202,43.16
 06027,CA,Inyo,yes,rules_in_force,1,1,0,0,0,0,0,solar,,0,0,0,0,1,,8,3,hybrid,yes,18739,1.84
-06029,CA,Kern,yes,contested_projects_only,0,0,0,0,0,0,0,,,3,1,2,0,1,,8,4,hybrid,yes,915075,112.49
+06029,CA,Kern,yes,contested_projects_only,0,0,0,0,0,0,0,,,3,1,2,0,1,,8,5,hybrid,yes,915075,112.49
 06031,CA,Kings,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,5,3,hybrid,yes,153298,110.21
 06033,CA,Lake,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,1,1,0,0,1,,6,1,hybrid,yes,68152,54.3
 06035,CA,Lassen,yes,siting_standards_only,0,0,0,0,0,0,0,,,0,0,0,0,1,,5,0,hybrid,yes,30356,6.68
-06037,CA,Los Angeles,yes,severe_rules_in_force,1,1,1,0,0,0,0,wind,,1,0,0,1,0,,4,2,hybrid,yes,9808667,2415.78
+06037,CA,Los Angeles,yes,severe_rules_in_force,1,1,1,0,0,0,0,wind,,1,0,0,1,0,,4,3,hybrid,yes,9808667,2415.78
 06039,CA,Madera,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,5,3,hybrid,yes,160940,75.32
 06041,CA,Marin,yes,siting_standards_only,0,0,0,0,0,0,0,,,0,0,0,0,1,,1,0,hybrid,yes,257969,495.96
 06043,CA,Mariposa,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,4,1,hybrid,yes,17082,11.79
@@ -227,7 +227,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 06077,CA,San Joaquin,yes,rules_in_force,2,2,0,0,0,0,0,solar;wind,2023,0,0,0,0,0,,6,1,hybrid,yes,797334,572.7
 06079,CA,San Luis Obispo,yes,moratorium_in_force,1,1,1,1,0,0,0,battery_storage,2025,1,0,0,1,0,,4,1,hybrid,yes,281555,85.3
 06081,CA,San Mateo,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,3,1,hybrid,yes,742340,1654.72
-06083,CA,Santa Barbara,yes,contested_projects_only,0,0,0,0,0,0,0,,,3,1,1,1,2,,3,1,hybrid,yes,443701,162.29
+06083,CA,Santa Barbara,yes,contested_projects_only,0,0,0,0,0,0,0,,,3,1,1,1,2,,3,2,hybrid,yes,443701,162.29
 06085,CA,Santa Clara,yes,moratorium_in_force,2,2,2,1,0,1,1,solar;battery_storage,2026,0,0,0,0,1,,6,1,hybrid,yes,1902047,1473.22
 06087,CA,Santa Cruz,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,4,2,hybrid,yes,264926,595.2
 06089,CA,Shasta,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,2022,1,0,0,1,1,,6,1,hybrid,yes,181436,48.05
@@ -241,7 +241,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 06105,CA,Trinity,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,5,1,hybrid,yes,15860,4.99
 06107,CA,Tulare,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,4,2,hybrid,yes,478693,99.23
 06109,CA,Tuolumne,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,0,0,0,0,1,,6,1,hybrid,yes,54498,24.54
-06111,CA,Ventura,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,3,1,hybrid,yes,837469,454.95
+06111,CA,Ventura,yes,rules_in_force,2,2,0,0,0,0,0,solar;wind;battery_storage,,0,0,0,0,0,,3,1,hybrid,yes,837469,454.95
 06113,CA,Yolo,yes,severe_rules_in_force,4,2,2,0,0,2,0,solar;wind,,0,0,0,0,2,,6,0,hybrid,yes,220564,217.74
 06115,CA,Yuba,yes,severe_rules_in_force,1,1,1,0,0,0,0,wind,,0,0,0,0,1,,6,1,hybrid,yes,84507,133.71
 08001,CO,Adams,yes,rules_in_force,1,1,0,0,0,0,0,solar;battery_storage,2025,0,0,0,0,0,,7,3,local_government,solar:yes;wind:yes;battery_storage:no,530225,454.43
@@ -1502,7 +1502,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 29031,MO,Cape Girardeau,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,0,solar:hybrid;wind:hybrid,unknown,82735,143.01
 29033,MO,Carroll,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,1,solar:hybrid;wind:hybrid,unknown,8411,12.11
 29035,MO,Carter,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,0,solar:hybrid;wind:hybrid,unknown,5297,10.44
-29037,MO,Cass,yes,rules_in_force,2,2,0,0,0,0,0,solar;wind,,0,0,0,0,2,,6,2,solar:hybrid;wind:hybrid,unknown,110773,159.02
+29037,MO,Cass,yes,rules_in_force,2,2,0,0,0,0,0,solar;wind,,0,0,0,0,2,,6,3,solar:hybrid;wind:hybrid,unknown,110773,159.02
 29039,MO,Cedar,yes,moratorium_in_force,0,1,1,1,0,0,1,solar;wind;battery_storage,2026,0,0,0,0,0,,5,0,solar:hybrid;wind:hybrid,unknown,14615,30.8
 29041,MO,Chariton,yes,contested_projects_only,0,0,0,0,0,0,0,,,1,0,1,0,0,,7,0,solar:hybrid;wind:hybrid,unknown,7390,9.84
 29043,MO,Christian,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,2,solar:hybrid;wind:hybrid,unknown,92915,165.15
@@ -1525,19 +1525,19 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 29077,MO,Greene,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,1,solar:hybrid;wind:hybrid,unknown,303375,449.23
 29079,MO,Grundy,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,0,solar:hybrid;wind:hybrid,unknown,9787,22.48
 29081,MO,Harrison,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,7,2,solar:hybrid;wind:hybrid,unknown,8190,11.34
-29083,MO,Henry,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,1,solar:hybrid;wind:hybrid,unknown,22328,32.04
+29083,MO,Henry,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,2,solar:hybrid;wind:hybrid,unknown,22328,32.04
 29085,MO,Hickory,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,5,0,solar:hybrid;wind:hybrid,unknown,8585,21.53
 29087,MO,Holt,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,0,solar:hybrid;wind:hybrid,unknown,4240,9.16
 29089,MO,Howard,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,5,1,solar:hybrid;wind:hybrid,unknown,10147,21.88
 29091,MO,Howell,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,0,solar:hybrid;wind:hybrid,unknown,40383,43.55
 29093,MO,Iron,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,7,0,solar:hybrid;wind:hybrid,unknown,9446,17.17
-29095,MO,Jackson,yes,moratorium_in_force,0,1,1,1,0,1,2,battery_storage,2026,0,0,0,0,0,,7,2,solar:hybrid;wind:hybrid,unknown,719976,1190.99
+29095,MO,Jackson,yes,moratorium_in_force,0,1,1,1,0,1,2,battery_storage,2026,0,0,0,0,0,,7,3,solar:hybrid;wind:hybrid,unknown,719976,1190.99
 29097,MO,Jasper,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,2,solar:hybrid;wind:hybrid,unknown,124357,194.76
 29099,MO,Jefferson,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,1,solar:hybrid;wind:hybrid,unknown,229458,349.64
-29101,MO,Johnson,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,5,2,solar:hybrid;wind:hybrid,unknown,54732,66.0
+29101,MO,Johnson,yes,severe_rules_in_force,1,1,1,0,0,0,0,wind,,0,0,0,0,0,,5,2,solar:hybrid;wind:hybrid,unknown,54732,66.0
 29103,MO,Knox,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,0,solar:hybrid;wind:hybrid,unknown,3756,7.45
 29105,MO,Laclede,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,1,solar:hybrid;wind:hybrid,unknown,36390,47.59
-29107,MO,Lafayette,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,1,solar:hybrid;wind:hybrid,unknown,33115,52.71
+29107,MO,Lafayette,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,2,solar:hybrid;wind:hybrid,unknown,33115,52.71
 29109,MO,Lawrence,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,7,1,solar:hybrid;wind:hybrid,unknown,38593,63.09
 29111,MO,Lewis,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,0,solar:hybrid;wind:hybrid,unknown,9924,19.65
 29113,MO,Lincoln,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,5,0,solar:hybrid;wind:hybrid,unknown,63057,100.64
@@ -1563,7 +1563,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 29153,MO,Ozark,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,0,solar:hybrid;wind:hybrid,unknown,8873,11.91
 29155,MO,Pemiscot,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,5,1,solar:hybrid;wind:hybrid,unknown,14958,30.37
 29157,MO,Perry,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,8,1,solar:hybrid;wind:hybrid,unknown,18976,40.0
-29159,MO,Pettis,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,7,0,solar:hybrid;wind:hybrid,unknown,43397,63.61
+29159,MO,Pettis,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,7,1,solar:hybrid;wind:hybrid,unknown,43397,63.61
 29161,MO,Phelps,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,0,solar:hybrid;wind:hybrid,unknown,45194,67.27
 29163,MO,Pike,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,0,solar:hybrid;wind:hybrid,unknown,17711,26.42
 29165,MO,Platte,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,3,solar:hybrid;wind:hybrid,unknown,110371,262.9
