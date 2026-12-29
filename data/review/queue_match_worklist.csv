@@ -45,7 +45,7 @@ rank,key,state,county,project_name,technology,capacity_mw,outcome,match,conflict
 44,S26P-4301,VA,Isle of Wight County,Carver Solar,solar,71,blocked_unverified,possible,,pjm:ag2-137,,an unnamed request and county and capacity,possible match
 45,S26P-4408,VA,Middlesex County,Deltaville Solar,solar,20,blocked_unverified,possible,,pjm:ac2-163;pjm:ah1-079,,an unnamed request and county and capacity,possible match
 46,S26P-4374,VA,Prince Edward County,Gabriel Solar Project,solar;battery_storage,200,blocked_unverified,possible,,pjm:ac1-162,,an unnamed request and county and capacity,possible match
-47,S26P-4309,VA,Dinwiddie County,Lily Pond Solar,solar,80,blocked_unverified,possible,,pjm:ae1-249,,an unnamed request and county and capacity,possible match
+47,S26P-4309,VA,Dinwiddie County,Lily Pond Solar,solar,80,blocked_confirmed,possible,,pjm:ae1-249,,an unnamed request and county and capacity,possible match
 48,S26P-4325,VA,Orange County,Sunfish Solar,solar,80,blocked_unverified,possible,,pjm:ag1-502;pjm:ag2-210;pjm:ag2-608,,an unnamed request and county and capacity,possible match
 49,REC-0466,WA,Douglas County,Badger Mountain Solar Project,solar,200,blocked_confirmed,possible,,cpud:4;pse:58;pse:74,,an unnamed request and county and capacity,possible match
 50,S26P-4349,WA,Klickitat County,Whistling Ridge Energy Project,wind,70,blocked_confirmed,possible,,bpa:g0249;bpa:g0278;bpa:g0396,,an unnamed request and county and capacity,possible match

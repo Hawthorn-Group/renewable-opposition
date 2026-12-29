@@ -155,6 +155,76 @@
    }
   },
   {
+   "as_of": "2026-12-28",
+   "facts_digest": "91247f49e1b9991270329dd2b778e795bd0caca84377c18e7c31b0b78bf58416",
+   "fips": "20021",
+   "format": "county_brief",
+   "format_version": 1,
+   "headline": [
+    {
+     "facts": [
+      "queue:q_011039b3ee"
+     ],
+     "text": "Cherokee County has a moratorium in force on commercial wind, solar, and battery storage projects. It bans their construction in the unincorporated county, and bars approval of requests to use county roads, resources, or infrastructure for them."
+    },
+    {
+     "facts": [
+      "queue:q_011039b3ee"
+     ],
+     "text": "The moratorium runs to March 31, 2027. The county adopted it on December 22, 2025, and re-adopted it on June 8, 2026, while it weighs a comprehensive plan and zoning."
+    },
+    {
+     "facts": [
+      "sabin:REC-0122"
+     ],
+     "text": "Industrial-scale wind turbines also face a county rule in force, adopted October 3, 2022: a setback of 5,250 feet from the nearest property line, a maximum height of 440 feet, and a noise limit of 39 dBA from 10 p.m. to 7 a.m."
+    },
+    {
+     "facts": [
+      "KS-siting_authority-1"
+     ],
+     "text": "Under Kansas law, cities and counties decide the siting of wind and solar projects through planning and zoning."
+    },
+    {
+     "facts": [
+      "con_b6d7252c8a"
+     ],
+     "text": "Clearway Energy's proposed Rainbow Springs Solar project is pending. Clearway said it plans to keep working with the county and partnering landowners."
+    }
+   ],
+   "made_by": {
+    "commit": "32b04be",
+    "config_version": "2026-11-24",
+    "drafted_on": "2026-12-28",
+    "drafter": "agent:brief-drafter-1 (Claude Code, 2026-12-28)",
+    "reviewed_on": "2026-12-28",
+    "reviewer": "agent:blind-reviewer-61 (Claude Code, 2026-12-28)"
+   },
+   "product": "renewables",
+   "sections": {
+    "renewable_projects": {
+     "facts": [
+      "con_b6d7252c8a"
+     ],
+     "text": "One contested project is on record: Rainbow Springs Solar, proposed by Clearway Energy, is pending. The county's December 2025 moratorium on new large-scale energy projects stopped it for now."
+    },
+    "renewables": {
+     "facts": [
+      "queue:q_011039b3ee",
+      "sabin:REC-0122"
+     ],
+     "text": "Two county rules are in force: a moratorium on commercial renewable energy projects, which runs to March 31, 2027, and a 2022 resolution on industrial-scale wind turbines. The wind resolution sets a setback, a height limit, and a nighttime noise limit."
+    },
+    "state_rules": {
+     "facts": [
+      "KS-siting_authority-1",
+      "KS-other-1"
+     ],
+     "text": "Kansas leaves wind and solar siting to cities and counties, through planning and zoning. State law does not treat siting these facilities as a public utility activity for eminent domain, so neither utilities nor developers may condemn land for them."
+    }
+   }
+  },
+  {
    "as_of": "2026-12-18",
    "facts_digest": "74367259edb9b1c4927069f6faa92109abcd2ec4300f5c4b9832aa52b61d0176",
    "fips": "21181",
@@ -227,14 +297,101 @@
      "text": "The Kentucky Court of Appeals held on May 29, 2026 that only planning and zoning commissions can adopt local rules prevailing over siting board certificates, and a Kentucky Supreme Court review request was pending on July 10, 2026. Nicholas County has not adopted county-wide planning and zoning, according to South Fork Solar's siting board application and a county attorney letter."
     }
    }
+  },
+  {
+   "as_of": "2026-12-28",
+   "facts_digest": "91d835dd7eca7098d104ba08dffd3a7bc976e1cc669c3f0e34465df75a88c0b1",
+   "fips": "36029",
+   "format": "county_brief",
+   "format_version": 1,
+   "headline": [
+    {
+     "facts": [
+      "mn:ny-boston-erie-county-2024",
+      "mn:ny-eden-2025"
+     ],
+     "text": "The Towns of Boston and Eden have moratoriums in force on battery energy storage applications. Each applies only in its own town (Boston's runs to June 8, 2027, and Eden's to June 15, 2027)."
+    },
+    {
+     "facts": [
+      "mn:ny-concord-2024",
+      "mn:ny-concord-2024-2"
+     ],
+     "text": "The Town of Concord has two separate moratoriums on record, one on battery energy storage and one on solar energy. The Town Board extended both for six months on June 11, 2026."
+    },
+    {
+     "facts": [
+      "nrel:wind:3602975000",
+      "nrel:wind:3602903199",
+      "nrel:solar:3602955277"
+     ],
+     "text": "NREL's compilation lists a prohibition classed as a ban in the Tonawanda Town wind siting ordinance (Unverified lead). It lists prohibitions classed as zoning restrictions in the Aurora Town wind siting ordinance (Unverified lead) and the Orchard Park Town solar siting ordinance (Unverified lead)."
+    },
+    {
+     "facts": [
+      "NY-siting_authority-1"
+     ],
+     "text": "Under New York law, the Office of Renewable Energy Siting and Electric Transmission (ORES) permits renewable energy facilities of 25 MW or more. Smaller facilities, and battery storage not co-located with a facility of that size, are outside state siting permits. Municipal land use control covers the smaller facilities."
+    },
+    {
+     "facts": [
+      "NY-local_preemption-1"
+     ],
+     "text": "For facilities under its review, ORES may decline to apply a local law it finds unreasonably burdensome in view of the state's climate targets."
+    }
+   ],
+   "made_by": {
+    "commit": "32b04be",
+    "config_version": "2026-11-24",
+    "drafted_on": "2026-12-28",
+    "drafter": "agent:brief-drafter-2 (Claude Code, 2026-12-28)",
+    "reviewed_on": "2026-12-28",
+    "reviewer": "agent:blind-reviewer-61 (Claude Code, 2026-12-28)"
+   },
+   "product": "renewables",
+   "sections": {
+    "renewables": {
+     "facts": [
+      "mn:ny-boston-erie-county-2024",
+      "mn:ny-concord-2024",
+      "mn:ny-concord-2024-2",
+      "mn:ny-eden-2025",
+      "nrel:solar:3602901099",
+      "nrel:solar:3602902000",
+      "nrel:solar:3602903199",
+      "nrel:solar:3602907454",
+      "nrel:solar:3602917200",
+      "nrel:solar:3602923415",
+      "nrel:solar:3602924130",
+      "nrel:solar:3602924801",
+      "nrel:solar:3602929828",
+      "nrel:solar:3602935122",
+      "nrel:solar:3602941146",
+      "nrel:solar:3602951803",
+      "nrel:solar:3602955277",
+      "nrel:solar:3602965277",
+      "nrel:wind:3602903199",
+      "nrel:wind:3602907894",
+      "nrel:wind:3602911000",
+      "nrel:wind:3602923415",
+      "nrel:wind:3602935122",
+      "nrel:wind:3602945601",
+      "nrel:wind:3602951803",
+      "nrel:wind:3602975000"
+     ],
+     "text": "Four moratoriums are on record in three towns: battery storage in Boston, Concord, and Eden, and solar in Concord. NREL also compiled solar and wind siting ordinances (Unverified lead) for towns across the county and the City of Buffalo, with setbacks, height limits, noise limits, one ban, and zoning restrictions, each listed for a single municipality."
+    },
+    "state_rules": {
+     "facts": [
+      "NY-local_preemption-1",
+      "NY-other-1",
+      "NY-siting_authority-1",
+      "NY-state_setback_standard-1"
+     ],
+     "text": "ORES permits renewable facilities of 25 MW or more under uniform state setbacks and noise limits, and may decline to apply a local law it finds unreasonably burdensome. Smaller facilities stay under municipal land use control, and separate land limits apply to New York Power Authority projects."
+    }
+   }
   }
  ],
- "held": {
-  "20021": [
-   "stale: the fact sheet changed after the brief was drafted"
-  ],
-  "36029": [
-   "stale: the fact sheet changed after the brief was drafted"
-  ]
- }
+ "held": {}
 }

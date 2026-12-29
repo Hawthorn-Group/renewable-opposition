@@ -351,7 +351,7 @@ all,NY,LaGrange,3602740299,36027,adopted,0,0,res_0e12ebf68b
 all,NY,Le Ray,3604542015,36045,expired,0,0,res_e890fc3a03
 all,NY,Lenox,3605341905,36053,adopted,0,0,res_834862d4de
 all,NY,Leyden (Lewis County),3604942213,36049,expired,0,0,res_8a3db9e130;res_f0c9f39b12
-all,NY,Little Falls,3604342752,36043,adopted,0,0,res_297c7fe766
+all,NY,Little Falls,3604342752,36043,adopted,0,0,res_22f498f16f;res_297c7fe766;res_cfbdae6739
 all,NY,Livingston (Columbia County),3602142917,36021,adopted,0,0,res_aef734abb5
 all,NY,Long Lake,3604143412,36041,expired,0,0,res_43c7b8a692
 all,NY,Lysander (Onondaga County),3606744039,36067,adopted,1,0,res_d70061dcc7
@@ -435,6 +435,7 @@ all,NY,Whitehall Town,3611581633,36115,unknown,0,0,res_19cca7416d
 all,NY,Willet,3602381963,36023,adopted,0,0,res_fce6e2a07a
 all,NY,Wilson Town,3606382370,36063,unknown,0,0,res_b91ec19f1b
 all,NY,Wilton,3609182403,36091,adopted,0,0,res_430b703492
+all,NY,Winfield,3604382568,36043,adopted,1,0,res_622e741350
 all,NY,Yorktown,3611984077,36119,expired,0,0,res_1cacb34b15
 all,OH,Adams County,39001,39001,adopted,0,0,res_093e887131
 all,OH,Albany,3901042,39009,adopted,0,0,res_4d8bde38b4
@@ -783,6 +784,7 @@ battery_storage,NY,Walworth,3611778102,36117,expired,0,0,res_46937880cc
 battery_storage,NY,Warwick,3607178366,36071,expired,0,0,res_58ee8d4e12
 battery_storage,NY,Westfield,3601379950,36013,adopted,0,0,res_7e763cc34f
 battery_storage,NY,Wilton,3609182403,36091,adopted,0,0,res_430b703492
+battery_storage,NY,Winfield,3604382568,36043,adopted,1,0,res_622e741350
 battery_storage,NY,Yorktown,3611984077,36119,expired,0,0,res_1cacb34b15
 battery_storage,OH,Shawnee Township,,39127,adopted,0,1,res_a7fa2b30f4
 battery_storage,OH,Village of Lordstown,3944912,39155,adopted,0,1,res_f56ae22ddd
@@ -999,6 +1001,7 @@ solar,NY,Jerusalem,3612338583,36123,adopted,0,0,res_0d7fa956f4
 solar,NY,Johnstown,3603538792,36035,adopted,0,0,res_c0150cb920;res_f99f50f04a
 solar,NY,Lenox,3605341905,36053,adopted,0,0,res_834862d4de
 solar,NY,Leyden (Lewis County),3604942213,36049,expired,0,0,res_8a3db9e130
+solar,NY,Little Falls,3604342752,36043,adopted,1,0,res_22f498f16f
 solar,NY,Milton (Saratoga County),3609147537,36091,adopted,1,0,res_9ef0c42509
 solar,NY,Newstead,3602950716,36029,expired,0,0,res_c28cdfd78d
 solar,NY,North Harmony,3601352155,36013,expired,0,0,res_00590a079b
@@ -1252,6 +1255,7 @@ wind,NY,Goshen Town,3607129553,36071,unknown,0,0,res_bba697533d
 wind,NY,Greig (Lewis County),3604930796,36049,adopted,0,0,res_250a8b4c8d
 wind,NY,Ira Town,3601137660,36011,unknown,0,0,res_1c3f414012
 wind,NY,Johnstown,3603538792,36035,expired,0,0,res_5153c2641a
+wind,NY,Little Falls,3604342752,36043,adopted,1,0,res_cfbdae6739
 wind,NY,Mina Town,3601347592,36013,unknown,0,0,res_cc44eff7fc
 wind,NY,Newfane Town,3606350232,36063,unknown,0,0,res_56b9f11ed2
 wind,NY,Oneida City,3654837,36053,unknown,0,0,res_d8347e11de

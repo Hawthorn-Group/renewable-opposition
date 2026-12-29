@@ -419,3 +419,15 @@ decided_on,file,key,entity_type,state,place,action,reason
 2026-12-29,cases_candidates.csv,S26P-3888|contested_project|U.S. Court of Appeals for the Ninth Circuit|14-56415,case,CA,Genesis Solar Energy Project,promoted,
 2026-12-29,cases_candidates.csv,"S26P-3891|contested_project|California Court of Appeal, First Appellate District|A143985",case,CA,Halus Power Wind Turbine,promoted,
 2026-12-29,cases_candidates.csv,S26P-3891|contested_project|Alameda County Superior Court|RG13677840,case,CA,Halus Power Wind Turbine,promoted,
+2026-12-29,queue.csv,q_fbcfce721c,restriction,VA,Hillsville,promoted,
+2026-12-29,queue.csv,q_16c919fb4a,restriction,CO,Delta County,promoted,
+2026-12-29,queue.csv,q_643397453e,restriction,CO,Delta County,promoted,
+2026-12-29,queue.csv,q_aa3dc45d06,restriction,NE,Seward County,promoted,
+2026-12-29,queue.csv,q_0d91651a32,restriction,NE,Milford,promoted,
+2026-12-29,queue.csv,q_47d5a28a59,restriction,NE,Utica,awaiting_review,awaiting review by someone other than its drafter
+2026-12-29,queue.csv,q_19d4060442,restriction,PA,Halfmoon Township,awaiting_review,awaiting review by someone other than its drafter
+2026-12-29,queue.csv,q_24c07943df,restriction,PA,Union Township,awaiting_review,awaiting review by someone other than its drafter
+2026-12-29,queue.csv,q_56770bf079,restriction,PA,Warrington Township,awaiting_review,awaiting review by someone other than its drafter
+2026-12-29,queue.csv,q_f258c6b0cd-4,restriction,NY,Little Falls,promoted,
+2026-12-29,queue.csv,q_396b983e63,restriction,NY,Little Falls,promoted,
+2026-12-29,queue.csv,q_e99df5d9f8-2,restriction,NY,Winfield,promoted,

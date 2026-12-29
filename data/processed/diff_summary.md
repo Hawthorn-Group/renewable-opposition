@@ -6,9 +6,9 @@ What the last build changed in `data/processed/`, compared with the previous com
 
 | Entity | Added | Removed | Modified |
 |---|---|---|---|
-| restrictions | 0 | 0 | 0 |
-| contested_projects | 0 | 0 | 0 |
-| cases | 6 | 0 | 0 |
+| restrictions | 3 | 3 | 0 |
+| contested_projects | 0 | 0 | 3 |
+| cases | 0 | 0 | 0 |
 | state_policies | 0 | 0 | 0 |
 
 ## Tracked field changes
@@ -17,13 +17,21 @@ No changes to outcome, status, case_status, finality_evidence, severity_score.
 
 ## Detail
 
-### cases
+### restrictions
 
-| @@ | id | state | project_name | case_name |
+| @@ | id | state | jurisdiction |
+|---|---|---|---|
+| --- | res_d6fe69a5d9 | PA | Halfmoon Township |
+| --- | res_38d7488925 | PA | Union Township |
+| --- | res_861b386015 | PA | Warrington Township |
+| +++ | res_22f498f16f | NY | Little Falls |
+| +++ | res_cfbdae6739 | NY | Little Falls |
+| +++ | res_622e741350 | NY | Winfield |
+
+### contested_projects
+
+| @@ | id | state | project_name | county_severe_restriction_ids |
 |---|---|---|---|---|
-| +++ | cas_a5e86eaf15 | AL | Turkey Heaven Mountain Wind | Doggett v. National Energy Solutions |
-| +++ | cas_b8991fb952 | CA | Aramis Solar Project | Save North Livermore Valley v. County of Alameda |
-| +++ | cas_a9e25595fd | CA | Aramis Solar Project | Save North Livermore Valley v. County of Alameda |
-| +++ | cas_44965edc76 | CA | Genesis Solar Energy Project | La Cuna de Aztlan Sacred Sites Protection Circle Advisory Committee v. U.S. Department of Interior |
-| +++ | cas_54cb65e6aa | CA | Halus Power Wind Turbine | Heron Bay Homeowners Association v. City of San Leandro |
-| +++ | cas_22dd3a8dd1 | CA | Halus Power Wind Turbine | Heron Bay Homeowners Association v. City of San Leandro |
+| -> | con_fd8ac5329d | NY | Columbia Solar | queue:q_91a45c9b10->queue:q_91a45c9b10;queue:q_f258c6b0cd-4 |
+| -> | con_2f72288132 | NY | Hardscrabble Wind Power LLC | nrel:wind:3604342664;nrel:wind:3604370794->nrel:wind:3604342664;nrel:wind:3604370794;queue:q_396b983e63 |
+| -> | con_d76bd5a24d | NY | Rolling Hills Wind Project | nrel:wind:3604342664;nrel:wind:3604370794->nrel:wind:3604342664;nrel:wind:3604370794;queue:q_396b983e63 |
