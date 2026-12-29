@@ -6,7 +6,7 @@ What the last build changed in `data/processed/`, compared with the previous com
 
 | Entity | Added | Removed | Modified |
 |---|---|---|---|
-| restrictions | 12 | 0 | 0 |
+| restrictions | 7 | 0 | 0 |
 | contested_projects | 0 | 0 | 0 |
 | cases | 0 | 0 | 0 |
 | state_policies | 0 | 0 | 0 |
@@ -21,15 +21,10 @@ No changes to outcome, status, case_status, finality_evidence, severity_score.
 
 | @@ | id | state | jurisdiction |
 |---|---|---|---|
-| +++ | res_5b2a36d492 | NC | Burke County |
-| +++ | res_91ad330fa2 | NC | Glen Alpine |
-| +++ | res_6608f7c5b9 | NC | Hildebran |
-| +++ | res_95121cf5bc | NC | Pittsboro |
-| +++ | res_13e8282fd9 | NC | Siler City |
-| +++ | res_58f7844514 | NC | Durham County |
-| +++ | res_0a283dfeae | NC | Durham |
-| +++ | res_dc06a08360 | NC | New Hanover County |
-| +++ | res_9c0c5f4d95 | NC | New Hanover County |
-| +++ | res_df414bcb17 | NC | Forest City |
-| +++ | res_e4c0a53201 | NC | Forest City |
-| +++ | res_e0e7f79d23 | NC | Spindale |
+| +++ | res_88eb9a9dde | CA | Ventura County |
+| +++ | res_134b7b3f1f | CA | Ventura County |
+| +++ | res_ba77f620b9 | CA | Ventura County |
+| +++ | res_55238f0930 | CA | Ventura County |
+| +++ | res_83fc2821a4 | CA | Ventura County |
+| +++ | res_7d1ca54256 | CA | Ventura County |
+| +++ | res_5c67540a63 | MO | Holden |

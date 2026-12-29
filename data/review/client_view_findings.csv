@@ -3,7 +3,7 @@ county_fips,state,county,check,route,instrument_id,detail
 01003,AL,Baldwin,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0001,"Baldwin County (wind): severity 4 in force, not yet read against its source"
 01049,AL,DeKalb,PAST_END_DATE,status,mn:al-fort-payne-2026,"Fort Payne (battery_storage): runs to 2026-12-15 (text); nothing on record says whether it was extended, replaced or lapsed"
 04015,AZ,Mohave,PAST_END_DATE,status,sabin:REC-0010,"Mohave County (solar): runs to 2024-06 (term); nothing on record says whether it was extended, replaced or lapsed"
-04017,AZ,Navajo,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 26.05, national rank 258 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+04017,AZ,Navajo,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 26.05, national rank 261 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 05015,AR,Carroll,PAUSE_DRAFTING_UNKNOWN,status,sabin:S26R-6253,Carroll County (solar;wind): the record does not say whether rules are being drafted
 05015,AR,Carroll,PAUSE_NO_START_DATE,restriction,sabin:S26R-6253,"Carroll County (solar;wind): no enactment date, so its time in force is unknown"
 05015,AR,Carroll,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-6253,"Carroll County (solar;wind): severity 4 in force, not yet read against its source"
@@ -520,6 +520,7 @@ county_fips,state,county,check,route,instrument_id,detail
 29049,MO,Clinton,PAUSE_NO_START_DATE,restriction,nrel:solar:29049,"Clinton County (solar): no enactment date, so its time in force is unknown"
 29095,MO,Jackson,UNVERIFIED_IN_HEADLINE,restriction,mn:mo-city-of-independence-2026,"City of Independence (battery_storage): severity 4 in force, not yet read against its source"
 29095,MO,Jackson,PAST_END_DATE,status,mn:mo-jackson-county-2026,"Jackson County (battery_storage): runs to 2026-12-19 (term); nothing on record says whether it was extended, replaced or lapsed"
+29101,MO,Johnson,PAUSE_NO_START_DATE,restriction,queue:q_a9bcb33080,"Holden (wind): no enactment date, so its time in force is unknown"
 29209,MO,Stone,UNVERIFIED_IN_HEADLINE,restriction,mn:mo-stone-county-2026,"Stone County (battery_storage;solar;wind): severity 4 in force, not yet read against its source"
 29225,MO,Webster,PAUSE_NO_END_DATE,status,mn:mo-webster-county-2026,Webster County (battery_storage;solar;wind): in force with no end date on record
 29225,MO,Webster,PAUSE_DRAFTING_UNKNOWN,status,mn:mo-webster-county-2026,Webster County (battery_storage;solar;wind): the record does not say whether rules are being drafted
@@ -540,7 +541,7 @@ county_fips,state,county,check,route,instrument_id,detail
 31059,NE,Fillmore,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 25.5, national rank 269 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 31065,NE,Furnas,PAUSE_NO_END_DATE,status,mn:ne-furnas-county-2025,Furnas County (solar;wind): in force with no end date on record
 31065,NE,Furnas,PAUSE_DRAFTING_UNKNOWN,status,mn:ne-furnas-county-2025,Furnas County (solar;wind): the record does not say whether rules are being drafted
-31067,NE,Gage,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 28.19, national rank 209 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+31067,NE,Gage,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 28.2, national rank 209 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 31077,NE,Greeley,PAUSE_DRAFTING_UNKNOWN,status,sabin:REC-0249,Greeley County (solar;wind): the record does not say whether rules are being drafted
 31077,NE,Greeley,PAUSE_NO_START_DATE,restriction,sabin:REC-0249,"Greeley County (solar;wind): no enactment date, so its time in force is unknown"
 31081,NE,Hamilton,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0250,"Hamilton County (wind): severity 3 in force, not yet read against its source"
@@ -1110,5 +1111,5 @@ county_fips,state,county,check,route,instrument_id,detail
 55081,WI,Monroe,UNVERIFIED_IN_HEADLINE,restriction,mn:wi-monroe-county-2026,"Monroe County (battery_storage): severity 4 in force, not yet read against its source"
 55105,WI,Rock,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0490,"Town of Union (wind): severity 3 in force, not yet read against its source"
 56011,WY,Crook,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0492,"Crook County (wind): severity 3 in force, not yet read against its source"
-56015,WY,Goshen,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 27.8, national rank 219 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+56015,WY,Goshen,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 27.82, national rank 219 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 56037,WY,Sweetwater,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 34.88, national rank 92 of 3144) with no severe instrument in force; a reader will ask what puts it there"
