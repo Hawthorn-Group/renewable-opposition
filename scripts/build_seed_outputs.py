@@ -354,13 +354,13 @@ def build_entity(entity: str, filename: str, fips_lookup: dict[str, str] | None 
     elif entity == "restrictions":
         retired = resolutions.retired_instruments() | resolutions.duplicate_nrel_instruments()
         errors += resolutions.apply_restriction_sources(rows, retired=retired)
-        ended_as = {id(r): r.get("status") for r in rows if r.get("ended_status")}
+        ended_as = {id(r): (r.get("status"), r.get("current_end_date_iso")) for r in rows if r.get("ended_status")}
         errors += resolutions.apply_status_resolutions(rows, retired=retired)
         for r in rows:
             # An older reading that found the instrument in force does not
             # bring back one its source has since recorded as ended.
             if id(r) in ended_as and r.get("status") not in resolutions.NOT_IN_FORCE:
-                r["status"] = ended_as[id(r)]
+                r["status"], r["current_end_date_iso"] = ended_as[id(r)]
         errors += resolutions.apply_date_resolutions(rows, retired=retired)
     for row in rows:
         classify.stamp(entity, row)
@@ -461,8 +461,9 @@ def main() -> int:
             datasets[entity] = rows
     # Reviewer counties go last, over whatever classify.county_fips_all found.
     placed = {**datasets, "restrictions": datasets.get("restrictions", []) + ended}
-    errors += resolutions.apply_place_overrides(placed, geo.known, withdrawn=resolutions.withdrawn_ids())
     states = fips_states(fips_lookup)
+    errors += resolutions.apply_place_overrides(placed, geo.known, withdrawn=resolutions.withdrawn_ids(),
+                                                state_of=states.get)
     all_checks = negative_checks.load()
     errors += negative_checks.validate(all_checks, geo.known, states.get)
     # A drafted check counts only once someone else has reviewed it.

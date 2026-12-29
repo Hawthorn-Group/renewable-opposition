@@ -202,7 +202,8 @@ DESCRIPTIONS = {
                       "sabin_edition_crosswalk.csv).",
     "pinned_id": "The published id a promoted or rebuilt row keeps, so a correction never renumbers it.",
     "source_county_fips": "A county code the source itself gives (NREL), used only when nothing else places the row.",
-    "current_end_date_iso": "The date a moratorium runs to, as the source gives it; the currency rule reads it.",
+    "current_end_date_iso": ("The date a moratorium runs to, as the source or a status reading gives it (in "
+                             "ended_restrictions, the date it stopped applying); the currency rule reads it."),
     "latitude": "Coordinates the source gives, checked against the state's bounding box.",
     "longitude": "Coordinates the source gives, checked against the state's bounding box.",
     "needs_verification": "Moratorium Nation's [VERIFY] flag: yes when the source itself asks for a check.",

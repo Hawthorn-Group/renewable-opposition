@@ -272,9 +272,9 @@ def apply_status_resolutions(rows: list[dict], path: Path | None = None,
     published status: two readers of the instrument, its code or the minutes
     that acted on it agree what the instrument's status is today. Sets
     `status`, `status_checked_on` and `status_evidence_url` on every row of the
-    instrument, and `current_end_date_iso` when the reading gives a full end
-    date. Only a read source (opened or archived) settles a status. A reading
-    on an instrument in ``retired`` is checked but has no row to lay on."""
+    instrument, and `current_end_date_iso` when the reading gives an end date
+    (for a lifted or expired instrument, the date it stopped applying). Only a
+    read source (opened or archived) settles a status. A reading on an instrument in ``retired`` is checked but has no row to lay on."""
     path = path or STATUS_PATH
     retired = retired or set()
     errors: list[str] = []
@@ -329,7 +329,9 @@ def apply_status_resolutions(rows: list[dict], path: Path | None = None,
             # rules being drafted) is the newest account of the instrument's
             # terms; moratorium_terms reads it with the record's own text.
             row["status_note"] = _s(res.get("note"))
-            if end and status not in NOT_IN_FORCE:
+            # The end the reading found replaces the source's: the new term of
+            # one still in force, the day it stopped applying for one that is not.
+            if end:
                 row["current_end_date_iso"] = end
     return errors
 
@@ -404,11 +406,13 @@ def withdrawn_ids(path: Path | None = None) -> set[str]:
 
 
 def apply_place_overrides(datasets: dict[str, list[dict]], known, path: Path | None = None,
-                          withdrawn: set[str] | frozenset = frozenset()) -> list[str]:
+                          withdrawn: set[str] | frozenset = frozenset(), state_of=None) -> list[str]:
     """Lay reviewer counties over county_fips_all. ``known(fips) -> bool`` says
     whether a code is a 2024 county (geo.known); injected to keep this free of
     the geometry file. An override for a `withdrawn` instrument (withdrawn_ids)
-    is skipped."""
+    is skipped. ``state_of(fips) -> str`` gives a county's two-letter state: where
+    the reviewer's one county is in a different state from the record's, the
+    source named the wrong place, so `state` and `county_fips` move too."""
     path = path or PLACE_OVERRIDE_PATH
     errors: list[str] = []
     by_iid: dict[str, list[dict]] = {}
@@ -448,6 +452,12 @@ def apply_place_overrides(datasets: dict[str, list[dict]], known, path: Path | N
         for row in by_iid[iid]:
             row["county_fips_all"] = fips
             row["county_fips_method"] = "override"
+            state = _s(state_of(fips)) if state_of and len(codes) == 1 else ""
+            if state and _s(row.get("state")) and state != row["state"]:
+                row["state"] = state
+                # Blank for a town's rule, which the map must not paint county-wide.
+                if _s(row.get("county_fips")):
+                    row["county_fips"] = fips
             row["placement_url"] = url
             row["placement_access"] = _s(ov.get("access"))
     return errors

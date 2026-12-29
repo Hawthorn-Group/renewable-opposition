@@ -121,6 +121,10 @@ _RUNS_TO = re.compile(r"\bRuns to:.*?(?=\.\s+[A-Z]|$)", re.S)
 _NOT_STATED = re.compile(r"\bwhether\b[^.;]*\b(is|was) not (stated|known|recorded|clear)\b", re.I)
 
 
+# The statuses of an instrument that no longer applies (resolutions.NOT_IN_FORCE).
+ENDED = ("lifted", "expired")
+
+
 def _s(v) -> str:
     return "" if v is None else str(v).strip()
 
@@ -257,7 +261,9 @@ def term(row: dict, text: str) -> str:
     if kind == "moratorium":
         return "temporary"
     cues = _LABEL.sub(" ", text)
-    temporary = bool(_TEMPORARY.search(cues) or _s(row.get("current_end_date_iso")))
+    # The end date of a repealed rule is the day it was repealed, not a term.
+    runs_to = _s(row.get("current_end_date_iso")) and _s(row.get("status")) not in ENDED
+    temporary = bool(_TEMPORARY.search(cues) or runs_to)
     if kind == "ban":
         return "temporary" if temporary else "permanent"
     if temporary:

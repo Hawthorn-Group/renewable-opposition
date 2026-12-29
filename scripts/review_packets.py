@@ -173,6 +173,9 @@ QUEUES = {
         "key": "instrument_id",
         "entity": "restrictions",
         "records": PROCESSED_DIR / "restrictions.csv",
+        # A source can record an end too early: the status of an instrument it
+        # lists as ended is read the same way.
+        "also_records": [PROCESSED_DIR / "ended_restrictions.csv"],
         "worklist": REVIEW_DIR / "restriction_worklist.csv",
         "review_file": STATUS_PATH,
         "review_fields": STATUS_FIELDS,

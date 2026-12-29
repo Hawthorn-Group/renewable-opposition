@@ -5,6 +5,7 @@ from datetime import date
 
 import classify
 import geo
+import moratorium_terms
 import pytest
 import resolutions
 
@@ -44,6 +45,19 @@ def test_a_settled_status_confirms_a_moratorium_past_its_old_end_date(tmp_path):
     g = _write(tmp_path / "t.csv", [f"nrel:wind:31065,active,,{URL},2026-02-01,a + b,opened,"])
     assert resolutions.apply_status_resolutions([stale], g) == []
     assert classify.currency(stale, today) == "lapsed_unconfirmed"     # read before the end date
+
+
+def test_an_ended_reading_dates_the_end_over_the_source(tmp_path):
+    row = nrel("wind", status="expired", restriction_type="moratorium", date_enacted_iso="2019-05-13",
+               current_end_date_iso="", long_description="Extended for an additional 12 months in October 2023.")
+    f = _write(tmp_path / "s.csv", [f"nrel:wind:31065,expired,2026-03-29,{URL},2026-12-29,a + b,opened,"])
+    assert resolutions.apply_status_resolutions([row], f) == []
+    terms = moratorium_terms.derive(row, date(2026, 12, 29))
+    assert (terms["ends_on"], terms["ends_on_basis"]) == ("2026-03-29", "record")
+    # The day a permanent ban was repealed does not make it a pause.
+    ban = nrel("wind", status="lifted", restriction_type="ban", current_end_date_iso="2024-06-01",
+               long_description="Wind energy facilities are prohibited.", description="")
+    assert moratorium_terms.derive(ban)["term"] == "permanent"
 
 
 @pytest.mark.parametrize("line, msg", [
