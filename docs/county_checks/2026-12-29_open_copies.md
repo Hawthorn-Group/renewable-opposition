@@ -58,10 +58,14 @@ Nothing read on either site was used. A person could look up the rules for Jessa
 
 On `energyzoning.org`, the ordinance PDFs open normally but the site's web pages show a check for automated visitors. Only the PDFs were read, from links in search results.
 
+## Riley County, KS: extended to 2027-05-14
+
+The record of this battery storage moratorium had no end date. The [county's planning page](https://www.rileycountyks.gov/2125/Data-Centers-Battery-Energy-Storage-Syst) says that it runs through 2027-05-14. Two readers agreed, and the record now shows it as extended, with that end date.
+
+The first term was to end on 2026-11-12, and the commissioners extended it on 2026-10-15. Both dates come from a county press release that [KCLY Radio](https://kclyradio.com/blog/riley-county-extends-data-center-and-battery-storage-development-moratorium/) reprinted. Neither resolution was read. The source address for the original rule is still on a closed page.
+
 ## For a person to open
 
-These may change what is published. No record was changed for them.
+No record was changed for this one.
 
-- **Riley County, KS, battery storage moratorium.** The record shows no end date. Search results for stories in The Mercury, the local newspaper, say that it was due to end on November 12, 2026. The stories themselves were not read, and the searches showed no extension. The county's resolution would settle whether it has ended: https://rileycoks.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6663,plainText=false)
 - **Oswego City, NY, moratorium on battery storage, solar, and wind.** The record ends on 2027-02-11. The law took effect when it was filed, on 2025-08-21, and allows twelve months plus up to six more, so the latest end would be about 2027-02-21. The text of Resolution 255 (August 10, 2026) would give the date. The minutes that record the vote do not state the length: https://oswegony.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1952,plainText=false)
-- **Navajo County, AZ, wind setback.** A search result says that the county adopted a zoning update on June 24, 2025, which may have changed the values on record. The county's page refused the request: https://www.navajocountyaz.gov/754/Renewable-Energy-Ordinance-Updates
