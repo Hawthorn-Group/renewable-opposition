@@ -123,3 +123,17 @@ def test_a_checked_rule_comes_back_when_news_says_it_changed():
     assert vw.restriction_rows([r], {"R1"}) == []
     row, = vw.restriction_rows([r], {"R1"}, later=later)
     assert row["later_news"] == "2026-12-16 Lifted" and row["located_url"] == "https://a.example.com/2"
+
+
+def test_a_decision_two_date_readings_agreed_on_locates_the_outcome_document():
+    ps = [project("Old Wind", id="con_1", source_record_id="P0"), project("Open Solar", id="con_2", source_record_id="P2")]
+    readings = [{"key": "con_1", "decision_status": "blocked", "decision_url": "https://county.gov/denial"},
+                {"key": "con_2", "decision_status": "pending", "decision_url": "https://county.gov/agenda"},
+                {"key": "con_gone", "decision_status": "blocked", "decision_url": "https://county.gov/x"}]
+    dated = vw.dated_decisions(ps, readings)
+    assert dated == {"P0": "https://county.gov/denial"}                  # a pending reading settles nothing
+    rows = {r["source_record_id"]: r for r in vw.outcome_rows(ps, set(), dated=dated)}
+    assert rows["P0"]["located_url"] == "https://county.gov/denial" and rows["P2"]["located_url"] == ""
+    assert rows["P0"]["outcome"] == ps[0]["outcome"]                     # a lead, never a change
+    later = {"P0": {"url": "https://a.example.com/2", "note": "2026-12-16 Withdrawn"}}
+    assert vw.outcome_rows(ps, set(), dated=dated, later=later)[0]["located_url"] == "https://a.example.com/2"
