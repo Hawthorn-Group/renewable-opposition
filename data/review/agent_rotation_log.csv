@@ -1,3 +1,5 @@
 run_date,lane,branch,note
 2026-12-23,county-sweep,claude/rotation-2026-12-23,"8 counties examined (CT, VT, 3 HI, 3 WY); all leads only, no restriction or negative check drafted"
 2026-12-23,lead-triage,claude/rotation-2026-12-23,"30 oldest leads read: 10 confirmed after a blind second reading, 8 held awaiting review, 11 duplicates and 1 off topic rejected"
+2026-12-28,project-dates,claude/rotation-2026-12-28,"Nothing to read: all 208 projects still missing a date were read on 2026-12-18 or 2026-12-19, inside the 14-day wait (skip_days), so the batch was empty."
+2026-12-28,research-cases,claude/rotation-2026-12-28,"Read the first 10 candidates: 6 court cases written for 4 projects (Turkey Heaven Mountain, Aramis, Genesis, Halus Power), 2 kept as leads (Shinbone Ridge, Fountain Wind), 4 with nothing found."
