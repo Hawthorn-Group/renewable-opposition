@@ -1,40 +1,40 @@
 {
   "restrictions": {
-    "rows": 3359,
-    "instruments": 3187,
+    "rows": 3371,
+    "instruments": 3197,
     "by_scope": {
       "renewables_only": {
-        "instruments": 3110,
-        "severe_instruments": 1116,
+        "instruments": 3120,
+        "severe_instruments": 1118,
         "states": 51,
         "by_status": {
-          "active": 898,
+          "active": 908,
           "extended": 63,
           "pending": 7,
           "unknown": 2142
         },
         "by_technology": {
-          "battery_storage": 135,
-          "solar": 1565,
-          "wind": 1544
+          "battery_storage": 136,
+          "solar": 1575,
+          "wind": 1545
         },
         "by_evidence_level": {
           "compiled_flagged": 1967,
           "compiled_record": 20,
-          "primary_source": 540,
+          "primary_source": 550,
           "report_citation": 583
         },
         "by_verification": {
           "unverified": 2570,
-          "verified": 540
+          "verified": 550
         },
         "by_currency": {
-          "in_force": 920,
+          "in_force": 930,
           "lapsed_unconfirmed": 41,
           "pending": 7,
           "unknown": 2142
         },
-        "severe_where_state_limits_local": 774
+        "severe_where_state_limits_local": 776
       },
       "multi_sector_data_centers": {
         "instruments": 77,
@@ -101,17 +101,17 @@
         }
       },
       "review queue": {
-        "instruments": 217,
-        "severe_instruments": 107,
+        "instruments": 227,
+        "severe_instruments": 109,
         "by_verification": {
           "unverified": 4,
-          "verified": 213
+          "verified": 223
         }
       }
     },
     "by_verification": {
       "unverified": 2630,
-      "verified": 557
+      "verified": 567
     }
   },
   "contested_projects": {
@@ -271,12 +271,12 @@
   },
   "county_coverage": {
     "counties": 3144,
-    "with_any_record": 1433,
-    "with_restriction": 1193,
+    "with_any_record": 1438,
+    "with_restriction": 1198,
     "with_contested_project": 464,
     "with_siting_standard": 1158,
     "with_negative_check": 1,
     "with_negative_check_and_no_record": 1,
-    "with_neither": 1710
+    "with_neither": 1705
   }
 }
