@@ -48,7 +48,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Local and state laws that constrain renewable deployment, one row per technology of one instrument.",
-      "rows": 3348,
+      "rows": 3338,
       "schema": {
         "fields": [
           {
@@ -1991,7 +1991,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Plain-English county briefs: one row per headline bullet or section line, each citing the published records it rests on (scripts/county_briefs.py).",
-      "rows": 23,
+      "rows": 38,
       "schema": {
         "fields": [
           {

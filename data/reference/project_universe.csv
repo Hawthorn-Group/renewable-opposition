@@ -23578,7 +23578,7 @@ q:caiso:1344,queue_request,caiso:1344,,COPPER RAYS,NV,32023,solar,722.396,2016-0
 q:caiso:1345,queue_request,caiso:1345,,SOUTH RIDGE,NV,32023,solar,205.43,2016-05-02,withdrawn,2017-04-21,,,,
 q:caiso:1346,queue_request,caiso:1346,,RE PRISM,NV,32023,solar,208.96,2016-05-02,withdrawn,2016-07-25,,,,
 q:caiso:1401,queue_request,caiso:1401,,WARREN SOLAR 1,NV,32023,solar,71.487,2017-05-01,withdrawn,2018-05-04,,,,
-q:caiso:1650,queue_request,caiso:1650,,ROUGH HAT HYBRID SOLAR,NV,32023,battery_storage;solar,404,2019-04-15,active,,,,con_bbd76e2b0f,blocked_unverified
+q:caiso:1650,queue_request,caiso:1650,,ROUGH HAT HYBRID SOLAR,NV,32023,battery_storage;solar,404,2019-04-15,active,,,,con_bbd76e2b0f,blocked_confirmed
 q:caiso:1801,queue_request,caiso:1801,,WATER ROCK SOLAR 1,NV,32023,battery_storage;solar,400,2020-04-15,active,,,,,
 q:caiso:2142,queue_request,caiso:2142,,SILVER STAR SOLAR,NV,32023,battery_storage;solar,1033.528,2021-04-15,active,,,,,
 q:caiso:2144,queue_request,caiso:2144,,ROCK VALLEY ENERGY CENTER,NV,32023,battery_storage;solar,1023.64,2021-04-15,active,,,,,
@@ -25266,10 +25266,10 @@ eia:62262:planned,plant,,62262,Rolling Upland Wind Farm LLC,NY,36077,wind,71.4,,
 eia:69153:operating,plant,,69153,NSF Edmeston Site 1,NY,36077,solar,5,,operating,,,2025,,
 eia:69154:operating,plant,,69154,NSF Edmeston Site 2,NY,36077,solar,4.7,,operating,,,2025,,
 q:nyiso:1124,queue_request,nyiso:1124,,Smokey Ave Wind,NY,36077,wind,18,2020-12-22,withdrawn,2021-05-31,,,,
-q:nyiso:1265,queue_request,nyiso:1265,,Monticello Hills Wind,NY,36077,wind,31.5,2021-09-28,withdrawn,,,,con_baccea70da,advanced_confirmed
+q:nyiso:1265,queue_request,nyiso:1265,,Monticello Hills Wind,NY,36077,wind,31.5,2021-09-28,withdrawn,,,,con_baccea70da,blocked_confirmed
 q:nyiso:150,queue_request,nyiso:150,,Cherry Valley Wind Power,NY,36077,wind,70,2004-06-17,withdrawn,2010-03-31,,,,
 q:nyiso:1655,queue_request,nyiso:1655,,West Laurens,NY,36077,solar,350,2023-12-21,withdrawn,,,,,
-q:nyiso:362,queue_request,nyiso:362,,Monticello Hills Wind,NY,36077,wind,19.8,2011-03-07,withdrawn,2017-04-30,,,con_baccea70da,advanced_confirmed
+q:nyiso:362,queue_request,nyiso:362,,Monticello Hills Wind,NY,36077,wind,19.8,2011-03-07,withdrawn,2017-04-30,,,con_baccea70da,blocked_confirmed
 q:nyiso:370,queue_request,nyiso:370,,Smokey Avenue Wind,NY,36077,wind,18,2011-10-28,withdrawn,2014-01-31,,,,
 q:nyiso:c24-260,queue_request,nyiso:c24-260,,West Laurens,NY,36077,solar,350,2024-09-23,withdrawn,,,,,
 eia:70392:operating,plant,,70392,NY - Ameresco - Southeast,NY,36079,solar,2.3,,operating,,,2025,,
@@ -36793,7 +36793,7 @@ q:pjm:ai1-126,queue_request,pjm:ai1-126,,,VA,51049,solar,10,2022-09-08,active,,,
 q:pjm:ah1-072,queue_request,pjm:ah1-072,,,VA,51051,solar,20,2025-03-03,active,,,,,
 q:pjm:ah1-073,queue_request,pjm:ah1-073,,,VA,51051,solar,20,2025-02-26,active,,,,,
 eia:66120:operating,plant,,66120,"HCE Reams Solar, LLC",VA,51053,solar,5,,operating,,,2024,,
-q:pjm:ab2-160,queue_request,pjm:ab2-160,,Reams Solar,VA,51053,solar,80,2016-04-30,withdrawn,2024-07-18,,,con_0ce698e51e,blocked_unverified
+q:pjm:ab2-160,queue_request,pjm:ab2-160,,Reams Solar,VA,51053,solar,80,2016-04-30,withdrawn,2024-07-18,,,con_0ce698e51e,blocked_confirmed
 q:pjm:ae1-235,queue_request,pjm:ae1-235,,,VA,51053,solar,180,2018-09-28,withdrawn,2018-10-01,,,,
 q:pjm:ae1-249,queue_request,pjm:ae1-249,,,VA,51053,battery_storage;solar,70,2018-09-25,withdrawn,2020-01-10,,,,
 q:pjm:ae2-313,queue_request,pjm:ae2-313,,,VA,51053,solar,314,2019-03-29,withdrawn,2025-01-22,,,,
