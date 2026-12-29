@@ -2,11 +2,11 @@
  "generated": "2026-12-29",
  "note": "Every number counts rows another module wrote; check it against the file named in the key.",
  "headline": {
-  "restriction_instruments": 3134,
-  "severe": 1120,
-  "verified": 564,
+  "restriction_instruments": 3155,
+  "severe": 1129,
+  "verified": 586,
   "lapsed_unconfirmed": 41,
-  "severe_where_state_limits_local": 778,
+  "severe_where_state_limits_local": 785,
   "projects": 599,
   "projects_confirmed": 260,
   "decided": {
@@ -48,13 +48,13 @@
   "cases": 45,
   "county_coverage": {
    "counties": 3144,
-   "with_any_record": 1444,
-   "with_restriction": 1204,
+   "with_any_record": 1451,
+   "with_restriction": 1212,
    "with_contested_project": 464,
    "with_siting_standard": 1158,
    "with_negative_check": 1,
    "with_negative_check_and_no_record": 1,
-   "with_neither": 1699
+   "with_neither": 1692
   }
  },
  "quarantine": {
@@ -82,21 +82,21 @@
    "with_located_url": 1
   },
   "restrictions": {
-   "rows": 2654,
+   "rows": 2653,
    "by_tier": {
-    "compiled_flagged": 1975,
+    "compiled_flagged": 1974,
     "compiled_record": 72,
     "report_citation": 583,
     "primary_source": 24
    },
    "lapsed": 48,
    "by_county_impact": {
-    "none": 2194,
+    "none": 2195,
     "sole_severe": 194,
-    "sole_record": 266
+    "sole_record": 264
    },
-   "with_located_url": 39,
-   "flagged": 410
+   "with_located_url": 40,
+   "flagged": 411
   },
   "negative_checks": {
    "rows": 50,
@@ -105,7 +105,7 @@
    }
   },
   "adjacency": {
-   "rows": 281
+   "rows": 291
   },
   "fips_misses": {
    "rows": 61,
@@ -117,16 +117,16 @@
   }
  },
  "promotion_trail": {
-  "decisions": 475,
+  "decisions": 501,
   "by_action": {
-   "promoted": 320,
-   "held": 63,
+   "promoted": 343,
+   "held": 66,
    "rejected": 62,
    "awaiting_review": 29,
    "unpublished": 1
   },
   "by_file": {
-   "queue.csv": 421,
+   "queue.csv": 447,
    "cases_candidates.csv": 54
   },
   "first": "2026-10-13",
@@ -136,71 +136,71 @@
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NC Fairmont",
+    "what": "TX Tyler",
     "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NC St. Pauls",
+    "what": "TN Fayette County",
     "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NC Seagrove",
+    "what": "PA Susquehanna County",
     "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NC Ramseur",
+    "what": "PA Susquehanna County",
     "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NC Archdale",
+    "what": "ND Williams County",
     "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NC Randolph County",
+    "what": "ND Williams County",
     "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NC Sharpsburg",
+    "what": "NC Carrboro",
     "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NC Red Oak",
+    "what": "NC Orange County",
     "reason": ""
    }
   ]
  },
  "review": {
   "queue_by_status": {
-   "promoted": 270,
+   "promoted": 293,
    "rejected": 62,
-   "confirmed": 50,
+   "confirmed": 53,
    "pending": 5,
    "awaiting_review": 21,
    "lead": 133
   },
   "queue_by_entity": {
-   "restriction": 448,
+   "restriction": 474,
    "contested_project": 79,
    "case": 14
   },
@@ -209,30 +209,30 @@
   "case_candidates_promoted": 46
  },
  "history": {
-  "snapshot_rows": 364,
+  "snapshot_rows": 368,
   "snapshot_files": 5,
   "headline_history_rows": 39,
   "headline_first_change": "2026-09-29",
   "headline_last_change": "2026-12-29",
   "latest": {
-   "restrictions": "3134",
-   "severe_restrictions": "1120",
-   "verified_restrictions": "564",
-   "multi_sector_restrictions": "77",
+   "restrictions": "3155",
+   "severe_restrictions": "1129",
+   "verified_restrictions": "586",
+   "multi_sector_restrictions": "78",
    "contested_projects": "599",
    "confirmed_outcomes": "260",
    "verified_projects": "298",
    "cases": "45",
    "siting_standard_rows": "23778",
    "state_policies": "125",
-   "counties_with_records": "1444",
-   "counties_not_examined": "1699"
+   "counties_with_records": "1451",
+   "counties_not_examined": "1692"
   }
  },
  "source_archive": {
-  "sources": 292,
+  "sources": 314,
   "archived": 64,
-  "archived_share": 0.219
+  "archived_share": 0.204
  },
  "evidence_checks": {
   "restriction_sources": {
