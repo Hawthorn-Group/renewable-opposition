@@ -98,15 +98,16 @@ What the record's own text names, by a fixed keyword table (`docs/codebook.md`);
 
 ## Cases
 
-39 cases; 39 with a court record.
+45 cases; 45 with a court record.
 
 | Status | Cases |
 |---|---:|
 | (blank) | 1 |
 | dismissed | 5 |
 | pending | 4 |
-| ruled_for_developer | 17 |
-| ruled_for_opposition | 11 |
+| ruled_for_developer | 20 |
+| ruled_for_opposition | 13 |
+| settled | 1 |
 | withdrawn | 1 |
 
 ## By source

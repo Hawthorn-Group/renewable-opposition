@@ -45,7 +45,7 @@
     }
    }
   },
-  "cases": 39,
+  "cases": 45,
   "county_coverage": {
    "counties": 3144,
    "with_any_record": 1425,
@@ -117,9 +117,9 @@
   }
  },
  "promotion_trail": {
-  "decisions": 414,
+  "decisions": 420,
   "by_action": {
-   "promoted": 266,
+   "promoted": 272,
    "rejected": 62,
    "held": 61,
    "awaiting_review": 24,
@@ -127,11 +127,53 @@
   },
   "by_file": {
    "queue.csv": 366,
-   "cases_candidates.csv": 48
+   "cases_candidates.csv": 54
   },
   "first": "2026-10-13",
   "last": "2026-12-29",
   "recent": [
+   {
+    "date": "2026-12-29",
+    "file": "cases_candidates.csv",
+    "action": "promoted",
+    "what": "CA Halus Power Wind Turbine",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-29",
+    "file": "cases_candidates.csv",
+    "action": "promoted",
+    "what": "CA Halus Power Wind Turbine",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-29",
+    "file": "cases_candidates.csv",
+    "action": "promoted",
+    "what": "CA Genesis Solar Energy Project",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-29",
+    "file": "cases_candidates.csv",
+    "action": "promoted",
+    "what": "CA Aramis Solar Project",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-29",
+    "file": "cases_candidates.csv",
+    "action": "promoted",
+    "what": "CA Aramis Solar Project",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-29",
+    "file": "cases_candidates.csv",
+    "action": "promoted",
+    "what": "AL Turkey Heaven Mountain Wind",
+    "reason": ""
+   },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
@@ -144,48 +186,6 @@
     "file": "queue.csv",
     "action": "promoted",
     "what": "GA Putnam County",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-29",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "GA Putnam County",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-29",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "AZ Maricopa County",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-29",
-    "file": "queue.csv",
-    "action": "held",
-    "what": "NE Red Willow County",
-    "reason": "status expired: the instrument is no longer in force, so it is not published"
-   },
-   {
-    "date": "2026-12-29",
-    "file": "queue.csv",
-    "action": "held",
-    "what": "NE Red Willow County",
-    "reason": "status expired: the instrument is no longer in force, so it is not published"
-   },
-   {
-    "date": "2026-12-29",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "IL Warren County",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-29",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "CO Fremont County",
     "reason": ""
    }
   ]
@@ -204,12 +204,12 @@
    "contested_project": 65,
    "case": 14
   },
-  "case_candidates": 230,
+  "case_candidates": 233,
   "case_candidates_started": 8,
-  "case_candidates_promoted": 40
+  "case_candidates_promoted": 46
  },
  "history": {
-  "snapshot_rows": 331,
+  "snapshot_rows": 334,
   "snapshot_files": 5,
   "headline_history_rows": 39,
   "headline_first_change": "2026-09-29",
@@ -222,7 +222,7 @@
    "contested_projects": "599",
    "confirmed_outcomes": "258",
    "verified_projects": "295",
-   "cases": "39",
+   "cases": "45",
    "siting_standard_rows": "23778",
    "state_policies": "125",
    "counties_with_records": "1425",
@@ -230,9 +230,9 @@
   }
  },
  "source_archive": {
-  "sources": 244,
+  "sources": 248,
   "archived": 64,
-  "archived_share": 0.262
+  "archived_share": 0.258
  },
  "evidence_checks": {
   "restriction_sources": {

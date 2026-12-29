@@ -4,7 +4,7 @@ Generated 2026-12-29 by `scripts/operations_summary.py`. Every number counts row
 
 ## Published
 
-3101 renewables-only restriction instruments (1116 severe, 514 verified, 38 past their end date with no confirmed extension, 769 severe ones in states whose siting law limits local reach); 599 contested projects (258 confirmed); 39 cases.
+3101 renewables-only restriction instruments (1116 severe, 514 verified, 38 past their end date with no confirmed extension, 769 severe ones in states whose siting law limits local reach); 599 contested projects (258 confirmed); 45 cases.
 
 Decided projects (events older than 90 days): 369, of which 227 blocked; confirmed outcomes only: 256, 149 blocked. Conditional on opposition being tracked; see headline_metrics.md.
 
@@ -24,20 +24,20 @@ Decided projects (events older than 90 days): 369, of which 227 blocked; confirm
 
 ## Review and promotion
 
-Queue: 225 promoted, 62 rejected, 48 confirmed, 5 pending, 19 awaiting_review, 119 lead. Case candidates: 230 (40 promoted, 8 started by a reviewer).
+Queue: 225 promoted, 62 rejected, 48 confirmed, 5 pending, 19 awaiting_review, 119 lead. Case candidates: 233 (46 promoted, 8 started by a reviewer).
 
-Promotion trail: 414 decisions from 2026-10-13 to 2026-12-29 (new or changed decisions only): 266 promoted, 62 rejected, 61 held, 24 awaiting_review, 1 unpublished.
+Promotion trail: 420 decisions from 2026-10-13 to 2026-12-29 (new or changed decisions only): 272 promoted, 62 rejected, 61 held, 24 awaiting_review, 1 unpublished.
 
 | Date | File | Action | What | Reason |
 |---|---|---|---|---|
+| 2026-12-29 | cases_candidates.csv | promoted | CA Halus Power Wind Turbine |  |
+| 2026-12-29 | cases_candidates.csv | promoted | CA Halus Power Wind Turbine |  |
+| 2026-12-29 | cases_candidates.csv | promoted | CA Genesis Solar Energy Project |  |
+| 2026-12-29 | cases_candidates.csv | promoted | CA Aramis Solar Project |  |
+| 2026-12-29 | cases_candidates.csv | promoted | CA Aramis Solar Project |  |
+| 2026-12-29 | cases_candidates.csv | promoted | AL Turkey Heaven Mountain Wind |  |
 | 2026-12-29 | queue.csv | promoted | AL Mobile |  |
 | 2026-12-29 | queue.csv | promoted | GA Putnam County |  |
-| 2026-12-29 | queue.csv | promoted | GA Putnam County |  |
-| 2026-12-29 | queue.csv | promoted | AZ Maricopa County |  |
-| 2026-12-29 | queue.csv | held | NE Red Willow County | status expired: the instrument is no longer in force, so it is not published |
-| 2026-12-29 | queue.csv | held | NE Red Willow County | status expired: the instrument is no longer in force, so it is not published |
-| 2026-12-29 | queue.csv | promoted | IL Warren County |  |
-| 2026-12-29 | queue.csv | promoted | CO Fremont County |  |
 
 ## What checking found
 
@@ -78,4 +78,4 @@ Last error by source: gdelt_renewable_news (2026-12-22: 429 Client Error: Too Ma
 
 ## History and archive
 
-331 snapshot rows over 5 published files; 39 headline changes recorded (2026-09-29 to 2026-12-29). Sources: 244, of which 64 have an Internet Archive snapshot.
+334 snapshot rows over 5 published files; 39 headline changes recorded (2026-09-29 to 2026-12-29). Sources: 248, of which 64 have an Internet Archive snapshot.
