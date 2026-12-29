@@ -226,18 +226,19 @@
     "in_county_with_severe_restriction": 184
   },
   "cases": {
-    "rows": 40,
-    "cases": 39,
+    "rows": 46,
+    "cases": 45,
     "by_case_status": {
       "": 1,
       "dismissed": 5,
       "pending": 4,
-      "ruled_for_developer": 17,
-      "ruled_for_opposition": 11,
+      "ruled_for_developer": 20,
+      "ruled_for_opposition": 13,
+      "settled": 1,
       "withdrawn": 1
     },
     "by_verification": {
-      "verified": 39
+      "verified": 45
     }
   },
   "siting_standards": {

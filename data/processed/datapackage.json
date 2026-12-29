@@ -1101,7 +1101,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Litigation and formal proceedings with a court record.",
-      "rows": 40,
+      "rows": 46,
       "schema": {
         "fields": [
           {
@@ -2072,7 +2072,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "One row per cited source document, with its Internet Archive snapshot.",
-      "rows": 244,
+      "rows": 248,
       "schema": {
         "fields": [
           {

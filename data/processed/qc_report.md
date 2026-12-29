@@ -8,7 +8,7 @@ and left out of the published outputs; lower severities are reported only.
 |---|---:|---:|
 | restrictions | 3822 | 482 |
 | contested_projects | 599 | 0 |
-| cases | 40 | 0 |
+| cases | 46 | 0 |
 
 | Code | Severity | Issues |
 |---|---|---:|
