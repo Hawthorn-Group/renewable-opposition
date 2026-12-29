@@ -2,11 +2,11 @@
  "generated": "2026-12-29",
  "note": "Every number counts rows another module wrote; check it against the file named in the key.",
  "headline": {
-  "restriction_instruments": 3097,
-  "severe": 1109,
-  "verified": 527,
+  "restriction_instruments": 3110,
+  "severe": 1116,
+  "verified": 540,
   "lapsed_unconfirmed": 41,
-  "severe_where_state_limits_local": 767,
+  "severe_where_state_limits_local": 774,
   "projects": 599,
   "projects_confirmed": 260,
   "decided": {
@@ -14,13 +14,13 @@
    "young_excluded": 4,
    "all": {
     "projects": 369,
-    "blocked": 228,
-    "blocked_share": 0.618
+    "blocked": 227,
+    "blocked_share": 0.615
    },
    "confirmed_only": {
     "projects": 258,
-    "blocked": 152,
-    "blocked_share": 0.589
+    "blocked": 151,
+    "blocked_share": 0.585
    },
    "by_technology": {
     "battery_storage": {
@@ -40,21 +40,21 @@
     },
     "wind": {
      "projects": 157,
-     "blocked": 85,
-     "blocked_share": 0.541
+     "blocked": 84,
+     "blocked_share": 0.535
     }
    }
   },
   "cases": 45,
   "county_coverage": {
    "counties": 3144,
-   "with_any_record": 1430,
-   "with_restriction": 1190,
+   "with_any_record": 1433,
+   "with_restriction": 1193,
    "with_contested_project": 464,
    "with_siting_standard": 1158,
    "with_negative_check": 1,
    "with_negative_check_and_no_record": 1,
-   "with_neither": 1713
+   "with_neither": 1710
   }
  },
  "quarantine": {
@@ -99,13 +99,13 @@
    "flagged": 410
   },
   "negative_checks": {
-   "rows": 45,
+   "rows": 48,
    "by_reason": {
-    "no check on record": 45
+    "no check on record": 48
    }
   },
   "adjacency": {
-   "rows": 278
+   "rows": 281
   },
   "fips_misses": {
    "rows": 61,
@@ -117,16 +117,16 @@
   }
  },
  "promotion_trail": {
-  "decisions": 435,
+  "decisions": 450,
   "by_action": {
-   "promoted": 283,
+   "promoted": 296,
+   "held": 63,
    "rejected": 62,
-   "held": 61,
    "awaiting_review": 28,
    "unpublished": 1
   },
   "by_file": {
-   "queue.csv": 381,
+   "queue.csv": 396,
    "cases_candidates.csv": 54
   },
   "first": "2026-10-13",
@@ -136,72 +136,72 @@
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "KS Seneca",
+    "what": "NC Knightdale",
     "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "CO Meeker",
+    "what": "NC Morrisville",
     "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "TX League City",
+    "what": "NC Holly Springs",
     "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NY Winfield",
+    "what": "NC Fuquay-Varina",
     "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NY Little Falls",
+    "what": "NC Waxhaw",
     "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NY Little Falls",
+    "what": "NC Marshville",
     "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
-    "action": "awaiting_review",
-    "what": "PA Warrington Township",
-    "reason": "awaiting review by someone other than its drafter"
+    "action": "promoted",
+    "what": "NC Marvin",
+    "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
-    "action": "awaiting_review",
-    "what": "PA Union Township",
-    "reason": "awaiting review by someone other than its drafter"
+    "action": "promoted",
+    "what": "NC Mineral Springs",
+    "reason": ""
    }
   ]
  },
  "review": {
   "queue_by_status": {
-   "promoted": 233,
+   "promoted": 246,
    "rejected": 62,
-   "confirmed": 48,
+   "confirmed": 50,
    "pending": 5,
    "awaiting_review": 20,
-   "lead": 122
+   "lead": 126
   },
   "queue_by_entity": {
-   "restriction": 408,
-   "contested_project": 68,
+   "restriction": 423,
+   "contested_project": 72,
    "case": 14
   },
   "case_candidates": 233,
@@ -209,15 +209,15 @@
   "case_candidates_promoted": 46
  },
  "history": {
-  "snapshot_rows": 352,
+  "snapshot_rows": 357,
   "snapshot_files": 5,
   "headline_history_rows": 39,
   "headline_first_change": "2026-09-29",
   "headline_last_change": "2026-12-29",
   "latest": {
-   "restrictions": "3097",
-   "severe_restrictions": "1109",
-   "verified_restrictions": "527",
+   "restrictions": "3110",
+   "severe_restrictions": "1116",
+   "verified_restrictions": "540",
    "multi_sector_restrictions": "77",
    "contested_projects": "599",
    "confirmed_outcomes": "260",
@@ -225,14 +225,14 @@
    "cases": "45",
    "siting_standard_rows": "23778",
    "state_policies": "125",
-   "counties_with_records": "1430",
-   "counties_not_examined": "1713"
+   "counties_with_records": "1433",
+   "counties_not_examined": "1710"
   }
  },
  "source_archive": {
-  "sources": 256,
+  "sources": 269,
   "archived": 64,
-  "archived_share": 0.25
+  "archived_share": 0.238
  },
  "evidence_checks": {
   "restriction_sources": {
@@ -267,8 +267,8 @@
   "outcome_resolutions": {
    "rows": 274,
    "by_outcome": {
-    "blocked_confirmed": 148,
-    "advanced_confirmed": 105,
+    "blocked_confirmed": 147,
+    "advanced_confirmed": 106,
     "pending": 19,
     "restricted_conditional": 2
    },
