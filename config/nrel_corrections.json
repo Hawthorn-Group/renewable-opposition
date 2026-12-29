@@ -463,6 +463,94 @@
       "ordinance_url": "https://glenn.municipalcodeonline.com/book?type=ordinances#name=15.86.030_Standards",
       "checked_on": "2026-12-27",
       "why": "The 200-foot distance is for wind turbines. For solar panels the code gives 60 feet."
+    },
+    {
+      "standard_id": "nrel:wind:3604981094:prohibitions",
+      "nrel_value": "",
+      "ordinance_year": "2023",
+      "ordinance_url": "https://lewiscountyny.gov/wp-content/uploads/2024/01/Town-of-West-Turin-Zoning-Law-2023-Final-1.pdf",
+      "checked_on": "2026-12-29",
+      "why": "The edition does not allow commercial wind in two of its four districts, Hamlet and Rural Residential. The title page of this edition says it was adopted December 11, 2023; 2024 is only in the file's web address."
+    },
+    {
+      "standard_id": "nrel:wind:3604981094:property_line_non_participating",
+      "nrel_value": "300",
+      "ordinance_year": "2023",
+      "ordinance_url": "https://lewiscountyny.gov/wp-content/uploads/2024/01/Town-of-West-Turin-Zoning-Law-2023-Final-1.pdf",
+      "checked_on": "2026-12-29",
+      "why": "The limit matches. The title page of this edition says it was adopted December 11, 2023; 2024 is only in the file's web address."
+    },
+    {
+      "standard_id": "nrel:wind:3604981094:structures_non_participating",
+      "nrel_value": "1500",
+      "ordinance_year": "2023",
+      "ordinance_url": "https://lewiscountyny.gov/wp-content/uploads/2024/01/Town-of-West-Turin-Zoning-Law-2023-Final-1.pdf",
+      "checked_on": "2026-12-29",
+      "why": "The limit matches. The title page of this edition says it was adopted December 11, 2023; 2024 is only in the file's web address."
+    },
+    {
+      "standard_id": "nrel:solar:3601314069:maximum_height",
+      "nrel_value": "20",
+      "ordinance_year": "2024",
+      "ordinance_url": "https://itswebny.widen.net/content/pt7lxbnpm7/pdf/0902134380345988.pdf",
+      "checked_on": "2026-12-29",
+      "why": "The limit matches Local Law 1 of 2024, which the Town Board passed April 10, 2024. The source is now the state's filed copy, which was read; the file NREL cites could not be opened, so the match rests on the limits and wording."
+    },
+    {
+      "standard_id": "nrel:solar:3601314069:noise",
+      "nrel_value": "45",
+      "ordinance_year": "2024",
+      "ordinance_url": "https://itswebny.widen.net/content/pt7lxbnpm7/pdf/0902134380345988.pdf",
+      "checked_on": "2026-12-29",
+      "why": "The limit matches Local Law 1 of 2024, which the Town Board passed April 10, 2024. The source is now the state's filed copy, which was read; the file NREL cites could not be opened, so the match rests on the limits and wording."
+    },
+    {
+      "standard_id": "nrel:solar:3601314069:property_line_non_participating",
+      "nrel_value": "200",
+      "ordinance_year": "2024",
+      "ordinance_url": "https://itswebny.widen.net/content/pt7lxbnpm7/pdf/0902134380345988.pdf",
+      "checked_on": "2026-12-29",
+      "why": "The limit matches Local Law 1 of 2024, which the Town Board passed April 10, 2024. The source is now the state's filed copy, which was read; the file NREL cites could not be opened, so the match rests on the limits and wording."
+    },
+    {
+      "standard_id": "nrel:solar:3601314069:structures_non_participating",
+      "nrel_value": "500",
+      "ordinance_year": "2024",
+      "ordinance_url": "https://itswebny.widen.net/content/pt7lxbnpm7/pdf/0902134380345988.pdf",
+      "checked_on": "2026-12-29",
+      "why": "The limit matches Local Law 1 of 2024, which the Town Board passed April 10, 2024. The source is now the state's filed copy, which was read; the file NREL cites could not be opened, so the match rests on the limits and wording."
+    },
+    {
+      "standard_id": "nrel:solar:3604342752:coverage",
+      "nrel_value": "80",
+      "ordinance_year": "2020",
+      "ordinance_url": "https://townoflittlefallsny.com/wp-content/uploads/2023/12/1-2020-1-Solar-Energy-Regulations-Law-AMENDMENT-TO-LAW-2017-2-2.pdf",
+      "checked_on": "2026-12-29",
+      "why": "The limit matches. The law says it was enacted February 27, 2020; 2023 is only in the file's web address."
+    },
+    {
+      "standard_id": "nrel:solar:3604342752:maximum_height",
+      "nrel_value": "12",
+      "ordinance_year": "2020",
+      "ordinance_url": "https://townoflittlefallsny.com/wp-content/uploads/2023/12/1-2020-1-Solar-Energy-Regulations-Law-AMENDMENT-TO-LAW-2017-2-2.pdf",
+      "checked_on": "2026-12-29",
+      "why": "The limit matches. The law says it was enacted February 27, 2020; 2023 is only in the file's web address."
+    },
+    {
+      "standard_id": "nrel:solar:3604342752:maximum_lot_size",
+      "nrel_value": "30",
+      "ordinance_year": "2020",
+      "ordinance_url": "https://townoflittlefallsny.com/wp-content/uploads/2023/12/1-2020-1-Solar-Energy-Regulations-Law-AMENDMENT-TO-LAW-2017-2-2.pdf",
+      "checked_on": "2026-12-29",
+      "why": "The limit matches. The law says it was enacted February 27, 2020; 2023 is only in the file's web address."
+    },
+    {
+      "standard_id": "nrel:solar:3604342752:property_line_non_participating",
+      "nrel_value": "50",
+      "ordinance_year": "2020",
+      "ordinance_url": "https://townoflittlefallsny.com/wp-content/uploads/2023/12/1-2020-1-Solar-Energy-Regulations-Law-AMENDMENT-TO-LAW-2017-2-2.pdf",
+      "checked_on": "2026-12-29",
+      "why": "The limit matches. The law says it was enacted February 27, 2020; 2023 is only in the file's web address."
     }
   ],
   "places": [
