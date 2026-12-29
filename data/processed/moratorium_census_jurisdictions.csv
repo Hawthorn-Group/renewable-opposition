@@ -241,10 +241,13 @@ all,MO,Clinton County,29049,29049,adopted,0,0,res_39ae18ef47;res_c5fa94dc25
 all,MO,Jackson County,29095,29095,adopted,1,1,res_1ac7711660
 all,MO,Stone County,29209,29209,adopted,0,1,res_06095f1a6a;res_c0e713e505;res_fb095cb6d9
 all,MO,Webster County,29225,29225,adopted,0,1,res_1464729221;res_90075f68f1;res_f7ec40763c
+all,NC,Archdale,3701720,37151,adopted,0,0,res_9b805175ee
 all,NC,City of Wilson,3774540,37195,adopted,0,1,res_75251bd006
+all,NC,Fairview,3722500,,adopted,0,0,res_39f7cdd388
 all,NC,Herndon,,37091,expired,0,0,res_634e7b90cf
 all,NC,Hertford County,37091,37091,expired,0,0,res_8f590fe71e
 all,NC,Johnston County,37101,37101,adopted,0,0,res_157feaf244
+all,NC,Mineral Springs,3743360,,adopted,0,0,res_d997576457
 all,NC,Onslow County,37133,37133,adopted,0,0,res_2da2e371fb;res_ad3ebd6986;res_e1118cf25d
 all,NC,Pasquotank County (solar),37139,37139,adopted,0,1,res_121f280a3c
 all,NC,Rowan County,37159,37159,expired,0,0,res_c08639a160
@@ -657,6 +660,7 @@ battery_storage,MO,Jackson County,29095,29095,adopted,1,1,res_1ac7711660
 battery_storage,MO,Stone County,29209,29209,adopted,0,1,res_c0e713e505
 battery_storage,MO,Webster County,29225,29225,adopted,0,1,res_1464729221
 battery_storage,NC,City of Wilson,3774540,37195,adopted,0,1,res_75251bd006
+battery_storage,NC,Fairview,3722500,,adopted,0,0,res_39f7cdd388
 battery_storage,ND,Dunn County,38025,38025,adopted,0,1,res_a75112e36b
 battery_storage,ND,Harmony Township,3801735580,38017,proposed,0,1,res_59db9dabc5
 battery_storage,NE,Butler County,31023,31023,adopted,1,1,res_c559f680e0
@@ -1216,7 +1220,9 @@ wind,MO,Cedar County,29039,29039,adopted,0,1,res_79b5d401a8
 wind,MO,Clinton County,29049,29049,adopted,0,0,res_c5fa94dc25
 wind,MO,Stone County,29209,29209,adopted,0,1,res_fb095cb6d9
 wind,MO,Webster County,29225,29225,adopted,0,1,res_90075f68f1
+wind,NC,Archdale,3701720,37151,adopted,0,0,res_9b805175ee
 wind,NC,Johnston County,37101,37101,adopted,0,0,res_157feaf244
+wind,NC,Mineral Springs,3743360,,adopted,0,0,res_d997576457
 wind,NC,Onslow County,37133,37133,adopted,0,0,res_ad3ebd6986;res_e1118cf25d
 wind,NC,Warren County,37185,37185,unknown,0,0,res_4ec5fa9fa2
 wind,ND,City of Grand Forks,3832060,38035,adopted,0,0,res_1d1d3389a7

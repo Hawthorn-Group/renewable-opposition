@@ -116,7 +116,7 @@
   function tile(label, value, sub, href) {
     return el('div', { class: 'tile' }, el('span', { class: 'label', text: label }),
       el('span', { class: 'value' }, href ? el('a', { href: href, text: n(value) }) : n(value)),
-      el('span', { class: 'meter-slot' }), el('span', { class: 'sub', text: sub }));
+      el('span', { class: 'sub', text: sub }));
   }
 
   function board(rows) {
@@ -219,7 +219,7 @@
     append(latest, briefList(bills.filter(function (b) { return b.last_action_date <= data.as_of; }).sort(newest).slice(0, 6)));
 
     return el('div', { class: 'stack' },
-      el('header', { class: 'hero' }, el('h1', { text: 'State bills on solar, wind, and storage' }),
+      el('header', { class: 'page-head' }, el('h1', { text: 'State bills on solar, wind, and storage' }),
         el('p', { class: 'lede', text: 'What each bill would do to siting, how far it got, and when it dies.' })),
       el('div', { class: 'tiles' },
         tile('Bills tracked', bills.length, 'in ' + plural(states, 'state'), '#/bills'),
@@ -276,7 +276,7 @@
         return el('tr', null, el('td', null, el('a', { href: '#/state/' + t.st, text: stateName(t.st) })),
           cols.map(function (c) { return el('td', { class: 'num', text: n(t[c[0]]) }); }));
       })))));
-    return el('div', { class: 'stack' }, el('h1', { text: 'States' }), el('div', { class: 'grid-2' }, mapCard, table));
+    return el('div', { class: 'stack' }, el('header', { class: 'page-head' }, el('h1', { text: 'States' })), el('div', { class: 'grid-2' }, mapCard, table));
   }
 
   function crumbs(href, text, here) {
@@ -294,7 +294,7 @@
     append(bills, rows.length ? [billTable(rows.slice().sort(newest).slice(0, 10)), rows.length > 10 &&
       el('a', { class: 'more', href: billsHref({ state: st }), text: 'See all ' + n(rows.length) + ' bills' })] :
       el('p', { class: 'muted', text: 'No bill on solar, wind, or storage siting was found in the latest sessions.' }));
-    const out = [el('header', null, crumbs('#/states', 'States', stateName(st)), el('h1', { text: stateName(st) }),
+    const out = [el('header', { class: 'page-head' }, crumbs('#/states', 'States', stateName(st)), el('h1', { text: stateName(st) }),
       el('p', { class: 'lede' }, !t.all ? 'No bills found. ' : plural(t.all, 'bill') + ': ' + [['alive', t.alive], ['now law', t.law], ['failed or died', t.dead],
         ['not confirmed either way', t.open]].filter(function (x) { return x[1]; }).map(function (x) { return n(x[1]) + ' ' + x[0]; }).join(', ') + '. ',
         el('a', { href: './national-dashboard.html#/state/' + st, text: 'See local restrictions in ' + stateName(st) })))];
@@ -425,7 +425,7 @@
       }),
       el('button', { type: 'button', class: 'btn secondary', text: 'Clear filters', onclick: function () { location.hash = '#/bills'; } }));
     draw();
-    return el('div', { class: 'stack' }, el('h1', { text: 'Bills' }), el('div', null, form, results));
+    return el('div', { class: 'stack' }, el('header', { class: 'page-head' }, el('h1', { text: 'Bills' })), el('div', null, form, results));
   }
 
   function facts(rows) {
@@ -452,7 +452,7 @@
       ['Sponsors', b.sponsors.split(';').join(', ')]]),
     read && el('p', { class: 'map-note', text: 'Read from the bill’s official title and summary, not its full text.' })]);
     return el('div', { class: 'stack' },
-      el('header', null, crumbs('#/bills', 'Bills', billName(b)), el('h1', { text: stateName(b.state) + ' ' + b.bill_number }),
+      el('header', { class: 'page-head' }, crumbs('#/bills', 'Bills', billName(b)), el('h1', { text: stateName(b.state) + ' ' + b.bill_number }),
         b.summary && el('p', { class: 'lede', text: b.summary + '.' }),
         el('p', { class: 'small muted note' }, 'Official title: ' + b.title),
         el('p', { class: 'chips' }, [web(b.bill_url, 'Bill page'), web(b.text_url, 'Bill text'), web(b.legiscan_url, 'LegiScan record')])),
@@ -484,7 +484,7 @@
     const now = card('Sessions open or about to begin'), past = card('Sessions that have ended');
     append(now, live.length ? sessionTable(live, true) : el('p', { class: 'muted', text: 'None of the tracked sessions is open.' }));
     append(past, sessionTable(over, true));
-    return el('div', { class: 'stack' }, el('header', null, el('h1', { text: 'When bills die' }),
+    return el('div', { class: 'stack' }, el('header', { class: 'page-head' }, el('h1', { text: 'When bills die' }),
       el('p', { class: 'lede', text: 'A bill that has not passed when its session ends must be introduced again. Some states carry bills over from the first year of a session to the second.' })), now, past);
   }
 
@@ -525,7 +525,7 @@
     const st = Array.from(new Set(law.map(function (p) { return p.state; }))).map(function (s) { return [s, stateName(s)]; })
       .sort(function (a, b) { return a[1].localeCompare(b[1]); });
     draw();
-    return el('div', { class: 'stack' }, el('header', null, el('h1', { text: 'State law in force' }),
+    return el('div', { class: 'stack' }, el('header', { class: 'page-head' }, el('h1', { text: 'State law in force' }),
       el('p', { class: 'lede', text: 'Who decides on solar, wind, and storage projects in each state, and the rules they apply. Each entry was read in the statute.' })),
     el('div', null, el('div', { class: 'filters' }, pick('state', 'State', st), pick('type', 'Kind of rule', Object.entries(POLICY))), list));
   }
@@ -544,7 +544,7 @@
       el('p', { class: 'note', text: 'Each week the tracker checks LegiScan’s list of every bill in every state’s latest sessions. A bill is kept when its title, summary, or subjects name solar, wind, or storage together with a siting term such as zoning, setbacks, or permits.' }),
       el('p', { class: 'note', text: 'Two AI readers then sort each bill by its official title and summary, and the second does not see the first one’s answers. If they disagree on the effect, the bill is marked not clear. ' + plural(data.screened_out, 'bill') + ' that only mentioned renewables were left out.' }),
       el('p', { class: 'note', text: 'The effect says what a bill would do if it became law. It is not a prediction that it will pass.' })]);
-    return el('div', { class: 'stack' }, el('h1', { text: 'How to read this' }), how,
+    return el('div', { class: 'stack' }, el('header', { class: 'page-head' }, el('h1', { text: 'How to read this' })), how,
       wordsCard('Effect on siting', null, means(data.effects)),
       wordsCard('Status', null, [
         ['Alive', 'The session is still open, or the bill carries over to the next year of it. “Alive” does not mean active: many bills sit in committee until the session ends.'],
@@ -556,7 +556,7 @@
   }
 
   function missing(text, href, label) {
-    return el('div', { class: 'stack' }, el('h1', { text: 'Not found' }), el('p', { class: 'lede', text: text }),
+    return el('div', { class: 'stack' }, el('header', { class: 'page-head' }, el('h1', { text: 'Not found' })), el('p', { class: 'lede', text: text }),
       el('p', null, el('a', { href: href, text: label })));
   }
 
