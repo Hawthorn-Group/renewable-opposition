@@ -431,3 +431,6 @@ decided_on,file,key,entity_type,state,place,action,reason
 2026-12-29,queue.csv,q_f258c6b0cd-4,restriction,NY,Little Falls,promoted,
 2026-12-29,queue.csv,q_396b983e63,restriction,NY,Little Falls,promoted,
 2026-12-29,queue.csv,q_e99df5d9f8-2,restriction,NY,Winfield,promoted,
+2026-12-29,queue.csv,q_49b16d67be,restriction,TX,League City,promoted,
+2026-12-29,queue.csv,q_fc0ce7a85c,restriction,CO,Meeker,promoted,
+2026-12-29,queue.csv,q_da27f56261,restriction,KS,Seneca,promoted,

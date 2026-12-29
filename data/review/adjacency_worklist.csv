@@ -217,7 +217,6 @@ county_fips,state,county,trigger_instrument_id,trigger_jurisdiction,trigger_stat
 53061,WA,Snohomish,mn:wa-black-diamond-2026,Black Diamond,WA,moratorium,extended,2026-03-03,battery_storage,"""Snohomish County"" Washington moratorium OR ordinance solar OR wind OR ""battery storage"""
 53007,WA,Chelan,mn:wa-black-diamond-2026,Black Diamond,WA,moratorium,extended,2026-03-03,battery_storage,"""Chelan County"" Washington moratorium OR ordinance solar OR wind OR ""battery storage"""
 31147,NE,Richardson,mn:ks-brown-county-2026,Brown County,KS,moratorium,active,2026-03-02,battery_storage;solar,"""Richardson County"" Nebraska moratorium OR ordinance solar OR wind OR ""battery storage"""
-20131,KS,Nemaha,mn:ks-brown-county-2026,Brown County,KS,moratorium,active,2026-03-02,battery_storage;solar,"""Nemaha County"" Kansas moratorium OR ordinance solar OR wind OR ""battery storage"""
 20127,KS,Morris,mn:ks-marion-county-2026,Marion County,KS,moratorium,extended,2026-03-02,battery_storage,"""Morris County"" Kansas moratorium OR ordinance solar OR wind OR ""battery storage"""
 20043,KS,Doniphan,mn:ks-brown-county-2026,Brown County,KS,moratorium,active,2026-03-02,battery_storage;solar,"""Doniphan County"" Kansas moratorium OR ordinance solar OR wind OR ""battery storage"""
 20017,KS,Chase,mn:ks-marion-county-2026,Marion County,KS,moratorium,extended,2026-03-02,battery_storage,"""Chase County"" Kansas moratorium OR ordinance solar OR wind OR ""battery storage"""

@@ -2,9 +2,9 @@
  "generated": "2026-12-29",
  "note": "Every number counts rows another module wrote; check it against the file named in the key.",
  "headline": {
-  "restriction_instruments": 3094,
-  "severe": 1108,
-  "verified": 523,
+  "restriction_instruments": 3097,
+  "severe": 1109,
+  "verified": 526,
   "lapsed_unconfirmed": 41,
   "severe_where_state_limits_local": 767,
   "projects": 599,
@@ -48,13 +48,13 @@
   "cases": 45,
   "county_coverage": {
    "counties": 3144,
-   "with_any_record": 1428,
-   "with_restriction": 1188,
+   "with_any_record": 1430,
+   "with_restriction": 1190,
    "with_contested_project": 464,
    "with_siting_standard": 1158,
    "with_negative_check": 1,
    "with_negative_check_and_no_record": 1,
-   "with_neither": 1715
+   "with_neither": 1713
   }
  },
  "quarantine": {
@@ -99,13 +99,13 @@
    "flagged": 410
   },
   "negative_checks": {
-   "rows": 41,
+   "rows": 45,
    "by_reason": {
-    "no check on record": 41
+    "no check on record": 45
    }
   },
   "adjacency": {
-   "rows": 279
+   "rows": 278
   },
   "fips_misses": {
    "rows": 61,
@@ -117,21 +117,42 @@
   }
  },
  "promotion_trail": {
-  "decisions": 432,
+  "decisions": 435,
   "by_action": {
-   "promoted": 280,
+   "promoted": 283,
    "rejected": 62,
    "held": 61,
    "awaiting_review": 28,
    "unpublished": 1
   },
   "by_file": {
-   "queue.csv": 378,
+   "queue.csv": 381,
    "cases_candidates.csv": 54
   },
   "first": "2026-10-13",
   "last": "2026-12-29",
   "recent": [
+   {
+    "date": "2026-12-29",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "KS Seneca",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-29",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "CO Meeker",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-29",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "TX League City",
+    "reason": ""
+   },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
@@ -166,33 +187,12 @@
     "action": "awaiting_review",
     "what": "PA Union Township",
     "reason": "awaiting review by someone other than its drafter"
-   },
-   {
-    "date": "2026-12-29",
-    "file": "queue.csv",
-    "action": "awaiting_review",
-    "what": "PA Halfmoon Township",
-    "reason": "awaiting review by someone other than its drafter"
-   },
-   {
-    "date": "2026-12-29",
-    "file": "queue.csv",
-    "action": "awaiting_review",
-    "what": "NE Utica",
-    "reason": "awaiting review by someone other than its drafter"
-   },
-   {
-    "date": "2026-12-29",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "NE Milford",
-    "reason": ""
    }
   ]
  },
  "review": {
   "queue_by_status": {
-   "promoted": 230,
+   "promoted": 233,
    "rejected": 62,
    "confirmed": 48,
    "pending": 5,
@@ -200,7 +200,7 @@
    "lead": 122
   },
   "queue_by_entity": {
-   "restriction": 405,
+   "restriction": 408,
    "contested_project": 68,
    "case": 14
   },
@@ -209,15 +209,15 @@
   "case_candidates_promoted": 46
  },
  "history": {
-  "snapshot_rows": 345,
+  "snapshot_rows": 348,
   "snapshot_files": 5,
   "headline_history_rows": 39,
   "headline_first_change": "2026-09-29",
   "headline_last_change": "2026-12-29",
   "latest": {
-   "restrictions": "3094",
-   "severe_restrictions": "1108",
-   "verified_restrictions": "523",
+   "restrictions": "3097",
+   "severe_restrictions": "1109",
+   "verified_restrictions": "526",
    "multi_sector_restrictions": "77",
    "contested_projects": "599",
    "confirmed_outcomes": "260",
@@ -225,14 +225,14 @@
    "cases": "45",
    "siting_standard_rows": "23778",
    "state_policies": "125",
-   "counties_with_records": "1428",
-   "counties_not_examined": "1715"
+   "counties_with_records": "1430",
+   "counties_not_examined": "1713"
   }
  },
  "source_archive": {
-  "sources": 253,
+  "sources": 256,
   "archived": 64,
-  "archived_share": 0.253
+  "archived_share": 0.25
  },
  "evidence_checks": {
   "restriction_sources": {
