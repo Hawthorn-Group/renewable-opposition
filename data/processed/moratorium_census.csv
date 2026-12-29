@@ -1,6 +1,6 @@
 technology,state,jurisdictions,adopted,expired,proposed,not_adopted,unknown,lapsed_unconfirmed,multi_sector,unmatched
-all,US,568,387,122,13,0,46,39,78,11
-all,NY,161,109,40,1,0,11,12,4,3
+all,US,569,388,122,13,0,46,40,78,11
+all,NY,162,110,40,1,0,11,13,4,3
 all,MI,39,24,11,2,0,2,2,8,1
 all,OH,32,30,1,0,0,1,0,2,3
 all,IA,29,22,7,0,0,0,0,9,0
@@ -42,8 +42,8 @@ all,OR,2,1,0,1,0,0,1,1,0
 all,SD,2,2,0,0,0,0,0,0,0
 all,AZ,1,1,0,0,0,0,1,0,0
 all,NM,1,0,1,0,0,0,0,0,0
-battery_storage,US,243,169,64,10,0,0,23,74,2
-battery_storage,NY,121,85,35,1,0,0,10,3,1
+battery_storage,US,244,170,64,10,0,0,24,74,2
+battery_storage,NY,122,86,35,1,0,0,11,3,1
 battery_storage,IA,17,15,2,0,0,0,1,10,0
 battery_storage,MI,13,9,2,2,0,0,1,8,0
 battery_storage,KS,11,8,3,0,0,0,0,9,0
@@ -71,8 +71,8 @@ battery_storage,LA,1,1,0,0,0,0,0,0,0
 battery_storage,MD,1,0,1,0,0,0,0,0,0
 battery_storage,NC,1,1,0,0,0,0,0,1,0
 battery_storage,OR,1,1,0,0,0,0,1,1,0
-solar,US,280,195,71,6,0,8,21,35,7
-solar,NY,64,43,16,1,0,4,5,1,1
+solar,US,281,196,71,6,0,8,22,35,7
+solar,NY,65,44,16,1,0,4,6,1,1
 solar,OH,29,28,1,0,0,0,0,1,3
 solar,MI,26,19,6,0,0,1,2,3,1
 solar,IA,15,8,6,0,0,1,0,2,0
@@ -108,8 +108,8 @@ solar,LA,1,0,1,0,0,0,0,0,0
 solar,NM,1,0,1,0,0,0,0,0,0
 solar,OR,1,0,0,1,0,0,0,0,0
 solar,SD,1,1,0,0,0,0,0,0,0
-wind,US,262,162,44,7,0,49,12,20,6
-wind,NY,42,20,7,1,0,14,1,0,2
+wind,US,263,163,44,7,0,49,13,20,6
+wind,NY,43,21,7,1,0,14,2,0,2
 wind,OH,24,22,1,0,0,1,0,0,2
 wind,MI,17,9,6,1,0,1,2,4,0
 wind,PA,15,10,0,0,0,5,0,1,0

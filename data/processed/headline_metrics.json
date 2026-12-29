@@ -5,7 +5,7 @@
     "by_scope": {
       "renewables_only": {
         "instruments": 3094,
-        "severe_instruments": 1107,
+        "severe_instruments": 1108,
         "states": 51,
         "by_status": {
           "active": 882,
@@ -14,9 +14,9 @@
           "unknown": 2142
         },
         "by_technology": {
-          "battery_storage": 131,
-          "solar": 1554,
-          "wind": 1538
+          "battery_storage": 132,
+          "solar": 1555,
+          "wind": 1536
         },
         "by_evidence_level": {
           "compiled_flagged": 1968,
@@ -29,12 +29,12 @@
           "verified": 523
         },
         "by_currency": {
-          "in_force": 907,
-          "lapsed_unconfirmed": 38,
+          "in_force": 904,
+          "lapsed_unconfirmed": 41,
           "pending": 7,
           "unknown": 2142
         },
-        "severe_where_state_limits_local": 764
+        "severe_where_state_limits_local": 767
       },
       "multi_sector_data_centers": {
         "instruments": 77,
@@ -102,7 +102,7 @@
       },
       "review queue": {
         "instruments": 201,
-        "severe_instruments": 98,
+        "severe_instruments": 99,
         "by_verification": {
           "unverified": 4,
           "verified": 197

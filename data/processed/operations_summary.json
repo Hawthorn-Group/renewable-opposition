@@ -3,10 +3,10 @@
  "note": "Every number counts rows another module wrote; check it against the file named in the key.",
  "headline": {
   "restriction_instruments": 3094,
-  "severe": 1107,
+  "severe": 1108,
   "verified": 523,
-  "lapsed_unconfirmed": 38,
-  "severe_where_state_limits_local": 764,
+  "lapsed_unconfirmed": 41,
+  "severe_where_state_limits_local": 767,
   "projects": 599,
   "projects_confirmed": 260,
   "decided": {
@@ -82,21 +82,21 @@
    "with_located_url": 1
   },
   "restrictions": {
-   "rows": 2652,
+   "rows": 2655,
    "by_tier": {
     "compiled_flagged": 1976,
     "compiled_record": 72,
     "report_citation": 583,
-    "primary_source": 21
+    "primary_source": 24
    },
-   "lapsed": 45,
+   "lapsed": 48,
    "by_county_impact": {
-    "none": 2192,
+    "none": 2195,
     "sole_severe": 194,
     "sole_record": 266
    },
    "with_located_url": 39,
-   "flagged": 406
+   "flagged": 410
   },
   "negative_checks": {
    "rows": 41,
@@ -117,21 +117,63 @@
   }
  },
  "promotion_trail": {
-  "decisions": 426,
+  "decisions": 432,
   "by_action": {
-   "promoted": 277,
+   "promoted": 280,
    "rejected": 62,
    "held": 61,
-   "awaiting_review": 25,
+   "awaiting_review": 28,
    "unpublished": 1
   },
   "by_file": {
-   "queue.csv": 372,
+   "queue.csv": 378,
    "cases_candidates.csv": 54
   },
   "first": "2026-10-13",
   "last": "2026-12-29",
   "recent": [
+   {
+    "date": "2026-12-29",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "NY Winfield",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-29",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "NY Little Falls",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-29",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "NY Little Falls",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-29",
+    "file": "queue.csv",
+    "action": "awaiting_review",
+    "what": "PA Warrington Township",
+    "reason": "awaiting review by someone other than its drafter"
+   },
+   {
+    "date": "2026-12-29",
+    "file": "queue.csv",
+    "action": "awaiting_review",
+    "what": "PA Union Township",
+    "reason": "awaiting review by someone other than its drafter"
+   },
+   {
+    "date": "2026-12-29",
+    "file": "queue.csv",
+    "action": "awaiting_review",
+    "what": "PA Halfmoon Township",
+    "reason": "awaiting review by someone other than its drafter"
+   },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
@@ -144,48 +186,6 @@
     "file": "queue.csv",
     "action": "promoted",
     "what": "NE Milford",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-29",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "NE Seward County",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-29",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "CO Delta County",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-29",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "CO Delta County",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-29",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "VA Hillsville",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-29",
-    "file": "cases_candidates.csv",
-    "action": "promoted",
-    "what": "CA Halus Power Wind Turbine",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-29",
-    "file": "cases_candidates.csv",
-    "action": "promoted",
-    "what": "CA Halus Power Wind Turbine",
     "reason": ""
    }
   ]
@@ -209,14 +209,14 @@
   "case_candidates_promoted": 46
  },
  "history": {
-  "snapshot_rows": 341,
+  "snapshot_rows": 345,
   "snapshot_files": 5,
   "headline_history_rows": 39,
   "headline_first_change": "2026-09-29",
   "headline_last_change": "2026-12-29",
   "latest": {
    "restrictions": "3094",
-   "severe_restrictions": "1107",
+   "severe_restrictions": "1108",
    "verified_restrictions": "523",
    "multi_sector_restrictions": "77",
    "contested_projects": "599",
