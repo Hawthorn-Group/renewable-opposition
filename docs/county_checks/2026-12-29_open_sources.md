@@ -2,7 +2,7 @@
 
 Some websites tell automated readers to stay out, through a file called `robots.txt`. The repository's web access rule, added on 2026-12-27, says not to read them. Many published records were read before that rule existed.
 
-This pass checked the address behind each published restriction whose source or status had been read (564 addresses). Six records now cite an open copy of the same law on another site. 57 records still depend on a page that bars automated readers. They are unchanged and still published, and they are listed below for a person to open.
+This pass checked the address behind each published restriction whose source or status had been read (564 addresses). Six records now cite an open copy of the same law on another site. 57 records still depended on a page that bars automated readers (55 after the second pass described below). They are unchanged and still published, and they are listed below for a person to open.
 
 The check covers restrictions only, not contested projects or ended restrictions. Eight more addresses did not answer the check, so their rules on automated readers are unknown. For the 91 filed New York laws that share one host, three addresses were tested and all three were open.
 
@@ -34,60 +34,60 @@ Both records stay as they were, with no end date. The open copy of the first bat
 
 ## For a person to open
 
-"Last read" is the date of the reading on file. "Read in a browser" means that the review note says the page was opened in a browser, in most cases after the site refused a plain request. Some notes may not name the tool. The session looked for an open copy of the 23 rules marked "yes" and found none to replace the address shown (for Concord and Tonawanda, see above). It has not yet looked for the other 34.
+"Last read" is the date of the reading on file. "Read in a browser" means that the review note says the page was opened in a browser, in most cases after the site refused a plain request. Some notes may not name the tool. The session looked for an open copy of 23 of these rules and found none to replace the address shown (for Concord and Tonawanda, see above). A second pass on the same day searched for the other 34 and moved two of them (Elmore County and Keweenaw County, marked "yes, moved"). Its results are in `2026-12-29_open_copies.md`.
 
 For these 48 records, the address holds the rule itself.
 
 | State | Government | Rule | Last read | Read in a browser | Open copy searched for | Address |
 |---|---|---|---|---|---|---|
-| AZ | City of Coolidge | solar, height limit | 2026-12-27 |  | no | https://www.coolidgeaz.com/vertical/sites/%7BAE188E70-DD7F-47BE-99EF-B58B70641DF9%7D/uploads/Coolidge_Zoning_Code(1).pdf |
+| AZ | City of Coolidge | solar, height limit | 2026-12-27 |  | yes | https://www.coolidgeaz.com/vertical/sites/%7BAE188E70-DD7F-47BE-99EF-B58B70641DF9%7D/uploads/Coolidge_Zoning_Code(1).pdf |
 | AZ | Goodyear | battery storage, setback | 2026-10-09 |  | yes | https://public.destinyhosted.com/goodydocs/2026/CC/20260706_2200/3175_Ordinance_No._2026-1652_with_Exhibit.pdf |
-| AZ | Navajo County | wind, setback | 2026-12-03 |  | no | https://az-navajocounty.civicplus.com/DocumentCenter/View/5201/Article-12---Renewable-Energy |
-| CA | Calaveras County | solar, height limit | 2026-11-18 |  | no | https://planning.calaverasgov.us/Portals/Planning/Documents/Zoning%20Code%20Updates/Zoning%20Code%20Update%202023/Calaveras%20County%20Zoning%20Code_Adopted%20071624.pdf%20Accessible.pdf |
+| AZ | Navajo County | wind, setback | 2026-12-03 |  | yes | https://az-navajocounty.civicplus.com/DocumentCenter/View/5201/Article-12---Renewable-Energy |
+| CA | Calaveras County | solar, height limit | 2026-11-18 |  | yes | https://planning.calaverasgov.us/Portals/Planning/Documents/Zoning%20Code%20Updates/Zoning%20Code%20Update%202023/Calaveras%20County%20Zoning%20Code_Adopted%20071624.pdf%20Accessible.pdf |
 | CA | Kerman | solar, zoning restriction | 2026-10-22 | yes | yes | https://ecode360.com/50204798 |
-| CA | San Benito County | solar, height limit | 2026-12-25 |  | no | https://cosb.granicus.com/services/legistar/download/pdf/2987783/Redlined_-_25.08_Standards_for_Specific_Uses.pdf |
+| CA | San Benito County | solar, height limit | 2026-12-25 |  | yes | https://cosb.granicus.com/services/legistar/download/pdf/2987783/Redlined_-_25.08_Standards_for_Specific_Uses.pdf |
 | CA | San Juan Capistrano | battery storage, moratorium | 2026-10-08 |  | yes | https://ecode360.com/44277491 |
-| CA | Tuolumne County | solar, height limit | 2026-12-25 |  | no | https://tuolumneco.granicus.com/services/legistar/download/pdf/2539225/Title_17_Ordinance.pdf |
+| CA | Tuolumne County | solar, height limit | 2026-12-25 |  | yes | https://tuolumneco.granicus.com/services/legistar/download/pdf/2539225/Title_17_Ordinance.pdf |
 | DE | New Castle County | solar, setback | 2026-10-13 |  | yes | https://library.municode.com/de/new_castle_county/codes/code_of_ordinances?nodeId=CH40UNDECO_ART3USRE_S40.03.337LAALSOENSY |
-| GA | Rockdale County | battery storage, moratorium | 2026-10-20 |  | no | https://www.rockdalecountyga.gov/wp-content/uploads/2026/09/R-2026-24.pdf |
-| IA | Clayton County | wind, setback | 2026-12-13 |  | no | https://claytoncountyia.gov/files/county_ordinances/chapter0_wind_energy_conversion_systems.pdf |
+| GA | Rockdale County | battery storage, moratorium | 2026-10-20 |  | yes | https://www.rockdalecountyga.gov/wp-content/uploads/2026/09/R-2026-24.pdf |
+| IA | Clayton County | wind, setback | 2026-12-13 |  | yes | https://claytoncountyia.gov/files/county_ordinances/chapter0_wind_energy_conversion_systems.pdf |
 | IA | Linn County | wind, setback | 2026-12-18 | yes, on Price's Mac | yes | https://library.municode.com/ia/linn_county/codes/code_of_ordinances?nodeId=PTIILADEOR_CH107UNDECO |
-| IA | Mitchell County | solar, moratorium | 2026-10-19 |  | no | https://mitchellcounty.iowa.gov/wp-content/uploads/Board-Proceedings-09-29-26.pdf |
-| ID | Elmore County | wind, setback | 2026-12-27 |  | no | https://adacounty.id.gov/developmentservices/wp-content/uploads/sites/37/Elmore-County-Ordinance-solar-specific-use.pdf |
-| IL | Christian County | battery storage, setback | 2026-10-29 |  | no | https://www.christiancountyil.gov/wp-content/uploads/ZONING-CODE-3.21.24-2-5-9-4-2.pdf |
-| IL | Christian County | solar, setback | 2026-10-29 |  | no | https://www.christiancountyil.gov/wp-content/uploads/ZONING-CODE-3.21.24-2-5-9-4-2.pdf |
-| IL | Christian County | wind, setback | 2026-10-29 |  | no | https://www.christiancountyil.gov/wp-content/uploads/ZONING-CODE-3.21.24-2-5-9-4-2.pdf |
+| IA | Mitchell County | solar, moratorium | 2026-10-19 |  | yes | https://mitchellcounty.iowa.gov/wp-content/uploads/Board-Proceedings-09-29-26.pdf |
+| ID | Elmore County | wind, setback | 2026-12-27 |  | yes, moved | https://adacounty.id.gov/developmentservices/wp-content/uploads/sites/37/Elmore-County-Ordinance-solar-specific-use.pdf |
+| IL | Christian County | battery storage, setback | 2026-10-29 |  | yes | https://www.christiancountyil.gov/wp-content/uploads/ZONING-CODE-3.21.24-2-5-9-4-2.pdf |
+| IL | Christian County | solar, setback | 2026-10-29 |  | yes | https://www.christiancountyil.gov/wp-content/uploads/ZONING-CODE-3.21.24-2-5-9-4-2.pdf |
+| IL | Christian County | wind, setback | 2026-10-29 |  | yes | https://www.christiancountyil.gov/wp-content/uploads/ZONING-CODE-3.21.24-2-5-9-4-2.pdf |
 | IL | Stephenson County | solar, height limit | 2026-12-14 |  | yes | https://ecode360.com/ST2918/laws/LF1799143.pdf |
-| IN | Porter County | wind, height limit | 2026-10-09 |  | no | https://www.portercountyin.gov/DocumentCenter/View/352 |
-| KS | Riley County | battery storage, moratorium | 2026-10-08 |  | no | https://rileycoks.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6663,plainText=false) |
-| KY | Jessamine County | solar, height limit | 2026-12-15 |  | no | https://online.encodeplus.com/regs/jessaminecounty-ky/doc-view.aspx?secid=1482 |
-| LA | St. Mary Parish | solar, height limit | 2026-12-16 |  | no | https://online.encodeplus.com/regs/stmary-la/doc-view.aspx?pn=0&ajax=0&secid=1246 |
-| MD | Prince George's County | solar, height limit | 2026-10-13 |  | no | https://online.encodeplus.com/regs/princegeorgescounty-md/doc-viewer.aspx?secid=650 |
-| MD | Prince George's County | wind, height limit | 2026-10-13 |  | no | https://online.encodeplus.com/regs/princegeorgescounty-md/doc-viewer.aspx?secid=650 |
-| MI | Berrien Township | solar, height limit | 2026-10-09 |  | no | https://www.berrientownship.org/wp-content/uploads/2023/11/Amending-Ordinance-for-Solar-Farms-and-Panels-10.02.23.pdf |
+| IN | Porter County | wind, height limit | 2026-10-09 |  | yes | https://www.portercountyin.gov/DocumentCenter/View/352 |
+| KS | Riley County | battery storage, moratorium | 2026-10-08 |  | yes | https://rileycoks.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6663,plainText=false) |
+| KY | Jessamine County | solar, height limit | 2026-12-15 |  | yes | https://online.encodeplus.com/regs/jessaminecounty-ky/doc-view.aspx?secid=1482 |
+| LA | St. Mary Parish | solar, height limit | 2026-12-16 |  | yes | https://online.encodeplus.com/regs/stmary-la/doc-view.aspx?pn=0&ajax=0&secid=1246 |
+| MD | Prince George's County | solar, height limit | 2026-10-13 |  | yes | https://online.encodeplus.com/regs/princegeorgescounty-md/doc-viewer.aspx?secid=650 |
+| MD | Prince George's County | wind, height limit | 2026-10-13 |  | yes | https://online.encodeplus.com/regs/princegeorgescounty-md/doc-viewer.aspx?secid=650 |
+| MI | Berrien Township | solar, height limit | 2026-10-09 |  | yes | https://www.berrientownship.org/wp-content/uploads/2023/11/Amending-Ordinance-for-Solar-Farms-and-Panels-10.02.23.pdf |
 | MI | Genesee County | wind, height limit | 2026-10-09 |  | yes | https://api.municode.com/CodesContent?jobId=488639&nodeId=COOR_CH17WIENCOSY&productId=14567 |
-| MI | Keweenaw County | wind, setback | 2026-12-26 |  | no | https://www.keweenawcountyonline.org/docs/ZoningOrdinance.pdf |
-| MI | Sands Township | wind, height limit | 2026-12-27 |  | no | https://www.sandstownshipmi.gov/download/14334/zoning-ordinance-september-2024.pdf |
-| MN | Aitkin County | solar, height limit | 2026-12-27 |  | no | https://www.co.aitkin.mn.us/ordinances/pdf/zoning-ordinance.pdf |
-| MN | Aitkin County | wind, height limit | 2026-12-27 |  | no | https://www.aitkincountymn.gov/ordinances/pdf/celltowerord.pdf |
-| MN | St. Louis County | solar, zoning restriction | 2026-12-27 |  | no | https://www.stlouiscountymn.gov/Portals/0/Library/Dept/Auditor/County-Board/Zoning%20Ordinance%2062.pdf |
-| MN | Wilkin County | wind, height limit | 2026-11-05 |  | no | https://wilkincounty.gov/vertical/sites/%7B6E7AB7CB-4769-4357-B6C8-90E546FFE488%7D/uploads/Wilkin_County_Land_Use_Ordinance_10.2025(1).pdf |
-| NC | Columbus County | solar, height limit | 2026-11-18 |  | no | https://columbusco.org/sites/default/files/uploads/planning/land-use-regulation-ordinance.pdf |
-| NY | Carlton | battery storage, moratorium | 2026-12-16 |  | no | https://townofcarltonny.gov/wp-content/uploads/2026/05/TownBoardMinutes041426.pdf |
+| MI | Keweenaw County | wind, setback | 2026-12-26 |  | yes, moved | https://www.keweenawcountyonline.org/docs/ZoningOrdinance.pdf |
+| MI | Sands Township | wind, height limit | 2026-12-27 |  | yes | https://www.sandstownshipmi.gov/download/14334/zoning-ordinance-september-2024.pdf |
+| MN | Aitkin County | solar, height limit | 2026-12-27 |  | yes | https://www.co.aitkin.mn.us/ordinances/pdf/zoning-ordinance.pdf |
+| MN | Aitkin County | wind, height limit | 2026-12-27 |  | yes | https://www.aitkincountymn.gov/ordinances/pdf/celltowerord.pdf |
+| MN | St. Louis County | solar, zoning restriction | 2026-12-27 |  | yes | https://www.stlouiscountymn.gov/Portals/0/Library/Dept/Auditor/County-Board/Zoning%20Ordinance%2062.pdf |
+| MN | Wilkin County | wind, height limit | 2026-11-05 |  | yes | https://wilkincounty.gov/vertical/sites/%7B6E7AB7CB-4769-4357-B6C8-90E546FFE488%7D/uploads/Wilkin_County_Land_Use_Ordinance_10.2025(1).pdf |
+| NC | Columbus County | solar, height limit | 2026-11-18 |  | yes | https://columbusco.org/sites/default/files/uploads/planning/land-use-regulation-ordinance.pdf |
+| NY | Carlton | battery storage, moratorium | 2026-12-16 |  | yes | https://townofcarltonny.gov/wp-content/uploads/2026/05/TownBoardMinutes041426.pdf |
 | NY | Concord | battery storage, moratorium | 2026-10-08 |  | yes | https://ecode360.com/41645757 |
 | NY | Islip | battery storage, moratorium | 2026-10-08 |  | yes | https://ecode360.com/7707027 |
-| NY | Oswego City | battery storage, moratorium | 2026-10-08 |  | no | https://oswegony.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1952,plainText=false) |
+| NY | Oswego City | battery storage, moratorium | 2026-10-08 |  | yes | https://oswegony.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1952,plainText=false) |
 | NY | Oswego City | solar, setback | 2026-12-16 | yes | yes | https://oswegony.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=679,plainText=false) |
-| OH | Warren County | wind, height limit | 2026-11-07 |  | no | https://warrencountyohio.gov/BldgInsp/doc/ZonInfo/RuralZone/ArticleIII/Chapter2.pdf |
+| OH | Warren County | wind, height limit | 2026-11-07 |  | yes | https://warrencountyohio.gov/BldgInsp/doc/ZonInfo/RuralZone/ArticleIII/Chapter2.pdf |
 | OK | Muskogee City | solar, setback | 2026-12-12 |  | yes | https://public.destinyhosted.com/muskodocs/2014/CCNCL/20140922_684/681_AGENDApacket.pdf |
 | OR | City of Hillsboro | battery storage, moratorium | 2026-12-24 |  | yes | https://hillsboro-oregon.civicweb.net/document/262111/City%20Council%20Special%20Meeting%20-%2027%20Jul%202026.pdf?handle=24C9E75157324A69B363BB7B1252D317 |
 | PA | Clinton Township | wind, height limit | 2026-11-26 |  | yes | https://ecode360.com/CL3889/laws/LF1476503.pdf |
-| PA | Coopersburg Borough | solar, size cap | 2026-12-27 |  | no | http://www.coopersburgborough.org/wp-content/uploads/2020/01/FINAL-Zoning-Update-12-2019.pdf |
-| PA | Coopersburg Borough | wind, setback | 2026-12-27 |  | no | http://www.coopersburgborough.org/wp-content/uploads/2020/01/FINAL-Zoning-Update-12-2019.pdf |
+| PA | Coopersburg Borough | solar, size cap | 2026-12-27 |  | yes | http://www.coopersburgborough.org/wp-content/uploads/2020/01/FINAL-Zoning-Update-12-2019.pdf |
+| PA | Coopersburg Borough | wind, setback | 2026-12-27 |  | yes | http://www.coopersburgborough.org/wp-content/uploads/2020/01/FINAL-Zoning-Update-12-2019.pdf |
 | PA | Phoenixville Borough | wind, setback | 2026-10-09 |  | yes | https://ecode360.com/PH1486/laws/LF2445248.pdf |
-| VA | City of Chesapeake | battery storage, zoning restriction | 2026-12-01 |  | no | https://chesapeake.granicus.com/MinutesViewer.php?view_id=29&clip_id=9560&doc_id=70d674f8-8eef-11ee-a93d-0050569183fa |
+| VA | City of Chesapeake | battery storage, zoning restriction | 2026-12-01 |  | yes | https://chesapeake.granicus.com/MinutesViewer.php?view_id=29&clip_id=9560&doc_id=70d674f8-8eef-11ee-a93d-0050569183fa |
 | VA | Washington County | wind, height limit | 2026-10-09 |  | yes | https://api.municode.com/CodesContent?jobId=475773&nodeId=PTICO_CH66ZO_ARTXIVALENGESY_DIV1WIENCOSY_S66-1210LAWIENCOSYONDIAU&productId=11680 |
-| WV | Greenbrier County | wind, height limit | 2026-11-17 |  | no | https://www.greenbrierwv.gov/document_center_uploads/qa_greenbrier-county-zoning-ordinance-effective-10-13-2026.pdf |
+| WV | Greenbrier County | wind, height limit | 2026-11-17 |  | yes | https://www.greenbrierwv.gov/document_center_uploads/qa_greenbrier-county-zoning-ordinance-effective-10-13-2026.pdf |
 
 For these 9 records, the address is the page read to confirm that the rule still applies.
 
@@ -100,7 +100,7 @@ For these 9 records, the address is the page read to confirm that the rule still
 | NY | Tonawanda Town | wind, ban | 2026-10-21 | yes | yes | https://ecode360.com/45323894 |
 | PA | Upper Dublin Township | wind, height limit | 2026-10-21 | yes | yes | https://codelibrary.amlegal.com/codes/upperdublin/latest/upperdublintwp_pa/0-0-0-29451 |
 | PA | Whitemarsh Township | solar, setback | 2026-10-21 | yes | yes | https://ecode360.com/15788062 |
-| VT | Salisbury Town | wind, ban | 2026-10-21 |  | no | https://www.townofsalisbury.org/vertical/sites/%7B59D8C83C-9968-4A65-BB2B-00DE19899066%7D/uploads/Salisbury_App_EEnergy_Plan3_11_20.docx |
+| VT | Salisbury Town | wind, ban | 2026-10-21 |  | yes | https://www.townofsalisbury.org/vertical/sites/%7B59D8C83C-9968-4A65-BB2B-00DE19899066%7D/uploads/Salisbury_App_EEnergy_Plan3_11_20.docx |
 | WA | Adams County | solar, height limit | 2026-10-21 | yes | yes | https://ecode360.com/49345452 |
 
-The open question is whether readings already made on these sites should stay on the public record. This pass does not decide it.
+On 2026-12-28 Price decided that these readings stay on the public record while the project looks for open copies. New rules read on such sites are held, not published.
