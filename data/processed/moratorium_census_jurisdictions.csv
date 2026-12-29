@@ -247,6 +247,7 @@ all,MO,Webster County,29225,29225,adopted,0,1,res_1464729221;res_90075f68f1;res_
 all,NC,Archdale,3701720,37151,adopted,0,0,res_9b805175ee
 all,NC,City of Wilson,3774540,37195,adopted,0,1,res_75251bd006
 all,NC,Fairview,3722500,,adopted,0,0,res_39f7cdd388
+all,NC,Forest City,,,adopted,0,0,res_e4c0a53201
 all,NC,Herndon,,37091,expired,0,0,res_634e7b90cf
 all,NC,Hertford County,37091,37091,expired,0,0,res_8f590fe71e
 all,NC,Johnston County,37101,37101,adopted,0,0,res_157feaf244
@@ -1234,6 +1235,7 @@ wind,MO,Clinton County,29049,29049,adopted,0,0,res_c5fa94dc25
 wind,MO,Stone County,29209,29209,adopted,0,1,res_fb095cb6d9
 wind,MO,Webster County,29225,29225,adopted,0,1,res_90075f68f1
 wind,NC,Archdale,3701720,37151,adopted,0,0,res_9b805175ee
+wind,NC,Forest City,,,adopted,0,0,res_e4c0a53201
 wind,NC,Johnston County,37101,37101,adopted,0,0,res_157feaf244
 wind,NC,Mineral Springs,3743360,,adopted,0,0,res_d997576457
 wind,NC,Onslow County,37133,37133,adopted,0,0,res_ad3ebd6986;res_e1118cf25d
