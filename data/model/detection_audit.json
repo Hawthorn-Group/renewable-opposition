@@ -5,233 +5,233 @@
   "enacted_to": "2026-06-30",
   "rule": "A rule counts when it was in force on enacted_to, whatever its age, or was enacted inside the window and has since ended. A rule enacted later is logged and left out, because the record has not had time to find it. A rule in force with no date on its face counts as undated."
  },
- "counties_searched": 98,
- "counties_undeterminable": 2,
- "counties_partial": 72,
+ "counties_searched": 178,
+ "counties_undeterminable": 18,
+ "counties_partial": 124,
  "findings": {
   "pending": 0,
-  "confirmed": 124,
+  "confirmed": 171,
   "rejected": 1,
-  "unverifiable": 7
+  "unverifiable": 12
  },
- "confirmed_out_of_period": 12,
+ "confirmed_out_of_period": 24,
  "share_held": {
-  "rules": 112,
-  "held": 30,
-  "share": 0.2679,
+  "rules": 147,
+  "held": 39,
+  "share": 0.2653,
   "interval_90": [
-   0.2051,
-   0.3416
+   0.21,
+   0.3291
   ],
-  "weighted": 0.2666,
+  "weighted": 0.2623,
   "weighted_interval_90": [
-   0.197,
-   0.3461
+   0.2048,
+   0.325
   ]
  },
  "places": {
-  "rules": 78,
-  "held": 22,
-  "share": 0.2821,
+  "rules": 110,
+  "held": 31,
+  "share": 0.2818,
   "interval_90": [
-   0.2066,
-   0.3721
+   0.2172,
+   0.357
   ]
  },
  "by_band": {
   "1": {
    "band_size": 628,
-   "counties_searched": 20,
+   "counties_searched": 36,
    "population": [
     647,
     8450
    ],
-   "rules": 15,
-   "held": 7,
-   "share": 0.4667,
+   "rules": 17,
+   "held": 8,
+   "share": 0.4706,
    "interval_90": [
-    0.2767,
-    0.6668
+    0.2896,
+    0.6596
    ],
-   "counties_with_rule_audit": 10,
-   "counties_with_rule_record": 5
+   "counties_with_rule_audit": 12,
+   "counties_with_rule_record": 8
   },
   "2": {
    "band_size": 629,
-   "counties_searched": 19,
+   "counties_searched": 34,
    "population": [
     8735,
     17326
    ],
-   "rules": 26,
-   "held": 6,
-   "share": 0.2308,
+   "rules": 31,
+   "held": 7,
+   "share": 0.2258,
    "interval_90": [
-    0.1243,
-    0.388
+    0.1273,
+    0.3683
    ],
-   "counties_with_rule_audit": 9,
-   "counties_with_rule_record": 5
+   "counties_with_rule_audit": 14,
+   "counties_with_rule_record": 9
   },
   "3": {
    "band_size": 629,
-   "counties_searched": 20,
+   "counties_searched": 38,
    "population": [
     18851,
     36858
    ],
-   "rules": 16,
-   "held": 5,
-   "share": 0.3125,
+   "rules": 28,
+   "held": 9,
+   "share": 0.3214,
    "interval_90": [
-    0.1613,
-    0.518
+    0.1976,
+    0.4767
    ],
-   "counties_with_rule_audit": 8,
-   "counties_with_rule_record": 4
+   "counties_with_rule_audit": 16,
+   "counties_with_rule_record": 12
   },
   "4": {
    "band_size": 629,
-   "counties_searched": 20,
+   "counties_searched": 37,
    "population": [
     37822,
     97190
    ],
-   "rules": 41,
-   "held": 10,
-   "share": 0.2439,
+   "rules": 51,
+   "held": 13,
+   "share": 0.2549,
    "interval_90": [
-    0.1517,
-    0.3678
+    0.1687,
+    0.3658
    ],
-   "counties_with_rule_audit": 10,
-   "counties_with_rule_record": 8
+   "counties_with_rule_audit": 18,
+   "counties_with_rule_record": 16
   },
   "5": {
    "band_size": 629,
-   "counties_searched": 19,
+   "counties_searched": 33,
    "population": [
     98902,
     4559748
    ],
-   "rules": 14,
+   "rules": 20,
    "held": 2,
-   "share": 0.1429,
+   "share": 0.1,
    "interval_90": [
-    0.0485,
-    0.3529
+    0.0337,
+    0.2617
    ],
-   "counties_with_rule_audit": 8,
-   "counties_with_rule_record": 9
+   "counties_with_rule_audit": 11,
+   "counties_with_rule_record": 15
   }
  },
  "by_family": {
   "pause_or_ban": {
-   "rules": 46,
+   "rules": 55,
    "held": 8,
-   "share": 0.1739,
+   "share": 0.1455,
    "interval_90": [
-    0.1009,
-    0.2832
+    0.0839,
+    0.2402
    ]
   },
   "siting_limit": {
-   "rules": 66,
-   "held": 22,
-   "share": 0.3333,
+   "rules": 92,
+   "held": 31,
+   "share": 0.337,
    "interval_90": [
-    0.2461,
-    0.4337
+    0.2616,
+    0.4216
    ]
   }
  },
  "by_government": {
   "county": {
-   "rules": 65,
-   "held": 24,
-   "share": 0.3692,
+   "rules": 90,
+   "held": 32,
+   "share": 0.3556,
    "interval_90": [
-    0.2778,
-    0.4711
+    0.2779,
+    0.4417
    ]
   },
   "municipal": {
-   "rules": 47,
-   "held": 6,
-   "share": 0.1277,
+   "rules": 57,
+   "held": 7,
+   "share": 0.1228,
    "interval_90": [
-    0.0675,
-    0.2284
+    0.068,
+    0.2118
    ]
   }
  },
  "by_technology": {
   "solar": {
-   "rules": 70,
-   "held": 17,
-   "share": 0.2429,
+   "rules": 92,
+   "held": 24,
+   "share": 0.2609,
    "interval_90": [
-    0.1692,
-    0.3357
+    0.1932,
+    0.3422
    ]
   },
   "wind": {
-   "rules": 53,
-   "held": 15,
-   "share": 0.283,
+   "rules": 69,
+   "held": 20,
+   "share": 0.2899,
    "interval_90": [
-    0.1937,
-    0.3934
+    0.2093,
+    0.3863
    ]
   },
   "battery_storage": {
-   "rules": 23,
+   "rules": 33,
    "held": 4,
-   "share": 0.1739,
+   "share": 0.1212,
    "interval_90": [
-    0.0806,
-    0.3359
+    0.0556,
+    0.2442
    ]
   }
  },
  "by_scope": {
   "window": {
-   "rules": 71,
-   "held": 17,
-   "share": 0.2394,
+   "rules": 90,
+   "held": 21,
+   "share": 0.2333,
    "interval_90": [
-    0.1667,
-    0.3313
+    0.1684,
+    0.3138
    ]
   },
   "standing": {
-   "rules": 41,
-   "held": 13,
-   "share": 0.3171,
+   "rules": 57,
+   "held": 18,
+   "share": 0.3158,
    "interval_90": [
-    0.2121,
-    0.4447
+    0.2248,
+    0.4234
    ]
   }
  },
  "counties": {
-  "counties_searched": 98,
-  "audit": 45,
-  "record": 31,
-  "both": 25,
-  "either": 51,
-  "estimated_total": 55.6,
+  "counties_searched": 178,
+  "audit": 71,
+  "record": 60,
+  "both": 41,
+  "either": 90,
+  "estimated_total": 103.6,
   "interval_90": [
-   51,
-   60.7
+   94.1,
+   113.0
   ],
-  "audit_share": 0.809,
-  "record_share": 0.557
+  "audit_share": 0.686,
+  "record_share": 0.579
  },
  "missed": {
-  "rules": 82,
-  "counties": 36,
-  "counties_with_nothing_on_record": 20
+  "rules": 108,
+  "counties": 55,
+  "counties_with_nothing_on_record": 30
  },
  "missed_ids": [
   "da-04013-2",
@@ -247,16 +247,20 @@
   "da-13157-2",
   "da-16037-1",
   "da-16051-1",
+  "da-17035-1",
   "da-17097-2",
   "da-17097-3",
   "da-17143-2",
   "da-17143-3",
   "da-17175-1",
   "da-17187-1",
+  "da-18007-1",
   "da-18075-1",
   "da-18075-2",
   "da-18075-3",
   "da-18075-7",
+  "da-18077-1",
+  "da-18077-2",
   "da-18175-1",
   "da-19053-1",
   "da-19069-1",
@@ -272,9 +276,20 @@
   "da-19171-2",
   "da-19171-3",
   "da-19171-4",
+  "da-20061-1",
+  "da-20079-1",
+  "da-20079-2",
+  "da-20079-3",
+  "da-22115-1",
+  "da-25003-1",
+  "da-25003-2",
+  "da-25003-4",
+  "da-26011-1",
+  "da-27075-1",
   "da-27155-3",
   "da-31061-1",
   "da-31061-2",
+  "da-31125-1",
   "da-31145-1",
   "da-34003-1",
   "da-35005-1",
@@ -296,15 +311,24 @@
   "da-36043-6",
   "da-36043-7",
   "da-36043-8",
+  "da-36101-1",
+  "da-36115-1",
+  "da-37007-1",
   "da-37017-1",
+  "da-37135-1",
+  "da-37135-2",
   "da-37165-1",
   "da-37165-2",
   "da-37165-3",
+  "da-38105-1",
   "da-39007-1",
   "da-39007-2",
   "da-39143-1",
+  "da-39161-1",
   "da-42097-1",
   "da-42097-2",
+  "da-42115-1",
+  "da-42115-2",
   "da-42127-1",
   "da-42127-2",
   "da-42127-3",
@@ -312,8 +336,10 @@
   "da-42127-6",
   "da-42131-1",
   "da-46127-1",
+  "da-47047-1",
   "da-47119-1",
   "da-47119-2",
+  "da-48423-1",
   "da-51181-2",
   "da-55101-1"
  ]

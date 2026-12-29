@@ -125,6 +125,8 @@ all,KS,Cherokee County,20021,20021,adopted,0,1,res_87d3ae709d;res_b87383a66e;res
 all,KS,Crawford County,20037,20037,adopted,0,0,res_514a7eba39;res_bcee17309a;res_ea5a10d01b
 all,KS,Dickinson County,20041,20041,adopted,0,1,res_4386dd0d91;res_e4af898e31;res_faab116695
 all,KS,Franklin County,20059,20059,adopted,0,0,res_09bc3d83e9
+all,KS,Geary County,20061,20061,adopted,0,1,res_269dd1c227;res_949e3cedbe;res_e9c575db43
+all,KS,Halstead,2029600,20079,adopted,0,0,res_7ebe2d2b49
 all,KS,Jefferson County,20087,20087,unknown,0,0,res_cde1d38773
 all,KS,Leavenworth County,20103,20103,expired,0,1,res_cb9b492901
 all,KS,Linn County,20107,20107,expired,0,0,res_9b591697c4
@@ -156,6 +158,7 @@ all,MA,Heath Town,2501129650,25011,adopted,0,0,res_6281861dc1;res_c8682b16a8
 all,MA,Leominster,2535075,25027,proposed,0,1,res_a299e370e9
 all,MA,Methuen Town,2540675,25009,adopted,0,0,res_4bc18e9dbe
 all,MA,Peru Town,2500353050,25003,unknown,0,0,res_aea227b6ca
+all,MA,Savoy,2500360225,25003,adopted,0,0,res_b34127d7ea
 all,MA,Town of Charlton,2502712715,25027,adopted,0,0,res_e5fdd8491b
 all,MA,Town of Dartmouth,2500516425,25005,adopted,0,0,res_f9a83e0cbc
 all,MA,Town of Pelham,2501552560,25015,adopted,0,0,res_448ef71099
@@ -238,12 +241,14 @@ all,MO,Cedar County,29039,29039,adopted,0,1,res_79b5d401a8;res_937d40a25c;res_a9
 all,MO,City of Independence,2935000,29095,adopted,0,1,res_d9e7cf22f1
 all,MO,City of New Bloomfield,2951680,29027,adopted,0,0,res_ba4ac4fe8e
 all,MO,Clinton County,29049,29049,adopted,0,0,res_39ae18ef47;res_c5fa94dc25
+all,MO,Holden,2932572,29101,adopted,0,0,res_5c67540a63
 all,MO,Jackson County,29095,29095,adopted,1,1,res_1ac7711660
 all,MO,Stone County,29209,29209,adopted,0,1,res_06095f1a6a;res_c0e713e505;res_fb095cb6d9
 all,MO,Webster County,29225,29225,adopted,0,1,res_1464729221;res_90075f68f1;res_f7ec40763c
 all,NC,Archdale,3701720,37151,adopted,0,0,res_9b805175ee
 all,NC,City of Wilson,3774540,37195,adopted,0,1,res_75251bd006
 all,NC,Fairview,3722500,,adopted,0,0,res_39f7cdd388
+all,NC,Forest City,,,adopted,0,0,res_e4c0a53201
 all,NC,Herndon,,37091,expired,0,0,res_634e7b90cf
 all,NC,Hertford County,37091,37091,expired,0,0,res_8f590fe71e
 all,NC,Johnston County,37101,37101,adopted,0,0,res_157feaf244
@@ -259,6 +264,7 @@ all,ND,Dunn County,38025,38025,adopted,0,1,res_a75112e36b;res_f75f6d74fe
 all,ND,Grand Forks County,38035,38035,adopted,1,0,res_fd7a5036d8
 all,ND,Harmony Township,3801735580,38017,proposed,0,1,res_3f36f4e7b6;res_59db9dabc5;res_94b14d4688
 all,ND,Mercer County,38057,38057,expired,0,0,res_00e8750d07
+all,ND,Williams County,38105,38105,adopted,0,0,res_ad8d746d92;res_d81f368c45
 all,NE,Adams County,31001,31001,adopted,0,0,res_2951e005c4
 all,NE,Butler County,31023,31023,adopted,1,1,res_c559f680e0;res_cb62666be7;res_da68be2daf
 all,NE,City of Gretna,3120260,31153,expired,0,0,res_4f400d0005
@@ -400,6 +406,7 @@ all,NY,Stanford,3602770662,36027,adopted,0,0,res_301b6660ab;res_827ab8c445
 all,NY,Stark Town,3604370794,36043,unknown,0,0,res_15b72aad33
 all,NY,Stockport,3602171443,36021,expired,0,0,res_688f0e010e
 all,NY,Syracuse,3673000,36067,adopted,0,0,res_32ee6ac456
+all,NY,Thurston,3610173836,36101,adopted,0,0,res_33a938012c
 all,NY,Ticonderoga,3603173891,36031,adopted,1,0,res_7a7feac939
 all,NY,Tioga,3610773968,36107,adopted,0,0,res_e1bf4ca4a6
 all,NY,Tonawanda Town,3602975000,36029,adopted,0,0,res_fecf9339c6
@@ -619,6 +626,8 @@ battery_storage,KS,Allen County,20001,20001,expired,0,0,res_b9377b8d9a
 battery_storage,KS,Brown County,20013,20013,adopted,0,1,res_af963b1c8d
 battery_storage,KS,Cherokee County,20021,20021,adopted,0,1,res_ef13884340
 battery_storage,KS,Dickinson County,20041,20041,adopted,0,1,res_4386dd0d91
+battery_storage,KS,Geary County,20061,20061,adopted,0,1,res_e9c575db43
+battery_storage,KS,Halstead,2029600,20079,adopted,0,0,res_7ebe2d2b49
 battery_storage,KS,Leavenworth County,20103,20103,expired,0,1,res_cb9b492901
 battery_storage,KS,Marion County,20115,20115,adopted,0,1,res_ac1d7084ff
 battery_storage,KS,McPherson County,20113,20113,expired,0,1,res_a523c8c5f5
@@ -663,6 +672,7 @@ battery_storage,NC,City of Wilson,3774540,37195,adopted,0,1,res_75251bd006
 battery_storage,NC,Fairview,3722500,,adopted,0,0,res_39f7cdd388
 battery_storage,ND,Dunn County,38025,38025,adopted,0,1,res_a75112e36b
 battery_storage,ND,Harmony Township,3801735580,38017,proposed,0,1,res_59db9dabc5
+battery_storage,ND,Williams County,38105,38105,adopted,0,0,res_ad8d746d92
 battery_storage,NE,Butler County,31023,31023,adopted,1,1,res_c559f680e0
 battery_storage,NE,Hitchcock County,31087,31087,proposed,0,1,res_af4ea77fbd
 battery_storage,NE,McPherson County,31117,31117,adopted,0,1,res_d94d5862e5
@@ -759,6 +769,7 @@ battery_storage,NY,Spafford,3606770057,36067,adopted,0,0,res_df5a8f6e89
 battery_storage,NY,Stanford,3602770662,36027,adopted,0,0,res_827ab8c445
 battery_storage,NY,Stockport,3602171443,36021,expired,0,0,res_688f0e010e
 battery_storage,NY,Syracuse,3673000,36067,adopted,0,0,res_32ee6ac456
+battery_storage,NY,Thurston,3610173836,36101,adopted,0,0,res_33a938012c
 battery_storage,NY,Ticonderoga,3603173891,36031,adopted,1,0,res_7a7feac939
 battery_storage,NY,Town of Cairo,3603911649,36039,expired,0,0,res_e81dd800f2
 battery_storage,NY,Town of Chautauqua,3601314069,36013,adopted,0,0,res_3de35160bc
@@ -884,6 +895,7 @@ solar,KS,Brown County,20013,20013,adopted,0,1,res_0d2122ecfe
 solar,KS,Cherokee County,20021,20021,adopted,0,1,res_b87383a66e
 solar,KS,Crawford County,20037,20037,adopted,0,1,res_ea5a10d01b
 solar,KS,Dickinson County,20041,20041,adopted,0,1,res_faab116695
+solar,KS,Geary County,20061,20061,adopted,0,1,res_269dd1c227
 solar,KS,Linn County,20107,20107,expired,0,0,res_9b591697c4
 solar,KS,McPherson County,20113,20113,adopted,0,0,res_db802b554d
 solar,KS,Osage County,20139,20139,adopted,0,0,res_5cb6165cf2
@@ -957,6 +969,7 @@ solar,NC,Town of Mayodan,3742060,37157,expired,0,1,res_735e93485f
 solar,NC,Town of Woodland,3775340,37131,expired,0,0,res_3dd6098c5f
 solar,ND,Dunn County,38025,38025,adopted,0,1,res_f75f6d74fe
 solar,ND,Harmony Township,3801735580,38017,proposed,0,1,res_3f36f4e7b6
+solar,ND,Williams County,38105,38105,adopted,0,0,res_d81f368c45
 solar,NE,Adams County,31001,31001,adopted,0,0,res_2951e005c4
 solar,NE,Butler County,31023,31023,adopted,1,1,res_cb62666be7
 solar,NE,City of Gretna,3120260,31153,expired,0,0,res_4f400d0005
@@ -1167,6 +1180,7 @@ wind,KS,Cherokee County,20021,20021,adopted,0,1,res_87d3ae709d
 wind,KS,Crawford County,20037,20037,adopted,0,0,res_514a7eba39;res_bcee17309a
 wind,KS,Dickinson County,20041,20041,adopted,0,1,res_e4af898e31
 wind,KS,Franklin County,20059,20059,adopted,0,0,res_09bc3d83e9
+wind,KS,Geary County,20061,20061,adopted,0,1,res_949e3cedbe
 wind,KS,Jefferson County,20087,20087,unknown,0,0,res_cde1d38773
 wind,KS,McPherson County,20113,20113,expired,0,0,res_27516f3b4c
 wind,KS,Nemaha County,20131,20131,expired,0,0,res_775ad915fc
@@ -1181,6 +1195,7 @@ wind,MA,Colrain Town,2501114885,25011,unknown,0,0,res_13ee225041
 wind,MA,Heath Town,2501129650,25011,adopted,0,0,res_6281861dc1
 wind,MA,Methuen Town,2540675,25009,adopted,0,0,res_4bc18e9dbe
 wind,MA,Peru Town,2500353050,25003,unknown,0,0,res_aea227b6ca
+wind,MA,Savoy,2500360225,25003,adopted,0,0,res_b34127d7ea
 wind,MD,Anne Arundel,24003,24003,adopted,0,0,res_58ea69e9ee
 wind,MD,Somerset,24039,24039,adopted,0,0,res_3496259453
 wind,ME,Albion,2301100590,23011,adopted,1,0,res_1531765a2c
@@ -1218,9 +1233,11 @@ wind,MO,Buchanan County,29021,29021,adopted,0,0,res_5348ebca02
 wind,MO,Caldwell County,29025,29025,adopted,0,0,res_1a55153c72
 wind,MO,Cedar County,29039,29039,adopted,0,1,res_79b5d401a8
 wind,MO,Clinton County,29049,29049,adopted,0,0,res_c5fa94dc25
+wind,MO,Holden,2932572,29101,adopted,0,0,res_5c67540a63
 wind,MO,Stone County,29209,29209,adopted,0,1,res_fb095cb6d9
 wind,MO,Webster County,29225,29225,adopted,0,1,res_90075f68f1
 wind,NC,Archdale,3701720,37151,adopted,0,0,res_9b805175ee
+wind,NC,Forest City,,,adopted,0,0,res_e4c0a53201
 wind,NC,Johnston County,37101,37101,adopted,0,0,res_157feaf244
 wind,NC,Mineral Springs,3743360,,adopted,0,0,res_d997576457
 wind,NC,Onslow County,37133,37133,adopted,0,0,res_ad3ebd6986;res_e1118cf25d

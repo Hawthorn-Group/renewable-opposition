@@ -2,22 +2,22 @@
 
 Internal, staff only. Built by `scripts/record_score_fit.py`; read `docs/county_record_score.md` first.
 
-Cases: 219 contested projects with a confirmed outcome, a county and a resolution date (126 blocked, 93 advanced). Each feature is read from the county's own instruments on the project's technology as of the project's resolution date.
+Cases: 272 contested projects with a confirmed outcome, a county and a resolution date (152 blocked, 120 advanced). Each feature is read from the county's own instruments on the project's technology as of the project's resolution date.
 
-Learned model (L2 logistic regression, 5 folds x 5 repeats): out-of-fold AUC 0.508 (p10 0.505, p90 0.528). The hand rubric's instrument points on the same cases: AUC 0.492. AUC is the chance that a blocked project, picked at random, scores above an advanced one; 0.5 is a coin toss.
+Learned model (L2 logistic regression, 5 folds x 5 repeats): out-of-fold AUC 0.499 (p10 0.486, p90 0.519). The hand rubric's instrument points on the same cases: AUC 0.493. AUC is the chance that a blocked project, picked at random, scores above an advanced one; 0.5 is a coin toss.
 
-Coverage: 129 of the 219 projects are in a county with an instrument on their technology in the record, and for 125 of them at least one such instrument has no enactment date, so it cannot be placed before or after the decision and is left out. Dated instruments and decision dates are what the fit needs most.
+Coverage: 167 of the 272 projects are in a county with an instrument on their technology in the record, and for 162 of them at least one such instrument has no enactment date, so it cannot be placed before or after the decision and is left out. Dated instruments and decision dates are what the fit needs most.
 
-Calibration gate: HOLD (NO_SKILL: Brier skill 0.004 < 0.05).
+Calibration gate: HOLD (NO_SKILL: Brier skill -0.002 < 0.05).
 
 | Feature | Cases with it | Share blocked | Coefficient | Fold range | Same sign in every fold |
 |---|---:|---:|---:|---|---|
-| a new moratorium (under a year, never extended) | 1 | 0.0 | -0.467 | -0.471 to 0.0 | no |
-| a long-running or extended moratorium | 1 | 1.0 | 0.286 | 0.0 to 0.293 | no |
-| a moratorium while rules are being drafted | 1 | 1.0 | 0.286 | 0.0 to 0.293 | no |
-| a ban (no pause described) | 0 | 0.0 | 0.0 | 0.0 to 0.0 | no |
-| siting standards only (severity 1 or 2) | 2 | 0.0 | -0.787 | -0.797 to 0.0 | no |
-| a named opposition group | 13 | 0.385 | -0.62 | -1.048 to -0.234 | yes |
+| a new moratorium (under a year, never extended) | 1 | 0.0 | -0.445 | -0.456 to 0.0 | no |
+| a long-running or extended moratorium | 1 | 1.0 | 0.3 | 0.0 to 0.303 | no |
+| a moratorium while rules are being drafted | 1 | 1.0 | 0.3 | 0.0 to 0.303 | no |
+| a ban (no pause described) | 1 | 0.0 | -0.445 | -0.456 to 0.0 | no |
+| siting standards only (severity 1 or 2) | 3 | 0.333 | -0.411 | -0.765 to 0.347 | no |
+| a named opposition group | 13 | 0.385 | -0.563 | -0.994 to -0.009 | yes |
 
 ## How this bears on the hand weights
 

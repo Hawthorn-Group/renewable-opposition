@@ -38,7 +38,7 @@ The tests of the forecasting model on the audit's findings were not brought over
 - Rules that are easy to find are easy for both. The estimate of how many counties have a rule assumes the two lists are independent, so the true number is probably higher.
 - A match says the record knew of that government's rule. It does not say the record has the right numbers or the right date.
 - The result describes the record. It says nothing about why a county makes rules.
-- Rules cluster. One county, Herkimer in New York, holds 16 of the 82 missed rules, most of them short moratoria that three small towns renewed. The interval for the weighted share allows for this, because it is worked out by redrawing whole counties and so keeps each county's rules together. The intervals in the report's tables treat each rule as separate, so they are too narrow (the figures are less certain than they look).
+- Rules cluster. One county, Herkimer in New York, holds 16 of the 108 missed rules, most of them short moratoria that three small towns renewed. The interval for the weighted share allows for this, because it is worked out by redrawing whole counties and so keeps each county's rules together. The intervals in the report's tables treat each rule as separate, so they are too narrow (the figures are less certain than they look).
 - A rule the record holds under the other family counts as missed. In Traverse County, Minnesota, for example, the record has a wind ban and the audit found a wind zoning restriction.
 
 ## The first stage
@@ -48,3 +48,15 @@ The first stage ran on 2026-12-27. The auditors for the last 19 counties ran out
 Before the comparison was run, one confirmed rule (St. Croix County, Wisconsin) was marked `unknown` and left out, because its source takes effect on 2026-09-01 and does not show what applied on 2026-06-30.
 
 One auditor read a Maury County, Tennessee, file with a second tool after the first got a bot check. The instructions now forbid this. The agent's rule on `robots.txt` was also added after the first stage, so its auditors did not check that file.
+
+## The second stage
+
+The second stage ran on 2026-12-29 and searched 96 more counties, from 101 to 198 in the sample's order. The shared limit of 1,000 web searches ran out before the last four: Hamblen County, Tennessee; Leon County, Florida; Bingham County, Idaho; and Franklin County, Washington. They stay unsearched, and `/audit-detection` picks them up first.
+
+The first stage and this one agree. The first found 112 rules, and the record held 30 of them (27%). This one added 35, and the record held 9 (26%).
+
+The second stage found fewer rules per county, and part of the reason is that it could read less. Its auditors checked each site's `robots.txt` before opening it and skipped every site that bars automated readers, which includes the largest code publishers. In 16 of the 96 counties no code or local source could be read, against 2 of 100 in the first stage. Those counties are left out of the result.
+
+A rule can be confirmed and still not count. Twelve of the 47 rules confirmed in this stage were adopted after 2026-06-30 or have a source that does not show whether the rule applied that day.
+
+Some auditors asked a site for a second page after a first refusal, or asked for two pages at once. No finding rests on a page read that way.
