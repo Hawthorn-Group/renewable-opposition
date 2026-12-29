@@ -1,0 +1,276 @@
+{
+ "_comment": [
+  "Petition sites, with one dated decision each on whether a program may read them, for scripts/petition_counts.py (docs/petition_counts.md).",
+  "sites[]: decision is read (the reader named in reader runs) or closed (no page of the site is ever requested). basis is why. The closed decisions were read by hand in the data-centers repository on checked_on.",
+  "readings: petitions an agent has read, by id: technology, position (oppose: against a project, or for a stricter rule or a pause; support: for a project, or against a ban or strict rule; neither: asks for something else, such as a hearing), state and county_fips (blank when it covers more than one county or names none). An answer here wins over the script's own word rules.",
+  "off_topic: petitions the search returns that are not about siting a solar, wind or storage project. They are never opened again."
+ ],
+ "sites": [
+  {
+   "site": "gopetition.com",
+   "name": "GoPetition",
+   "decision": "read",
+   "checked_on": "2026-12-29",
+   "terms_url": "https://www.gopetition.com/terms",
+   "basis": "Nothing in the terms or robots.txt bars reading a petition's title and count. The terms say \"GoPetition has a general data transparency policy\". robots.txt closes /pushers/, /contact/author/, /banners/ and /signature/comment/, which are never read. It asks another crawler for 20 seconds between requests, and this reader keeps to that too.",
+   "reader": "gopetition",
+   "robots_url": "https://www.gopetition.com/robots.txt",
+   "search_url": "https://www.gopetition.com/search/results?keyword={term}&category=0&region=238&type=petitions",
+   "terms": [
+    "solar farm",
+    "solar",
+    "wind farm",
+    "wind turbines",
+    "wind project",
+    "wind energy",
+    "battery storage"
+   ],
+   "petition_url": "https://www.gopetition.com/petitions/{id}.html",
+   "min_interval_s": 20,
+   "max_petitions": 18,
+   "reread_days": 28
+  },
+  {
+   "site": "change.org",
+   "name": "Change.org",
+   "decision": "closed",
+   "checked_on": "2026-12-29",
+   "terms_url": "https://www.change.org/policies/terms-of-service",
+   "basis": "The terms bar scraping without a written agreement."
+  },
+  {
+   "site": "moveon.org",
+   "name": "MoveOn",
+   "decision": "closed",
+   "checked_on": "2026-12-29",
+   "terms_url": "https://front.moveon.org/privacy-policy/",
+   "basis": "No terms of use could be found to read."
+  },
+  {
+   "site": "ipetitions.com",
+   "name": "iPetitions",
+   "decision": "closed",
+   "checked_on": "2026-12-29",
+   "terms_url": "https://www.ipetitions.com/terms-of-use/",
+   "basis": "The terms bar public or commercial use of the content without written permission."
+  },
+  {
+   "site": "actionnetwork.org",
+   "name": "Action Network",
+   "decision": "closed",
+   "checked_on": "2026-12-29",
+   "terms_url": "https://actionnetwork.org/terms",
+   "basis": "The terms bar passing on the content without written consent."
+  },
+  {
+   "site": "thepetitionsite.com",
+   "name": "Care2 and ThePetitionSite",
+   "also": [
+    "care2.com"
+   ],
+   "decision": "closed",
+   "checked_on": "2026-12-29",
+   "terms_url": "https://www.care2.com/help/general/tos.html",
+   "basis": "The terms bar commercial use."
+  },
+  {
+   "site": "openpetition.org",
+   "name": "openPetition",
+   "also": [
+    "openpetition.eu",
+    "openpetition.de"
+   ],
+   "decision": "closed",
+   "checked_on": "2026-12-29",
+   "terms_url": "https://www.openpetition.org/content/terms_of_use",
+   "basis": "The content is licensed for noncommercial use only."
+  },
+  {
+   "site": "petitions.net",
+   "name": "Petitions.net",
+   "also": [
+    "petitions.com"
+   ],
+   "decision": "closed",
+   "checked_on": "2026-12-29",
+   "terms_url": "https://www.petitions.com/terms",
+   "basis": "The site refused the request for its terms."
+  }
+ ],
+ "readings": {
+  "cass-county-in-should-require-a-minimum-setback-of-2640-feet-from-a-property-line-to-an-industrial-wind-turbine-wecs-tower": {
+   "technology": "wind",
+   "position": "oppose",
+   "state": "IN",
+   "county_fips": "18017"
+  },
+  "citizens-against-solar-farms-in-howard-county": {
+   "technology": "solar",
+   "position": "oppose",
+   "state": "IN",
+   "county_fips": "18067"
+  },
+  "dont-waste-my-taxpayer-money-support-renewable-energy": {
+   "technology": "solar",
+   "position": "support",
+   "state": "NY",
+   "county_fips": "36119"
+  },
+  "eject-energix-no-solar-power-plants-built-on-human-rights-abuses": {
+   "technology": "solar",
+   "position": "oppose",
+   "state": "VA",
+   "county_fips": ""
+  },
+  "fishermen-who-want-to-stop-marwin": {
+   "technology": "wind",
+   "position": "oppose",
+   "state": "MD",
+   "county_fips": ""
+  },
+  "fulton-county-in-should-require-a-minimum-setback-of-2640-feet-from-a-property-line-to-an-industrial-wind-turbine-wecs-tower": {
+   "technology": "wind",
+   "position": "oppose",
+   "state": "IN",
+   "county_fips": "18049"
+  },
+  "just-say-no-to-the-horse-heaven-wind-farm": {
+   "technology": "wind",
+   "position": "oppose",
+   "state": "WA",
+   "county_fips": "53005"
+  },
+  "miami-county-in-must-establish-safe-zoning-of-4x-the-height-or-2640-which-ever-is-greater-from-a-property-line-in-regards-to-industrial-wind-generation": {
+   "technology": "wind",
+   "position": "oppose",
+   "state": "IN",
+   "county_fips": "18103"
+  },
+  "monson-selectmen-going-solar-isnt-green-if-you-cut-down-tons-of-trees": {
+   "technology": "solar",
+   "position": "oppose",
+   "state": "MA",
+   "county_fips": "25013"
+  },
+  "moratorium-on-wind-energy-development-in-northern-ny": {
+   "technology": "wind",
+   "position": "oppose",
+   "state": "NY",
+   "county_fips": ""
+  },
+  "no-more-orecs-for-marwinmomentum-or-skipjack": {
+   "technology": "wind",
+   "position": "oppose",
+   "state": "MD",
+   "county_fips": ""
+  },
+  "petition-against-the-development-of-industrial-solar-plants-in-whitley-county-indiana": {
+   "technology": "solar",
+   "position": "oppose",
+   "state": "IN",
+   "county_fips": "18183"
+  },
+  "petition-to-repeal-tippecanoe-planning-commissions-wind-farm-ban": {
+   "technology": "wind",
+   "position": "support",
+   "state": "IN",
+   "county_fips": "18157"
+  },
+  "promote-clean-solar-energy": {
+   "technology": "solar",
+   "position": "support",
+   "state": "FL",
+   "county_fips": "12083"
+  },
+  "remington-2-mile-buffer": {
+   "technology": "wind",
+   "position": "oppose",
+   "state": "IN",
+   "county_fips": "18073"
+  },
+  "request-public-hearing-on-saddleback-ridge-wind-project": {
+   "technology": "wind",
+   "position": "neither",
+   "state": "ME",
+   "county_fips": ""
+  },
+  "residents-and-landowners-opposed-to-the-ranchland-wind-project": {
+   "technology": "wind",
+   "position": "oppose",
+   "state": "TX",
+   "county_fips": ""
+  },
+  "save-our-wide-open-spaces": {
+   "technology": "wind",
+   "position": "oppose",
+   "state": "AZ",
+   "county_fips": "04005"
+  },
+  "say-no-to-cuomos-unfair-renewable-energy-policy-for-galloo-island": {
+   "technology": "wind",
+   "position": "oppose",
+   "state": "NY",
+   "county_fips": "36045"
+  },
+  "stop-the-horse-heaven-hills-wind-farm-project": {
+   "technology": "wind",
+   "position": "oppose",
+   "state": "WA",
+   "county_fips": "53005"
+  },
+  "stop-the-wind-company-expansion": {
+   "technology": "wind",
+   "position": "oppose",
+   "state": "IA",
+   "county_fips": "19195"
+  },
+  "stop-willow-creek-wind-project-newell-south-dakota": {
+   "technology": "wind",
+   "position": "oppose",
+   "state": "SD",
+   "county_fips": "46019"
+  },
+  "support-the-fight-against-a-solar-factory-in-mendon-support-the-health-and-well-being-of-our-community": {
+   "technology": "solar",
+   "position": "oppose",
+   "state": "MI",
+   "county_fips": "26149"
+  },
+  "support-the-providence-solar-center": {
+   "technology": "solar",
+   "position": "support",
+   "state": "TN",
+   "county_fips": "47113"
+  },
+  "the-voice-of-henry-county-indiana-residents": {
+   "technology": "wind",
+   "position": "oppose",
+   "state": "IN",
+   "county_fips": "18065"
+  },
+  "warren-county-nc-needs-to-allow-beneficial-developments": {
+   "technology": "solar",
+   "position": "support",
+   "state": "NC",
+   "county_fips": "37185"
+  }
+ },
+ "off_topic": [
+  "bloomfield-nj-solar-for-town-and-school-buildings-and-lots",
+  "broken-bow-luxury-cabins-supports-nature",
+  "clean-energy",
+  "clean-energy-for-indiana",
+  "clean-energy-in-new-york",
+  "get-the-lights-back-on-downtown",
+  "investigation-and-audit-of-clc-and-cvec",
+  "petition-for-immediate-ceasefire-a-call-to-action-for-tennessee-city-council-members",
+  "petition-to-president-elect-trump-to-be-truly-inclusive",
+  "protect-new-hampshires-ecosystems",
+  "protect-puerto-ricos-solar-law",
+  "resurfacing-for-rt-47-south-of-nys-rt-126-jefferson-county-ny",
+  "resurfacing-rt-47",
+  "stop-geoengineering-in-new-hampshire-now",
+  "texas-power-independence",
+  "we-request-the-repeal-of-vcea"
+ ]
+}

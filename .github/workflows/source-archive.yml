@@ -14,7 +14,9 @@ name: Archive cited sources
 #
 # The job then looks in Common Crawl's public archive for open copies of the
 # pages on sites our reader may not open (scripts/open_copies.py,
-# docs/blocked_sources.md). It requests nothing from those sites.
+# docs/blocked_sources.md). It requests nothing from those sites. Last it reads
+# petition signature counts (scripts/petition_counts.py), so the rebuild
+# publishes them.
 #
 # Keys are optional. Without IA_S3_ACCESS_KEY / IA_S3_SECRET_KEY the job runs
 # at the anonymous Save Page Now rate. That rate suited the first ~30 URLs;
@@ -108,6 +110,23 @@ jobs:
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
 
+      # Signature counts on solar, wind and storage petitions, from the sites
+      # that allow reading (scripts/petition_counts.py, docs/petition_counts.md).
+      # It asks for one page every 20 seconds, so it sits in this job, which
+      # has minutes to spare. A site that refuses keeps its rows.
+      - name: Read petition signature counts
+        id: petitions
+        if: success() || failure()
+        timeout-minutes: 10
+        continue-on-error: true
+        run: |
+          {
+            echo "## Petition signature counts"
+            echo '```'
+            python scripts/petition_counts.py --strict
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
       # Saved before the rebuild: on 2026-11-30 and 2026-12-14 the rebuild
       # failed on a data check unrelated to the archive (a county FIPS
       # coverage floor), and the job ended before its commit step, so that
@@ -118,9 +137,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/source_archive.csv data/source_archive_manifest.json data/open_copies.csv data/open_copies_manifest.json
+          git add data/source_archive.csv data/source_archive_manifest.json data/open_copies.csv data/open_copies_manifest.json data/reference/petition_readings.csv
           git diff --cached --quiet && exit 0
-          git commit -m "Source archive batch (Internet Archive and Common Crawl)"
+          git commit -m "Source archive batch (Internet Archive, Common Crawl and petition counts)"
           for i in 1 2 3; do
             git push origin HEAD:"$GITHUB_REF_NAME" && exit 0
             echo "Push rejected (attempt $i); rebasing on the latest branch"
@@ -174,4 +193,10 @@ jobs:
         if: always() && steps.archive.outcome == 'failure'
         run: |
           echo "::error::The archive batch failed or hit its step timeout; the rows it checkpointed were committed above."
+          exit 1
+
+      - name: Report a failed petition reading
+        if: always() && steps.petitions.outcome == 'failure'
+        run: |
+          echo "::error::A petition site was not read or the step timed out; its rows are kept and the next run tries again."
           exit 1

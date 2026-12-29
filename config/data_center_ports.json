@@ -6,8 +6,8 @@
     "This repository is public: no client, no internal data-centers figure and no unfixed flaw is described here.",
     "routine_titles and routine_paths leave scheduled data-centers work out of a scan. shared_files lists the files both repositories hold byte for byte; they change in data-centers first."
   ],
-  "scanned_through": "a1422d547df457a2670d34e73edad29dd646c907",
-  "scanned_on": "2026-12-27",
+  "scanned_through": "3905ef270648c929b4b04451669bf6e32f281f0a",
+  "scanned_on": "2026-12-29",
   "routine_titles": [
     "\\[skip ci\\]",
     "^Daily research",
@@ -181,7 +181,11 @@
       "from": [
         "#814",
         "#816",
-        "#907"
+        "#907",
+        "#1030",
+        "#1067",
+        "#1070",
+        "#1092"
       ],
       "idea": "Read county meeting agendas from more portals (CivicClerk, eSCRIBE, iQM2 and county YouTube channels), not only Legistar.",
       "goals": [
@@ -191,7 +195,7 @@
       "status": "queued",
       "priority": 2,
       "target": "",
-      "reason": "Live intake reads one meeting platform, Legistar, for 11 governments, and Legistar refuses every request since 2026-12-08. Tried on 2026-12-27: of the 19,417 meetings in data-centers' data/local_meeting_feed.csv, 2 name solar, wind or storage in the title, so reading titles is not enough. Its agenda_text.py already reads the agendas themselves. Add the renewable words to that pass in data-centers first, then read its index here as an intake source, instead of building a second reader.",
+      "reason": "Live intake reads one meeting platform, Legistar, for 11 governments, and Legistar refuses every request since 2026-12-08. Tried on 2026-12-27: of the 19,417 meetings in data-centers' data/local_meeting_feed.csv, 2 name solar, wind or storage in the title, so reading titles is not enough. Its agenda_text.py already reads the agendas themselves. Add the renewable words to that pass in data-centers first, then read its index here as an intake source, instead of building a second reader. On 2026-12-29 the index has no energy_terms column yet: data-centers fills it on its next run, on the 1st or 15th.",
       "decided_on": "2026-12-27"
     },
     {
@@ -671,6 +675,150 @@
       "target": "",
       "reason": "It saves paid minutes. This repository is public, so its minutes are free.",
       "decided_on": "2026-12-27"
+    },
+    {
+      "id": "petition-signature-counts",
+      "from": [
+        "#1093"
+      ],
+      "idea": "Read petition signature counts at the petition sites that allow it, and count signatures in the records more carefully.",
+      "goals": [
+        "R1"
+      ],
+      "status": "ported",
+      "priority": 2,
+      "target": "scripts/petition_counts.py, scripts/opposition_intensity.py, docs/petition_counts.md",
+      "ported_in": "#466",
+      "reason": "Records gave 33 signature counts, 3 of them not a petition against a project. The step that reads cited news stories was left out: most contested projects cite the Sabin report, not a story.",
+      "decided_on": "2026-12-29"
+    },
+    {
+      "id": "official-notices",
+      "from": [
+        "#1082",
+        "#1098"
+      ],
+      "idea": "Read the public notices local governments must post on a state's own notice site, and keep the ones that name solar, wind or storage.",
+      "goals": [
+        "R1",
+        "R2"
+      ],
+      "status": "queued",
+      "priority": 2,
+      "target": "",
+      "reason": "A notice names a hearing or vote before a newspaper does. New York local law filings are the only official filing feed here.",
+      "decided_on": "2026-12-29"
+    },
+    {
+      "id": "official-record-leads",
+      "from": [
+        "#1095",
+        "#1097"
+      ],
+      "idea": "Leads from official records by kind: court opinions, commission dockets, election results, permits, company registrations.",
+      "goals": [
+        "R3",
+        "R5"
+      ],
+      "status": "queued",
+      "priority": 3,
+      "target": "",
+      "reason": "Court opinions and New York siting applications are already read. The other kinds are not.",
+      "decided_on": "2026-12-29"
+    },
+    {
+      "id": "late-record-correction",
+      "from": [
+        "#1048"
+      ],
+      "idea": "Measure how many months a vote takes to reach the record, and correct the 12-month Headwind chance for the votes not yet found.",
+      "goals": [
+        "R4"
+      ],
+      "status": "queued",
+      "priority": 2,
+      "target": "",
+      "reason": "scripts/headwind_forward.py makes no such correction. The county sweeps add older rules every week, so the newest months look quieter than they were.",
+      "decided_on": "2026-12-29"
+    },
+    {
+      "id": "town-records",
+      "from": [
+        "#1089",
+        "#1090"
+      ],
+      "idea": "One row per city, town, village and township with the restrictions each has on record, and their boundaries.",
+      "goals": [
+        "R1",
+        "R2"
+      ],
+      "status": "queued",
+      "priority": 2,
+      "target": "",
+      "reason": "scripts/moratorium_census.py lists local governments with a moratorium or ban only, and not their siting rules.",
+      "decided_on": "2026-12-29"
+    },
+    {
+      "id": "outlet-home-state",
+      "from": [
+        "#1050"
+      ],
+      "idea": "Use a news outlet's home state to place a headline that names a town and no state.",
+      "goals": [
+        "R5"
+      ],
+      "status": "queued",
+      "priority": 3,
+      "target": "",
+      "reason": "scripts/news_place.py leaves such a headline unplaced. The outlet table is built from Wikidata (CC0).",
+      "decided_on": "2026-12-29"
+    },
+    {
+      "id": "stated-reasons",
+      "from": [
+        "#1088"
+      ],
+      "idea": "Record the reasons people give for and against a project, and who gave them, each with a quote from the source page.",
+      "goals": [
+        "R1"
+      ],
+      "status": "queued",
+      "priority": 3,
+      "target": "",
+      "reason": "scripts/classify.py CONCERNS reads word lists in the record only. Take it with concern-trend.",
+      "decided_on": "2026-12-29"
+    },
+    {
+      "id": "reader-exam",
+      "from": [
+        "#1088"
+      ],
+      "idea": "Grade the AI page readers against an answer key before their instructions or model change.",
+      "goals": [
+        "R1"
+      ],
+      "status": "queued",
+      "priority": 3,
+      "target": "",
+      "reason": "Blind second readings catch single errors here, and nothing measures a reader over time.",
+      "decided_on": "2026-12-29"
+    },
+    {
+      "id": "board-motions",
+      "from": [
+        "#1080",
+        "#1084",
+        "#1101"
+      ],
+      "idea": "Read the motions and vote counts in governments' own posted minutes.",
+      "goals": [
+        "R1"
+      ],
+      "status": "queued",
+      "priority": 2,
+      "target": "",
+      "reason": "scripts/local_body_votes.py reads votes quoted in the records only. Members' names stay out of this public repository.",
+      "decided_on": "2026-12-29"
     }
   ]
 }
