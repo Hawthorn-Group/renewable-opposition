@@ -12,6 +12,10 @@ name: Archive cited sources
 # made with GITHUB_TOKEN do not trigger build-data.yml, so the rebuild has to
 # happen here. archive.org is not reachable from Claude sessions.
 #
+# The job then looks in Common Crawl's public archive for open copies of the
+# pages on sites our reader may not open (scripts/open_copies.py,
+# docs/blocked_sources.md). It requests nothing from those sites.
+#
 # Keys are optional. Without IA_S3_ACCESS_KEY / IA_S3_SECRET_KEY the job runs
 # at the anonymous Save Page Now rate. That rate suited the first ~30 URLs;
 # with the evidence links (about 2,700 on 2026-12-18) the keys clear the
@@ -43,7 +47,7 @@ concurrency:
 jobs:
   archive:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -87,6 +91,23 @@ jobs:
           # shellcheck disable=SC2086 # ARGS holds several flags; splitting is intended
           python scripts/source_archive.py $ARGS
 
+      # Its own steps and commit, so a slow or refused day at one archive never
+      # costs the other's batch. The search stops when the archive refuses and
+      # goes on from data/open_copies_manifest.json the next week.
+      - name: Look for open copies of blocked sources
+        id: copies
+        if: success() || failure()
+        timeout-minutes: 8
+        continue-on-error: true
+        run: |
+          python scripts/open_copies.py search --crawls 60 --max-runtime 240
+          {
+            echo "## Open copies that no review row cites yet"
+            echo '```'
+            python scripts/open_copies.py worklist
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
       # Saved before the rebuild: on 2026-11-30 and 2026-12-14 the rebuild
       # failed on a data check unrelated to the archive (a county FIPS
       # coverage floor), and the job ended before its commit step, so that
@@ -97,9 +118,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/source_archive.csv data/source_archive_manifest.json
+          git add data/source_archive.csv data/source_archive_manifest.json data/open_copies.csv data/open_copies_manifest.json
           git diff --cached --quiet && exit 0
-          git commit -m "Source archive batch (Internet Archive CDX / Save Page Now)"
+          git commit -m "Source archive batch (Internet Archive and Common Crawl)"
           for i in 1 2 3; do
             git push origin HEAD:"$GITHUB_REF_NAME" && exit 0
             echo "Push rejected (attempt $i); rebasing on the latest branch"
@@ -143,8 +164,14 @@ jobs:
           done
           echo "::error::push failed after 3 attempts"; exit 1
 
+      - name: Report a failed search for open copies
+        if: steps.copies.outcome == 'failure'
+        run: |
+          echo "::error::The search for open copies failed or hit its step timeout; the next run tries again."
+          exit 1
+
       - name: Report a batch that failed or was cut off
-        if: steps.archive.outcome == 'failure'
+        if: always() && steps.archive.outcome == 'failure'
         run: |
           echo "::error::The archive batch failed or hit its step timeout; the rows it checkpointed were committed above."
           exit 1

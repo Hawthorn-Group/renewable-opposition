@@ -8,7 +8,9 @@ confirmation reaches the published data without re-running any importer.
 Every row of all three files (and of data/review/queue.csv) says how its
 evidence was seen, in `access`:
   opened     the page or document itself was read
-  archived   an Internet Archive copy was read; its URL goes in archived_url
+  archived   a copy in a public web archive was read (the Internet Archive, or
+             Common Crawl through scripts/open_copies.py); its URL goes in
+             archived_url
   snippet    only search-index text was seen
 A blank or unknown access, or archived with no archived_url, stops the build.
 Only opened or archived evidence upgrades a record: a snippet row is kept and
@@ -137,7 +139,7 @@ def access_error(row: dict) -> str:
     access, archived = _s(row.get("access")), _s(row.get("archived_url"))
     if access not in ACCESS:
         return (f"access {access!r} must be one of {', '.join(ACCESS)} "
-                "(opened: the page was read; archived: an Internet Archive copy was read; "
+                "(opened: the page was read; archived: a web archive's copy was read; "
                 "snippet: only search-index text was seen)")
     if access == "archived" and not _URL.match(archived):
         return "access is archived, so archived_url must be the http(s) URL of the copy read"

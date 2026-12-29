@@ -612,7 +612,9 @@ once.
 Every cited source gets an Internet Archive snapshot once a week
 (`.github/workflows/source-archive.yml`, `scripts/source_archive.py`; state in
 `data/source_archive.csv`). The dashboard links the archived copy beside the
-live one. `config/layers.json` declares which script writes each data file, and
+live one. The same job looks in Common Crawl, a public archive of the web, for
+copies of cited pages on sites whose `robots.txt` bars our reader (`scripts/open_copies.py`,
+`docs/blocked_sources.md`). `config/layers.json` declares which script writes each data file, and
 `scripts/layer_audit.py` checks that declaration against the code.
 
 ### Reviewing candidates

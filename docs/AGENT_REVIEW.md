@@ -26,8 +26,9 @@ from editing the fields it reviews (rule 5).
    (NREL, Laws in Order, the Sabin report) locates the document but never
    verifies it. Opposition activity may rest on a news article.
 4. **Say how it was seen.** `access` is `opened` (the document itself was
-   read), `archived` (an Internet Archive copy was read; its URL goes in
-   `archived_url`) or `snippet` (only search-index text was seen). Only
+   read), `archived` (a public web archive's copy was read, from the Internet
+   Archive or from Common Crawl through `scripts/open_copies.py`; its URL goes
+   in `archived_url`) or `snippet` (only search-index text was seen). Only
    `opened` and `archived` can make a row `verified`.
 5. **Never guess.** A value the document does not state is left blank and the
    note says so. A reviewer who finds an error does not fix the drafted
