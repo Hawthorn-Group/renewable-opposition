@@ -2,11 +2,11 @@
  "generated": "2026-12-29",
  "note": "Every number counts rows another module wrote; check it against the file named in the key.",
  "headline": {
-  "restriction_instruments": 3120,
-  "severe": 1118,
-  "verified": 550,
+  "restriction_instruments": 3134,
+  "severe": 1120,
+  "verified": 564,
   "lapsed_unconfirmed": 41,
-  "severe_where_state_limits_local": 776,
+  "severe_where_state_limits_local": 778,
   "projects": 599,
   "projects_confirmed": 260,
   "decided": {
@@ -48,13 +48,13 @@
   "cases": 45,
   "county_coverage": {
    "counties": 3144,
-   "with_any_record": 1438,
-   "with_restriction": 1198,
+   "with_any_record": 1444,
+   "with_restriction": 1204,
    "with_contested_project": 464,
    "with_siting_standard": 1158,
    "with_negative_check": 1,
    "with_negative_check_and_no_record": 1,
-   "with_neither": 1705
+   "with_neither": 1699
   }
  },
  "quarantine": {
@@ -105,7 +105,7 @@
    }
   },
   "adjacency": {
-   "rows": 282
+   "rows": 281
   },
   "fips_misses": {
    "rows": 61,
@@ -117,16 +117,16 @@
   }
  },
  "promotion_trail": {
-  "decisions": 461,
+  "decisions": 475,
   "by_action": {
-   "promoted": 306,
+   "promoted": 320,
    "held": 63,
    "rejected": 62,
    "awaiting_review": 29,
    "unpublished": 1
   },
   "by_file": {
-   "queue.csv": 407,
+   "queue.csv": 421,
    "cases_candidates.csv": 54
   },
   "first": "2026-10-13",
@@ -136,72 +136,72 @@
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "CO Thornton",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-29",
-    "file": "queue.csv",
-    "action": "awaiting_review",
-    "what": "FL Titusville",
-    "reason": "awaiting review by someone other than its drafter"
-   },
-   {
-    "date": "2026-12-29",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "NC Stanley",
+    "what": "NC Fairmont",
     "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NC Ranlo",
+    "what": "NC St. Pauls",
     "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NC Locust",
+    "what": "NC Seagrove",
     "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NC Kannapolis",
+    "what": "NC Ramseur",
     "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NC Mount Pleasant",
+    "what": "NC Archdale",
     "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NC Cabarrus County",
+    "what": "NC Randolph County",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-29",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "NC Sharpsburg",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-29",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "NC Red Oak",
     "reason": ""
    }
   ]
  },
  "review": {
   "queue_by_status": {
-   "promoted": 256,
+   "promoted": 270,
    "rejected": 62,
    "confirmed": 50,
    "pending": 5,
    "awaiting_review": 21,
-   "lead": 127
+   "lead": 133
   },
   "queue_by_entity": {
-   "restriction": 434,
-   "contested_project": 73,
+   "restriction": 448,
+   "contested_project": 79,
    "case": 14
   },
   "case_candidates": 233,
@@ -209,15 +209,15 @@
   "case_candidates_promoted": 46
  },
  "history": {
-  "snapshot_rows": 360,
+  "snapshot_rows": 363,
   "snapshot_files": 5,
   "headline_history_rows": 39,
   "headline_first_change": "2026-09-29",
   "headline_last_change": "2026-12-29",
   "latest": {
-   "restrictions": "3120",
-   "severe_restrictions": "1118",
-   "verified_restrictions": "550",
+   "restrictions": "3134",
+   "severe_restrictions": "1120",
+   "verified_restrictions": "564",
    "multi_sector_restrictions": "77",
    "contested_projects": "599",
    "confirmed_outcomes": "260",
@@ -225,14 +225,14 @@
    "cases": "45",
    "siting_standard_rows": "23778",
    "state_policies": "125",
-   "counties_with_records": "1438",
-   "counties_not_examined": "1705"
+   "counties_with_records": "1444",
+   "counties_not_examined": "1699"
   }
  },
  "source_archive": {
-  "sources": 279,
+  "sources": 292,
   "archived": 64,
-  "archived_share": 0.229
+  "archived_share": 0.219
  },
  "evidence_checks": {
   "restriction_sources": {

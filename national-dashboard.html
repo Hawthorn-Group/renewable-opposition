@@ -165,8 +165,6 @@
     "https://unpkg.com/maplibre-gl@6.11.2/dist/maplibre-gl.mjs": "sha384-KQzExYlfg1SnYNpLaXHTnaCTjr5wmiZ6X3sasvPb94caZfH+3+T1Sl4eJziXUtmN"
   }}
   </script>
-  <link rel="preconnect" href="https://api.fontshare.com" />
-  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous" />
   <link rel="stylesheet" href="./site.css" />
 </head>
@@ -175,7 +173,7 @@
   <header class="site">
     <div class="wrap">
       <a class="brand" href="#/">
-        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke="#f6efe2" d="M8 14H28 M18 14V50 M34 20V50 M18 34H34 M55 22C51 15 39 15 35.5 22 M34 44C37 52 52 53 56 45V36H46"/><circle fill="#e9c873" cx="55.5" cy="21.5" r="4.2"/></svg>
         <span class="brand-text"><span class="brand-name">Renewable Opposition</span><span class="brand-sub">National dashboard</span></span>
       </a>
       <nav class="site-nav" aria-label="Sections">
@@ -206,7 +204,7 @@
       <div class="cols">
         <div>
           <h2>How the counts work</h2>
-          <p>Counts are of instruments, projects and cases: one ordinance counts once however many technologies it covers. Restrictions that also cover data centers are counted beside the renewables figure, never inside it. A restriction is <strong>verified</strong> only against the instrument itself or the minutes that adopted it. A news article or a compiled tracker locates it but does not verify it. A county nobody has examined is shown as not examined, never as zero.</p>
+          <p>One ordinance counts once, however many technologies it covers. Restrictions that also cover data centers are counted apart from the renewables figure. A restriction is verified only against the adopted text or the minutes that adopted it: a news article or a compiled tracker locates it but does not verify it. A county nobody has examined is shown as not examined, never as zero.</p>
           <p id="asOf"></p>
         </div>
         <div>
