@@ -169,7 +169,7 @@
           {
             "name": "current_end_date_iso",
             "type": "string",
-            "description": "The date a moratorium runs to, as the source gives it; the currency rule reads it."
+            "description": "The date a moratorium runs to, as the source or a status reading gives it (in ended_restrictions, the date it stopped applying); the currency rule reads it."
           },
           {
             "name": "latitude",
@@ -550,7 +550,7 @@
           {
             "name": "current_end_date_iso",
             "type": "string",
-            "description": "The date a moratorium runs to, as the source gives it; the currency rule reads it."
+            "description": "The date a moratorium runs to, as the source or a status reading gives it (in ended_restrictions, the date it stopped applying); the currency rule reads it."
           },
           {
             "name": "latitude",
