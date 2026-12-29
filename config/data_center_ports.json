@@ -67,6 +67,11 @@
       "here": "scripts/lsage_coverage.py",
       "data_centers": "scripts/lsage_coverage.py",
       "lock": "config/swarm_format.lock"
+    },
+    {
+      "here": "scripts/search_seed.py",
+      "data_centers": "scripts/search_seed.py",
+      "lock": "config/search_seed_format.lock"
     }
   ],
   "items": [

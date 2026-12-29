@@ -1,0 +1,12 @@
+{
+  "_comment": [
+    "Pins the search seed script shared with data-centers (docs/web_searching.md).",
+    "tests/test_search_seed.py fails when the local file's SHA-256 differs, so a change is made in data-centers first."
+  ],
+  "source_repo": "data-centers",
+  "source_commit": "6c81b4a76bbb39814626f06fbcad91bc0598acf1 (data-centers PR 1064)",
+  "files": {
+    "scripts/search_seed.py": "ed8f9ed36ab6a918eb73874ccc9b0abd82ce59161d2301ed86eb5a6be20e59ab"
+  },
+  "updated": "2026-12-28"
+}

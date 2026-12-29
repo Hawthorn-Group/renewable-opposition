@@ -19,7 +19,7 @@ Before changing anything, read `docs/COUNTY_CHECK.md` (the procedure), `docs/AGE
 
 Name the run `<today>-counties`; packets go in `.packets/<run>/county/`. Give each agent a signature `agent:<name>-<n> (Claude Code, <today>)`.
 
-1. **Draft.** For each county start a `county-examiner` with its FIPS, name and state, its worklist row, a signature and `.packets/<run>/county/<fips>.draft.json`. Counties are independent; start them in one message, a few at a time.
+1. **Draft.** For each county start a `county-examiner` with its FIPS, name and state, its worklist row, a signature and `.packets/<run>/county/<fips>.draft.json`. Counties are independent; start them in one message, a few at a time. Give each reader the search seed of its item (`python scripts/search_seed.py <id> ...`), and give the second reader the one from `--second` (`docs/web_searching.md`, section 9).
 2. **Write the drafts.** Start the `record-editor` with the packets. Each restriction becomes a `queue.csv` row with `review_status` `awaiting_review` and `reviewer_notes` beginning "Drafted by <examiner>"; a complete negative check becomes a `negative_checks.csv` row with `drafted_by` set and `reviewer` blank. Leads are written nowhere but the pass note.
 3. **Review.** For each drafted row, build its blind card and start a `blind-reviewer` (never the examiner that drafted it):
    - `python scripts/review_packets.py blind-row queue_row <queue_id> > .packets/<run>/county/<queue_id>.blind.json`

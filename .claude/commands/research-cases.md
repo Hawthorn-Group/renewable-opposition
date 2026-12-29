@@ -18,7 +18,7 @@ Before changing anything, read `README.md` ("Cases: status and verification", "R
 
 Name the run `<today>-cases`; packets go in `.packets/<run>/case/`.
 
-1. **Draft.** For each candidate start a `case-researcher` with the row's JSON, a signature `agent:case-researcher-<n> (Claude Code, <today>)` and `.packets/<run>/case/<slug>.draft.json`, several in one message.
+1. **Draft.** For each candidate start a `case-researcher` with the row's JSON, a signature `agent:case-researcher-<n> (Claude Code, <today>)` and `.packets/<run>/case/<slug>.draft.json`, several in one message. Give each reader the search seed of its item (`python scripts/search_seed.py <id> ...`), and give the second reader the one from `--second` (`docs/web_searching.md`, section 9).
 2. **Second reading.** For each draft that names a court record: `python scripts/review_packets.py blind-row case <source_record_id> --draft <draft> > <slug>.blind.json`, and start a `blind-reviewer` with that card only and a different signature.
 3. **Compare.** They agree when each case has the same case name (as styled), court, court level, docket number and status. A status the reviewer read later than the drafter (a ruling after an appeal) is a disagreement to resolve by sending the drafter the reviewer's packet once.
 4. **Write.** Start the `record-editor`: for agreed candidates it fills the case fields and appends both readings to `reviewer_notes`; for one fight with several cases it duplicates the row, one per case; for disagreements and `not_read` or `nothing_found` it fills nothing and appends the readings and the URLs tried.

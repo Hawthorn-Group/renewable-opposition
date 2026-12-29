@@ -6,7 +6,7 @@ and left out of the published outputs; lower severities are reported only.
 
 | Entity | Records | Quarantined |
 |---|---:|---:|
-| restrictions | 3742 | 481 |
+| restrictions | 3775 | 481 |
 | contested_projects | 599 | 0 |
 | cases | 40 | 0 |
 

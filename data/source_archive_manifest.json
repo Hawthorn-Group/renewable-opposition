@@ -1,27 +1,27 @@
 {
-  "run_at": "2026-12-21T09:38:42Z",
+  "run_at": "2026-12-28T20:15:09Z",
   "credentials": "anonymous",
-  "cited_urls": 2744,
-  "lookups": 44,
-  "saves": 7,
+  "cited_urls": 2880,
+  "lookups": 117,
+  "saves": 37,
   "stop_reason": "time_budget",
-  "stop_at_url": "http://providencerules.com/docs/Final_Zoning_Ordinance.pdf",
+  "stop_at_url": "https://az-navajocounty.civicplus.com/DocumentCenter/View/5201/Article-12---Renewable-Energy",
   "counts_by_status": {
-    "archived": 98,
-    "requested": 2,
-    "not_archived": 36,
+    "archived": 178,
+    "requested": 23,
+    "not_archived": 50,
     "unresolved_redirect": 0,
     "failed": 0
   },
   "errors": {
     "save 404": 1,
     "save 520": 8,
-    "save 523": 4,
-    "save no response": 24
+    "save 523": 6,
+    "save no response": 36
   },
-  "resolvable": 132,
-  "archived": 97,
-  "coverage": 0.7348,
+  "resolvable": 245,
+  "archived": 176,
+  "coverage": 0.7184,
   "history": [
     {
       "run_at": "2026-09-29T17:00:18Z",
@@ -84,6 +84,13 @@
       "archived": 97,
       "resolvable": 132,
       "coverage": 0.7348,
+      "stop_reason": "time_budget"
+    },
+    {
+      "run_at": "2026-12-28T20:15:09Z",
+      "archived": 176,
+      "resolvable": 245,
+      "coverage": 0.7184,
       "stop_reason": "time_budget"
     }
   ]

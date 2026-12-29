@@ -142,7 +142,7 @@ kept and its URL attached, but nothing moves:
   and carries `placement_access` so a profile can say how the county was
   found.
 
-**Reading sources that block plain fetches.** Many county sites and newspapers answer a script with HTTP 403. Two open-source tools, installed outside the repository and with no usage cap, read most of them: Crawl4AI (a local headless Chromium that returns the page as Markdown; pin `playwright==1.56.0` in a cloud session so it uses the pre-installed browser at `/opt/pw-browsers`) and, for scanned PDFs, `pdftoppm` plus RapidOCR (`rapidocr_onnxruntime`). Neither is a reader service or proxy: the page is fetched directly, and a row read this way is `opened`.
+**Reading sources that need a browser or OCR.** Some county sites are empty until their scripts run, and some records are scans. Two open-source tools, installed outside the repository and with no usage cap, read most of them: Crawl4AI (a local headless Chromium that returns the page as Markdown; pin `playwright==1.56.0` in a cloud session so it uses the pre-installed browser at `/opt/pw-browsers`) and, for scanned PDFs, `pdftoppm` plus RapidOCR (`rapidocr_onnxruntime`). Neither is a reader service or proxy: the page is fetched directly, and a row read this way is `opened`. Neither may be used to get past a refusal (HTTP 403), a bot check, a paywall or a sign-in. List such a page for a person to open.
 
 A snippet row stays on the worklists below, with its URL in `located_url`,
 until someone opens or archives the source and changes `access`.

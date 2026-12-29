@@ -113,8 +113,8 @@ def test_no_lane_reaches_the_network_except_to_fetch_a_page(name):
                 "python3 - <<'EOF'\nimport http.client\nEOF"):
         assert not ok(bash(name, cmd)), (name, cmd)
     # How the readers fetch a source (instrument-reader.md, lead-triager.md).
-    for cmd in ("curl -sSL -A 'Mozilla/5.0' https://county.gov/o.pdf -o /tmp/o.pdf",
-                "curl -sSL -A 'Mozilla/5.0' 'https://archive.org/wayback/available?url=county.gov/o'",
+    for cmd in ("curl -sSL -A 'renewable-opposition' https://county.gov/o.pdf -o /tmp/o.pdf",
+                "curl -sSL -A 'renewable-opposition' 'https://archive.org/wayback/available?url=county.gov/o'",
                 "curl -sI https://county.gov/", "curl -sS -m 60 -w '%{http_code}' -o /dev/null https://county.gov/",
                 "curl -sSL -H 'Accept: text/html' -X GET https://county.gov/ | head -50",
                 "wget -q -O /tmp/page.html https://county.gov/", "curl -sSL https://r.jina.ai/https://county.gov/"):
