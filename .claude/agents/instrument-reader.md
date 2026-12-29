@@ -39,7 +39,7 @@ built on a document you did not open is the worst one.
   each listed moratorium's adopting document: open that link. Use it to find the
   instrument's number, date and body; never read it as the instrument.
 - `access` is `opened` when you read the document itself in this session, or
-  `archived` when you read an Internet Archive copy (its URL in
+  `archived` when you read a web archive copy (its URL in
   `archived_url`). Search-result text is never a reading, however complete it
   looks; if that is all you have, the result is `not_read`.
 

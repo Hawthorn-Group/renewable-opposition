@@ -41,6 +41,7 @@ import subprocess
 import sys
 import unicodedata
 import zipfile
+import zlib
 from html import unescape
 from html.parser import HTMLParser
 from pathlib import Path
@@ -48,6 +49,7 @@ from pathlib import Path
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import open_copies  # noqa: E402
 from common import ROOT, read_csv  # noqa: E402
 from fetch import SESSION  # noqa: E402
 
@@ -134,6 +136,12 @@ def read_page(url: str, get=SESSION.get) -> tuple[str, str]:
     """(text, ""), or ("", why it could not be read)."""
     if not re.match(r"https?://", url):
         return "", "no web address"
+    if url.startswith(open_copies.BASE):  # one document inside an archive file of about 1 GB
+        try:
+            text = pdf_text(open_copies.document(url)[1])
+        except (OSError, ValueError, zlib.error, open_copies.Refused, subprocess.TimeoutExpired) as e:
+            return "", type(e).__name__
+        return (text, "") if len(squeeze(text)) >= MIN_PAGE else ("", "an archived file with no text layer")
     try:
         with get(url, timeout=40, stream=True) as r:
             if r.status_code != 200:

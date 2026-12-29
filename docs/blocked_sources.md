@@ -20,7 +20,7 @@ Price set the rule on December 28, 2026: where a site bars our reader, trace its
 
 The search runs each week in `.github/workflows/source-archive.yml`. Common Crawl refuses readers that ask too often, so the search pauses between requests, stops at the first refusal, and goes on the next week.
 
-`python scripts/open_copies.py worklist` lists the copies that no review row (an entry in the files under `data/review/`) cites yet. `python scripts/open_copies.py fetch <copy address> <file>` saves one. The archive keeps only the first 5 MB of a long file; for a PDF cut that way, `fetch` saves the pages that arrived whole and says how many there are.
+`python scripts/open_copies.py worklist` lists the copies that no review row (an entry in the files under `data/review/`) cites yet. `python scripts/open_copies.py fetch <copy address> <file>` saves one. Open a copy only that way: its address names one document inside a very large file, and a browser would download the whole file. The archive keeps only the first 5 MB of a long file; for a PDF cut that way, `fetch` saves the pages that arrived whole and says how many there are.
 
 ## From copy to record
 

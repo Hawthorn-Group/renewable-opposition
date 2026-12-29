@@ -123,8 +123,10 @@ that would settle it and a search query to start from. Record what you find in:
 `access` column:
 
 - `opened`: the page or document itself was read.
-- `archived`: an Internet Archive copy was read. Its URL goes in
-  `archived_url`.
+- `archived`: a public web archive's copy was read. Its URL goes in
+  `archived_url`. A URL at `data.commoncrawl.org` names one document inside a
+  very large file, so open it with `scripts/open_copies.py fetch`, not a
+  browser.
 - `snippet`: only search-index text was seen, for example because the
   session's network blocked the page.
 

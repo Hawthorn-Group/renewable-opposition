@@ -245,6 +245,15 @@ def search_crawl(name: str, todo: dict[str, dict], cfg: dict, get=http_get, paus
     return out
 
 
+def document(copy_url: str, get=http_get) -> tuple[str, bytes, int | None]:
+    """fetch(), with a PDF the archive cut short made readable. The last item is
+    the number of pages kept, or None for a document that arrived whole."""
+    source, body = fetch(copy_url, get)
+    if body.startswith(b"%PDF") and b"startxref" not in body[-2048:]:
+        return (source, *repair_pdf(body))
+    return source, body, None
+
+
 def merge(old: list[dict], new: list[dict], addresses: dict[str, set[str]], today: str) -> list[dict]:
     """One row per document: a whole copy before a cut one, then the newest.
     A lead that is also a cited address is kept as the address."""
@@ -348,6 +357,13 @@ def _state() -> tuple[dict, dict[str, set[str]]]:
     return cfg, cited(cfg, read_csv(RESTRICTIONS), read_csv(QUEUE))
 
 
+def _save(rows: list[dict], done: dict, today: str) -> None:
+    """After every crawl, so a run that is cut off keeps what it finished."""
+    _write(rows)
+    done["last_run"] = today
+    MANIFEST.write_text(json.dumps(done, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+
+
 def search(crawls: int, max_runtime: float) -> int:
     cfg, addresses = _state()
     every = targets(cfg, addresses)
@@ -378,10 +394,9 @@ def search(crawls: int, max_runtime: float) -> int:
             continue
         rows = merge(rows, got, addresses, today)
         done["searched"][name] = sorted(seen | set(todo))
+        _save(merge(rows, [], addresses, today), done, today)
         print(f"open_copies: {name}: {len(todo)} targets, {len(got)} copies", flush=True)
-    _write(merge(rows, [], addresses, today))
-    done["last_run"] = today
-    MANIFEST.write_text(json.dumps(done, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    _save(merge(rows, [], addresses, today), done, today)
     return code
 
 
@@ -420,10 +435,9 @@ def main(argv: list[str] | None = None) -> int:
     if a.cmd == "search":
         return search(a.crawls, a.max_runtime)
     if a.cmd == "fetch":
-        source, body = fetch(a.copy_url)
+        source, body, kept = document(a.copy_url)
         print(f"{source}\n{len(body)} bytes")
-        if body.startswith(b"%PDF") and b"startxref" not in body[-2048:]:
-            body, kept = repair_pdf(body)
+        if kept is not None:
             print(f"the archive cut this PDF short: {kept} pages could be saved, and the rest is missing")
         a.file.write_bytes(body)
         return 0

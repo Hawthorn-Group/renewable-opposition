@@ -137,3 +137,20 @@ def test_config_lists_each_host_once_with_a_rebuild_decision():
         assert rebuild["decision"] in ("built", "planned", "no") and rebuild["how"]
         assert (rebuild["decision"] == "built") == bool(rebuild.get("with"))
         assert all((oc.ROOT / f).exists() for f in rebuild.get("with", []))
+
+
+def test_a_copy_inside_a_very_large_file_is_never_published_as_a_link():
+    from resolutions import linkable
+    assert linkable(oc.BASE + "crawl-data/a.warc.gz#offset=1&length=2") == ""
+    assert linkable("https://web.archive.org/web/2024/https://a.gov/x") == "https://web.archive.org/web/2024/https://a.gov/x"
+
+
+def test_the_page_check_reads_one_document_not_the_whole_file(monkeypatch):
+    import cited_page_check as cpc
+    monkeypatch.setattr(oc, "document", lambda url: ("https://county.gov/a.pdf", b"%PDF", None))
+    monkeypatch.setattr(cpc, "pdf_text", lambda body: "Setback of 750 feet from any residence. " * 40)
+
+    def never(*a, **k):
+        raise AssertionError("the archive file was requested whole")
+    text, why = cpc.read_page(oc.BASE + "crawl-data/a.warc.gz#offset=1&length=2", get=never)
+    assert "750 feet" in text and why == ""
