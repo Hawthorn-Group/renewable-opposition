@@ -624,3 +624,13 @@ def test_a_judgment_on_a_field_the_conclusion_settles_is_never_a_dispute():
                "agrees": True}, ADOPTED]
     assert rp.reconcile(card(), reading(), reading("review", REVIEWER, fields=fields), [], TODAY)["result"] == \
         "disputed"
+
+
+def test_an_outcome_card_opens_on_the_published_id_when_the_source_gave_none():
+    rows = [{"id": "con_1", "source_record_id": "", "project_name": "A"},
+            {"id": "con_2", "source_record_id": "", "project_name": "B"},
+            {"id": "con_3", "source_record_id": "S26P-1", "project_name": "C"}]
+    got = rp.build_card("outcome", "con_2", rows, [], [], [])
+    assert got["record"]["project_name"] == "B" and got["rows"] == 1
+    with pytest.raises(ValueError):                       # a project that has a record id keeps that one key
+        rp.build_card("outcome", "con_3", rows, [], [], [])

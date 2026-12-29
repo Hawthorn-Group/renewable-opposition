@@ -45,6 +45,7 @@ from common import PROCESSED_DIR, ROOT, read_raw  # noqa: E402
 from extractors import gdelt_article_list as article_list  # noqa: E402
 from extractors import gdelt_renewable_news as news  # noqa: E402
 from news_place import named_states, norm  # noqa: E402
+from resolutions import record_key  # noqa: E402
 
 RAW = ROOT / "data" / "raw"
 RAW_FOLDERS = ("gdelt_article_list", "gdelt_renewable_news")
@@ -171,8 +172,8 @@ def matches_rule(row: dict, h: dict) -> str:
     return "names the place and a rule" + ("" if h["states"] else ", no state named")
 
 
-def _found(rows: list[dict], key: str, matcher, since, stored: list[dict]) -> dict[str, dict]:
-    """key -> {url, why, note}: the newest match, and a note of the last few."""
+def _found(rows: list[dict], key, matcher, since, stored: list[dict]) -> dict[str, dict]:
+    """key(row) -> {url, why, note}: the newest match, and a note of the last few."""
     out: dict[str, dict] = {}
     for row in rows:
         start, titles = since(row), {}
@@ -183,19 +184,19 @@ def _found(rows: list[dict], key: str, matcher, since, stored: list[dict]) -> di
                 titles[h["title"]] = (h, why)
         if titles:
             last = list(titles.values())[-SHOWN:][::-1]
-            out[_s(row.get(key))] = {"url": last[0][0]["url"], "why": last[0][1],
+            out[key(row)] = {"url": last[0][0]["url"], "why": last[0][1],
                                      "note": "; ".join(f"{h['date'].isoformat()} {h['title']}" for h, _ in last)}
     return out
 
 
 def later_news(projects: list[dict], restrictions: list[dict], stored: list[dict]
                ) -> tuple[dict[str, dict], dict[str, dict]]:
-    """(source_record_id -> newest later headline, instrument_id -> the same),
+    """(record_key -> newest later headline, instrument_id -> the same),
     for open records, and for rules in force that a headline says changed."""
     open_projects = [p for p in projects if _s(p.get("outcome")) in OPEN_OUTCOMES]
-    return (_found(open_projects, "source_record_id", matches_project,
+    return (_found(open_projects, record_key, matches_project,
                    lambda p: latest_date(_s(p.get("event_date_text"))), stored),
-            _found(restrictions, "instrument_id", matches_rule,
+            _found(restrictions, lambda r: _s(r.get("instrument_id")), matches_rule,
                    rule_known_to, stored))
 
 

@@ -76,6 +76,15 @@ def test_outcome_resolution_confirms_and_rescores(tmp_path):
     assert rows[0]["resolution_access"] == "opened"
 
 
+def test_a_project_with_no_source_record_id_is_resolved_by_its_published_id(tmp_path):
+    rows = [{"id": "con_a", "source_record_id": "", "outcome": "pending"},
+            {"id": "con_b", "source_record_id": "", "outcome": "pending"}]
+    f = _write(tmp_path / "r.csv", "source_record_id,outcome,evidence_url,evidence_date,access\n"
+               "con_a,blocked_confirmed,https://county.gov/denial.pdf,2024-05,opened\n")
+    assert resolutions.apply_outcomes(rows, {"blocked_confirmed", "pending"}, f) == []
+    assert [r["outcome"] for r in rows] == ["blocked_confirmed", "pending"]
+
+
 def test_an_archived_copy_confirms_an_outcome_and_needs_its_url(tmp_path):
     rows = [{"source_record_id": "REC-5", "outcome": "blocked_unverified", "has_litigation": "no"}]
     f = _write(tmp_path / "r.csv", "source_record_id,outcome,evidence_url,access,archived_url\n"

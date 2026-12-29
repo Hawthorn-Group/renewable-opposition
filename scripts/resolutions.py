@@ -18,6 +18,9 @@ its URL attached, but it never makes a restriction primary_source or an
 outcome *_confirmed.
 
 data/review/outcome_resolutions.csv      contested projects, keyed on source_record_id
+  source_record_id the source's record id; for a project whose source gave
+                   none (one that came through data/review/queue.csv), the
+                   published id, con_... (record_key)
   outcome          the outcome the evidence supports; any value in the
                    contested_projects vocabulary (qc_gate.VOCAB). A reviewer
                    may confirm (blocked_unverified -> blocked_confirmed) or
@@ -127,6 +130,12 @@ def _s(v) -> str:
     return "" if v is None else str(v).strip()
 
 
+def record_key(row: dict) -> str:
+    """The key a contested project is reviewed under: the source's record id,
+    or the published id where the source gave none."""
+    return _s(row.get("source_record_id")) or _s(row.get("id"))
+
+
 def _load(path: Path) -> list[tuple[int, dict]]:
     if not path.exists():
         return []
@@ -167,7 +176,7 @@ def apply_outcomes(rows: list[dict], allowed: set[str], path: Path | None = None
     errors: list[str] = []
     by_rid: dict[str, list[dict]] = {}
     for r in rows:
-        by_rid.setdefault(_s(r.get("source_record_id")), []).append(r)
+        by_rid.setdefault(record_key(r), []).append(r)
     seen: set[str] = set()
     for i, res in _load(path):
         where = f"{path.name}: row {i}"
@@ -178,7 +187,7 @@ def apply_outcomes(rows: list[dict], allowed: set[str], path: Path | None = None
             continue
         seen.add(rid)
         if rid not in by_rid or not rid:
-            errors.append(f"{where}: no contested project has source_record_id {rid!r}")
+            errors.append(f"{where}: no contested project has source_record_id or id {rid!r}")
             continue
         if outcome not in allowed:
             errors.append(f"{where}: outcome {outcome!r} is not in the vocabulary")
