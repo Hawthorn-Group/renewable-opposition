@@ -209,7 +209,7 @@
   "case_candidates_promoted": 46
  },
  "history": {
-  "snapshot_rows": 363,
+  "snapshot_rows": 364,
   "snapshot_files": 5,
   "headline_history_rows": 39,
   "headline_first_change": "2026-09-29",
@@ -258,9 +258,10 @@
     "contradicts": 175
    },
    "review queue": {
+    "access_archived": 2,
     "access_opened": 6,
-    "checked": 6,
-    "confirmed": 2,
+    "checked": 8,
+    "confirmed": 4,
     "contradicts": 4
    }
   },
