@@ -1835,7 +1835,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 36007,NY,Broome,yes,moratorium_in_force,8,3,2,2,0,5,0,solar;wind;battery_storage,2025,2,0,1,1,6,,6,6,hybrid,yes,197378,279.71
 36009,NY,Cattaraugus,yes,moratorium_in_force,14,3,3,2,0,11,0,solar;wind;battery_storage,2024,2,1,1,0,12,,6,4,hybrid,yes,76145,58.21
 36011,NY,Cayuga,yes,moratorium_in_force,14,1,1,1,0,13,0,solar,2026,1,0,0,1,13,,6,4,hybrid,yes,75102,108.59
-36013,NY,Chautauqua,yes,moratorium_in_force,37,15,14,13,0,22,0,solar;wind;battery_storage,2026,3,1,1,0,24,,4,2,hybrid,yes,125544,118.39
+36013,NY,Chautauqua,yes,moratorium_in_force,38,15,14,13,0,23,0,solar;wind;battery_storage,2026,3,1,1,0,24,,4,2,hybrid,yes,125544,118.39
 36015,NY,Chemung,yes,moratorium_in_force,9,5,5,1,0,4,0,solar;wind;battery_storage,2025,0,0,0,0,7,,6,5,hybrid,yes,82147,201.67
 36017,NY,Chenango,yes,severe_rules_in_force,6,1,1,0,0,5,0,battery_storage,2026,0,0,0,0,5,,5,5,hybrid,yes,46321,51.85
 36019,NY,Clinton,yes,restrictions_status_unknown,5,0,0,0,0,5,0,,,0,0,0,0,5,,4,3,hybrid,yes,78493,75.64
@@ -1850,10 +1850,10 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 36037,NY,Genesee,yes,moratorium_in_force,13,3,3,3,0,10,0,solar;wind;battery_storage,2026,0,0,0,0,10,,6,4,hybrid,yes,57787,117.22
 36039,NY,Greene,yes,moratorium_in_force,6,2,2,1,0,4,0,solar;battery_storage,2026,2,0,0,2,4,,5,5,hybrid,yes,47409,73.26
 36041,NY,Hamilton,yes,moratorium_in_force,3,3,2,2,0,0,0,wind;battery_storage,2026,1,1,0,0,1,,7,7,hybrid,yes,5089,2.96
-36043,NY,Herkimer,yes,moratorium_in_force,9,3,2,1,1,5,0,solar;battery_storage,2026,3,1,1,1,4,,7,7,hybrid,yes,59757,42.36
+36043,NY,Herkimer,yes,moratorium_in_force,10,3,2,1,1,6,0,solar;battery_storage,2026,3,1,1,1,4,,7,7,hybrid,yes,59757,42.36
 36045,NY,Jefferson,yes,restrictions_status_unknown,12,0,0,0,0,12,0,,,6,3,1,2,13,,3,3,hybrid,yes,115040,90.73
 36047,NY,Kings,yes,rules_in_force,1,1,0,0,0,0,0,solar;wind;battery_storage,,1,0,0,1,0,,2,2,hybrid,yes,2631580,37931.59
-36049,NY,Lewis,yes,moratorium_in_force,17,10,3,3,0,7,0,solar;wind;battery_storage,2026,0,0,0,0,13,,5,4,hybrid,yes,26607,20.85
+36049,NY,Lewis,yes,moratorium_in_force,18,10,3,3,0,8,0,solar;wind;battery_storage,2026,0,0,0,0,13,,5,4,hybrid,yes,26607,20.85
 36051,NY,Livingston,yes,restrictions_status_unknown,11,0,0,0,0,11,0,,,0,0,0,0,11,,6,5,hybrid,yes,61498,97.36
 36053,NY,Madison,yes,moratorium_in_force,9,2,2,2,0,7,0,solar;battery_storage,2026,1,0,1,0,7,,6,6,hybrid,yes,67328,102.81
 36055,NY,Monroe,yes,restrictions_status_unknown,10,0,0,0,0,10,0,,,0,0,0,0,10,,5,3,hybrid,yes,753753,1147.36
@@ -2047,7 +2047,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 39001,OH,Adams,yes,severe_rules_in_force,1,1,1,0,0,0,0,solar,,0,0,0,0,0,,6,2,solar:hybrid;wind:hybrid,solar:yes;wind:yes;battery_storage:unknown,27540,47.17
 39003,OH,Allen,yes,severe_rules_in_force,1,1,1,0,0,0,0,solar;wind,2022,1,1,0,0,0,,5,3,solar:hybrid;wind:hybrid,solar:yes;wind:yes;battery_storage:unknown,101348,251.77
 39005,OH,Ashland,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,7,4,solar:hybrid;wind:hybrid,solar:yes;wind:yes;battery_storage:unknown,52256,123.54
-39007,OH,Ashtabula,yes,severe_rules_in_force,2,2,2,0,0,0,0,solar;wind,2010,0,0,0,0,0,,5,1,solar:hybrid;wind:hybrid,solar:yes;wind:yes;battery_storage:unknown,97167,138.33
+39007,OH,Ashtabula,yes,severe_rules_in_force,2,2,1,0,0,0,0,solar;wind,2010,0,0,0,0,0,,5,1,solar:hybrid;wind:hybrid,solar:yes;wind:yes;battery_storage:unknown,97167,138.33
 39009,OH,Athens,yes,severe_rules_in_force,1,1,1,0,0,0,0,solar,2024,0,0,0,0,0,,7,1,solar:hybrid;wind:hybrid,solar:yes;wind:yes;battery_storage:unknown,61737,122.58
 39011,OH,Auglaize,yes,severe_rules_in_force,1,1,1,0,0,0,0,solar;wind,2022,1,1,0,0,0,,6,2,solar:hybrid;wind:hybrid,solar:yes;wind:yes;battery_storage:unknown,46125,114.91
 39013,OH,Belmont,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,7,0,solar:hybrid;wind:hybrid,solar:yes;wind:yes;battery_storage:unknown,65473,123.04
@@ -2067,7 +2067,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 39041,OH,Delaware,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,0,0,0,0,1,,6,3,solar:hybrid;wind:hybrid,solar:yes;wind:yes;battery_storage:unknown,226834,511.87
 39043,OH,Erie,yes,contested_projects_only,0,0,0,0,0,0,0,,,1,0,1,0,0,,4,2,solar:hybrid;wind:hybrid,solar:yes;wind:yes;battery_storage:unknown,74581,296.79
 39045,OH,Fairfield,yes,severe_rules_in_force,1,1,1,0,0,0,0,solar,,2,0,0,2,0,,5,1,solar:hybrid;wind:hybrid,solar:yes;wind:yes;battery_storage:unknown,163453,324.08
-39047,OH,Fayette,yes,severe_rules_in_force,1,1,1,0,0,0,0,solar;wind,,0,0,0,0,1,,6,3,solar:hybrid;wind:hybrid,solar:yes;wind:yes;battery_storage:unknown,28876,71.06
+39047,OH,Fayette,yes,severe_rules_in_force,1,1,1,0,0,0,0,solar;wind,2023,0,0,0,0,1,,6,3,solar:hybrid;wind:hybrid,solar:yes;wind:yes;battery_storage:unknown,28876,71.06
 39049,OH,Franklin,yes,siting_standards_only,0,0,0,0,0,0,0,,,0,0,0,0,1,,6,3,solar:hybrid;wind:hybrid,solar:yes;wind:yes;battery_storage:unknown,1333048,2503.76
 39051,OH,Fulton,yes,contested_projects_only,0,0,0,0,0,0,0,,,1,0,1,0,0,,5,3,solar:hybrid;wind:hybrid,solar:yes;wind:yes;battery_storage:unknown,42240,104.18
 39053,OH,Gallia,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,0,solar:hybrid;wind:hybrid,solar:yes;wind:yes;battery_storage:unknown,29068,62.31

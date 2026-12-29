@@ -1,40 +1,40 @@
 {
   "restrictions": {
-    "rows": 3421,
-    "instruments": 3232,
+    "rows": 3424,
+    "instruments": 3235,
     "by_scope": {
       "renewables_only": {
-        "instruments": 3154,
-        "severe_instruments": 1130,
+        "instruments": 3157,
+        "severe_instruments": 1129,
         "states": 51,
         "by_status": {
           "active": 956,
           "extended": 64,
           "pending": 7,
-          "unknown": 2127
+          "unknown": 2130
         },
         "by_technology": {
           "battery_storage": 146,
-          "solar": 1602,
-          "wind": 1555
+          "solar": 1604,
+          "wind": 1556
         },
         "by_evidence_level": {
           "compiled_flagged": 1948,
           "compiled_record": 20,
-          "primary_source": 604,
+          "primary_source": 607,
           "report_citation": 582
         },
         "by_verification": {
           "unverified": 2550,
-          "verified": 604
+          "verified": 607
         },
         "by_currency": {
           "in_force": 979,
           "lapsed_unconfirmed": 41,
           "pending": 7,
-          "unknown": 2127
+          "unknown": 2130
         },
-        "severe_where_state_limits_local": 785
+        "severe_where_state_limits_local": 784
       },
       "multi_sector_data_centers": {
         "instruments": 78,
@@ -85,11 +85,11 @@
         }
       },
       "NREL": {
-        "instruments": 2172,
+        "instruments": 2175,
         "severe_instruments": 538,
         "by_verification": {
           "unverified": 1944,
-          "verified": 228
+          "verified": 231
         }
       },
       "Moratorium Nation": {
@@ -102,7 +102,7 @@
       },
       "review queue": {
         "instruments": 277,
-        "severe_instruments": 123,
+        "severe_instruments": 122,
         "by_verification": {
           "unverified": 4,
           "verified": 273
@@ -111,7 +111,7 @@
     },
     "by_verification": {
       "unverified": 2610,
-      "verified": 622
+      "verified": 625
     }
   },
   "contested_projects": {

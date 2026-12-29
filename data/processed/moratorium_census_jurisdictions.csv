@@ -471,7 +471,7 @@ all,OH,Madison County,39097,39097,adopted,0,0,res_35502e0602;res_639e509077
 all,OH,Marion County,39101,39101,adopted,0,0,res_1c9ae8c5e6;res_286b388378
 all,OH,Medina County,39103,39103,adopted,0,0,res_1dcac400fc;res_ad709b3fd6
 all,OH,Ottawa County,39123,39123,adopted,0,0,res_48d88f0d2b;res_50ccb5f9d1
-all,OH,Plymouth Township,3900763772,39007,adopted,0,0,res_e50a890c75
+all,OH,Plymouth Township,3900763772,39007,expired,0,0,res_e50a890c75
 all,OH,Putnam County,39137,39137,adopted,0,0,res_6f2d115a4b;res_def00ab242
 all,OH,Richland County,39139,39139,adopted,0,0,res_a26caa37c0;res_d348ad349e
 all,OH,"Shalersville, Nelson, Rootstown Townships",,39133,expired,0,0,res_d7438ad6f0;res_fd696f96b7
@@ -1071,7 +1071,7 @@ solar,OH,Madison County,39097,39097,adopted,0,0,res_35502e0602
 solar,OH,Marion County,39101,39101,adopted,0,0,res_1c9ae8c5e6
 solar,OH,Medina County,39103,39103,adopted,0,0,res_ad709b3fd6
 solar,OH,Ottawa County,39123,39123,adopted,0,0,res_50ccb5f9d1
-solar,OH,Plymouth Township,3900763772,39007,adopted,0,0,res_e50a890c75
+solar,OH,Plymouth Township,3900763772,39007,expired,0,0,res_e50a890c75
 solar,OH,Putnam County,39137,39137,adopted,0,0,res_6f2d115a4b
 solar,OH,Richland County,39139,39139,adopted,0,0,res_d348ad349e
 solar,OH,"Shalersville, Nelson, Rootstown Townships",,39133,expired,0,0,res_d7438ad6f0
