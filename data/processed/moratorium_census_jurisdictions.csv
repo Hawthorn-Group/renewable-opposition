@@ -45,6 +45,7 @@ all,GA,Jeff Davis County,13161,13161,adopted,0,0,res_7709004e33
 all,GA,Lanier County,13173,13173,unknown,0,0,res_045fe02a27
 all,GA,Lee County,13177,13177,expired,0,0,res_f68e78ace1
 all,GA,Oglethorpe County,13221,13221,adopted,1,0,res_f58ec65c21
+all,GA,Putnam County,13237,13237,adopted,0,1,res_32eba0de5a;res_7cf72a85ef
 all,GA,Rabun County,13241,13241,adopted,0,0,res_d9cd2c1f25
 all,GA,Rockdale County,13247,13247,adopted,1,1,res_04ff62e88b
 all,IA,Adair County,19001,19001,adopted,0,1,res_5ed8f61ebb
@@ -74,7 +75,7 @@ all,IA,Scott County,19163,19163,adopted,0,0,res_7897aef78b
 all,IA,Shelby County,19165,19165,adopted,0,0,res_2ba4ec788f;res_2e86541afe;res_652e45dcbf
 all,IA,Sioux County,19167,19167,adopted,0,1,res_8b95e71a93;res_a75c15c7aa;res_d81d000eb7
 all,IA,Story County,19169,19169,adopted,0,1,res_527a1dc866
-all,IA,Tama County,19171,19171,adopted,1,0,res_a3d035aa67
+all,IA,Tama County,19171,19171,adopted,0,0,res_9e08d3f016;res_a3d035aa67;res_d056b0e4e0;res_fe3ab93cdf
 all,IA,Taylor County,19173,19173,adopted,0,1,res_ab4f6055cb;res_da8d7392d2
 all,ID,Bannock County,16005,16005,adopted,0,0,res_724b4611bd
 all,ID,Bonneville County,16019,16019,expired,0,0,res_535e702462
@@ -350,6 +351,7 @@ all,NY,LaGrange,3602740299,36027,adopted,0,0,res_0e12ebf68b
 all,NY,Le Ray,3604542015,36045,expired,0,0,res_e890fc3a03
 all,NY,Lenox,3605341905,36053,adopted,0,0,res_834862d4de
 all,NY,Leyden (Lewis County),3604942213,36049,expired,0,0,res_8a3db9e130;res_f0c9f39b12
+all,NY,Little Falls,3604342752,36043,adopted,0,0,res_297c7fe766
 all,NY,Livingston (Columbia County),3602142917,36021,adopted,0,0,res_aef734abb5
 all,NY,Long Lake,3604143412,36041,expired,0,0,res_43c7b8a692
 all,NY,Lysander (Onondaga County),3606744039,36067,adopted,1,0,res_d70061dcc7
@@ -437,6 +439,7 @@ all,NY,Yorktown,3611984077,36119,expired,0,0,res_1cacb34b15
 all,OH,Adams County,39001,39001,adopted,0,0,res_093e887131
 all,OH,Albany,3901042,39009,adopted,0,0,res_4d8bde38b4
 all,OH,Allen County,39003,39003,adopted,0,0,res_70a9395801;res_71a0eb71ef
+all,OH,Ashtabula Township,3900702652,39007,adopted,0,0,res_8eeb3467df
 all,OH,Auglaize County,39011,39011,adopted,0,0,res_31b2a2e1c4;res_46a2e0ecd6
 all,OH,Brown County,39015,39015,adopted,0,0,res_478c794426;res_fde1d506e4
 all,OH,Butler County,39017,39017,adopted,0,0,res_605dc5b9a4;res_9464dbb7e3
@@ -456,6 +459,7 @@ all,OH,Madison County,39097,39097,adopted,0,0,res_35502e0602;res_639e509077
 all,OH,Marion County,39101,39101,adopted,0,0,res_1c9ae8c5e6;res_286b388378
 all,OH,Medina County,39103,39103,adopted,0,0,res_1dcac400fc;res_ad709b3fd6
 all,OH,Ottawa County,39123,39123,adopted,0,0,res_48d88f0d2b;res_50ccb5f9d1
+all,OH,Plymouth Township,3900763772,39007,adopted,0,0,res_e50a890c75
 all,OH,Putnam County,39137,39137,adopted,0,0,res_6f2d115a4b;res_def00ab242
 all,OH,Richland County,39139,39139,adopted,0,0,res_a26caa37c0;res_d348ad349e
 all,OH,"Shalersville, Nelson, Rootstown Townships",,39133,expired,0,0,res_d7438ad6f0;res_fd696f96b7
@@ -493,6 +497,7 @@ all,SC,Calhoun County,45017,45017,adopted,1,0,res_52055abc58
 all,SC,Clarendon County,45027,45027,adopted,0,1,res_5e4ee7185f
 all,SC,Sumter County,45085,45085,adopted,0,1,res_a433db3007;res_efd77e0084
 all,SD,Turner County,46125,46125,adopted,0,0,res_c54aa497ff;res_feb8d9a2ca
+all,SD,Union County,46127,46127,adopted,0,0,res_aef4507ec6
 all,TN,Anderson County,47001,47001,adopted,0,1,res_ffe719f142
 all,TN,Cocke County,47029,47029,adopted,0,1,res_fbd8b99662
 all,TN,Franklin County,47051,47051,adopted,0,0,res_0cd7711053;res_c36f88d718
@@ -577,6 +582,7 @@ battery_storage,CO,Grand County,08049,08049,adopted,0,0,res_e9f1af5f5d
 battery_storage,CO,La Plata County,08067,08067,expired,0,0,res_35b574f2da
 battery_storage,CO,Logan County,08075,08075,expired,0,1,res_66267edff5
 battery_storage,CT,Morris,0916049460,09160,adopted,0,1,res_695eb1b7c2
+battery_storage,GA,Putnam County,13237,13237,adopted,0,1,res_32eba0de5a
 battery_storage,GA,Rockdale County,13247,13247,adopted,1,1,res_04ff62e88b
 battery_storage,IA,Adair County,19001,19001,adopted,0,1,res_5ed8f61ebb
 battery_storage,IA,Audubon County,19009,19009,adopted,0,0,res_eb3be1294e
@@ -710,6 +716,7 @@ battery_storage,NY,Johnstown,3603538792,36035,adopted,0,0,res_61b7102c60;res_621
 battery_storage,NY,LaGrange,3602740299,36027,adopted,0,0,res_0e12ebf68b
 battery_storage,NY,Le Ray,3604542015,36045,expired,0,0,res_e890fc3a03
 battery_storage,NY,Leyden (Lewis County),3604942213,36049,expired,0,0,res_f0c9f39b12
+battery_storage,NY,Little Falls,3604342752,36043,adopted,0,0,res_297c7fe766
 battery_storage,NY,Livingston (Columbia County),3602142917,36021,adopted,0,0,res_aef734abb5
 battery_storage,NY,Long Lake,3604143412,36041,expired,0,0,res_43c7b8a692
 battery_storage,NY,Lysander (Onondaga County),3606744039,36067,adopted,1,0,res_d70061dcc7
@@ -823,6 +830,7 @@ solar,GA,Grady County,13131,13131,expired,0,0,res_112da066a2
 solar,GA,Jeff Davis County,13161,13161,adopted,0,0,res_7709004e33
 solar,GA,Lee County,13177,13177,expired,0,0,res_f68e78ace1
 solar,GA,Oglethorpe County,13221,13221,adopted,1,0,res_f58ec65c21
+solar,GA,Putnam County,13237,13237,adopted,0,1,res_7cf72a85ef
 solar,GA,Rabun County,13241,13241,adopted,0,0,res_d9cd2c1f25
 solar,IA,Clarke County,19039,19039,adopted,0,0,res_06983fc527
 solar,IA,Emmet County,19063,19063,adopted,0,0,res_dbb0169a99
@@ -837,6 +845,7 @@ solar,IA,Sac County,19161,19161,expired,0,0,res_11f28ec65d
 solar,IA,Scott County,19163,19163,adopted,0,0,res_7897aef78b
 solar,IA,Shelby County,19165,19165,adopted,0,0,res_2e86541afe
 solar,IA,Sioux County,19167,19167,expired,0,1,res_8b95e71a93
+solar,IA,Tama County,19171,19171,adopted,0,0,res_9e08d3f016;res_fe3ab93cdf
 solar,IA,Taylor County,19173,19173,adopted,0,1,res_ab4f6055cb
 solar,ID,Cassia County,16031,16031,adopted,0,0,res_9949166272
 solar,ID,Gooding County,16047,16047,adopted,0,0,res_a4f2eb7ffa
@@ -1022,6 +1031,7 @@ solar,NY,Walworth,3611778102,36117,expired,0,0,res_2edd5b87b6
 solar,OH,Adams County,39001,39001,adopted,0,0,res_093e887131
 solar,OH,Albany,3901042,39009,adopted,0,0,res_4d8bde38b4
 solar,OH,Allen County,39003,39003,adopted,0,0,res_71a0eb71ef
+solar,OH,Ashtabula Township,3900702652,39007,adopted,0,0,res_8eeb3467df
 solar,OH,Auglaize County,39011,39011,adopted,0,0,res_46a2e0ecd6
 solar,OH,Brown County,39015,39015,adopted,0,0,res_fde1d506e4
 solar,OH,Butler County,39017,39017,adopted,0,0,res_605dc5b9a4
@@ -1040,6 +1050,7 @@ solar,OH,Madison County,39097,39097,adopted,0,0,res_35502e0602
 solar,OH,Marion County,39101,39101,adopted,0,0,res_1c9ae8c5e6
 solar,OH,Medina County,39103,39103,adopted,0,0,res_ad709b3fd6
 solar,OH,Ottawa County,39123,39123,adopted,0,0,res_50ccb5f9d1
+solar,OH,Plymouth Township,3900763772,39007,adopted,0,0,res_e50a890c75
 solar,OH,Putnam County,39137,39137,adopted,0,0,res_6f2d115a4b
 solar,OH,Richland County,39139,39139,adopted,0,0,res_d348ad349e
 solar,OH,"Shalersville, Nelson, Rootstown Townships",,39133,expired,0,0,res_d7438ad6f0
@@ -1115,6 +1126,7 @@ wind,IA,Montgomery County,19137,19137,adopted,0,0,res_9eebe7e720
 wind,IA,Muscatine County,19139,19139,expired,0,0,res_e95a9877c3
 wind,IA,Shelby County,19165,19165,adopted,0,0,res_2ba4ec788f
 wind,IA,Sioux County,19167,19167,expired,0,1,res_a75c15c7aa
+wind,IA,Tama County,19171,19171,adopted,0,0,res_d056b0e4e0
 wind,ID,Bannock County,16005,16005,adopted,0,0,res_724b4611bd
 wind,ID,Bonneville County,16019,16019,expired,0,0,res_535e702462
 wind,ID,Gooding County,16047,16047,adopted,0,0,res_9bf35c3ae7
@@ -1305,6 +1317,7 @@ wind,RI,Charlestown Town,4400914500,44009,unknown,0,0,res_15cfa53d80
 wind,RI,Foster,4400727460,44007,proposed,0,0,res_97a3ac0647
 wind,RI,Town of North Kingstown,4400951580,44009,adopted,0,0,res_77a29c706c
 wind,SD,Turner County,46125,46125,adopted,0,0,res_c54aa497ff
+wind,SD,Union County,46127,46127,adopted,0,0,res_aef4507ec6
 wind,TN,Franklin County,47051,47051,adopted,0,0,res_0cd7711053
 wind,TX,Balch Springs,4805372,48113,adopted,0,0,res_1493499e61
 wind,TX,CIty of Bridgeport,4810264,48497,adopted,0,0,res_5b70952692

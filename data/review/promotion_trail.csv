@@ -361,3 +361,55 @@ decided_on,file,key,entity_type,state,place,action,reason
 2026-12-28,queue.csv,q_eccc825aca,restriction,NY,Busti,promoted,
 2026-12-28,queue.csv,q_59da100098,restriction,NY,Busti,promoted,
 2026-12-28,queue.csv,q_98d58ad1af,restriction,NY,Harpersfield,promoted,
+2026-12-29,queue.csv,q_f258c6b0cd,restriction,NY,Little Falls,held,"status expired: the instrument is no longer in force, so it is not published"
+2026-12-29,queue.csv,q_f258c6b0cd-2,restriction,NY,Little Falls,held,"status expired: the instrument is no longer in force, so it is not published"
+2026-12-29,queue.csv,q_f258c6b0cd-3,restriction,NY,Little Falls,held,"status expired: the instrument is no longer in force, so it is not published"
+2026-12-29,queue.csv,q_9470148591,restriction,NY,Little Falls,held,"status expired: the instrument is no longer in force, so it is not published"
+2026-12-29,queue.csv,q_f258c6b0cd-4,restriction,NY,Little Falls,awaiting_review,awaiting review by someone other than its drafter
+2026-12-29,queue.csv,q_396b983e63,restriction,NY,Little Falls,awaiting_review,awaiting review by someone other than its drafter
+2026-12-29,queue.csv,q_9470148591-2,restriction,NY,Little Falls,promoted,
+2026-12-29,queue.csv,q_c553f4a080,restriction,NY,German Flatts,held,"status expired: the instrument is no longer in force, so it is not published"
+2026-12-29,queue.csv,q_c553f4a080-2,restriction,NY,German Flatts,held,"status expired: the instrument is no longer in force, so it is not published"
+2026-12-29,queue.csv,q_c553f4a080-3,restriction,NY,German Flatts,held,"status expired: the instrument is no longer in force, so it is not published"
+2026-12-29,queue.csv,q_3d9c06bd44,restriction,NY,German Flatts,held,"status expired: the instrument is no longer in force, so it is not published"
+2026-12-29,queue.csv,q_3d9c06bd44-2,restriction,NY,German Flatts,held,"status expired: the instrument is no longer in force, so it is not published"
+2026-12-29,queue.csv,q_e99df5d9f8,restriction,NY,Winfield,promoted,
+2026-12-29,queue.csv,q_91a45c9b10,restriction,NY,Winfield,promoted,
+2026-12-29,queue.csv,q_e99df5d9f8-2,restriction,NY,Winfield,awaiting_review,awaiting review by someone other than its drafter
+2026-12-29,queue.csv,q_6c639e72ce,restriction,IA,Tama County,promoted,
+2026-12-29,queue.csv,q_c6b51ad51a,restriction,IA,Tama County,promoted,
+2026-12-29,queue.csv,q_c6b51ad51a-2,restriction,IA,Tama County,promoted,
+2026-12-29,queue.csv,q_bc06214a3c,restriction,NC,Scotland County,held,"status expired: the instrument is no longer in force, so it is not published"
+2026-12-29,queue.csv,q_bc06214a3c-2,restriction,NC,Scotland County,promoted,
+2026-12-29,queue.csv,q_5f436f4036,restriction,NC,Laurinburg,promoted,
+2026-12-29,queue.csv,q_920512dfe5,restriction,IA,Lamoni,promoted,
+2026-12-29,queue.csv,q_10c48b1181,restriction,IA,O'Brien County,promoted,
+2026-12-29,queue.csv,q_d7c3909d2e,restriction,IA,O'Brien County,promoted,
+2026-12-29,queue.csv,q_cfba29a272,restriction,IA,Paullina,promoted,
+2026-12-29,queue.csv,q_93763c5817,restriction,TN,Maury County,promoted,
+2026-12-29,queue.csv,q_75924e0fd6,restriction,TN,Spring Hill,promoted,
+2026-12-29,queue.csv,q_a7084fd4a9,restriction,OH,Plymouth Township,promoted,
+2026-12-29,queue.csv,q_fbb3809dc5,restriction,OH,Ashtabula Township,promoted,
+2026-12-29,queue.csv,q_44c7efcf43,restriction,NE,Franklin,promoted,
+2026-12-29,queue.csv,q_0d0dc89360,restriction,PA,Delaware Township,promoted,
+2026-12-29,queue.csv,q_c8691332fd,restriction,PA,Paupack Township,promoted,
+2026-12-29,queue.csv,q_6ed40a33e6,restriction,IL,Peoria County,promoted,
+2026-12-29,queue.csv,q_847d1734f3,restriction,IL,Peoria County,held,"status lifted: the instrument is no longer in force, so it is not published"
+2026-12-29,queue.csv,q_4c96cf2eb5,restriction,PA,Monroe Township,promoted,
+2026-12-29,queue.csv,q_ab9de399b5,restriction,VA,Surry County,promoted,
+2026-12-29,queue.csv,q_462315e812,restriction,SD,Union County,promoted,
+2026-12-29,queue.csv,q_c1b7c61ecf,restriction,WI,Yorkville,held,"status lifted: the instrument is no longer in force, so it is not published"
+2026-12-29,queue.csv,q_59d7b11692,restriction,IN,Portland,held,"status lifted: the instrument is no longer in force, so it is not published"
+2026-12-29,queue.csv,q_a4fff98ca0,restriction,GA,Chattahoochee Hills,promoted,
+2026-12-29,queue.csv,q_c2af966d2a,restriction,ID,Jefferson County,promoted,
+2026-12-29,queue.csv,q_421e1818f1,restriction,ID,Custer County,held,"status expired: the instrument is no longer in force, so it is not published"
+2026-12-29,queue.csv,q_d9c8b4f8c3,restriction,GA,Commerce,promoted,
+2026-12-29,queue.csv,q_809573f8e8,restriction,CA,Mono County,promoted,
+2026-12-29,queue.csv,q_83dcffa12f,restriction,CO,Fremont County,promoted,
+2026-12-29,queue.csv,q_9e1693b8ae,restriction,IL,Warren County,promoted,
+2026-12-29,queue.csv,q_93ce5b9f86,restriction,NE,Red Willow County,held,"status expired: the instrument is no longer in force, so it is not published"
+2026-12-29,queue.csv,q_93ce5b9f86-2,restriction,NE,Red Willow County,held,"status expired: the instrument is no longer in force, so it is not published"
+2026-12-29,queue.csv,q_57f8354d6a,restriction,AZ,Maricopa County,promoted,
+2026-12-29,queue.csv,q_1798246536,restriction,GA,Putnam County,promoted,
+2026-12-29,queue.csv,q_690119f056,restriction,GA,Putnam County,promoted,
+2026-12-29,queue.csv,q_05e7892c13,restriction,AL,Mobile,promoted,

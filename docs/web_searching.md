@@ -104,6 +104,10 @@ use the obvious query as a check on what you have.
   low one, an odd one, a plain old page. A dull index page or library site
   sometimes holds the only copy, and an odd result may match deep inside a
   long packet.
+- **Ask a second index.** Mwmbl is a small independent search engine that needs
+  no key: `curl -sS "https://api.mwmbl.org/api/v1/search/?s=citizens+against+solar+farm"`.
+  Join the words with `+`. Use it after the main search, above all for local
+  groups and small sites. Its index is small, so an empty answer means nothing.
 - **Search in several voices.** The clerk, the engineer, the opponent, the
   seller and the reporter each name the same event differently. Use at least
   two of them.
@@ -218,14 +222,14 @@ What we leave out of the two guides:
   posted, or list the page for a person to open by hand.
 - Agents do not use Google Scholar or PACER, the federal courts' paid document
   system.
-- "A Secret Web" lists small independent search engines. No agent queries them,
-  because none of the six checked on 2026-12-28 worked for us. Marginalia and
+- "A Secret Web" lists small independent search engines. Agents query only
+  Mwmbl (section 3). On 2026-12-28 it returned results for 6 of 8 test searches
+  on our subjects, among them a county group opposed to solar. The other six
+  checked that day did not work for us. Marginalia and
   Clew bar automated readers from their search pages in `robots.txt`. Stract
   and Search My Site bar them from their search interfaces for programs. Mojeek
   refused the connection. Wiby allows it, but its results for "data center
-  moratorium" were off topic. A person can use any of them in a browser. With
-  one engine to work from, blocking the top sites and following links do the
-  job a second index would do.
+  moratorium" were off topic. A person can use any of them in a browser.
 
 ## 9. For the session that sends out several agents
 

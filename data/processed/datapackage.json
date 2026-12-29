@@ -48,7 +48,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Local and state laws that constrain renewable deployment, one row per technology of one instrument.",
-      "rows": 3294,
+      "rows": 3340,
       "schema": {
         "fields": [
           {
@@ -429,7 +429,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Local restrictions that were enacted and no longer apply (lifted, expired, replaced or rescinded), one row per technology of one instrument, scored as they stood while in force. Not counted as in force anywhere; the Renewable Headwind Model's labels read them to date a county's first severe rule.",
-      "rows": 209,
+      "rows": 210,
       "schema": {
         "fields": [
           {
@@ -2072,7 +2072,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "One row per cited source document, with its Internet Archive snapshot.",
-      "rows": 213,
+      "rows": 244,
       "schema": {
         "fields": [
           {

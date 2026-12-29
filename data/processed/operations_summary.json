@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "note": "Every number counts rows another module wrote; check it against the file named in the key.",
  "headline": {
-  "restriction_instruments": 3071,
-  "severe": 1105,
-  "verified": 482,
+  "restriction_instruments": 3101,
+  "severe": 1116,
+  "verified": 514,
   "lapsed_unconfirmed": 38,
-  "severe_where_state_limits_local": 759,
+  "severe_where_state_limits_local": 769,
   "projects": 599,
   "projects_confirmed": 258,
   "decided": {
@@ -48,22 +48,22 @@
   "cases": 39,
   "county_coverage": {
    "counties": 3144,
-   "with_any_record": 1417,
-   "with_restriction": 1172,
+   "with_any_record": 1425,
+   "with_restriction": 1185,
    "with_contested_project": 464,
    "with_siting_standard": 1158,
    "with_negative_check": 1,
    "with_negative_check_and_no_record": 1,
-   "with_neither": 1726
+   "with_neither": 1718
   }
  },
  "quarantine": {
-  "rows": 481,
+  "rows": 482,
   "by_entity": {
-   "restrictions": 481
+   "restrictions": 482
   },
   "by_blocking_code": {
-   "PRIMARY_SOURCE_CONTRADICTS": 473,
+   "PRIMARY_SOURCE_CONTRADICTS": 474,
    "SCOPE_DATA_CENTER_ONLY": 8
   }
  },
@@ -82,30 +82,30 @@
    "with_located_url": 2
   },
   "restrictions": {
-   "rows": 2670,
+   "rows": 2668,
    "by_tier": {
-    "compiled_flagged": 1993,
+    "compiled_flagged": 1992,
     "compiled_record": 72,
-    "report_citation": 584,
+    "report_citation": 583,
     "primary_source": 21
    },
    "lapsed": 45,
    "by_county_impact": {
-    "none": 2209,
+    "none": 2208,
     "sole_severe": 194,
-    "sole_record": 267
+    "sole_record": 266
    },
-   "with_located_url": 50,
-   "flagged": 417
+   "with_located_url": 55,
+   "flagged": 422
   },
   "negative_checks": {
-   "rows": 38,
+   "rows": 39,
    "by_reason": {
-    "no check on record": 38
+    "no check on record": 39
    }
   },
   "adjacency": {
-   "rows": 264
+   "rows": 276
   },
   "fips_misses": {
    "rows": 61,
@@ -117,90 +117,90 @@
   }
  },
  "promotion_trail": {
-  "decisions": 362,
+  "decisions": 414,
   "by_action": {
-   "promoted": 233,
+   "promoted": 266,
    "rejected": 62,
-   "held": 45,
-   "awaiting_review": 21,
+   "held": 61,
+   "awaiting_review": 24,
    "unpublished": 1
   },
   "by_file": {
-   "queue.csv": 314,
+   "queue.csv": 366,
    "cases_candidates.csv": 48
   },
   "first": "2026-10-13",
-  "last": "2026-12-28",
+  "last": "2026-12-29",
   "recent": [
    {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NY Harpersfield",
+    "what": "AL Mobile",
     "reason": ""
    },
    {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NY Busti",
+    "what": "GA Putnam County",
     "reason": ""
    },
    {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NY Busti",
+    "what": "GA Putnam County",
     "reason": ""
    },
    {
-    "date": "2026-12-28",
-    "file": "queue.csv",
-    "action": "rejected",
-    "what": "NY Town of Busti",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NY Clifton Park",
+    "what": "AZ Maricopa County",
     "reason": ""
    },
    {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
+    "file": "queue.csv",
+    "action": "held",
+    "what": "NE Red Willow County",
+    "reason": "status expired: the instrument is no longer in force, so it is not published"
+   },
+   {
+    "date": "2026-12-29",
+    "file": "queue.csv",
+    "action": "held",
+    "what": "NE Red Willow County",
+    "reason": "status expired: the instrument is no longer in force, so it is not published"
+   },
+   {
+    "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NY Town of Binghamton",
+    "what": "IL Warren County",
     "reason": ""
    },
    {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "file": "queue.csv",
-    "action": "rejected",
-    "what": "NY Town of Marcellus",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-28",
-    "file": "queue.csv",
-    "action": "rejected",
-    "what": "NY Town of Halfmoon",
+    "action": "promoted",
+    "what": "CO Fremont County",
     "reason": ""
    }
   ]
  },
  "review": {
   "queue_by_status": {
-   "promoted": 192,
+   "promoted": 225,
    "rejected": 62,
-   "confirmed": 32,
+   "confirmed": 48,
    "pending": 5,
-   "awaiting_review": 16,
+   "awaiting_review": 19,
    "lead": 119
   },
   "queue_by_entity": {
-   "restriction": 347,
+   "restriction": 399,
    "contested_project": 65,
    "case": 14
   },
@@ -209,30 +209,30 @@
   "case_candidates_promoted": 40
  },
  "history": {
-  "snapshot_rows": 326,
+  "snapshot_rows": 331,
   "snapshot_files": 5,
-  "headline_history_rows": 38,
+  "headline_history_rows": 39,
   "headline_first_change": "2026-09-29",
-  "headline_last_change": "2026-12-28",
+  "headline_last_change": "2026-12-29",
   "latest": {
-   "restrictions": "3071",
-   "severe_restrictions": "1105",
-   "verified_restrictions": "482",
-   "multi_sector_restrictions": "74",
+   "restrictions": "3101",
+   "severe_restrictions": "1116",
+   "verified_restrictions": "514",
+   "multi_sector_restrictions": "75",
    "contested_projects": "599",
    "confirmed_outcomes": "258",
    "verified_projects": "295",
    "cases": "39",
    "siting_standard_rows": "23778",
    "state_policies": "125",
-   "counties_with_records": "1417",
-   "counties_not_examined": "1726"
+   "counties_with_records": "1425",
+   "counties_not_examined": "1718"
   }
  },
  "source_archive": {
-  "sources": 213,
-  "archived": 62,
-  "archived_share": 0.291
+  "sources": 244,
+  "archived": 64,
+  "archived_share": 0.262
  },
  "evidence_checks": {
   "restriction_sources": {
@@ -245,10 +245,10 @@
    },
    "NREL": {
     "access_archived": 3,
-    "access_opened": 395,
-    "checked": 398,
+    "access_opened": 396,
+    "checked": 399,
     "confirmed": 220,
-    "contradicts": 178
+    "contradicts": 179
    },
    "Sabin": {
     "access_archived": 5,

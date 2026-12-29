@@ -147,7 +147,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-11-12 is before 2026-12-28 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-11-12 is before 2026-12-29 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -226,7 +226,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-11-12 is before 2026-12-28 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-11-12 is before 2026-12-29 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -305,7 +305,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-11-18 is before 2026-12-28 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-11-18 is before 2026-12-29 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -384,7 +384,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-11-18 is before 2026-12-28 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-11-18 is before 2026-12-29 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -609,7 +609,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-11-30 is before 2026-12-28 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-11-30 is before 2026-12-29 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -1416,7 +1416,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-11-25 is before 2026-12-28 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-11-25 is before 2026-12-29 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -1471,7 +1471,7 @@
     "ends_on_basis": "term",
     "extensions": "0",
     "last_extended_on": "",
-    "months_in_force": "5.4",
+    "months_in_force": "5.5",
     "drafting": "",
     "drafting_note": "",
     "evidence_level": "compiled_record",
@@ -1543,7 +1543,7 @@
     "ends_on_basis": "term",
     "extensions": "0",
     "last_extended_on": "",
-    "months_in_force": "5.4",
+    "months_in_force": "5.5",
     "drafting": "",
     "drafting_note": "",
     "evidence_level": "compiled_record",
@@ -1615,7 +1615,7 @@
     "ends_on_basis": "term",
     "extensions": "0",
     "last_extended_on": "",
-    "months_in_force": "5.4",
+    "months_in_force": "5.5",
     "drafting": "",
     "drafting_note": "",
     "evidence_level": "compiled_record",
@@ -2052,7 +2052,7 @@
     "ends_on_basis": "",
     "extensions": "1",
     "last_extended_on": "2026-09-09",
-    "months_in_force": "8.6",
+    "months_in_force": "8.7",
     "drafting": "",
     "drafting_note": "",
     "evidence_level": "compiled_record",
@@ -2344,7 +2344,7 @@
     "ends_on_basis": "term",
     "extensions": "0",
     "last_extended_on": "",
-    "months_in_force": "10.8",
+    "months_in_force": "10.9",
     "drafting": "active",
     "drafting_note": "Town needed time to review and amend zoning/Town Code to reflect its developing Comprehensive Plan and properly regulate commercial solar/BESS/CAESS.",
     "evidence_level": "compiled_record",
@@ -2417,7 +2417,7 @@
     "ends_on_basis": "term",
     "extensions": "0",
     "last_extended_on": "",
-    "months_in_force": "10.8",
+    "months_in_force": "10.9",
     "drafting": "active",
     "drafting_note": "Town needed time to review and amend zoning/Town Code to reflect its developing Comprehensive Plan and properly regulate commercial solar/BESS/CAESS.",
     "evidence_level": "compiled_record",
@@ -2928,7 +2928,7 @@
     "ends_on_basis": "",
     "extensions": "0",
     "last_extended_on": "",
-    "months_in_force": "26.2",
+    "months_in_force": "26.3",
     "drafting": "",
     "drafting_note": "",
     "evidence_level": "compiled_flagged",
@@ -3173,7 +3173,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-07-31 is before 2026-12-28 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-07-31 is before 2026-12-29 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -5006,7 +5006,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-11-05 is before 2026-12-28 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-11-05 is before 2026-12-29 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -5377,7 +5377,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-10-25 is before 2026-12-28 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-10-25 is before 2026-12-29 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -5456,7 +5456,7 @@
         "code": "END_DATE_PASSED",
         "severity": "MEDIUM",
         "field": "current_end_date_iso",
-        "detail": "end date 2026-11-27 is before 2026-12-28 and nothing confirms an extension; the source's status may be out of date"
+        "detail": "end date 2026-11-27 is before 2026-12-29 and nothing confirms an extension; the source's status may be out of date"
       }
     ]
   },
@@ -34190,6 +34190,79 @@
         "severity": "HIGH",
         "field": "primary_source_url",
         "detail": "primary source disagrees: https://www.meadecounty.org/s/Meade-County-WECS-ORDINANCE-32-REVISED_FINAL_04242"
+      }
+    ]
+  },
+  {
+    "entity": "restrictions",
+    "state": "SD",
+    "technology": "wind",
+    "restriction_type": "setback",
+    "severity_score": 2,
+    "description": "Union County wind siting ordinance, as compiled by NREL: setback from property line (non-participating) 1 times tip height",
+    "status": "unknown",
+    "jurisdiction": "Union County",
+    "jurisdiction_type": "County",
+    "date_enacted_iso": null,
+    "date_text": "2008",
+    "mechanisms": "setback",
+    "severity_basis": "restricting mechanism (default)",
+    "long_description": null,
+    "moratorium_id": null,
+    "source_record_id": null,
+    "source": "NREL U.S. Wind Siting Regulation and Zoning Ordinances (2025), DOI 10.25984/3363758, CC BY 4.0",
+    "source_url": "https://doi.org/10.25984/3363758",
+    "notes": "NREL compiled this with large language models and asks that it be validated; not verified against the ordinance. NREL does not record whether it is in force.",
+    "sabin_edition": null,
+    "edition_status": null,
+    "pinned_id": null,
+    "source_county_fips": "46127",
+    "current_end_date_iso": null,
+    "latitude": null,
+    "longitude": null,
+    "needs_verification": null,
+    "sectors": null,
+    "legal_basis": null,
+    "primary_source_verdict": "contradicts",
+    "queue_id": null,
+    "source_kind": null,
+    "primary_source_access": "opened",
+    "primary_source_url": "https://unioncountysd.org/wp-content/uploads/Ordinances/UCC%202008-002%20-%202008%20Revised%20Zoning%20Regulations%20for%20Union%20County.pdf",
+    "nrel_id": "wind:46127",
+    "ordinance_url": "https://unioncountysd.org/wp-content/uploads/Ordinances/UCC%202008-002%20-%202008%20Revised%20Zoning%20Regulations%20for%20Union%20County.pdf",
+    "nrel_jurisdiction_type": "County",
+    "conflicts_with": null,
+    "primary_source_archived_url": "",
+    "id": "res_96bcfabb45",
+    "source_id": "src_62f3cc813b0f",
+    "instrument_id": "nrel:wind:46127",
+    "scope": "renewables_only",
+    "currency": "unknown",
+    "status_as_of": "2026-12-28",
+    "term": "",
+    "ends_on": "",
+    "ends_on_basis": "",
+    "extensions": "",
+    "last_extended_on": "",
+    "months_in_force": "",
+    "drafting": "",
+    "drafting_note": "",
+    "evidence_level": "compiled_flagged",
+    "verification": "located",
+    "primary_source_checked_on": "2026-12-28",
+    "county_fips": "46127",
+    "county_fips_all": "46127",
+    "county_fips_method": "name",
+    "state_siting_authority": "hybrid",
+    "state_threshold_mw": "100",
+    "state_preemption_ids": "",
+    "state_limits_local": "yes",
+    "qc_issues": [
+      {
+        "code": "PRIMARY_SOURCE_CONTRADICTS",
+        "severity": "HIGH",
+        "field": "primary_source_url",
+        "detail": "primary source disagrees: https://unioncountysd.org/wp-content/uploads/Ordinances/UCC%202008-002%20-%20200"
       }
     ]
   },
