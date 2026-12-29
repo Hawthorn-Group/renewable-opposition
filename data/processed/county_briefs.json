@@ -79,6 +79,81 @@
    }
   },
   {
+   "as_of": "2026-12-29",
+   "facts_digest": "f47b758d1142522580d7f911abbb869d8214b1b4c0e73e011b8cfcf8aeb70065",
+   "fips": "19113",
+   "format": "county_brief",
+   "format_version": 1,
+   "headline": [
+    {
+     "facts": [
+      "queue:q_e3bc652e64"
+     ],
+     "text": "Linn County's wind ordinance, adopted July 31, 2024, is in force. Turbines must stand at least 2 times total turbine height from non-participating property lines. The landowner may waive this in writing, with Board of Supervisors approval, down to 1.1 times."
+    },
+    {
+     "facts": [
+      "queue:q_82dfad9133"
+     ],
+     "text": "Linn County's solar rules, adopted September 20, 2023, are in force. They keep solar equipment 300 feet from dwellings unless the owner waives it, and require rezoning to the Renewable Energy overlay district and a passing score on the county's solar scorecard."
+    },
+    {
+     "facts": [
+      "IA-siting_authority-1",
+      "IA-local_preemption-1"
+     ],
+     "text": "The Iowa Utilities Commission decides on certificates for plants and storage of 25 MW or more (25 MWh or more for storage), and it may issue one even when a project does not meet local zoning. A project that needs no certificate falls under county or city zoning, where it exists."
+    },
+    {
+     "facts": [
+      "con_9df550d5b2",
+      "con_e2cc59f0e7",
+      "case_15bb824675"
+     ],
+     "text": "The contested solar projects on record all advanced: Coggon Solar (100 MW on 640 acres) and the two Duane Arnold Solar Projects. In Robinson v. Linn County Board of Supervisors, a case over Coggon Solar, the Iowa Court of Appeals ruled for the developer."
+    }
+   ],
+   "made_by": {
+    "commit": "bb76d9c",
+    "config_version": "2026-11-24",
+    "drafted_on": "2026-12-29",
+    "drafter": "agent:brief-drafter-1 (Claude Code, 2026-12-29)",
+    "reviewed_on": "2026-12-29",
+    "reviewer": "agent:blind-reviewer-11 (Claude Code, 2026-12-29)"
+   },
+   "product": "renewables",
+   "sections": {
+    "renewable_cases": {
+     "facts": [
+      "case_15bb824675"
+     ],
+     "text": "One case is on record, brought by Robinson against the Linn County Board of Supervisors over Coggon Solar. The Iowa Court of Appeals ruled for the developer."
+    },
+    "renewable_projects": {
+     "facts": [
+      "con_9df550d5b2",
+      "con_e2cc59f0e7"
+     ],
+     "text": "The contested solar projects on record all advanced. Coggon Solar is a 100 MW project on 640 acres, and the two Duane Arnold Solar Projects drew a 2022 lawsuit by Palo-area residents over the rezoning of land."
+    },
+    "renewables": {
+     "facts": [
+      "queue:q_82dfad9133",
+      "queue:q_67a202417a",
+      "queue:q_e3bc652e64"
+     ],
+     "text": "Linn County has setback rules in force for solar, battery storage, and wind. The solar and storage rules date from 2023 and the wind ordinance from July 31, 2024, and all three set noise limits at neighboring homes or property lines."
+    },
+    "state_rules": {
+     "facts": [
+      "IA-siting_authority-1",
+      "IA-local_preemption-1"
+     ],
+     "text": "Generating plants and storage at a single site totaling 25 MW or more (25 MWh or more for storage) need a certificate from the Iowa Utilities Commission before construction. Once the certificate issues, no city or county may require further construction approval, except under laws that protect construction workers."
+    }
+   }
+  },
+  {
    "as_of": "2026-12-28",
    "facts_digest": "91247f49e1b9991270329dd2b778e795bd0caca84377c18e7c31b0b78bf58416",
    "fips": "20021",
@@ -221,14 +296,73 @@
      "text": "The Kentucky Court of Appeals held on May 29, 2026 that only planning and zoning commissions can adopt local rules prevailing over siting board certificates, and a Kentucky Supreme Court review request was pending on July 10, 2026. Nicholas County has not adopted county-wide planning and zoning, according to South Fork Solar's siting board application and a county attorney letter."
     }
    }
+  },
+  {
+   "as_of": "2026-12-29",
+   "facts_digest": "4b0f6960d1788f6730455f3cae93c74f1c5baf3452811b1bb89bcfa6b48e7c46",
+   "fips": "36029",
+   "format": "county_brief",
+   "format_version": 1,
+   "headline": [
+    {
+     "facts": [
+      "nrel:wind:3602975000"
+     ],
+     "text": "The Town of Tonawanda has a wind energy ban in force. It applies in that town, not county-wide."
+    },
+    {
+     "facts": [
+      "NY-siting_authority-1"
+     ],
+     "text": "Under New York law, renewable energy facilities of 25 MW or more need a siting permit from the Office of Renewable Energy Siting and Electric Transmission (ORES). Smaller facilities stay under municipal land use control, and battery storage that is not co-located with a facility of that size is outside the ORES rules."
+    },
+    {
+     "facts": [
+      "mn:ny-boston-erie-county-2024",
+      "mn:ny-eden-2025"
+     ],
+     "text": "Two towns have battery storage moratoriums in force with end dates on record. The Town of Boston moratorium runs to June 8, 2027, and the Town of Eden moratorium runs to June 15, 2027."
+    },
+    {
+     "facts": [
+      "mn:ny-concord-2024",
+      "mn:ny-concord-2024-2"
+     ],
+     "text": "The Town of Concord adopted separate moratoriums on battery storage and solar energy. The Town Board extended both for six months on June 11, 2026, which takes the battery storage moratorium to approximately December 2026."
+    }
+   ],
+   "made_by": {
+    "commit": "bb76d9c",
+    "config_version": "2026-11-24",
+    "drafted_on": "2026-12-29",
+    "drafter": "agent:brief-drafter-2 (Claude Code, 2026-12-29)",
+    "reviewed_on": "2026-12-29",
+    "reviewer": "agent:blind-reviewer-12 (Claude Code, 2026-12-29)"
+   },
+   "product": "renewables",
+   "sections": {
+    "renewables": {
+     "facts": [
+      "nrel:wind:3602975000",
+      "mn:ny-boston-erie-county-2024",
+      "mn:ny-eden-2025",
+      "mn:ny-concord-2024",
+      "mn:ny-concord-2024-2",
+      "nrel:solar:3602955277",
+      "nrel:wind:3602903199"
+     ],
+     "text": "Tonawanda bans wind energy, Boston and Eden have battery storage moratoriums, and Concord extended its battery storage and solar moratoriums in June 2026, each within its own town. NREL's compilation also lists a solar prohibition in Orchard Park (Unverified lead) and a wind prohibition in Aurora (Unverified lead)."
+    },
+    "state_rules": {
+     "facts": [
+      "NY-siting_authority-1",
+      "NY-local_preemption-1",
+      "NY-state_setback_standard-1"
+     ],
+     "text": "ORES permits renewable energy facilities of 25 MW or more under uniform state setbacks and noise limits, and it may decline to apply a local law it finds unreasonably burdensome. Smaller facilities stay under municipal land use control."
+    }
+   }
   }
  ],
- "held": {
-  "19113": [
-   "stale: the fact sheet changed after the brief was drafted"
-  ],
-  "36029": [
-   "stale: the fact sheet changed after the brief was drafted"
-  ]
- }
+ "held": {}
 }

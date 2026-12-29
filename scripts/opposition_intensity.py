@@ -18,14 +18,22 @@ Kinds
   rally                people at a protest, march or rally
   speakers             people who spoke or signed up to speak
   comments             written or public comments, letters or emails
-  petition_signatures  signatures gathered (never the number a petition needed)
+  petition_signatures  signatures gathered against a project, never the number
+                       a petition needed
   group_members        members or followers of an opposition group
 
 Inputs (published files only): the description and long description of every
 contested project and local restriction, and the petition_signatures column
-of data/processed/opposition_group_activity.csv. Each row takes its record's
-date. A vague count ("dozens", "hundreds") gets a fixed stand-in value and
+of data/processed/opposition_group_activity.csv, and the petition readings in
+data/reference/petition_readings.csv. Each row takes its record's date, and a
+petition reading the day it was read. A vague count ("dozens", "hundreds") gets a fixed stand-in value and
 the bound "vague", so it can be left out.
+
+Petition signatures also come from the petitions themselves, on the sites that
+allow reading (scripts/petition_counts.py, 2026-12-29): the newest reading of
+each petition that opposes a project or a siting rule's loosening and has a
+state. A petition in support, a letter, a contract and a court appeal are
+not counted.
 
 Output (rewritten on every build by build_seed_outputs.py):
   data/processed/opposition_intensity.csv   one row per count
@@ -45,9 +53,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import group_registry as gr  # noqa: E402
-from common import PROCESSED_DIR, read_csv, write_csv  # noqa: E402
+from common import PROCESSED_DIR, ROOT, read_csv, write_csv  # noqa: E402
 
 OUT = PROCESSED_DIR / "opposition_intensity.csv"
+READINGS = ROOT / "data" / "reference" / "petition_readings.csv"  # scripts/petition_counts.py
 FIELDS = ["record_id", "record_kind", "state", "county_fips", "technology", "record_date", "kind", "value",
           "bound", "phrase", "from_field", "source_url"]
 KINDS = ("turnout", "rally", "speakers", "comments", "petition_signatures", "group_members")
@@ -62,7 +71,12 @@ _WHO = (r"(?:(?:local |area |concerned )?(?:people|residents|attendees|citizens|
         r"members of the public|participants))")
 _PATTERNS = [
     ("petition_signatures", rf"{_QTY}\s*(?:verified |valid |certified )?(?:signatures|signers|e-signatures)"),
-    ("petition_signatures", rf"{_QTY}\s*{_WHO}\s*(?:have |had )?signed(?! up)"),
+    ("petition_signatures", rf"{_QTY}\s*(?:town |county |township )?{_WHO}(?: and {_WHO})?\s*"
+                            rf"(?:have |had )?(?:\w+ly )?signed(?! up)"),
+    ("petition_signatures", rf"{_QTY}\s*signed (?:a |an |the )?(?:\w+ )?petition"),
+    ("petition_signatures", rf"\bpetitions? signed by {_QTY}(?:\s*{_WHO})?"),
+    ("petition_signatures", rf"{_QTY}\s*{_WHO}\s*(?:opposed to the \w+ )?(?:petitioned|(?:submitted|filed) "
+                            rf"(?:\w+ )?petitions)\b"),
     ("speakers", rf"{_QTY}\s*(?:of\s+)?(?:{_WHO}\s*)?(?:spoke|speakers|testified|registered to speak|"
                  rf"signed up to speak)"),
     ("comments", rf"{_QTY}\s*(?:written |public |online |formal )?(?:comments|comment letters|letters|emails|"
@@ -77,6 +91,14 @@ _PATTERNS = [
 ]
 PATTERNS = [(k, re.compile(p, re.I)) for k, p in _PATTERNS]
 _NEED = re.compile(r"\b(?:need|needed|needs|required|requires|requirement|threshold|goal|short of)\b", re.I)
+# A signature count that is not a petition against a project: the petition backs
+# the project or seeks to undo a ban, or the paper signed is something else.
+_IN_SUPPORT = re.compile(r"\b(?:in (?:support|favou?r) of|supporting|backing) (?:the |a |this )?(?:\w+ )?"
+                         r"(?:project|proposal|development|solar|wind|battery|facility)\b|"
+                         r"\b(?:get|have|see) the (?:ban|moratorium) (?:reversed|lifted|overturned|repealed)|"
+                         r"\b(?:reverse|lift|overturn|repeal) the (?:ban|moratorium)\b", re.I)
+_OTHER_PAPER = re.compile(r"\bsigned (?:on ?to |onto )?(?:a |an |the )?(?:\w+ )?(?:appeal|letter|lease|contract|agreement|"
+                          r"easement|waiver)s?\b", re.I)
 _BODY = re.compile(r"\b(?:council|board|commission|commissioners|committee|legislat|senate|staff|employees|jobs|"
                    r"workers)\b", re.I)
 _GROUP = re.compile(r"\b(?:group|page|coalition|alliance|facebook|organization|association|citizens|against|"
@@ -129,6 +151,9 @@ def extract(text: str) -> list[dict]:
             sentence = _sentence(text, s, e)
             if kind == "petition_signatures" and _NEED.search(text[max(0, s - 40):e + 20]):
                 continue  # the number a petition needed, not the number gathered
+            if kind == "petition_signatures" and (_OTHER_PAPER.match(text, max(s, e - 6))
+                                                  or _IN_SUPPORT.search(text[max(0, s - 250):e + 60])):
+                continue
             if kind in ("comments", "speakers", "turnout") and _BODY.search(m.group(0)):
                 continue  # a public body's members, not the public
             if kind == "group_members" and not _GROUP.search(sentence):
@@ -154,7 +179,22 @@ def rows_from(record: dict, record_kind: str, fields: tuple[str, ...], date: str
     return out
 
 
-def build(projects: list[dict], restrictions: list[dict], activity: list[dict]) -> list[dict]:
+def petition_rows(readings: list[dict]) -> list[dict]:
+    """The newest reading of each petition known to oppose, with its state."""
+    newest: dict[tuple[str, str], dict] = {}
+    for r in readings:
+        key = (r["site"], r["petition_id"])
+        if key not in newest or r["read_date"] > newest[key]["read_date"]:
+            newest[key] = r
+    return [{"record_id": f"{r['site']}/{r['petition_id']}", "record_kind": "petition", "state": r["state"],
+             "county_fips": r["county_fips"], "technology": r["technology"], "record_date": r["read_date"],
+             "kind": "petition_signatures", "value": int(r["signatures"]), "bound": "exact", "phrase": r["title"],
+             "from_field": "petition page", "source_url": r["url"]}
+            for r in newest.values() if r["position"] == "oppose" and r["state"] and int(r["signatures"]) >= 2]
+
+
+def build(projects: list[dict], restrictions: list[dict], activity: list[dict],
+          readings: list[dict] | None = None) -> list[dict]:
     rows = []
     for p in projects:
         rows += rows_from(p, "contested_project", ("description", "long_description"),
@@ -170,6 +210,7 @@ def build(projects: list[dict], restrictions: list[dict], activity: list[dict]) 
                          "technology": a.get("technology", ""), "record_date": a.get("date", ""),
                          "kind": "petition_signatures", "value": int(v), "bound": "exact", "phrase": "",
                          "from_field": "petition_signatures", "source_url": a.get("source_url", "")})
+    rows += petition_rows(readings or [])
     rows.sort(key=lambda r: (r["record_kind"], r["record_id"], r["kind"], -int(r["value"])))
     return rows
 
@@ -178,7 +219,8 @@ def run(datasets: dict, write: bool = True, activity: list[dict] | None = None) 
     if activity is None:
         import opposition_groups  # its OUT_ACTIVITY, read when the build has just written it
         activity = read_csv(opposition_groups.OUT_ACTIVITY)
-    rows = build(datasets.get("contested_projects", []), datasets.get("restrictions", []), activity)
+    rows = build(datasets.get("contested_projects", []), datasets.get("restrictions", []), activity,
+                 read_csv(READINGS))
     if write:
         write_csv(OUT, rows, FIELDS)
     return len(rows)
@@ -198,6 +240,17 @@ def selftest() -> int:
         ("The Facebook group Stop the Solar Farm has 3,400 members.", [("group_members", 3400, "exact")]),
         ("The utility has 400 members.", []),
         ("Over 700 residents signed a petition.", [("petition_signatures", 700, "at_least")]),
+        ("Out of 77 registered voters in the township, 50 signed a petition opposing it.",
+         [("petition_signatures", 50, "exact")]),
+        ("A petition signed by over 80 residents in opposition.", [("petition_signatures", 80, "at_least")]),
+        ("A group of 365 residents and landowners signed a petition.", [("petition_signatures", 365, "exact")]),
+        ("More than 100 town residents purportedly signed a petition.", [("petition_signatures", 100, "at_least")]),
+        ("A group of 56 residents opposed to the project petitioned the PSC.",
+         [("petition_signatures", 56, "exact")]),
+        ("Afterwards 233 residents submitted protest petitions.", [("petition_signatures", 233, "exact")]),
+        ("Over 45 residents signed onto an appeal to the court.", []),
+        ("A group is working to get the ban reversed. Its petition garnered 3,380 signatures.", []),
+        ("Neighbors gathered 150 signatures in support of the project.", []),
     ]
     bad = []
     for text, want in cases:

@@ -1,40 +1,40 @@
 {
   "restrictions": {
-    "rows": 3435,
-    "instruments": 3246,
+    "rows": 3421,
+    "instruments": 3232,
     "by_scope": {
       "renewables_only": {
-        "instruments": 3168,
-        "severe_instruments": 1131,
+        "instruments": 3154,
+        "severe_instruments": 1130,
         "states": 51,
         "by_status": {
           "active": 956,
           "extended": 64,
           "pending": 7,
-          "unknown": 2141
+          "unknown": 2127
         },
         "by_technology": {
           "battery_storage": 146,
-          "solar": 1610,
-          "wind": 1561
+          "solar": 1602,
+          "wind": 1555
         },
         "by_evidence_level": {
-          "compiled_flagged": 1966,
+          "compiled_flagged": 1948,
           "compiled_record": 20,
-          "primary_source": 599,
-          "report_citation": 583
+          "primary_source": 604,
+          "report_citation": 582
         },
         "by_verification": {
-          "unverified": 2569,
-          "verified": 599
+          "unverified": 2550,
+          "verified": 604
         },
         "by_currency": {
           "in_force": 979,
           "lapsed_unconfirmed": 41,
           "pending": 7,
-          "unknown": 2141
+          "unknown": 2127
         },
-        "severe_where_state_limits_local": 786
+        "severe_where_state_limits_local": 785
       },
       "multi_sector_data_centers": {
         "instruments": 78,
@@ -72,8 +72,8 @@
         "instruments": 585,
         "severe_instruments": 363,
         "by_verification": {
-          "unverified": 536,
-          "verified": 49
+          "unverified": 535,
+          "verified": 50
         }
       },
       "Sabin 2025 (not in 2026 edition)": {
@@ -85,11 +85,11 @@
         }
       },
       "NREL": {
-        "instruments": 2186,
-        "severe_instruments": 539,
+        "instruments": 2172,
+        "severe_instruments": 538,
         "by_verification": {
-          "unverified": 1962,
-          "verified": 224
+          "unverified": 1944,
+          "verified": 228
         }
       },
       "Moratorium Nation": {
@@ -110,46 +110,46 @@
       }
     },
     "by_verification": {
-      "unverified": 2629,
-      "verified": 617
+      "unverified": 2610,
+      "verified": 622
     }
   },
   "contested_projects": {
     "rows": 599,
     "projects": 599,
-    "confirmed_outcomes": 260,
+    "confirmed_outcomes": 320,
     "by_outcome": {
-      "advanced_confirmed": 109,
-      "advanced_unverified": 34,
-      "blocked_confirmed": 151,
-      "blocked_unverified": 77,
-      "needs_review": 25,
-      "pending": 201,
+      "advanced_confirmed": 139,
+      "advanced_unverified": 25,
+      "blocked_confirmed": 181,
+      "blocked_unverified": 53,
+      "needs_review": 22,
+      "pending": 177,
       "restricted_conditional": 2
     },
     "by_evidence_level": {
-      "confirmed": 260,
-      "report_citation": 339
+      "confirmed": 320,
+      "report_citation": 279
     },
     "by_verification": {
-      "unverified": 301,
-      "verified": 298
+      "unverified": 235,
+      "verified": 364
     },
     "by_source": {
       "Sabin 2026": {
         "instruments": 568,
-        "severe_instruments": 389,
+        "severe_instruments": 394,
         "by_verification": {
-          "unverified": 290,
-          "verified": 278
+          "unverified": 225,
+          "verified": 343
         }
       },
       "Sabin 2025 (not in 2026 edition)": {
         "instruments": 6,
         "severe_instruments": 3,
         "by_verification": {
-          "unverified": 3,
-          "verified": 3
+          "unverified": 2,
+          "verified": 4
         }
       },
       "review queue": {
@@ -170,16 +170,16 @@
     "facility_conflicts": 10,
     "decided": {
       "guard_days": 90,
-      "young_excluded": 4,
+      "young_excluded": 7,
       "all": {
-        "projects": 369,
-        "blocked": 227,
-        "blocked_share": 0.615
+        "projects": 393,
+        "blocked": 233,
+        "blocked_share": 0.593
       },
       "confirmed_only": {
-        "projects": 258,
-        "blocked": 151,
-        "blocked_share": 0.585
+        "projects": 315,
+        "blocked": 181,
+        "blocked_share": 0.575
       },
       "by_technology": {
         "battery_storage": {
@@ -188,19 +188,19 @@
           "blocked_share": 0.483
         },
         "solar": {
-          "projects": 195,
-          "blocked": 133,
-          "blocked_share": 0.682
+          "projects": 212,
+          "blocked": 137,
+          "blocked_share": 0.646
         },
         "transmission": {
-          "projects": 8,
+          "projects": 9,
           "blocked": 3,
-          "blocked_share": 0.375
+          "blocked_share": 0.333
         },
         "wind": {
-          "projects": 157,
-          "blocked": 84,
-          "blocked_share": 0.535
+          "projects": 163,
+          "blocked": 86,
+          "blocked_share": 0.528
         }
       }
     },
