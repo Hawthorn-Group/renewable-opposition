@@ -427,7 +427,7 @@ fips,group_id,group_name,tier,tier_label,basis,matched_on,known_from,known_from_
 06029,grp_3a05ee66,Avocado Heights/Industry Hills Community Alliance,4,Other development,data center records in Los Angeles,,2025-01-15,https://investigatela.org/2026/03/02/city-of-industry-discussed-data-center-sites-months-before-zoning-vote/,data_center
 06029,grp_7304927c,El Monte Neighbors United,4,Other development,data center records in Los Angeles,,2026-03-19,https://www.sgvtribune.com/2026/03/12/in-el-monte-verbal-altercation-in-city-council-chambers-postpones-debate-on-data-centers-and-sanctuary-law/,data_center
 06029,grp_85a08bd1,Save Our Rural Town,3,Next door,Los Angeles,,2024,https://signalscv.com/2023/10/acton-residents-sue-over-energy-storage-project,renewables
-06029,grp_c3111039,California Native Plant Society,3,Next door,Santa Barbara,,2024,https://keyt.com/?p=136049,renewables
+06029,grp_c3111039,California Native Plant Society,3,Next door,Santa Barbara,,2020-01-28,https://keyt.com/?p=136049,renewables
 06029,grp_ea2850e1,No Data Center in Monterey Park,4,Other development,data center records in Los Angeles,,2026-03-04,https://www.montereypark.ca.gov/m/newsflash/home/detail/1306,data_center
 06035,grp_00fccc76,Basin and Range Watch,4,Other development,data center records in Washoe,,2026-01-12,https://nevadacurrent.com/2026/01/12/data-centers-greenlink-and-your-electricity-bill/,data_center
 06035,grp_0d763df4,Friends of Nevada Wilderness,3,Next door,Washoe,,2023-01,https://www.govexec.com/oversight/2023/01/burning-man-sues-blm-over-geothermal-project/381700/,renewables
@@ -494,9 +494,9 @@ fips,group_id,group_name,tier,tier_label,basis,matched_on,known_from,known_from_
 06073,grp_d1580fbd,Imperial Valley Environmental Justice Coalition,4,Other development,data center records in Imperial,,2025-01-28,https://www.thedesertreview.com/business/data-center-company-to-build-315-acre-center-in-lithium-valley/article_aff75860-4f82-11ef-a8b5-7f739e431385.html,data_center
 06077,grp_6df9baad,Save North Livermore Valley,3,Next door,Alameda,,2026-08,https://www.independentnews.com/news/livermore_news/appeal-to-overturn-aramis-is-rejected/article_de468716-3c4d-11ee-8079-d32866c986ce.html,renewables
 06077,grp_b75d36f8,Oakley Community Alliance,4,Other development,data center records in Contra Costa,,2026-03-11,https://www.kqed.org/news/12076074/oakley-drops-data-center-plans-approves-massive-industrial-project,data_center
-06079,grp_c3111039,California Native Plant Society,3,Next door,Santa Barbara,,2024,https://keyt.com/?p=136049,renewables
+06079,grp_c3111039,California Native Plant Society,3,Next door,Santa Barbara,,2020-01-28,https://keyt.com/?p=136049,renewables
 06081,grp_9a8c9885,Stop Gilroy Data Center,4,Other development,data center records in Santa Clara,,2026-06-15,https://www.change.org/p/stop-the-ai-data-centers-in-gilroy,data_center
-06083,grp_c3111039,California Native Plant Society,1,Same county,Strauss Wind Energy Project,,2024,https://keyt.com/?p=136049,renewables
+06083,grp_c3111039,California Native Plant Society,1,Same county,Strauss Wind Energy Project,,2020-01-28,https://keyt.com/?p=136049,renewables
 06085,grp_6df9baad,Save North Livermore Valley,3,Next door,Alameda,,2026-08,https://www.independentnews.com/news/livermore_news/appeal-to-overturn-aramis-is-rejected/article_de468716-3c4d-11ee-8079-d32866c986ce.html,renewables
 06085,grp_9a8c9885,Stop Gilroy Data Center,4,Other development,data center records in this county,,2026-06-15,https://www.change.org/p/stop-the-ai-data-centers-in-gilroy,data_center
 06085,grp_d911324b,Save Panoche Valley,3,Next door,San Benito,,2018-01,https://sanbenito.com/trial-set-in-sbc-solar-case-sierra-club-joins-lawsuit,renewables
@@ -517,7 +517,7 @@ fips,group_id,group_name,tier,tier_label,basis,matched_on,known_from,known_from_
 06111,grp_3a05ee66,Avocado Heights/Industry Hills Community Alliance,4,Other development,data center records in Los Angeles,,2025-01-15,https://investigatela.org/2026/03/02/city-of-industry-discussed-data-center-sites-months-before-zoning-vote/,data_center
 06111,grp_7304927c,El Monte Neighbors United,4,Other development,data center records in Los Angeles,,2026-03-19,https://www.sgvtribune.com/2026/03/12/in-el-monte-verbal-altercation-in-city-council-chambers-postpones-debate-on-data-centers-and-sanctuary-law/,data_center
 06111,grp_85a08bd1,Save Our Rural Town,3,Next door,Los Angeles,,2024,https://signalscv.com/2023/10/acton-residents-sue-over-energy-storage-project,renewables
-06111,grp_c3111039,California Native Plant Society,3,Next door,Santa Barbara,,2024,https://keyt.com/?p=136049,renewables
+06111,grp_c3111039,California Native Plant Society,3,Next door,Santa Barbara,,2020-01-28,https://keyt.com/?p=136049,renewables
 06111,grp_ea2850e1,No Data Center in Monterey Park,4,Other development,data center records in Los Angeles,,2026-03-04,https://www.montereypark.ca.gov/m/newsflash/home/detail/1306,data_center
 08001,grp_2407a33d,AARP Colorado,4,Other development,data center records in Denver,,2026-02-01,https://leg.colorado.gov/bills/HB26-1030,data_center
 08001,grp_3c248863,Colorado Fiscal Institute,4,Other development,data center records in Weld,,2026-04-06,https://www.denvergazette.com/2026/02/27/weld-county-wades-into-data-center-issue/,data_center
@@ -3523,7 +3523,7 @@ fips,group_id,group_name,tier,tier_label,basis,matched_on,known_from,known_from_
 36039,grp_9cad0fb8,Sustainable Finger Lakes,4,Other development,data center records in Albany,,2026-07-14,https://www.governor.ny.gov/news/first-statewide-moratorium-new-hyperscale-data-centers-launched-governor-kathy-hochul,data_center
 36039,grp_aa6b0de5,No Data Center FLX,4,Other development,data center records in Albany,,2026-07-14,https://www.governor.ny.gov/news/first-statewide-moratorium-new-hyperscale-data-centers-launched-governor-kathy-hochul,data_center
 36039,grp_bf7f1313,NYPIRG,4,Other development,data center records in Delaware,,2026-02-06,https://www.commondreams.org/news/ny-data-center-moratorium,data_center
-36039,grp_c3111039,California Native Plant Society,2,Same company,BayWa r.e. Wind: North Catskill Energy Storage,BayWa r.e. Wind,2024,https://keyt.com/?p=136049,renewables
+36039,grp_c3111039,California Native Plant Society,2,Same company,BayWa r.e. Wind: North Catskill Energy Storage,BayWa r.e. Wind,2023-12-27,https://emp.lbl.gov/queues,renewables
 36039,grp_c9a105ec,Food & Water Watch,4,Other development,data center records in Delaware,,2026-02-06,https://www.commondreams.org/news/ny-data-center-moratorium,data_center
 36039,grp_d3b793f0,NYC DSA Ecosocialist Working Group,4,Other development,data center records in Delaware,,2026-02-06,https://www.commondreams.org/news/ny-data-center-moratorium,data_center
 36039,grp_e495b81b,Make the Road NY,4,Other development,data center records in Delaware,,2026-02-06,https://www.commondreams.org/news/ny-data-center-moratorium,data_center
@@ -3543,7 +3543,7 @@ fips,group_id,group_name,tier,tier_label,basis,matched_on,known_from,known_from_
 36055,grp_d5efb802,Stop Data Colonialism,4,Other development,data center records in Genesee,,2025-02-01,https://www.wxxinews.org/local-news/2025-02-06/big-data-centers-eying-genesee-county-tech-park-face-widespread-opposition,data_center
 36055,grp_fb3d911f,Western New York Environmental Alliance (ReThink STAMP),4,Other development,data center records in Genesee,,2025-02-01,https://www.wxxinews.org/local-news/2025-02-06/big-data-centers-eying-genesee-county-tech-park-face-widespread-opposition,data_center
 36057,grp_f5d9c4cf,Oneonta Residents Against Data Centers,4,Other development,data center records in Otsego,,2026-03-12,https://www.wbng.com/2026/03/12/oneonta-town-board-introduces-12-month-moratorium-ai-data-centers/,data_center
-36059,grp_dbf0881e,Citizens for the Preservation of Wainscott,3,Next door,Suffolk,,2024,https://www.wshu.org/news/2020-10-13/citizens-oppose-offshore-wind-farm-in-wainscott,renewables
+36059,grp_dbf0881e,Citizens for the Preservation of Wainscott,3,Next door,Suffolk,,2021-11-24,https://www.wshu.org/news/2020-10-13/citizens-oppose-offshore-wind-farm-in-wainscott,renewables
 36063,grp_15353fe6,Clean Air Coalition of Western New York,4,Other development,data center records in this county,,2026-06-16,https://www.govtech.com/policy/north-tonawanda-n-y-bans-new-crypto-mining-for-2-years,data_center
 36063,grp_3fc5cf84,Concerned Citizens of Covington County Alabama,2,Same company,Origis Energy: Lockport Storage,Origis Energy,2023,https://www.thepetitionsite.com/413/135/680/save-covington-county-from-toxic-solar-farms,renewables
 36063,grp_566e2b65,Tonawanda Seneca Nation,4,Other development,data center records in Genesee,,2025-02-01,https://www.wxxinews.org/local-news/2025-02-06/big-data-centers-eying-genesee-county-tech-park-face-widespread-opposition,data_center
@@ -3625,7 +3625,7 @@ fips,group_id,group_name,tier,tier_label,basis,matched_on,known_from,known_from_
 36099,grp_7f57df07,Cayuga Lake Environmental Action Now (CLEAN),4,Other development,data center records in Tompkins,,2025-09-24,https://ithacavoice.org/2025/11/data-center-company-terawulf-threatens-legal-action-against-lansing-town-board/,data_center
 36099,grp_9cad0fb8,Sustainable Finger Lakes,4,Other development,data center records in Tompkins,,2025-09-24,https://ithacavoice.org/2025/11/data-center-company-terawulf-threatens-legal-action-against-lansing-town-board/,data_center
 36099,grp_aa6b0de5,No Data Center FLX,4,Other development,data center records in Tompkins,,2025-09-24,https://ithacavoice.org/2025/11/data-center-company-terawulf-threatens-legal-action-against-lansing-town-board/,data_center
-36103,grp_dbf0881e,Citizens for the Preservation of Wainscott,1,Same county,South Fork Wind Project,,2024,https://www.wshu.org/news/2020-10-13/citizens-oppose-offshore-wind-farm-in-wainscott,renewables
+36103,grp_dbf0881e,Citizens for the Preservation of Wainscott,1,Same county,South Fork Wind Project,,2021-11-24,https://www.wshu.org/news/2020-10-13/citizens-oppose-offshore-wind-farm-in-wainscott,renewables
 36105,grp_2cb57a96,Citizen Action of New York,4,Other development,data center records in Delaware,,2026-02-06,https://www.commondreams.org/news/ny-data-center-moratorium,data_center
 36105,grp_5aa0a6cc,New York Communities for Change,4,Other development,data center records in Delaware,,2026-02-06,https://www.commondreams.org/news/ny-data-center-moratorium,data_center
 36105,grp_766f0ad9,Seneca Lake Guardian,4,Other development,data center records in Delaware,,2026-02-06,https://www.commondreams.org/news/ny-data-center-moratorium,data_center
@@ -3649,7 +3649,7 @@ fips,group_id,group_name,tier,tier_label,basis,matched_on,known_from,known_from_
 36111,grp_5aa0a6cc,New York Communities for Change,4,Other development,data center records in Delaware,,2026-02-06,https://www.commondreams.org/news/ny-data-center-moratorium,data_center
 36111,grp_766f0ad9,Seneca Lake Guardian,4,Other development,data center records in Delaware,,2026-02-06,https://www.commondreams.org/news/ny-data-center-moratorium,data_center
 36111,grp_bf7f1313,NYPIRG,4,Other development,data center records in Delaware,,2026-02-06,https://www.commondreams.org/news/ny-data-center-moratorium,data_center
-36111,grp_c3111039,California Native Plant Society,2,Same company,BayWa r.e. Wind: Lincoln Park,BayWa r.e. Wind,2024,https://keyt.com/?p=136049,renewables
+36111,grp_c3111039,California Native Plant Society,2,Same company,BayWa r.e. Wind: Lincoln Park,BayWa r.e. Wind,2023-12-27,https://emp.lbl.gov/queues,renewables
 36111,grp_c9a105ec,Food & Water Watch,4,Other development,data center records in Delaware,,2026-02-06,https://www.commondreams.org/news/ny-data-center-moratorium,data_center
 36111,grp_d3b793f0,NYC DSA Ecosocialist Working Group,4,Other development,data center records in Delaware,,2026-02-06,https://www.commondreams.org/news/ny-data-center-moratorium,data_center
 36111,grp_e495b81b,Make the Road NY,4,Other development,data center records in Delaware,,2026-02-06,https://www.commondreams.org/news/ny-data-center-moratorium,data_center
@@ -3927,7 +3927,7 @@ fips,group_id,group_name,tier,tier_label,basis,matched_on,known_from,known_from_
 39017,grp_db6c834b,Citizens Action Coalition,4,Other development,data center records in Franklin,,2026-02-24,https://www.eaglecountryonline.com/news/local-news/franklin-co-commissioners-place-year-long-moratorium-on-data-centers/,data_center
 39017,grp_decfe92d,Woodsdale and Trenton Environmental Resistance (W.A.T.E.R.),4,Other development,data center records in this county,,2026-03-30,https://www.wvxu.org/environment/2025-12-03/developers-data-center-butler-county,data_center
 39019,grp_2ae49028,Stop the Data Center Construction in Perry Township,4,Other development,data center records in Stark,,2025-08-01,https://www.yahoo.com/news/articles/many-perry-township-residents-voice-114547726.html,data_center
-39021,grp_0ac8cc22,Citizens Against Richwood Solar,3,Next door,Union,,2025,https://marysvillejt.com/2024/05/09/anti-solar-group-airs-concerns,renewables
+39021,grp_0ac8cc22,Citizens Against Richwood Solar,3,Next door,Union,,2025-01,https://marysvillejt.com/2024/05/09/anti-solar-group-airs-concerns,renewables
 39021,grp_380b3fd9,Cedar Bog Nature Preserve (supporters),4,Other development,data center records in this county,,2026-03-03,https://www.change.org/p/no-data-centers-in-champaign-county-ohio,data_center
 39021,grp_b6c0f3dc,"No Data Centers In Urbana, OH",4,Other development,data center records in this county,,2026-06-17,https://www.urbanacitizen.com/2026/03/03/council-presses-pause-button-on-data-center-opposition-celebrates-temporary-moratorium/,data_center
 39021,grp_c63df3d8,Jerome Township Residents Coalition,4,Other development,data center records in Union,,2025-09-03,https://www.wosu.org/politics-government/2025-09-09/jerome-township-puts-pause-on-new-data-center-development-for-nine-months,data_center
@@ -3952,7 +3952,7 @@ fips,group_id,group_name,tier,tier_label,basis,matched_on,known_from,known_from_
 39037,grp_34c45a46,Coalition Against Data Centers in South Ohio,4,Other development,data center records in Preble,,2025-10-01,https://www.statenews.org/section/the-ohio-newsroom/2026-02-26/ohio-towns-are-pushing-back-against-data-centers-to-varying-degrees-of-success,data_center
 39037,grp_cbfaca59,Piqua Citizens Against the Data Centers,4,Other development,data center records in Miami,,2025-11-01,https://miamivalleytoday.com/piqua-residents-express-frustration-over-proposed-data-center/,data_center
 39039,grp_eeb22901,Stop FW Data Center Campus,4,Other development,data center records in Allen,,2023-10-01,https://www.wboi.org/2025-12-05/googles-data-center-part-one,data_center
-39041,grp_0ac8cc22,Citizens Against Richwood Solar,3,Next door,Union,,2025,https://marysvillejt.com/2024/05/09/anti-solar-group-airs-concerns,renewables
+39041,grp_0ac8cc22,Citizens Against Richwood Solar,3,Next door,Union,,2025-01,https://marysvillejt.com/2024/05/09/anti-solar-group-airs-concerns,renewables
 39041,grp_16be6109,Preserve Knox County,3,Next door,Knox,,2024,https://www.canarymedia.com/articles/enn/ohio-landowners-say-solar-opposition-groups-threaten-their-property-rights,renewables
 39041,grp_1d5f96e1,Ohio Consumers' Counsel,4,Other development,data center records in Franklin,,2026-02-05,https://ohiosenate.gov/members/kent-smith/news/smith-senate-democrats-in-calling-for-bipartisan-data-center-accountability-legislation,data_center
 39041,grp_4c56ebfb,Ohioans for Responsible Development,4,Other development,data center records in Franklin,,2025-12-08,https://www.statenews.org/section/the-ohio-newsroom/2026-02-26/ohio-towns-are-pushing-back-against-data-centers-to-varying-degrees-of-success,data_center
@@ -3978,7 +3978,7 @@ fips,group_id,group_name,tier,tier_label,basis,matched_on,known_from,known_from_
 39047,grp_d69c33bb,Scioto Township residents (ad hoc),4,Other development,data center records in Pickaway,,2026-03-06,https://www.sciotopost.com/scioto-township-enacts-12-month-data-center-moratorium-amid-statewide-tech-surge/,data_center
 39047,grp_f87df42c,Muhlenberg TWP and Community Against Data Center and/or Power Distribution Build,4,Other development,data center records in Pickaway,,2026-02-06,https://www.change.org/p/muhlenberg-twp-and-community-against-data-center-and-or-power-distribution-build,data_center
 39049,grp_092c5694,Protect Pickaway Alliance,4,Other development,data center records in Pickaway,,2025-12-19,https://www.sciotopost.com/south-bloomfield-ashville-move-to-block-data-centers-as-pickaway-county-opposition-grows/,data_center
-39049,grp_0ac8cc22,Citizens Against Richwood Solar,3,Next door,Union,,2025,https://marysvillejt.com/2024/05/09/anti-solar-group-airs-concerns,renewables
+39049,grp_0ac8cc22,Citizens Against Richwood Solar,3,Next door,Union,,2025-01,https://marysvillejt.com/2024/05/09/anti-solar-group-airs-concerns,renewables
 39049,grp_1d5f96e1,Ohio Consumers' Counsel,4,Other development,data center records in this county,,2026-02-05,https://ohiosenate.gov/members/kent-smith/news/smith-senate-democrats-in-calling-for-bipartisan-data-center-accountability-legislation,data_center
 39049,grp_4c56ebfb,Ohioans for Responsible Development,4,Other development,data center records in this county,,2025-12-08,https://www.statenews.org/section/the-ohio-newsroom/2026-02-26/ohio-towns-are-pushing-back-against-data-centers-to-varying-degrees-of-success,data_center
 39049,grp_5f11cfb8,Sunbury Residents Against Data Centers,4,Other development,data center records in Delaware,,2026-04-15,https://abc6onyourside.com/news/local/sunbury-ohio-delaware-county-residents-voice-opposition-to-proposed-amazon-data-center,data_center
@@ -4006,7 +4006,7 @@ fips,group_id,group_name,tier,tier_label,basis,matched_on,known_from,known_from_
 39063,grp_34c45a46,Coalition Against Data Centers in South Ohio,4,Other development,data center records in Wood,,2025-04-01,https://www.13abc.com/2026/02/19/northwest-ohio-communities-grapple-with-data-center-developments-possible-plans/,data_center
 39063,grp_5ded0c56,Wood County Residents Against Data Centers,4,Other development,data center records in Wood,,2026-01-06,https://bgindependentmedia.org/meta-data-center-how-it-went-from-economic-development-coup-to-project-local-residents-rue/,data_center
 39063,grp_cc49a0a0,Buckeye Environmental Network,4,Other development,data center records in Allen,,2026-03-07,https://www.limaohio.com/top-stories/2026/03/07/opponents-organize-to-fight-data-centers-permit/,data_center
-39065,grp_0ac8cc22,Citizens Against Richwood Solar,3,Next door,Union,,2025,https://marysvillejt.com/2024/05/09/anti-solar-group-airs-concerns,renewables
+39065,grp_0ac8cc22,Citizens Against Richwood Solar,3,Next door,Union,,2025-01,https://marysvillejt.com/2024/05/09/anti-solar-group-airs-concerns,renewables
 39065,grp_c63df3d8,Jerome Township Residents Coalition,4,Other development,data center records in Union,,2025-09-03,https://www.wosu.org/politics-government/2025-09-09/jerome-township-puts-pause-on-new-data-center-development-for-nine-months,data_center
 39065,grp_cc49a0a0,Buckeye Environmental Network,4,Other development,data center records in Allen,,2026-03-07,https://www.limaohio.com/top-stories/2026/03/07/opponents-organize-to-fight-data-centers-permit/,data_center
 39069,grp_34c45a46,Coalition Against Data Centers in South Ohio,4,Other development,data center records in Wood,,2025-04-01,https://www.13abc.com/2026/02/19/northwest-ohio-communities-grapple-with-data-center-developments-possible-plans/,data_center
@@ -4041,7 +4041,7 @@ fips,group_id,group_name,tier,tier_label,basis,matched_on,known_from,known_from_
 39089,grp_b3207e41,Washington Township trustees (moratorium),4,Other development,data center records in Franklin,,2025-12-08,https://www.statenews.org/section/the-ohio-newsroom/2026-02-26/ohio-towns-are-pushing-back-against-data-centers-to-varying-degrees-of-success,data_center
 39089,grp_b5102bf2,Protect Hilliard,4,Other development,data center records in Franklin,,2026-02-24,https://www.axios.com/local/columbus/2026/03/04/amazon-hilliard-data-center-fuel-cell-debate,data_center
 39089,grp_c9a105ec,Food & Water Watch,4,Other development,data center records in Franklin,,2026-03-12,https://www.wosu.org/politics-government/2026-03-11/columbus-city-council-to-hold-hearing-on-data-center-growth-in-central-ohio,data_center
-39091,grp_0ac8cc22,Citizens Against Richwood Solar,3,Next door,Union,,2025,https://marysvillejt.com/2024/05/09/anti-solar-group-airs-concerns,renewables
+39091,grp_0ac8cc22,Citizens Against Richwood Solar,3,Next door,Union,,2025-01,https://marysvillejt.com/2024/05/09/anti-solar-group-airs-concerns,renewables
 39091,grp_380b3fd9,Cedar Bog Nature Preserve (supporters),4,Other development,data center records in Champaign,,2026-03-03,https://www.change.org/p/no-data-centers-in-champaign-county-ohio,data_center
 39091,grp_b6c0f3dc,"No Data Centers In Urbana, OH",4,Other development,data center records in Champaign,,2026-06-17,https://www.urbanacitizen.com/2026/03/03/council-presses-pause-button-on-data-center-opposition-celebrates-temporary-moratorium/,data_center
 39091,grp_c63df3d8,Jerome Township Residents Coalition,4,Other development,data center records in Union,,2025-09-03,https://www.wosu.org/politics-government/2025-09-09/jerome-township-puts-pause-on-new-data-center-development-for-nine-months,data_center
@@ -4057,7 +4057,7 @@ fips,group_id,group_name,tier,tier_label,basis,matched_on,known_from,known_from_
 39095,grp_dc095232,Dundee's Not for Sale,4,Other development,data center records in Monroe,,2025-10-02,https://bluewaterhealthyliving.com/news/local-news/michigan/where-does-dundee-township-stand-on-the-proposed-data-center/,data_center
 39095,grp_f55c8e08,Protect Frenchtown MI,4,Other development,data center records in Monroe,,2025-11-17,https://www.datacenterdynamics.com/en/news/cloverleaf-targets-200-acre-data-center-development-in-michigan/,data_center
 39097,grp_092c5694,Protect Pickaway Alliance,4,Other development,data center records in Pickaway,,2025-12-19,https://www.sciotopost.com/south-bloomfield-ashville-move-to-block-data-centers-as-pickaway-county-opposition-grows/,data_center
-39097,grp_0ac8cc22,Citizens Against Richwood Solar,3,Next door,Union,,2025,https://marysvillejt.com/2024/05/09/anti-solar-group-airs-concerns,renewables
+39097,grp_0ac8cc22,Citizens Against Richwood Solar,3,Next door,Union,,2025-01,https://marysvillejt.com/2024/05/09/anti-solar-group-airs-concerns,renewables
 39097,grp_1d5f96e1,Ohio Consumers' Counsel,4,Other development,data center records in Franklin,,2026-02-05,https://ohiosenate.gov/members/kent-smith/news/smith-senate-democrats-in-calling-for-bipartisan-data-center-accountability-legislation,data_center
 39097,grp_380b3fd9,Cedar Bog Nature Preserve (supporters),4,Other development,data center records in Champaign,,2026-03-03,https://www.change.org/p/no-data-centers-in-champaign-county-ohio,data_center
 39097,grp_4c56ebfb,Ohioans for Responsible Development,4,Other development,data center records in Franklin,,2025-12-08,https://www.statenews.org/section/the-ohio-newsroom/2026-02-26/ohio-towns-are-pushing-back-against-data-centers-to-varying-degrees-of-success,data_center
@@ -4073,7 +4073,7 @@ fips,group_id,group_name,tier,tier_label,basis,matched_on,known_from,known_from_
 39099,grp_2ae49028,Stop the Data Center Construction in Perry Township,4,Other development,data center records in Stark,,2025-08-01,https://www.yahoo.com/news/articles/many-perry-township-residents-voice-114547726.html,data_center
 39099,grp_34c45a46,Coalition Against Data Centers in South Ohio,4,Other development,data center records in Trumbull,,2025-10-01,https://www.change.org/p/prevent-the-construction-of-ai-data-center-in-lordstown,data_center
 39099,grp_52d89e57,Hubbard Residents Against Data Centers,4,Other development,data center records in Trumbull,,2026-02-15,https://www.tribtoday.com/news/local-news/2026/02/hubbard-township-oks-moratorium-on-data-centers/,data_center
-39101,grp_0ac8cc22,Citizens Against Richwood Solar,3,Next door,Union,,2025,https://marysvillejt.com/2024/05/09/anti-solar-group-airs-concerns,renewables
+39101,grp_0ac8cc22,Citizens Against Richwood Solar,3,Next door,Union,,2025-01,https://marysvillejt.com/2024/05/09/anti-solar-group-airs-concerns,renewables
 39101,grp_5f11cfb8,Sunbury Residents Against Data Centers,4,Other development,data center records in Delaware,,2026-04-15,https://abc6onyourside.com/news/local/sunbury-ohio-delaware-county-residents-voice-opposition-to-proposed-amazon-data-center,data_center
 39101,grp_c63df3d8,Jerome Township Residents Coalition,4,Other development,data center records in Union,,2025-09-03,https://www.wosu.org/politics-government/2025-09-09/jerome-township-puts-pause-on-new-data-center-development-for-nine-months,data_center
 39103,grp_e86d12d2,"Save the IX Center Campaign (Cassia Core, organizer)",4,Other development,data center records in Cuyahoga,,2025-10-01,https://www.change.org/p/stop-ai-data-center-construction-at-cleveland-ix-center,data_center
@@ -4140,7 +4140,7 @@ fips,group_id,group_name,tier,tier_label,basis,matched_on,known_from,known_from_
 39155,grp_34c45a46,Coalition Against Data Centers in South Ohio,4,Other development,data center records in this county,,2025-10-01,https://www.change.org/p/prevent-the-construction-of-ai-data-center-in-lordstown,data_center
 39155,grp_52d89e57,Hubbard Residents Against Data Centers,4,Other development,data center records in this county,,2026-02-15,https://www.tribtoday.com/news/local-news/2026/02/hubbard-township-oks-moratorium-on-data-centers/,data_center
 39157,grp_2ae49028,Stop the Data Center Construction in Perry Township,4,Other development,data center records in Stark,,2025-08-01,https://www.yahoo.com/news/articles/many-perry-township-residents-voice-114547726.html,data_center
-39159,grp_0ac8cc22,Citizens Against Richwood Solar,1,Same county,Richwood Solar,,2025,https://marysvillejt.com/2024/05/09/anti-solar-group-airs-concerns,renewables
+39159,grp_0ac8cc22,Citizens Against Richwood Solar,1,Same county,Richwood Solar,,2025-01,https://marysvillejt.com/2024/05/09/anti-solar-group-airs-concerns,renewables
 39159,grp_1d5f96e1,Ohio Consumers' Counsel,4,Other development,data center records in Franklin,,2026-02-05,https://ohiosenate.gov/members/kent-smith/news/smith-senate-democrats-in-calling-for-bipartisan-data-center-accountability-legislation,data_center
 39159,grp_380b3fd9,Cedar Bog Nature Preserve (supporters),4,Other development,data center records in Champaign,,2026-03-03,https://www.change.org/p/no-data-centers-in-champaign-county-ohio,data_center
 39159,grp_4c56ebfb,Ohioans for Responsible Development,4,Other development,data center records in Franklin,,2025-12-08,https://www.statenews.org/section/the-ohio-newsroom/2026-02-26/ohio-towns-are-pushing-back-against-data-centers-to-varying-degrees-of-success,data_center
@@ -5292,7 +5292,7 @@ fips,group_id,group_name,tier,tier_label,basis,matched_on,known_from,known_from_
 48477,grp_70aaa1ef,Move the Gas Plant,4,Other development,data center records in Lee,,2026-01-01,https://www.texastribune.org/2025/06/05/texas-data-centers-gas-power-plants-ai/,data_center
 48477,grp_a8136a06,FayCoSaysNo,3,Next door,Fayette,,2024,https://www.fayettecountyrecord.com/news/opposition-mounts-against-wind-energy-project-here,renewables
 48479,grp_5e996240,Citizens for Responsible Energy,2,Same company,Apex Energy: Black Angus,Apex Energy,2026-06,https://cardinalnews.org/2021/11/23/why-dont-we-have-more-wind-energy-in-southwest-virginia-or-any/,renewables
-48479,grp_c3111039,California Native Plant Society,2,Same company,BayWa r.e. Wind: Corazon Solar Phase II,BayWa r.e. Wind,2024,https://keyt.com/?p=136049,renewables
+48479,grp_c3111039,California Native Plant Society,2,Same company,BayWa r.e. Wind: Corazon Solar Phase II,BayWa r.e. Wind,2020-01-28,https://keyt.com/?p=136049,renewables
 48489,grp_7e453c5d,South Texas Environmental Justice Network,4,Other development,data center records in Cameron,,2026-04-07,https://myrgv.com/local-news/2026/04/09/cameron-county-calls-for-long-term-planning-on-proposed-data-centers/,data_center
 48491,grp_14bef2ae,Griffin family plaintiffs,4,Other development,data center records in this county,,2025-09-26,https://datacenterwatch.substack.com/p/briefing-10032025,data_center
 48491,grp_2b5ef303,Stop the Hutto Data Center,4,Other development,data center records in this county,,2026-04-17,https://communityimpact.com/austin/pflugerville-hutto/development/2026/04/09/hutto-residents-air-concerns-over-proposed-data-center/,data_center

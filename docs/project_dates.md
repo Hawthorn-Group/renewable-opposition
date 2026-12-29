@@ -30,6 +30,8 @@ A project is flagged (`flag`) when its decision date falls before its proposal d
 
 The slash command `/date-projects` runs these steps.
 
+A reading here never changes a project's outcome. When both readings agree on a decision that the record lists as undecided or unverified, `scripts/verification_worklist.py` puts the document they opened in the outcome worklist's `located_url`. The next outcome reading starts there and asks a different question: does the decision still stand? The first run of that check (2026-12-29) covered 78 projects. A lawsuit, a later permit or a page that could not be read left about one in five without a settled outcome.
+
 ### Agreement
 
 - **Proposal dates** agree when they lie within 365 days of each other (`proposed_tolerance_days`). Readers may find different early documents (a lease campaign in one, the application in the other), and both dates are true bounds, so the earlier is written. Further apart, the two readings may describe two proposals, and the part stays open.

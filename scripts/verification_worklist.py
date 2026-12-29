@@ -87,6 +87,13 @@ reports the decision:
                 newest headline's address goes in located_url when the row
                 has none. A headline is a place to look, never evidence.
 
+  Dated         when two readings of a project's dates already agreed on a
+  decisions     decision (data/review/project_date_resolutions.csv), the
+                document they opened goes in located_url when the row has
+                none. They were asked when the project was decided, not
+                whether the decision still stands, so the outcome is read
+                again before the record changes.
+
 Usage
   python scripts/verification_worklist.py
 """
@@ -108,6 +115,7 @@ from later_news import headlines, later_news  # noqa: E402
 OUTCOME_WORKLIST = REVIEW_DIR / "outcome_worklist.csv"
 VERIFICATION_LOG = REVIEW_DIR / "verification_log.csv"
 RESTRICTION_WORKLIST = REVIEW_DIR / "restriction_worklist.csv"
+PROJECT_DATES = REVIEW_DIR / "project_date_resolutions.csv"
 QUEUE_MATCHES = ROOT / "data" / "reference" / "queue_matches.csv"
 
 OUTCOME_TIERS = ("blocked_unverified", "advanced_unverified", "needs_review", "approval_check", "pending")
@@ -138,6 +146,7 @@ BUILT = re.compile(
     r"operating (tab|sheet): plant id|plant \d+ [^.]{0,40}under construction)|"
     r"\((OP|U)\) (operating|under construction)", re.I)
 LAPSED = "lapsed_unconfirmed"
+DECIDED = ("blocked", "advanced", "restricted")
 IMPACT_RANK = {"sole_severe": 0, "sole_record": 1, "": 2}
 SEVERE = 3
 # A completed decision stated in the past tense, and the words that mean the
@@ -220,12 +229,24 @@ def approval_checks(projects: list[dict], notes: dict[str, str], log: list[dict]
     return out
 
 
+def dated_decisions(projects: list[dict], readings: list[dict]) -> dict[str, str]:
+    """source_record_id -> the document in which two readings of the project's
+    dates agreed on a decision. A reading that found none (pending) names no
+    document that could settle the outcome."""
+    urls = {_s(r.get("key")): _s(r.get("decision_url")) for r in readings
+            if _s(r.get("decision_status")) in DECIDED and _s(r.get("decision_url"))}
+    return {_s(p.get("source_record_id")): urls[_s(p.get("id"))] for p in projects
+            if _s(p.get("source_record_id")) and _s(p.get("id")) in urls}
+
+
 def outcome_rows(projects: list[dict], resolved: set[str], located: dict[str, str] | None = None,
                  today: date | None = None, queue_conflicts: dict[str, str] | None = None,
-                 later: dict[str, dict] | None = None, old_approvals: set[str] | None = None) -> list[dict]:
+                 later: dict[str, dict] | None = None, old_approvals: set[str] | None = None,
+                 dated: dict[str, str] | None = None) -> list[dict]:
     """queue_conflicts: source_record_id -> the conflict scripts/queue_matches.py
     found between a strong queue match and the published outcome.
-    old_approvals: the ids approval_checks() returns."""
+    old_approvals: the ids approval_checks() returns.
+    dated: the documents dated_decisions() returns."""
     today = today or date.today()
     queue_conflicts, later = queue_conflicts or {}, later or {}
     seen, rows = set(), []
@@ -253,7 +274,8 @@ def outcome_rows(projects: list[dict], resolved: set[str], located: dict[str, st
             "decision_language": decision_language(_row_text(p)) if outcome in ("pending", "needs_review") else "",
             "has_litigation": p.get("has_litigation"),
             "what_would_confirm": WHAT_CONFIRMS[tier],
-            "located_url": (located or {}).get(rid, "") or later.get(rid, {}).get("url", ""),
+            "located_url": (located or {}).get(rid, "") or later.get(rid, {}).get("url", "")
+            or ("" if old else (dated or {}).get(rid, "")),
             "search_query": query,
             "facility_status": p.get("facility_status") or "",
             "facility_conflict": p.get("facility_conflict") or "",
@@ -434,7 +456,8 @@ def main() -> int:
     notes = {_s(r.get("source_record_id")): _s(r.get("evidence_note"))
              for r in read_csv(REVIEW_DIR / "outcome_resolutions.csv")}
     outcomes = outcome_rows(projects, resolved, lead_outcomes, queue_conflicts=queue_conflicts, later=project_news,
-                            old_approvals=approval_checks(projects, notes, read_csv(VERIFICATION_LOG), date.today()))
+                            old_approvals=approval_checks(projects, notes, read_csv(VERIFICATION_LOG), date.today()),
+                            dated=dated_decisions(projects, read_csv(PROJECT_DATES)))
     restr = restriction_rows(restrictions, checked, lead_sources, sample, later=rule_news)
     write_csv(OUTCOME_WORKLIST, outcomes, OUTCOME_FIELDS)
     write_csv(RESTRICTION_WORKLIST, restr, RESTRICTION_FIELDS)

@@ -194,6 +194,7 @@ Restriction tiers, weakest evidence first: `compiled_flagged`, `compiled_record`
 
 - A pending restriction is stale after 120 days (from `status_as_of`).
 - A pending project is overdue after 365 days (from the latest date in `event_date_text`, at the end of its precision).
+- `located_url` holds the document in which two readings of a project's dates agreed on a decision (`data/review/project_date_resolutions.csv`), when the row has no other address. Those readings asked when the project was decided, not whether the decision still stands, so the outcome is read again before the record changes.
 - `decision_language` lists words in a pending row's own text that state a completed decision (pattern `\b(approved|adopted|enacted|denied|rejected|withdrawn|withdrew|cancell?ed|abandoned|dismissed|granted|upheld|overturned|unanimously (approved|adopted|voted|rejected|denied)|voted (down|to approve|to deny|to reject))\b`) unless any word says the step was not final (pattern `\b(initial|first reading|preliminary|tentative(ly)?|consider(s|ing)?|weigh(s|ing)?|to vote|will vote|set to|plans? to|propos(e|es|ed|al)|draft(s|ing)?|move[sd]? toward|towards?|hearing|could|may|seeks?|push(es)? for|calls? for|urge[sd]?|asks?|appeal(s|ed|ing)?|pending|lawsuit|sue[sd]?|suit|challeng(e|es|ed|ing)|petition(s|ed)?|intervene[sd]?|remand(s|ed)?)\b`).
 
 ## Negative checks (`scripts/negative_checks.py`)

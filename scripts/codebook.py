@@ -195,6 +195,8 @@ def render() -> str:
         f"A pending restriction is stale after {vw.STALE_PENDING_DAYS} days (from `status_as_of`).",
         f"A pending project is overdue after {vw.STALE_OUTCOME_DAYS} days (from the latest date in "
         "`event_date_text`, at the end of its precision).",
+        "`located_url` holds the document in which two readings of a project's dates agreed on a decision (`data/review/project_date_resolutions.csv`), "
+        "when the row has no other address. Those readings asked when the project was decided, not whether the decision still stands, so the outcome is read again before the record changes.",
         f"`decision_language` lists words in a pending row's own text that state a completed decision "
         f"(pattern `{vw.DECISION.pattern}`) unless any word says the step was not final "
         f"(pattern `{vw.NOT_FINAL.pattern}`).",
