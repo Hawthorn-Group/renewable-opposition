@@ -1,0 +1,442 @@
+{
+ "_comment": "Sites whose robots.txt closes a cited page to our reader, read by scripts/open_copies.py. We never open them. host covers its subdomains. kind: vendor (publishes for many bodies) or government (one body's own site, whose other documents are searched for leads too). bars: all (every automated reader) or named (AI readers by name). rebuild follows data-centers' format in configs/integrations.json: decision is built, planned or no, how says where the information first comes from, with names our own files; built means that file already looks for this site's records, not that every record was found. Add a host here when a cited page turns out to be closed, and remove it when its robots.txt opens.",
+ "blocks_per_target": 8,
+ "lead_terms": "solar|photovoltaic|\\bwind[ _-]?(energy|farm|turbine|power|tower|ordinance)|wecs|bess\\b|batter(y|ies)|energy[ _-]?(storage|system|conversion)|renewable|morator|(zoning|land[ _-]?use|development)[ _-]*(code|ordinance|regulation|resolution)|unified[ _-]?development",
+ "lead_skip": "battery[ _-]?(disposal|recycl)|recycl|/(tag|category|author|feed|calendar|events?)/|\\.(jpe?g|png|gif|ics)($|\\?)",
+ "hosts": [
+  {
+   "host": "ecode360.com",
+   "kind": "vendor",
+   "bars": "named",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "built",
+    "how": "The adopting ordinance comes from the body that passed it: its own site, its minutes, or the state's filed copy where a state keeps one (New York does, and Oregon's filed notices of 2006 to 2016 are in the University of Oregon's Scholars' Bank).",
+    "with": [
+     "scripts/extractors/ny_dos_local_laws.py",
+     "scripts/open_copies.py"
+    ]
+   }
+  },
+  {
+   "host": "municode.com",
+   "kind": "vendor",
+   "bars": "named",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "planned",
+    "how": "The adopting ordinance comes from the body that passed it: its own site, its minutes, or the state's filed copy where a state keeps one (New York does, and Oregon's filed notices of 2006 to 2016 are in the University of Oregon's Scholars' Bank)."
+   }
+  },
+  {
+   "host": "amlegal.com",
+   "kind": "vendor",
+   "bars": "named",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "planned",
+    "how": "The adopting ordinance comes from the body that passed it: its own site, its minutes, or the state's filed copy where a state keeps one (New York does, and Oregon's filed notices of 2006 to 2016 are in the University of Oregon's Scholars' Bank)."
+   }
+  },
+  {
+   "host": "encodeplus.com",
+   "kind": "vendor",
+   "bars": "all",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "planned",
+    "how": "The adopting ordinance comes from the body that passed it: its own site, its minutes, or the state's filed copy where a state keeps one (New York does, and Oregon's filed notices of 2006 to 2016 are in the University of Oregon's Scholars' Bank)."
+   }
+  },
+  {
+   "host": "civicclerk.com",
+   "kind": "vendor",
+   "bars": "named",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "planned",
+    "how": "Minutes and packets come first from the body's clerk: its own site, a legal notice, or a state register."
+   }
+  },
+  {
+   "host": "civicweb.net",
+   "kind": "vendor",
+   "bars": "all",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "planned",
+    "how": "Minutes and packets come first from the body's clerk: its own site, a legal notice, or a state register."
+   }
+  },
+  {
+   "host": "diligentoneplatform.com",
+   "kind": "vendor",
+   "bars": "all",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "planned",
+    "how": "Minutes and packets come first from the body's clerk: its own site, a legal notice, or a state register."
+   }
+  },
+  {
+   "host": "destinyhosted.com",
+   "kind": "vendor",
+   "bars": "all",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "planned",
+    "how": "Minutes and packets come first from the body's clerk: its own site, a legal notice, or a state register."
+   }
+  },
+  {
+   "host": "chesapeake.granicus.com",
+   "kind": "vendor",
+   "bars": "all",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "planned",
+    "how": "Minutes and packets come first from the body's clerk: its own site, a legal notice, or a state register."
+   }
+  },
+  {
+   "host": "cosb.granicus.com",
+   "kind": "vendor",
+   "bars": "all",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "planned",
+    "how": "Minutes and packets come first from the body's clerk: its own site, a legal notice, or a state register."
+   }
+  },
+  {
+   "host": "tuolumneco.granicus.com",
+   "kind": "vendor",
+   "bars": "all",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "planned",
+    "how": "Minutes and packets come first from the body's clerk: its own site, a legal notice, or a state register."
+   }
+  },
+  {
+   "host": "az-navajocounty.civicplus.com",
+   "kind": "vendor",
+   "bars": "all",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "planned",
+    "how": "Minutes and packets come first from the body's clerk: its own site, a legal notice, or a state register."
+   }
+  },
+  {
+   "host": "thecr.com",
+   "kind": "vendor",
+   "bars": "named",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "planned",
+    "how": "A newspaper. The vote it reports comes from the body's own minutes."
+   }
+  },
+  {
+   "host": "claytoncountyia.gov",
+   "kind": "government",
+   "state": "IA",
+   "body": "Clayton County",
+   "bars": "named",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "built",
+    "how": "Copies the public web archive was allowed to keep.",
+    "with": [
+     "scripts/open_copies.py"
+    ]
+   }
+  },
+  {
+   "host": "columbusco.org",
+   "kind": "government",
+   "state": "NC",
+   "body": "Columbus County",
+   "bars": "named",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "built",
+    "how": "Copies the public web archive was allowed to keep.",
+    "with": [
+     "scripts/open_copies.py"
+    ]
+   }
+  },
+  {
+   "host": "mitchellcounty.iowa.gov",
+   "kind": "government",
+   "state": "IA",
+   "body": "Mitchell County",
+   "bars": "named",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "built",
+    "how": "Copies the public web archive was allowed to keep.",
+    "with": [
+     "scripts/open_copies.py"
+    ]
+   }
+  },
+  {
+   "host": "planning.calaverasgov.us",
+   "kind": "government",
+   "state": "CA",
+   "body": "Calaveras County",
+   "bars": "all",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "built",
+    "how": "Copies the public web archive was allowed to keep.",
+    "with": [
+     "scripts/open_copies.py"
+    ]
+   }
+  },
+  {
+   "host": "townofcarltonny.gov",
+   "kind": "government",
+   "state": "NY",
+   "body": "Carlton",
+   "bars": "named",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "built",
+    "how": "Copies the public web archive was allowed to keep.",
+    "with": [
+     "scripts/open_copies.py"
+    ]
+   }
+  },
+  {
+   "host": "warrencountyohio.gov",
+   "kind": "government",
+   "state": "OH",
+   "body": "Warren County",
+   "bars": "named",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "built",
+    "how": "Copies the public web archive was allowed to keep.",
+    "with": [
+     "scripts/open_copies.py"
+    ]
+   }
+  },
+  {
+   "host": "wilkincounty.gov",
+   "kind": "government",
+   "state": "MN",
+   "body": "Wilkin County",
+   "bars": "named",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "built",
+    "how": "Copies the public web archive was allowed to keep.",
+    "with": [
+     "scripts/open_copies.py"
+    ]
+   }
+  },
+  {
+   "host": "aitkincountymn.gov",
+   "kind": "government",
+   "state": "MN",
+   "body": "Aitkin County",
+   "bars": "named",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "built",
+    "how": "Copies the public web archive was allowed to keep.",
+    "with": [
+     "scripts/open_copies.py"
+    ]
+   }
+  },
+  {
+   "host": "co.aitkin.mn.us",
+   "kind": "government",
+   "state": "MN",
+   "body": "Aitkin County",
+   "bars": "named",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "built",
+    "how": "Copies the public web archive was allowed to keep.",
+    "with": [
+     "scripts/open_copies.py"
+    ]
+   }
+  },
+  {
+   "host": "berrientownship.org",
+   "kind": "government",
+   "state": "MI",
+   "body": "Berrien Township",
+   "bars": "all",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "built",
+    "how": "Copies the public web archive was allowed to keep.",
+    "with": [
+     "scripts/open_copies.py"
+    ]
+   }
+  },
+  {
+   "host": "christiancountyil.gov",
+   "kind": "government",
+   "state": "IL",
+   "body": "Christian County",
+   "bars": "named",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "built",
+    "how": "Copies the public web archive was allowed to keep.",
+    "with": [
+     "scripts/open_copies.py"
+    ]
+   }
+  },
+  {
+   "host": "coolidgeaz.com",
+   "kind": "government",
+   "state": "AZ",
+   "body": "Coolidge",
+   "bars": "named",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "built",
+    "how": "Copies the public web archive was allowed to keep.",
+    "with": [
+     "scripts/open_copies.py"
+    ]
+   }
+  },
+  {
+   "host": "coopersburgborough.org",
+   "kind": "government",
+   "state": "PA",
+   "body": "Coopersburg Borough",
+   "bars": "all",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "built",
+    "how": "Copies the public web archive was allowed to keep.",
+    "with": [
+     "scripts/open_copies.py"
+    ]
+   }
+  },
+  {
+   "host": "greenbrierwv.gov",
+   "kind": "government",
+   "state": "WV",
+   "body": "Greenbrier County",
+   "bars": "named",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "built",
+    "how": "Copies the public web archive was allowed to keep.",
+    "with": [
+     "scripts/open_copies.py"
+    ]
+   }
+  },
+  {
+   "host": "muskogeeok.gov",
+   "kind": "government",
+   "state": "OK",
+   "body": "Muskogee",
+   "bars": "all",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "built",
+    "how": "Copies the public web archive was allowed to keep.",
+    "with": [
+     "scripts/open_copies.py"
+    ]
+   }
+  },
+  {
+   "host": "portercountyin.gov",
+   "kind": "government",
+   "state": "IN",
+   "body": "Porter County",
+   "bars": "named",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "built",
+    "how": "Copies the public web archive was allowed to keep.",
+    "with": [
+     "scripts/open_copies.py"
+    ]
+   }
+  },
+  {
+   "host": "rockdalecountyga.gov",
+   "kind": "government",
+   "state": "GA",
+   "body": "Rockdale County",
+   "bars": "named",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "built",
+    "how": "Copies the public web archive was allowed to keep.",
+    "with": [
+     "scripts/open_copies.py"
+    ]
+   }
+  },
+  {
+   "host": "sandstownshipmi.gov",
+   "kind": "government",
+   "state": "MI",
+   "body": "Sands Township",
+   "bars": "named",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "built",
+    "how": "Copies the public web archive was allowed to keep.",
+    "with": [
+     "scripts/open_copies.py"
+    ]
+   }
+  },
+  {
+   "host": "stlouiscountymn.gov",
+   "kind": "government",
+   "state": "MN",
+   "body": "St. Louis County",
+   "bars": "all",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "built",
+    "how": "Copies the public web archive was allowed to keep.",
+    "with": [
+     "scripts/open_copies.py"
+    ]
+   }
+  },
+  {
+   "host": "townofsalisbury.org",
+   "kind": "government",
+   "state": "VT",
+   "body": "Salisbury",
+   "bars": "named",
+   "checked_on": "2026-12-29",
+   "rebuild": {
+    "decision": "built",
+    "how": "Copies the public web archive was allowed to keep.",
+    "with": [
+     "scripts/open_copies.py"
+    ]
+   }
+  }
+ ]
+}

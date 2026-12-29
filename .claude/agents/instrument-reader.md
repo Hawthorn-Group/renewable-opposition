@@ -39,7 +39,7 @@ built on a document you did not open is the worst one.
   each listed moratorium's adopting document: open that link. Use it to find the
   instrument's number, date and body; never read it as the instrument.
 - `access` is `opened` when you read the document itself in this session, or
-  `archived` when you read an Internet Archive copy (its URL in
+  `archived` when you read a web archive copy (its URL in
   `archived_url`). Search-result text is never a reading, however complete it
   looks; if that is all you have, the result is `not_read`.
 
@@ -218,6 +218,10 @@ this file wins.
 - Do not read a site whose `robots.txt` bars automated readers. Check it
   before you read several pages of one site, and before you read a page with
   a command such as `curl`.
+- For a document on a barred site, look for an open copy first:
+  `python scripts/open_copies.py worklist` lists the copies found, and `fetch`
+  saves one. Cite it with access `archived` and its address in `archived_url`
+  (docs/blocked_sources.md).
 - Do not work around a paywall, a sign-in or a captcha. Never decode
   scrambled or hidden subscriber text, and never pose as a browser to get
   past a refusal.
