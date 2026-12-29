@@ -4,7 +4,7 @@ Generated 2026-12-29 by `scripts/operations_summary.py`. Every number counts row
 
 ## Published
 
-3097 renewables-only restriction instruments (1109 severe, 527 verified, 41 past their end date with no confirmed extension, 767 severe ones in states whose siting law limits local reach); 599 contested projects (260 confirmed); 45 cases.
+3110 renewables-only restriction instruments (1116 severe, 540 verified, 41 past their end date with no confirmed extension, 774 severe ones in states whose siting law limits local reach); 599 contested projects (260 confirmed); 45 cases.
 
 Decided projects (events older than 90 days): 369, of which 228 blocked; confirmed outcomes only: 258, 152 blocked. Conditional on opposition being tracked; see headline_metrics.md.
 
@@ -18,26 +18,26 @@ Decided projects (events older than 90 days): 369, of which 228 blocked; confirm
 |---|---:|---|
 | outcome_worklist.csv | 314 | 118 overdue, 8 with decision language in their text, 1 with a located source |
 | restriction_worklist.csv | 2654 | 48 lapsed, 194 sole severe in a county, 39 with a located source |
-| negative_check_worklist.csv | 45 | 45 no check on record |
-| adjacency_worklist.csv | 278 | neighbours of blocked projects not yet examined |
+| negative_check_worklist.csv | 48 | 48 no check on record |
+| adjacency_worklist.csv | 281 | neighbours of blocked projects not yet examined |
 | fips_misses.csv | 61 | 49 several_counties, 9 not_a_2024_county, 3 not_in_lookup |
 
 ## Review and promotion
 
-Queue: 233 promoted, 62 rejected, 48 confirmed, 5 pending, 20 awaiting_review, 122 lead. Case candidates: 233 (46 promoted, 8 started by a reviewer).
+Queue: 246 promoted, 62 rejected, 50 confirmed, 5 pending, 20 awaiting_review, 126 lead. Case candidates: 233 (46 promoted, 8 started by a reviewer).
 
-Promotion trail: 435 decisions from 2026-10-13 to 2026-12-29 (new or changed decisions only): 283 promoted, 62 rejected, 61 held, 28 awaiting_review, 1 unpublished.
+Promotion trail: 450 decisions from 2026-10-13 to 2026-12-29 (new or changed decisions only): 296 promoted, 63 held, 62 rejected, 28 awaiting_review, 1 unpublished.
 
 | Date | File | Action | What | Reason |
 |---|---|---|---|---|
-| 2026-12-29 | queue.csv | promoted | KS Seneca |  |
-| 2026-12-29 | queue.csv | promoted | CO Meeker |  |
-| 2026-12-29 | queue.csv | promoted | TX League City |  |
-| 2026-12-29 | queue.csv | promoted | NY Winfield |  |
-| 2026-12-29 | queue.csv | promoted | NY Little Falls |  |
-| 2026-12-29 | queue.csv | promoted | NY Little Falls |  |
-| 2026-12-29 | queue.csv | awaiting_review | PA Warrington Township | awaiting review by someone other than its drafter |
-| 2026-12-29 | queue.csv | awaiting_review | PA Union Township | awaiting review by someone other than its drafter |
+| 2026-12-29 | queue.csv | promoted | NC Knightdale |  |
+| 2026-12-29 | queue.csv | promoted | NC Morrisville |  |
+| 2026-12-29 | queue.csv | promoted | NC Holly Springs |  |
+| 2026-12-29 | queue.csv | promoted | NC Fuquay-Varina |  |
+| 2026-12-29 | queue.csv | promoted | NC Waxhaw |  |
+| 2026-12-29 | queue.csv | promoted | NC Marshville |  |
+| 2026-12-29 | queue.csv | promoted | NC Marvin |  |
+| 2026-12-29 | queue.csv | promoted | NC Mineral Springs |  |
 
 ## What checking found
 
@@ -78,4 +78,4 @@ Last error by source: gdelt_renewable_news (2026-12-22: 429 Client Error: Too Ma
 
 ## History and archive
 
-352 snapshot rows over 5 published files; 39 headline changes recorded (2026-09-29 to 2026-12-29). Sources: 256, of which 64 have an Internet Archive snapshot.
+355 snapshot rows over 5 published files; 39 headline changes recorded (2026-09-29 to 2026-12-29). Sources: 269, of which 64 have an Internet Archive snapshot.
