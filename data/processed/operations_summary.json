@@ -2,11 +2,11 @@
  "generated": "2026-12-29",
  "note": "Every number counts rows another module wrote; check it against the file named in the key.",
  "headline": {
-  "restriction_instruments": 3154,
-  "severe": 1130,
-  "verified": 604,
+  "restriction_instruments": 3157,
+  "severe": 1129,
+  "verified": 607,
   "lapsed_unconfirmed": 41,
-  "severe_where_state_limits_local": 785,
+  "severe_where_state_limits_local": 784,
   "projects": 599,
   "projects_confirmed": 320,
   "decided": {
@@ -58,12 +58,12 @@
   }
  },
  "quarantine": {
-  "rows": 506,
+  "rows": 503,
   "by_entity": {
-   "restrictions": 506
+   "restrictions": 503
   },
   "by_blocking_code": {
-   "PRIMARY_SOURCE_CONTRADICTS": 498,
+   "PRIMARY_SOURCE_CONTRADICTS": 495,
    "SCOPE_DATA_CENTER_ONLY": 8
   }
  },
@@ -117,21 +117,28 @@
   }
  },
  "promotion_trail": {
-  "decisions": 516,
+  "decisions": 517,
   "by_action": {
-   "promoted": 356,
+   "promoted": 357,
    "held": 66,
    "rejected": 62,
    "awaiting_review": 31,
    "unpublished": 1
   },
   "by_file": {
-   "queue.csv": 462,
+   "queue.csv": 463,
    "cases_candidates.csv": 54
   },
   "first": "2026-10-13",
   "last": "2026-12-29",
   "recent": [
+   {
+    "date": "2026-12-29",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "OH Plymouth Township",
+    "reason": ""
+   },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
@@ -180,19 +187,12 @@
     "action": "promoted",
     "what": "NC New Hanover County",
     "reason": ""
-   },
-   {
-    "date": "2026-12-29",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "NC Durham",
-    "reason": ""
    }
   ]
  },
  "review": {
   "queue_by_status": {
-   "promoted": 306,
+   "promoted": 307,
    "rejected": 62,
    "confirmed": 53,
    "pending": 5,
@@ -200,7 +200,7 @@
    "lead": 134
   },
   "queue_by_entity": {
-   "restriction": 489,
+   "restriction": 490,
    "contested_project": 80,
    "case": 14
   },
@@ -209,15 +209,15 @@
   "case_candidates_promoted": 46
  },
  "history": {
-  "snapshot_rows": 380,
+  "snapshot_rows": 383,
   "snapshot_files": 5,
   "headline_history_rows": 39,
   "headline_first_change": "2026-09-29",
   "headline_last_change": "2026-12-29",
   "latest": {
-   "restrictions": "3154",
-   "severe_restrictions": "1130",
-   "verified_restrictions": "604",
+   "restrictions": "3157",
+   "severe_restrictions": "1129",
+   "verified_restrictions": "607",
    "multi_sector_restrictions": "78",
    "contested_projects": "599",
    "confirmed_outcomes": "320",
@@ -247,8 +247,8 @@
     "access_archived": 3,
     "access_opened": 431,
     "checked": 434,
-    "confirmed": 231,
-    "contradicts": 203
+    "confirmed": 234,
+    "contradicts": 200
    },
    "Sabin": {
     "access_archived": 5,
