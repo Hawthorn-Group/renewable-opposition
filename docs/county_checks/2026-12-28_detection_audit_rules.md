@@ -121,11 +121,10 @@ The audit's 27% result does not change. It compares the audit with the record as
 
 The three pauses held above now have their dates. The copies filed with the New York Department of State carry a filing stamp, and each law takes effect on filing. By their own terms, the two Little Falls pauses (solar and wind) ended on 2026-12-15 and the Winfield battery storage pause ended on 2026-12-18. The towns have not posted their November and December 2026 minutes, so an extension is not ruled out. The three rows publish as lapsed and not confirmed.
 
-Four rules that an earlier pass published on 2026-12-27 are now held. Halfmoon, Union, and Warrington townships in Pennsylvania were read on ecode360.com, and McHenry County, Illinois, on files.amlegal.com. Both sites bar automated readers. The townships' own sites point to the same code host, and the McHenry County site refuses automated requests. A person has to open these:
+Three wind rules that an earlier pass published on 2026-12-27 are now held: those of Halfmoon, Union, and Warrington townships in Pennsylvania. They were read on ecode360.com, which bars automated readers. The townships' own sites point to the same code host. A person has to open these:
 
 | State | Government | Technology | Address |
 |---|---|---|---|
 | PA | Halfmoon Township, Centre County | wind | https://ecode360.com/HA1360/laws/LF1147364.pdf |
 | PA | Union Township, Berks County | wind | https://ecode360.com/UN1916/laws/LF1652913.pdf |
 | PA | Warrington Township, Bucks County | wind | https://ecode360.com/WA0807/laws/LF1411093.pdf |
-| IL | McHenry County | wind | https://files.amlegal.com/pdffiles/McHenryCounty/O-202304-12-016.pdf |
