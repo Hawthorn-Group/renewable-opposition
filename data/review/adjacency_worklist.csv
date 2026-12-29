@@ -155,7 +155,6 @@ county_fips,state,county,trigger_instrument_id,trigger_jurisdiction,trigger_stat
 20159,KS,Rice,mn:ks-south-hutchinson-2026,South Hutchinson,KS,moratorium,active,2026-05-26,battery_storage,"""Rice County"" Kansas moratorium OR ordinance solar OR wind OR ""battery storage"""
 20095,KS,Kingman,mn:ks-south-hutchinson-2026,South Hutchinson,KS,moratorium,active,2026-05-26,battery_storage,"""Kingman County"" Kansas moratorium OR ordinance solar OR wind OR ""battery storage"""
 19181,IA,Warren,mn:ia-madison-county-2026,Madison County,IA,moratorium,active,2026-05-26,battery_storage,"""Warren County"" Iowa moratorium OR ordinance solar OR wind OR ""battery storage"""
-37127,NC,Nash,mn:nc-city-of-wilson-2026,City of Wilson,NC,moratorium,active,2026-05-21,battery_storage,"""Nash County"" North Carolina moratorium OR ordinance solar OR wind OR ""battery storage"""
 53061,WA,Snohomish,mn:wa-north-bend-2026,North Bend,WA,moratorium,active,2026-05-19,battery_storage,"""Snohomish County"" Washington moratorium OR ordinance solar OR wind OR ""battery storage"""
 53007,WA,Chelan,mn:wa-north-bend-2026,North Bend,WA,moratorium,active,2026-05-19,battery_storage,"""Chelan County"" Washington moratorium OR ordinance solar OR wind OR ""battery storage"""
 20205,KS,Wilson,mn:ks-neosho-county-2026,Neosho County,KS,moratorium,active,2026-05-19,battery_storage,"""Wilson County"" Kansas moratorium OR ordinance solar OR wind OR ""battery storage"""

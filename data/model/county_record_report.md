@@ -9,11 +9,11 @@ Written by `scripts/county_record_score.py` from `config/county_record_score.jso
 | Tier | Counties | Meaning |
 |---|---:|---|
 | closed | 60 | Closed: a moratorium or ban in force, or rules that act as one, county-wide |
-| severe | 236 | Severe: rules likely to block most projects |
-| restrictive | 315 | Restrictive: material rules, or blocked projects |
-| regulated | 715 | Regulated but open: rules in force, projects approved under them |
+| severe | 237 | Severe: rules likely to block most projects |
+| restrictive | 319 | Restrictive: material rules, or blocked projects |
+| regulated | 714 | Regulated but open: rules in force, projects approved under them |
 | open | 557 | Open: nothing restrictive on record |
-| no_record | 1261 | No record and no negative check: scored on the profile prior alone |
+| no_record | 1257 | No record and no negative check: scored on the profile prior alone |
 
 ## Reference counties
 
@@ -21,7 +21,7 @@ Written by `scripts/county_record_score.py` from `config/county_record_score.jso
 |---|---|---|---:|---:|---:|---:|---:|---|---|
 | Nicholas, KY | closed | 43.31 (98.8) | 43.31 | 43.31 | 0.0 | 0 | 0.0 | 0.0317 (1) | queue:q_ef439d5e2f (setback, severity 3, in_force, Nicholas County) |
 | Cherokee, KS | closed | 55.33 (99.9) | 55.33 | 46.33 | 9.0 | 0 | 0.0 | 0.2385 (7) | queue:q_011039b3ee (moratorium, severity 4, in_force, Cherokee County) |
-| Harris, TX | restrictive | 16.5 (84.5) | 16.5 | 15.0 | 0.0 | 5 | 7.5 | 0.2735 (8) | queue:q_bbb012a590-2 (setback, severity 3, in_force, Pasadena) |
+| Harris, TX | restrictive | 16.5 (84.4) | 16.5 | 15.0 | 0.0 | 5 | 7.5 | 0.2735 (8) | queue:q_bbb012a590-2 (setback, severity 3, in_force, Pasadena) |
 | Linn, IA | restrictive | 16.0 (84.0) | 16.0 | 18.0 | 0.0 | 0 | 9.0 | 0.6705 (10) | queue:q_67a202417a (setback, severity 2, in_force, Linn County) |
 
 ## State preemption
@@ -61,11 +61,11 @@ Each rule in `state_preemption` caps the severity a local instrument counts at (
 | Tier with no cap | closed | severe | restrictive | regulated | open | no_record |
 |---|---:|---:|---:|---:|---:|---:|
 | closed | 60 | 10 | 10 | 6 | 1 | 0 |
-| severe | 0 | 226 | 41 | 54 | 4 | 0 |
-| restrictive | 0 | 0 | 264 | 61 | 19 | 0 |
-| regulated | 0 | 0 | 0 | 594 | 44 | 0 |
+| severe | 0 | 227 | 41 | 54 | 4 | 0 |
+| restrictive | 0 | 0 | 268 | 61 | 19 | 0 |
+| regulated | 0 | 0 | 0 | 593 | 44 | 0 |
 | open | 0 | 0 | 0 | 0 | 489 | 0 |
-| no_record | 0 | 0 | 0 | 0 | 0 | 1261 |
+| no_record | 0 | 0 | 0 | 0 | 0 | 1257 |
 
 Rows are the tier with no cap, columns the tier scored.
 
@@ -74,25 +74,25 @@ Rows are the tier with no cap, columns the tier scored.
 | County | Tier (no cap to scored) | Combined (no cap to scored) | Record points removed | Rules |
 |---|---|---|---:|---|
 | Huron, MI | closed to severe | 74.04 to 31.15 | 42.89 | MI-local_preemption-1 |
-| Yolo, CA | closed to regulated | 47.28 to 4.5 | 54.52 | CA-local_preemption-1 |
+| Yolo, CA | closed to regulated | 47.31 to 4.5 | 54.52 | CA-local_preemption-1 |
 | Freeborn, MN | closed to regulated | 45.28 to 4.5 | 50.35 | MN-local_preemption-1 |
 | Genesee, MI | closed to regulated | 47.42 to 7.92 | 39.5 | MI-local_preemption-1 |
 | Chisago, MN | closed to open | 41.66 to 2.85 | 47.72 | MN-local_preemption-1 |
-| Marathon, WI | closed to regulated | 48.09 to 9.47 | 51.5 | WI-local_preemption-1 |
+| Marathon, WI | closed to regulated | 48.12 to 9.5 | 51.5 | WI-local_preemption-1 |
 | Kalamazoo, MI | closed to regulated | 41.26 to 4.18 | 44.19 | MI-local_preemption-1 |
 | Anoka, MN | severe to regulated | 39.0 to 4.2 | 42.38 | MN-local_preemption-1 |
 | Berrien, MI | closed to regulated | 41.38 to 6.62 | 34.76 | MI-local_preemption-1 |
 | Morrison, MN | severe to regulated | 39.13 to 4.5 | 42.15 | MN-local_preemption-1 |
-| Ramsey, MN | severe to regulated | 38.73 to 4.2 | 44.5 | MN-local_preemption-1 |
+| Ramsey, MN | severe to regulated | 38.74 to 4.2 | 44.5 | MN-local_preemption-1 |
 | Allegan, MI | severe to regulated | 37.1 to 3.2 | 33.9 | MI-local_preemption-1 |
-| Santa Clara, CA | severe to regulated | 36.32 to 3.04 | 41.85 | CA-local_preemption-1 |
-| El Dorado, CA | severe to regulated | 37.15 to 4.2 | 42.38 | CA-local_preemption-1 |
+| Santa Clara, CA | severe to regulated | 36.34 to 3.04 | 41.85 | CA-local_preemption-1 |
+| El Dorado, CA | severe to regulated | 37.16 to 4.2 | 42.38 | CA-local_preemption-1 |
 | Clinton, MI | severe to open | 35.52 to 2.92 | 32.6 | MI-local_preemption-1 |
-| Butte, CA | severe to regulated | 36.19 to 4.5 | 40.7 | CA-local_preemption-1 |
+| Butte, CA | severe to regulated | 36.2 to 4.5 | 40.7 | CA-local_preemption-1 |
 | Shasta, CA | severe to regulated | 34.0 to 3.4 | 30.6 | CA-local_preemption-1 |
-| Merced, CA | severe to open | 33.09 to 2.7 | 38.0 | CA-local_preemption-1 |
-| Effingham, IL | closed to restrictive | 41.77 to 12.26 | 39.35 | IL-local_preemption-1;IL-local_preemption-3 |
-| Iosco, MI | severe to regulated | 33.52 to 4.76 | 36.8 | MI-local_preemption-1 |
+| Merced, CA | severe to open | 33.12 to 2.7 | 38.0 | CA-local_preemption-1 |
+| Effingham, IL | closed to restrictive | 41.78 to 12.27 | 39.35 | IL-local_preemption-1;IL-local_preemption-3 |
+| Iosco, MI | severe to regulated | 33.53 to 4.76 | 36.8 | MI-local_preemption-1 |
 
 ### Partial exemptions
 
@@ -121,14 +121,14 @@ Deciles of U.S. counties ranked by combined score, ties broken by Headwind score
 |---:|---:|---|---|
 | 1 | 315 | 0.0 to 0.69 | -3.542 to -1.281 |
 | 2 | 314 | 0.69 to 1.87 | -1.279 to -0.842 |
-| 3 | 315 | 1.91 to 2.55 | -0.841 to -0.524 |
-| 4 | 314 | 2.55 to 3.84 | -0.523 to -0.253 |
-| 5 | 314 | 3.85 to 5.14 | -0.253 to 0.0 |
-| 6 | 315 | 5.14 to 6.6 | 0.0 to 0.253 |
-| 7 | 314 | 6.6 to 9.67 | 0.254 to 0.524 |
-| 8 | 315 | 9.68 to 12.45 | 0.525 to 0.842 |
-| 9 | 314 | 12.47 to 24.22 | 0.843 to 1.281 |
-| 10 | 314 | 24.22 to 62.55 | 1.283 to 3.542 |
+| 3 | 315 | 1.91 to 2.6 | -0.841 to -0.524 |
+| 4 | 314 | 2.6 to 3.87 | -0.523 to -0.253 |
+| 5 | 314 | 3.87 to 5.14 | -0.253 to 0.0 |
+| 6 | 315 | 5.14 to 6.62 | 0.0 to 0.253 |
+| 7 | 314 | 6.65 to 9.72 | 0.254 to 0.524 |
+| 8 | 315 | 9.75 to 12.54 | 0.525 to 0.842 |
+| 9 | 314 | 12.54 to 24.22 | 0.843 to 1.281 |
+| 10 | 314 | 24.41 to 62.55 | 1.283 to 3.542 |
 
 ## Highest combined scores
 
@@ -151,10 +151,10 @@ Deciles of U.S. counties ranked by combined score, ties broken by Headwind score
 | Marshall, IN | closed | 47.55 | sabin:REC-0099 (ban, severity 4, in_force, Marshall County) |
 ## Build-out
 
-766 counties have at least one uncontested plant counted as an approval (1780 plants); for 384 of them it is the only evidence on record.
+765 counties have at least one uncontested plant counted as an approval (1777 plants); for 382 of them it is the only evidence on record.
 
 
 ## Record against Headwind score
 
-1355 counties have a record. Of those in the top three Headwind deciles, 344 are open or regulated on their record; of those in the bottom three, 19 are closed or severe. These are the counties where the two scores disagree most.
+1361 counties have a record. Of those in the top three Headwind deciles, 345 are open or regulated on their record; of those in the bottom three, 19 are closed or severe. These are the counties where the two scores disagree most.
 
