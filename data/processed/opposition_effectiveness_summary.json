@@ -6,8 +6,8 @@
       "decided": 139
     },
     "blocked_confirmed|opposed": {
-      "dated": 171,
-      "decided": 177
+      "dated": 175,
+      "decided": 181
     }
   },
   "measure": "share of opposed projects decided in a year that ended blocked_confirmed",
@@ -188,10 +188,10 @@
         "to_year_partial": false
       },
       {
-        "change_in_blocked_share": 0.0055,
+        "change_in_blocked_share": 0.0178,
         "ci95": [
-          -0.2544,
-          0.2791
+          -0.2409,
+          0.2893
         ],
         "from": 2021,
         "interval_excludes_zero": false,
@@ -199,10 +199,10 @@
         "to_year_partial": false
       },
       {
-        "change_in_blocked_share": -0.1421,
+        "change_in_blocked_share": -0.1212,
         "ci95": [
-          -0.3622,
-          0.0996
+          -0.3385,
+          0.1137
         ],
         "from": 2022,
         "interval_excludes_zero": false,
@@ -210,10 +210,10 @@
         "to_year_partial": false
       },
       {
-        "change_in_blocked_share": 0.1581,
+        "change_in_blocked_share": 0.1342,
         "ci95": [
-          -0.0707,
-          0.3666
+          -0.0879,
+          0.3408
         ],
         "from": 2023,
         "interval_excludes_zero": false,
@@ -221,10 +221,10 @@
         "to_year_partial": false
       },
       {
-        "change_in_blocked_share": 0.0014,
+        "change_in_blocked_share": -0.0079,
         "ci95": [
-          -0.2091,
-          0.2091
+          -0.2166,
+          0.1987
         ],
         "from": 2024,
         "interval_excludes_zero": false,
@@ -344,10 +344,10 @@
         "to_year_partial": false
       },
       {
-        "change_in_blocked_share": 0.0055,
+        "change_in_blocked_share": 0.0178,
         "ci95": [
-          -0.2544,
-          0.2791
+          -0.2409,
+          0.2893
         ],
         "from": 2021,
         "interval_excludes_zero": false,
@@ -355,10 +355,10 @@
         "to_year_partial": false
       },
       {
-        "change_in_blocked_share": -0.1392,
+        "change_in_blocked_share": -0.1203,
         "ci95": [
-          -0.3565,
-          0.0989
+          -0.3347,
+          0.1116
         ],
         "from": 2022,
         "interval_excludes_zero": false,
@@ -366,10 +366,10 @@
         "to_year_partial": false
       },
       {
-        "change_in_blocked_share": 0.1645,
+        "change_in_blocked_share": 0.1422,
         "ci95": [
-          -0.0595,
-          0.3683
+          -0.0756,
+          0.344
         ],
         "from": 2023,
         "interval_excludes_zero": false,
@@ -377,10 +377,10 @@
         "to_year_partial": false
       },
       {
-        "change_in_blocked_share": -0.0079,
+        "change_in_blocked_share": -0.0168,
         "ci95": [
-          -0.2166,
-          0.1987
+          -0.2238,
+          0.1886
         ],
         "from": 2024,
         "interval_excludes_zero": false,

@@ -34,7 +34,7 @@ rank,key,state,county,project_name,technology,capacity_mw,outcome,match,conflict
 33,REC-0272,NH,Grafton County; Merrimack County,Wild Meadows Wind Farm,wind,75.9,blocked_confirmed,possible,,iso-ne:375;iso-ne:423,Wind,an unnamed request and county and capacity,possible match
 34,REC-0256,NV,Clark,Bajle Born Solar Project,solar,850 MW,blocked_confirmed,possible,,ladwp:q88,,an unnamed request and county and capacity,possible match
 35,S26P-4141,NV,Clark County,Battle Born Solar,solar,850,blocked_confirmed,possible,,ladwp:q88,,an unnamed request and county and capacity,possible match
-36,S26P-4200,OH,Mahoning County,Alpin Sun Solar Project,solar,150,blocked_unverified,possible,,pjm:ah1-639,,an unnamed request and county and capacity,possible match
+36,S26P-4200,OH,Mahoning County,Alpin Sun Solar Project,solar,150,blocked_confirmed,possible,,pjm:ah1-639,,an unnamed request and county and capacity,possible match
 37,S26P-4207,OH,Pickaway County,Chipmunk Solar,solar,400,blocked_confirmed,possible,,pjm:ae2-149,,an unnamed request and county and capacity,possible match
 38,S26P-4211,OH,Logan County,Fountain Point Solar Farm,solar,,advanced_confirmed,possible,,pjm:ae1-092,Fountain Point Solar,name,possible match
 39,S26P-4215,OH,Crawford County,Honey Creek Wind,wind,300,blocked_confirmed,possible,,pjm:v1-010;pjm:w3-014,,an unnamed request and county and capacity,possible match

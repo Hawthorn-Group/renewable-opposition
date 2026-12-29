@@ -6135,7 +6135,7 @@ q:tsgt:gi-disis-2021-07,queue_request,tsgt:gi-disis-2021-07,,,CO,08099,wind,199,
 q:tsgt:gi-disis-2022-13,queue_request,tsgt:gi-disis-2022-13,,,CO,08099,battery_storage;solar,398,2022-05-27,active,,,,,
 q:tsgt:gi-disis-2022-49,queue_request,tsgt:gi-disis-2022-49,,,CO,08099,battery_storage;solar,225,2022-05-31,suspended,,,,,
 q:tsgt:gi-tc-2024-23,queue_request,tsgt:gi-tc-2024-23,,,CO,08099,battery_storage;solar,199,2023-05-31,withdrawn,,,,,
-c:con_e32ef81efa,contested_only,,,Pronghorn Solar Park,CO,08101,solar,150,,,,,,con_e32ef81efa,blocked_unverified
+c:con_e32ef81efa,contested_only,,,Pronghorn Solar Park,CO,08101,solar,150,,,,,,con_e32ef81efa,blocked_confirmed
 c:con_ef1537d108,contested_only,,,Ivenergy's Pueblo County Solar Project,CO,08101,solar,105,,,,,,con_ef1537d108,blocked_confirmed
 eia:57643:canceled_or_postponed,plant,,57643,"Vestas Towers America, Inc.",CO,08101,wind,3,,canceled_or_postponed,,,,,
 eia:57643:operating,plant,,57643,"Vestas Towers America, Inc.",CO,08101,wind,1.8,,operating,,,2010,,
@@ -26371,7 +26371,7 @@ q:pjm:w1-041,queue_request,pjm:w1-041,,,OH,39037,wind,50,2010-02-26,withdrawn,20
 q:pjm:w2-067,queue_request,pjm:w2-067,,,OH,39037,wind,50,2010-07-30,withdrawn,2012-08-24,,,,
 q:pjm:x2-077,queue_request,pjm:x2-077,,,OH,39037,solar,10,2011-07-28,withdrawn,2012-02-14,,,,
 q:pjm:x3-002,queue_request,pjm:x3-002,,Greenville Solar,OH,39037,solar,3.38,2011-08-01,withdrawn,2018-09-17,,,,
-c:con_ee95284fd9,contested_only,,,Cepheus Solar,OH,39039,solar,68,,,,,,con_ee95284fd9,blocked_unverified
+c:con_ee95284fd9,contested_only,,,Cepheus Solar,OH,39039,solar,68,,,,,,con_ee95284fd9,blocked_confirmed
 eia:65050:operating,plant,,65050,Mark Center Solar,OH,39039,solar,94,,operating,,,2026,,
 q:pjm:ac1-167,queue_request,pjm:ac1-167,,Mark Center Solar Project,OH,39039,solar,49.9,2016-11-01,active,,,,,
 q:pjm:ae2-322,queue_request,pjm:ae2-322,,Mark Center Solar Project,OH,39039,solar,60,2019-03-30,active,,,,,
@@ -26675,7 +26675,7 @@ q:pjm:ai2-328,queue_request,pjm:ai2-328,,,OH,39097,solar,100,2023-03-02,active,,
 q:pjm:ai2-329,queue_request,pjm:ai2-329,,,OH,39097,solar,100,2023-03-02,active,,,,,
 q:pjm:ai2-330,queue_request,pjm:ai2-330,,,OH,39097,solar,83.5,2023-03-02,active,,,,,
 q:pjm:ai2-337,queue_request,pjm:ai2-337,,,OH,39097,solar,30,2023-03-02,active,,,,,
-c:con_69e2d35b18,contested_only,,,Alpin Sun Solar Project,OH,39099,solar,150,2023-09-18,,,,,con_69e2d35b18,blocked_unverified
+c:con_69e2d35b18,contested_only,,,Alpin Sun Solar Project,OH,39099,solar,150,2023-09-18,,,,,con_69e2d35b18,blocked_confirmed
 eia:68307:canceled_or_postponed,plant,,68307,Matador Solar,OH,39099,battery_storage;solar,300,,canceled_or_postponed,,,,,
 q:pjm:ag2-591,queue_request,pjm:ag2-591,,,OH,39099,solar,61,2021-03-31,withdrawn,2024-12-18,,,,
 q:pjm:ah1-639,queue_request,pjm:ah1-639,,,OH,39099,battery_storage;solar,150,2021-09-13,withdrawn,2024-12-18,,,,
@@ -26809,7 +26809,7 @@ q:pjm:ac1-165,queue_request,pjm:ac1-165,,Buckeye Plains II Solar,OH,39129,solar,
 q:pjm:ac1-166,queue_request,pjm:ac1-166,,Buckeye Plains Solar,OH,39129,solar,49.9,2016-11-02,operational,,2025-01-17,,,
 q:pjm:ac2-029,queue_request,pjm:ac2-029,,Circleville Solar Energy,OH,39129,solar,70,2017-02-02,suspended,,,,con_aa9895edc3,pending
 q:pjm:ac2-051,queue_request,pjm:ac2-051,,,OH,39129,solar,10,2017-02-13,withdrawn,2017-03-24,,,,
-q:pjm:ad2-162,queue_request,pjm:ad2-162,,Scioto Farms Solar Project,OH,39129,solar,110,2018-03-27,withdrawn,2023-06-21,,,con_74592f9013,blocked_unverified
+q:pjm:ad2-162,queue_request,pjm:ad2-162,,Scioto Farms Solar Project,OH,39129,solar,110,2018-03-27,withdrawn,2023-06-21,,,con_74592f9013,blocked_confirmed
 q:pjm:ae2-149,queue_request,pjm:ae2-149,,,OH,39129,battery_storage;solar,400,2019-03-14,withdrawn,2023-02-14,,,,
 q:pjm:ae2-319,queue_request,pjm:ae2-319,,Mustang County Solar Project,OH,39129,solar,100,2019-03-31,withdrawn,2024-02-09,,,,
 q:pjm:ae2-320,queue_request,pjm:ae2-320,,,OH,39129,solar,50,2019-03-31,withdrawn,2024-02-09,,,,
