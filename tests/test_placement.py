@@ -105,6 +105,23 @@ def test_an_override_places_every_row_of_its_instrument_last(tmp_path):
     assert (row["placement_access"], row["placement_url"]) == ("snippet", "https://example.org/minutes.pdf")
 
 
+def test_an_override_in_another_state_moves_the_state_and_the_county(tmp_path):
+    path = tmp_path / "place_overrides.csv"
+    states = {"17133": "IL", "29137": "MO", "29139": "MO"}.get
+
+    def placed(fips, state="MO", painted="29137"):
+        path.write_text(HEADER + f"sabin:REC-0230,{fips},https://example.org/story,Monroe County,x,2026-12-29,opened\n",
+                        encoding="utf-8")
+        row = {"instrument_id": "sabin:REC-0230", "state": state, "county_fips": painted, "county_fips_all": "29137"}
+        assert resolutions.apply_place_overrides({"restrictions": [row]}, geo.known, path, state_of=states) == []
+        return row["state"], row["county_fips"], row["county_fips_all"]
+
+    assert placed("17133") == ("IL", "17133", "17133")
+    assert placed("17133", painted=None) == ("IL", None, "17133")     # a town rule is never painted county-wide
+    assert placed("29139") == ("MO", "29137", "29139")               # same state: county_fips stays
+    assert placed("17133;29137") == ("MO", "29137", "17133;29137")   # several counties: no one state to move to
+
+
 @pytest.mark.parametrize("line,why", [
     ("sabin:REC-0201,26017,,no url,x,,opened", "evidence_url is required"),
     ("sabin:REC-0201,09001,https://example.org/a,old Connecticut county,x,,opened", "is not a 2024 county"),
