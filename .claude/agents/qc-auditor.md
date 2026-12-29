@@ -102,7 +102,7 @@ Draw the sample by a rule written in the report, not by eye: sort the
 branch's new or changed rows with `access` `opened` or `archived` by key and
 take every one when there are 5 or fewer, otherwise every fifth starting at
 the first, and at most 10. For each, open the URL (or `archived_url`) with
-WebFetch or `curl -sSL -A 'Mozilla/5.0'` into /tmp, and check that the text
+WebFetch or `curl -sSL -A 'renewable-opposition'` into /tmp, and check that the text
 the note quotes is in the document (ignoring whitespace and line breaks) and
 that the verdict, outcome or values follow from it. Source text that is not
 there, or says otherwise, is a BLOCKER. A source that will not open for you

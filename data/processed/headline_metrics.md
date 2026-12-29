@@ -8,28 +8,28 @@ however many technologies it covers. Quote these, not row counts.
 
 | | Renewables only | Also covers data centers |
 |---|---:|---:|
-| Instruments | 3071 | 74 |
-| Severe (severity 3 or 4) | 1105 | 66 |
+| Instruments | 3101 | 75 |
+| Severe (severity 3 or 4) | 1116 | 67 |
 | States | 51 | 26 |
-| Evidence: compiled_flagged | 1985 | 8 |
+| Evidence: compiled_flagged | 1984 | 8 |
 | Evidence: compiled_record | 20 | 52 |
-| Evidence: primary_source | 482 | 14 |
-| Evidence: report_citation | 584 | 0 |
-| Verification: verified | 482 | 14 |
+| Evidence: primary_source | 514 | 15 |
+| Evidence: report_citation | 583 | 0 |
+| Verification: verified | 514 | 15 |
 | Verification: located | 0 | 0 |
-| Verification: unverified | 2589 | 60 |
-| Currency: in_force | 873 | 59 |
+| Verification: unverified | 2587 | 60 |
+| Currency: in_force | 904 | 60 |
 | Currency: lapsed_unconfirmed | 38 | 7 |
 | Currency: pending | 7 | 8 |
-| Currency: unknown | 2153 | 0 |
+| Currency: unknown | 2152 | 0 |
 
 Verified: checked against the instrument itself or the minutes that adopted it, opened or read in an archived copy. Located: that document is found but not yet read. Unverified: a news article or a compiled tracker locates the instrument but does not verify it.
 
-Of the severe instruments, 759 (renewables only) and 28 (also covering data centers) sit in a state whose verified siting law limits how far a local instrument reaches for that technology (a size threshold above which a state body decides, or a preemption rule; `state_limits_local` on the row). The count is a context, not a subtraction: the law's effect on a given instrument is for a reader to judge.
+Of the severe instruments, 769 (renewables only) and 28 (also covering data centers) sit in a state whose verified siting law limits how far a local instrument reaches for that technology (a size threshold above which a state body decides, or a preemption rule; `state_limits_local` on the row). The count is a context, not a subtraction: the law's effect on a given instrument is for a reader to judge.
 
 Currency: in_force means the status is active or extended and no end date has passed. lapsed_unconfirmed means the instrument's own end date is before the build date and no reviewer has confirmed an extension; it keeps its source status and severity, so subtract it before quoting what is in force today. unknown is a row with no status (NREL ordinance features).
 
-3294 published rows describe 3145 instruments.
+3340 published rows describe 3176 instruments.
 
 ## Contested projects
 
@@ -94,7 +94,7 @@ What the record's own text names, by a fixed keyword table (`docs/codebook.md`);
 | traffic | 3 |
 | grid_cost | 2 |
 
-182 projects share a county with a severe renewables-only restriction for the same technology (`county_severe_restriction_ids`); a fact about the county, not a link between the records.
+184 projects share a county with a severe renewables-only restriction for the same technology (`county_severe_restriction_ids`); a fact about the county, not a link between the records.
 
 ## Cases
 
@@ -115,11 +115,11 @@ Instruments (restrictions) and projects by the source they came from, with their
 
 | Entity | Source | Count | Severe | Verified | Located | Unverified |
 |---|---|---:|---:|---:|---:|---:|
-| Restrictions | Sabin 2026 | 586 | 363 | 49 | 0 | 537 |
+| Restrictions | Sabin 2026 | 585 | 363 | 49 | 0 | 536 |
 | Restrictions | Sabin 2025 (not in 2026 edition) | 45 | 32 | 2 | 0 | 43 |
-| Restrictions | NREL | 2198 | 549 | 217 | 0 | 1981 |
+| Restrictions | NREL | 2197 | 549 | 217 | 0 | 1980 |
 | Restrictions | Moratorium Nation | 153 | 142 | 69 | 0 | 84 |
-| Restrictions | review queue | 163 | 85 | 159 | 0 | 4 |
+| Restrictions | review queue | 196 | 97 | 192 | 0 | 4 |
 | Contested projects | Sabin 2026 | 568 |  | 275 | 0 | 293 |
 | Contested projects | Sabin 2025 (not in 2026 edition) | 6 |  | 3 | 0 | 3 |
 | Contested projects | review queue | 25 |  | 17 | 0 | 8 |
@@ -138,12 +138,12 @@ Of 3144 counties and county equivalents (50 states and DC):
 
 | | Counties |
 |---|---:|
-| Any published record | 1417 |
-| A restriction | 1172 |
+| Any published record | 1425 |
+| A restriction | 1185 |
 | A contested project | 464 |
 | An NREL siting standard | 1158 |
 | A documented negative check | 1 |
 | A negative check and no record | 1 |
-| Neither a record nor a check | 1726 |
+| Neither a record nor a check | 1718 |
 
 A county with neither has not been looked at; it is not evidence that nothing happened.
