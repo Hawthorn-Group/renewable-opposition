@@ -24,6 +24,8 @@
     "data/raw/*/*": {"layer": "raw", "writers": ["scripts/fetch.py"]},
     "data/source_archive.csv": {"layer": "raw", "writers": ["scripts/source_archive.py"]},
     "data/source_archive_manifest.json": {"layer": "raw", "writers": ["scripts/source_archive.py"]},
+    "data/open_copies.csv": {"layer": "raw", "writers": ["scripts/open_copies.py"]},
+    "data/open_copies_manifest.json": {"layer": "raw", "writers": ["scripts/open_copies.py"]},
     "data/census_governments_2024.csv": {"layer": "raw", "writers": ["scripts/build_census_governments.py"]},
     "data/place_county_index.json": {"layer": "raw", "writers": ["scripts/build_place_index.py"]},
 
@@ -482,6 +484,10 @@
     "scripts/source_archive.py": {
       "files": ["data/source_archive.csv", "data/source_archive_manifest.json"],
       "reason": "os.path paths passed as run() defaults; writes via a .tmp then os.replace. Its selftest writes only to a temp dir."
+    },
+    "scripts/open_copies.py": {
+      "files": [],
+      "reason": "fetch saves one archived document to the path the caller names, outside the repository's data."
     },
     "scripts/build_seed_outputs.py": {
       "files": ["data/processed/state_policies_held.csv", "data/review/facility_matches.csv"],

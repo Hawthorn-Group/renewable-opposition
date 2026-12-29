@@ -6,7 +6,7 @@ What the last build changed in `data/processed/`, compared with the previous com
 
 | Entity | Added | Removed | Modified |
 |---|---|---|---|
-| restrictions | 17 | 0 | 0 |
+| restrictions | 0 | 0 | 2 |
 | contested_projects | 0 | 0 | 0 |
 | cases | 0 | 0 | 0 |
 | state_policies | 0 | 0 | 0 |
@@ -19,22 +19,7 @@ No changes to outcome, status, case_status, finality_evidence, severity_score.
 
 ### restrictions
 
-| @@ | id | state | jurisdiction |
-|---|---|---|---|
-| +++ | res_f322f37fbd | NC | Forsyth County |
-| +++ | res_23d47e4a73 | NC | Winston-Salem |
-| +++ | res_9120e1732c | NC | Guilford County |
-| +++ | res_612829c285 | NC | Lincoln County |
-| +++ | res_c26beb4458 | NC | Nash County |
-| +++ | res_d38712f6fd | NC | Spring Hope |
-| +++ | res_16ea955467 | NC | Red Oak |
-| +++ | res_cfa748c3a9 | NC | Red Oak |
-| +++ | res_1e1860fbfa | NC | Sharpsburg |
-| +++ | res_7152355d40 | NC | Randolph County |
-| +++ | res_1ccffbbb9a | NC | Randolph County |
-| +++ | res_8774d929db | NC | Archdale |
-| +++ | res_9b805175ee | NC | Archdale |
-| +++ | res_12b20d1524 | NC | Ramseur |
-| +++ | res_39afcec910 | NC | Seagrove |
-| +++ | res_4c7ab9374a | NC | St. Pauls |
-| +++ | res_4342e4736a | NC | Fairmont |
+| @@ | id | state | jurisdiction | primary_source_access | status_as_of | primary_source_checked_on |
+|---|---|---|---|---|---|---|
+| -> | res_40bc9032f5 | MN | Wilkin County | opened->archived | ->2026-12-29 | ->2026-12-29 |
+| -> | res_e29d4e94bf | AZ | City of Coolidge | opened->archived | ->2026-12-29 | ->2026-12-29 |

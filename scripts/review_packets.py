@@ -36,7 +36,7 @@ Packet fields (draft and review)
   source_url     the document read
   access         opened | archived (with archived_url); a reading is never
                  snippet: search-index text is not a reading
-  archived_url   the Internet Archive copy read, when access is archived
+  archived_url   the web archive copy read, when access is archived
   source_kind    restriction, status and date: instrument | minutes | official_copy (a news
                  article locates an instrument and never verifies it);
                  outcome: those, court_record, news, or inventory (an

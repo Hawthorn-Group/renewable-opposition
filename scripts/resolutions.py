@@ -8,7 +8,9 @@ confirmation reaches the published data without re-running any importer.
 Every row of all three files (and of data/review/queue.csv) says how its
 evidence was seen, in `access`:
   opened     the page or document itself was read
-  archived   an Internet Archive copy was read; its URL goes in archived_url
+  archived   a copy in a public web archive was read (the Internet Archive, or
+             Common Crawl through scripts/open_copies.py); its URL goes in
+             archived_url
   snippet    only search-index text was seen
 A blank or unknown access, or archived with no archived_url, stops the build.
 Only opened or archived evidence upgrades a record: a snippet row is kept and
@@ -132,12 +134,20 @@ def _load(path: Path) -> list[tuple[int, dict]]:
             if any(_s(v) for v in r.values())]
 
 
+def linkable(archived) -> str:
+    """The archived copy's address as published: blank for a copy inside a
+    Common Crawl file, because pages show this column as a link and a browser
+    would download the whole file, about 1 GB. The review row keeps it."""
+    url = _s(archived)
+    return "" if url.startswith("https://data.commoncrawl.org/") else url
+
+
 def access_error(row: dict) -> str:
     """'' when the row's access (and archived_url) are valid, else why not."""
     access, archived = _s(row.get("access")), _s(row.get("archived_url"))
     if access not in ACCESS:
         return (f"access {access!r} must be one of {', '.join(ACCESS)} "
-                "(opened: the page was read; archived: an Internet Archive copy was read; "
+                "(opened: the page was read; archived: a web archive's copy was read; "
                 "snippet: only search-index text was seen)")
     if access == "archived" and not _URL.match(archived):
         return "access is archived, so archived_url must be the http(s) URL of the copy read"
@@ -187,7 +197,7 @@ def apply_outcomes(rows: list[dict], allowed: set[str], path: Path | None = None
         for row in by_rid[rid]:
             row["resolution_url"] = url
             row["resolution_access"] = access
-            row["resolution_archived_url"] = _s(res.get("archived_url"))
+            row["resolution_archived_url"] = linkable(res.get("archived_url"))
             if not is_read(access):
                 # Located, not read: the outcome stays where the source left it.
                 if not _s(row.get("finality_evidence")).startswith("court_ruling"):
@@ -262,7 +272,7 @@ def apply_restriction_sources(rows: list[dict], path: Path | None = None,
             row["primary_source_verdict"] = verdict
             row["primary_source_checked_on"] = _s(res.get("checked_on"))
             row["primary_source_access"] = _s(res.get("access"))
-            row["primary_source_archived_url"] = _s(res.get("archived_url"))
+            row["primary_source_archived_url"] = linkable(res.get("archived_url"))
     return errors
 
 

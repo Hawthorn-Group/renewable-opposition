@@ -123,7 +123,7 @@ from build_seed_outputs import REQUIRED, normalize_row, record_id  # noqa: E402
 from promotion_trail import new_decisions  # noqa: E402
 from classify import INSTRUMENT_KINDS, SOURCE_KINDS  # noqa: E402
 from common import REVIEW_DIR, SEED_DIR, read_csv, technology_tokens, write_csv  # noqa: E402
-from resolutions import access_error, is_read  # noqa: E402
+from resolutions import access_error, is_read, linkable  # noqa: E402
 
 QUEUE_PATH = REVIEW_DIR / "queue.csv"
 CANDIDATES_PATH = REVIEW_DIR / "cases_candidates.csv"
@@ -209,7 +209,7 @@ def evidence(row: dict) -> dict:
     if row["entity_type"] == "restriction":
         if kind in INSTRUMENT_KINDS and is_read(access):
             out.update(primary_source_url=row.get("source_url", ""), primary_source_access=access,
-                       primary_source_archived_url=row.get("archived_url", ""),
+                       primary_source_archived_url=linkable(row.get("archived_url")),
                        primary_source_verdict="confirmed")
     else:
         out["source_access"] = access

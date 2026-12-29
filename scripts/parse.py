@@ -193,7 +193,7 @@ class CandidateRecord:
     # Evidence
     evidence_text: str = ""             # verbatim excerpt that triggered extraction
     access: str = ""                    # opened | archived | snippet (resolutions.ACCESS); set by the extractor
-    archived_url: str = ""              # the Internet Archive copy read, when access is archived
+    archived_url: str = ""              # the web archive copy read, when access is archived
     source_kind: str = ""               # what source_url is (classify.SOURCE_KINDS): instrument | minutes |
                                         # official_copy | court_record | news | tracker | other
     queue_id: str = ""                  # set by parse.py when queued (promote_reviewed.py for hand-added
