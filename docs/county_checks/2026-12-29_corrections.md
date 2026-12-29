@@ -21,7 +21,7 @@ The sweep placed this 2019 moratorium (`sabin:REC-0230`) in Monroe County, Illin
 
 ## Changes to the build
 
-- When a status reading finds that a rule has ended, the published end date now comes from that reading. Before, the reading's date stayed in the review file. This also corrects the end dates of other ended rules that two readers had already settled.
+- When a status reading finds that a rule has ended, the published end date now comes from that reading. Before, the reading's date stayed in the review file. This also corrects the end dates of other ended rules that two readers had already settled. Two rules with no adoption date on record (`sabin:REC-0132` and `sabin:S26R-6014`) lose their count of months in force, which had been worked out from the old end date.
 - `review_packets.py card status` now accepts a rule recorded as ended, so that its end can be checked the same way as any other status.
 
 ## For a person to open

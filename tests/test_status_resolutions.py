@@ -54,8 +54,6 @@ def test_an_ended_reading_dates_the_end_over_the_source(tmp_path):
     assert resolutions.apply_status_resolutions([row], f) == []
     terms = moratorium_terms.derive(row, date(2026, 12, 29))
     assert (terms["ends_on"], terms["ends_on_basis"]) == ("2026-03-29", "record")
-    undated = moratorium_terms.derive({**row, "date_enacted_iso": "", "long_description": "Adopted in May 2019."})
-    assert undated["months_in_force"] == "82.9"
     # The day a permanent ban was repealed does not make it a pause.
     ban = nrel("wind", status="lifted", restriction_type="ban", current_end_date_iso="2024-06-01",
                long_description="Wind energy facilities are prohibited.", description="")

@@ -368,8 +368,8 @@ def derive(row: dict, today: date | None = None) -> dict:
         out["extensions"] = str(n)
         out["last_extended_on"] = last
         out["drafting"], out["drafting_note"] = drafting(text)
-    from_text = out["ends_on_basis"] == "term" or out["ends_on"] and _s(row.get("status")) in ENDED
-    start = _start(row.get("date_enacted_iso")) or (_start(_text_start(text)) if from_text else None)
+    start = _start(row.get("date_enacted_iso")) or (
+        _start(_text_start(text)) if out["ends_on_basis"] == "term" else None)
     if start and start <= today and _s(row.get("status")) != "pending":
         stop = today
         end = _end(out["ends_on"])
