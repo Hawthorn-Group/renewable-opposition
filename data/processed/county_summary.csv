@@ -1867,7 +1867,7 @@ county_fips,state,county,coverage,restrictions_renewables,restrictions_renewable
 36071,NY,Orange,record,15,2,1,0,0,0,0,0,0,0,14,,
 36073,NY,Orleans,record,13,9,4,0,1,1,0,0,0,0,8,,
 36075,NY,Oswego,record,6,3,2,1,1,1,0,0,0,0,7,,
-36077,NY,Otsego,record,5,2,3,0,1,1,0,0,0,0,4,,
+36077,NY,Otsego,record,5,2,3,0,1,0,1,0,0,0,4,,
 36079,NY,Putnam,record,1,0,0,0,1,1,0,0,0,0,2,,
 36081,NY,Queens,record,2,0,1,0,1,0,0,1,0,0,1,,
 36083,NY,Rensselaer,record,8,3,0,0,1,0,0,1,0,0,8,,

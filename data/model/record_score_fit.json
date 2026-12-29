@@ -4,32 +4,32 @@
   "instrument_undated": 125,
   "auc_p10": 0.505,
   "auc_p50": 0.508,
-  "auc_p90": 0.521,
+  "auc_p90": 0.528,
   "rubric_auc": 0.492,
   "features": {
     "pause_new": {
-      "coef": -0.466,
-      "min": -0.475,
-      "median": -0.466,
+      "coef": -0.467,
+      "min": -0.471,
+      "median": -0.463,
       "max": 0.0,
       "sign_stable": false,
       "cases_with": 1,
       "blocked_share_with": 0.0
     },
     "pause_long": {
-      "coef": 0.283,
+      "coef": 0.286,
       "min": 0.0,
-      "median": 0.282,
-      "max": 0.286,
+      "median": 0.285,
+      "max": 0.293,
       "sign_stable": false,
       "cases_with": 1,
       "blocked_share_with": 1.0
     },
     "pause_drafting": {
-      "coef": 0.283,
+      "coef": 0.286,
       "min": 0.0,
-      "median": 0.282,
-      "max": 0.286,
+      "median": 0.285,
+      "max": 0.293,
       "sign_stable": false,
       "cases_with": 1,
       "blocked_share_with": 1.0
@@ -44,19 +44,19 @@
       "blocked_share_with": 0.0
     },
     "standards": {
-      "coef": -0.794,
-      "min": -0.805,
-      "median": -0.791,
+      "coef": -0.787,
+      "min": -0.797,
+      "median": -0.784,
       "max": 0.0,
       "sign_stable": false,
       "cases_with": 2,
       "blocked_share_with": 0.0
     },
     "organized": {
-      "coef": -0.636,
-      "min": -0.962,
-      "median": -0.565,
-      "max": -0.244,
+      "coef": -0.62,
+      "min": -1.048,
+      "median": -0.537,
+      "max": -0.234,
       "sign_stable": true,
       "cases_with": 13,
       "blocked_share_with": 0.385
@@ -64,24 +64,31 @@
   },
   "gate": {
     "n": 219,
-    "positives": 127,
-    "base_rate": 0.5799,
-    "brier": 0.2422,
-    "brier_baseline": 0.2436,
-    "brier_skill_score": 0.0059,
-    "ece": 0.0014,
+    "positives": 126,
+    "base_rate": 0.5753,
+    "brier": 0.2433,
+    "brier_baseline": 0.2443,
+    "brier_skill_score": 0.0041,
+    "ece": 0.0227,
     "reliability": [
+      {
+        "lo": 0.2,
+        "hi": 0.4,
+        "count": 4,
+        "mean_pred": 0.3932,
+        "observed": 1.0
+      },
       {
         "lo": 0.4,
         "hi": 0.6,
-        "count": 219,
-        "mean_pred": 0.5813,
-        "observed": 0.5799
+        "count": 215,
+        "mean_pred": 0.5793,
+        "observed": 0.5674
       }
     ],
     "verdict": "HOLD",
     "reasons": [
-      "NO_SKILL: Brier skill 0.006 < 0.05"
+      "NO_SKILL: Brier skill 0.004 < 0.05"
     ]
   }
 }

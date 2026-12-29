@@ -14,13 +14,13 @@
    "young_excluded": 4,
    "all": {
     "projects": 369,
-    "blocked": 228,
-    "blocked_share": 0.618
+    "blocked": 227,
+    "blocked_share": 0.615
    },
    "confirmed_only": {
     "projects": 258,
-    "blocked": 152,
-    "blocked_share": 0.589
+    "blocked": 151,
+    "blocked_share": 0.585
    },
    "by_technology": {
     "battery_storage": {
@@ -40,8 +40,8 @@
     },
     "wind": {
      "projects": 157,
-     "blocked": 85,
-     "blocked_share": 0.541
+     "blocked": 84,
+     "blocked_share": 0.535
     }
    }
   },
@@ -209,7 +209,7 @@
   "case_candidates_promoted": 46
  },
  "history": {
-  "snapshot_rows": 355,
+  "snapshot_rows": 357,
   "snapshot_files": 5,
   "headline_history_rows": 39,
   "headline_first_change": "2026-09-29",
@@ -267,8 +267,8 @@
   "outcome_resolutions": {
    "rows": 274,
    "by_outcome": {
-    "blocked_confirmed": 148,
-    "advanced_confirmed": 105,
+    "blocked_confirmed": 147,
+    "advanced_confirmed": 106,
     "pending": 19,
     "restricted_conditional": 2
    },

@@ -1867,7 +1867,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 36071,NY,Orange,yes,moratorium_in_force,15,1,1,1,0,14,0,battery_storage,2025,0,0,0,0,14,,8,4,hybrid,yes,406616,500.71
 36073,NY,Orleans,yes,moratorium_in_force,13,4,4,3,0,9,0,solar;wind;battery_storage,2026,1,1,0,0,8,,3,2,hybrid,yes,39608,101.23
 36075,NY,Oswego,yes,moratorium_in_force,6,4,3,2,0,3,1,solar;wind;battery_storage,2026,1,1,0,0,7,,6,5,hybrid,yes,117953,123.95
-36077,NY,Otsego,yes,moratorium_in_force,5,1,1,1,0,4,0,battery_storage,2026,1,1,0,0,4,,7,7,hybrid,yes,60108,60.0
+36077,NY,Otsego,yes,moratorium_in_force,5,1,1,1,0,4,0,battery_storage,2026,1,0,1,0,4,,7,7,hybrid,yes,60108,60.0
 36079,NY,Putnam,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,1,1,0,0,2,,5,5,hybrid,yes,98107,426.09
 36081,NY,Queens,yes,rules_in_force,2,1,0,0,0,1,0,solar;wind;battery_storage,,1,0,0,1,1,,4,4,hybrid,yes,2323052,21366.51
 36083,NY,Rensselaer,yes,restrictions_status_unknown,8,0,0,0,0,8,0,,,1,0,0,1,8,,6,4,hybrid,yes,160332,245.73

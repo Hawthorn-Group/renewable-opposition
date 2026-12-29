@@ -10,9 +10,9 @@ Written by `scripts/project_dates.py`. Do not edit by hand. Method: `docs/projec
 
 | Outcome | Projects | Proposal date | Decision date | Both |
 |---|---:|---:|---:|---:|
-| advanced_confirmed | 108 | 75 | 103 | 72 |
+| advanced_confirmed | 109 | 76 | 104 | 73 |
 | advanced_unverified | 34 | 25 | 21 | 18 |
-| blocked_confirmed | 152 | 111 | 151 | 110 |
+| blocked_confirmed | 151 | 110 | 150 | 109 |
 | blocked_unverified | 77 | 44 | 34 | 25 |
 | needs_review | 25 | 18 | 0 | 0 |
 | pending | 201 | 149 | 0 | 0 |

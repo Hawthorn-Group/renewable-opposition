@@ -1867,7 +1867,7 @@
 ["36071","NY","Orange",true,15,2,1,0,1,4,0,0,0,0,134,0,0,null,null,null,"has_records"],
 ["36073","NY","Orleans",true,13,9,4,0,4,4,1,1,1,1,88,0,0,null,null,null,"has_records"],
 ["36075","NY","Oswego",true,6,3,2,1,1,4,1,1,1,1,47,0,0,null,null,null,"has_records"],
-["36077","NY","Otsego",true,5,2,3,0,1,4,1,1,1,1,47,1,0,null,null,null,"has_records"],
+["36077","NY","Otsego",true,5,2,3,0,1,4,1,0,1,1,47,1,0,null,null,null,"has_records"],
 ["36079","NY","Putnam",true,1,0,0,0,0,2,1,1,0,0,7,0,0,null,null,null,"has_records"],
 ["36081","NY","Queens",true,2,0,1,0,0,2,1,0,0,0,1,0,0,null,null,null,"has_records"],
 ["36083","NY","Rensselaer",true,8,3,0,0,0,3,1,0,0,0,82,0,0,null,null,null,"has_records"],

@@ -6,35 +6,23 @@ What the last build changed in `data/processed/`, compared with the previous com
 
 | Entity | Added | Removed | Modified |
 |---|---|---|---|
-| restrictions | 17 | 0 | 0 |
-| contested_projects | 0 | 0 | 0 |
+| restrictions | 0 | 0 | 0 |
+| contested_projects | 0 | 0 | 1 |
 | cases | 0 | 0 | 0 |
 | state_policies | 0 | 0 | 0 |
 
 ## Tracked field changes
 
-No changes to outcome, status, case_status, finality_evidence, severity_score.
+| Entity | Row | Column | Before | After |
+|---|---|---|---|---|
+| contested_projects | con_baccea70da (Monticello Hills Wind Project, NY) | outcome | blocked_confirmed | advanced_confirmed |
+| contested_projects | con_baccea70da (Monticello Hills Wind Project, NY) | finality_evidence | resolution: https://www.nyiso.com/documents/20142/1407078/NYISO-Interconnection-Queue.xlsx | resolution: https://nycourts.gov/REPORTER/3dseries/2015/2015_04355.htm |
+| contested_projects | con_baccea70da (Monticello Hills Wind Project, NY) | severity_score | 4 | 3 |
 
 ## Detail
 
-### restrictions
+### contested_projects
 
-| @@ | id | state | jurisdiction |
-|---|---|---|---|
-| +++ | res_c90a0cfca9 | WI | Town of Lincoln |
-| +++ | res_a9158e7b7c | WI | Town of Clear Creek |
-| +++ | res_efb011df10 | WI | Eau Claire County |
-| +++ | res_de066163d6 | WI | Eau Claire County |
-| +++ | res_4f36357ab2 | NC | Fairview |
-| +++ | res_39f7cdd388 | NC | Fairview |
-| +++ | res_04ab5b536a | NC | Fairview |
-| +++ | res_1763bbd367 | NC | Mineral Springs |
-| +++ | res_d997576457 | NC | Mineral Springs |
-| +++ | res_adba38d4eb | NC | Marvin |
-| +++ | res_664e39aeb0 | NC | Marshville |
-| +++ | res_fdd1b379c7 | NC | Waxhaw |
-| +++ | res_7992763c34 | NC | Fuquay-Varina |
-| +++ | res_1d48d2c1e8 | NC | Fuquay-Varina |
-| +++ | res_70cf4f40fc | NC | Holly Springs |
-| +++ | res_b0d6188e01 | NC | Morrisville |
-| +++ | res_162b182043 | NC | Knightdale |
+| @@ | id | state | project_name | severity_score | outcome | finality_evidence | resolution_url | resolution_date |
+|---|---|---|---|---|---|---|---|---|
+| -> | con_baccea70da | NY | Monticello Hills Wind Project | 4->3 | blocked_confirmed->advanced_confirmed | resolution: https://www.nyiso.com/documents/20142/1407078/NYISO-Interconnection-Queue.xlsx->resolution: https://nycourts.gov/REPORTER/3dseries/2015/2015_04355.htm | https://www.nyiso.com/documents/20142/1407078/NYISO-Interconnection-Queue.xlsx->https://nycourts.gov/REPORTER/3dseries/2015/2015_04355.htm | 2024-11->2015-05-21 |

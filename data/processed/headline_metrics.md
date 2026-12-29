@@ -37,9 +37,9 @@ Currency: in_force means the status is active or extended and no end date has pa
 
 | Outcome | Projects |
 |---|---:|
-| advanced_confirmed | 108 |
+| advanced_confirmed | 109 |
 | advanced_unverified | 34 |
-| blocked_confirmed | 152 |
+| blocked_confirmed | 151 |
 | blocked_unverified | 77 |
 | needs_review | 25 |
 | pending | 201 |
@@ -62,12 +62,12 @@ This dataset holds projects because they drew opposition, so every rate below is
 
 | | Decided projects | Blocked | Blocked share |
 |---|---:|---:|---:|
-| All decided | 369 | 228 | 62% |
-| Confirmed outcomes only | 258 | 152 | 59% |
+| All decided | 369 | 227 | 62% |
+| Confirmed outcomes only | 258 | 151 | 58% |
 | battery_storage | 29 | 14 | 48% |
 | solar | 195 | 133 | 68% |
 | transmission | 8 | 3 | 38% |
-| wind | 157 | 85 | 54% |
+| wind | 157 | 84 | 54% |
 
 Quote the confirmed-only figure when the claim is about what happened; the all-decided figure rests partly on the source's label alone.
 
