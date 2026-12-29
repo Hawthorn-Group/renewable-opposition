@@ -102,9 +102,9 @@
   // scripts/site_profile.py VERIFICATION_WORDS, so profiles and pages agree.
   var VERIFICATION_WORDS = {
     restriction: {
-      verified: 'Verified against the instrument or the minutes that adopted it',
+      verified: 'Verified against the adopted text or the minutes that adopted it',
       located: 'Instrument located but not yet read, so not verified',
-      unverified: 'Not verified: no instrument or minutes read, only a news article or compiled tracker'
+      unverified: 'Not verified: only a news article or compiled tracker was read'
     },
     project: {
       verified: 'Verified: backed by a news article or court record that was read',
@@ -711,37 +711,20 @@
 
   // ── Shared pieces ─────────────────────────────────────────────────────────
 
-  // A stat tile. value is a string, or [figure, whole] to read "figure of
-  // whole"; share {part, whole} adds a meter (the verified or examined
-  // share, which the sub-line states in words).
-  // more, when given, is the fine print: it sits behind a "What counts"
-  // expander under the short sub-line, so the tiles stay short.
-  function tile(id, label, value, sub, share, more) {
+  // One figure in the row. value is a string, or [figure, whole] to read
+  // "figure of whole". more, when given, is the fine print: it sits behind a
+  // "What counts" expander under the short sub-line, so the row stays short.
+  function tile(id, label, value, sub, more) {
     var v = Array.isArray(value)
       ? el('div', { class: 'value', id: id }, value[0], el('span', { class: 'of', text: ' of ' + value[1] }))
       : el('div', { class: 'value', id: id, text: value });
-    var meter = null;
-    if (share && share.whole) {
-      var fillEl = el('span');
-      fillEl.style.width = Math.min(100, 100 * share.part / share.whole).toFixed(1) + '%';
-      meter = el('div', { class: 'meter', 'aria-hidden': 'true' }, fillEl);
-    }
-    meter = meter || el('div', { class: 'meter-slot', 'aria-hidden': 'true' });
-    return el('div', { class: 'tile' },
-      el('div', { class: 'label', text: label }), v, meter,
+    return el('div', { class: 'tile' }, el('div', { class: 'label', text: label }), v,
       sub || more ? el('div', { class: 'sub' }, sub || '',
         more ? el('details', { class: 'tile-more' }, el('summary', { text: 'What counts' }), el('p', { text: more })) : null) : null);
   }
-  function pageHead(eyebrow, title, lede, extra) {
-    return el('div', { class: 'hero' },
-      eyebrow ? el('p', { class: 'eyebrow' }, el('span', { class: 'dot', 'aria-hidden': 'true' }), eyebrow) : null,
-      el('h1', { text: title }),
-      lede ? el('p', { class: 'lede', text: lede }) : null,
-      extra || null);
-  }
-  function asOfChip() {
-    return base.asOf ? el('div', { class: 'chips' }, el('span', { class: 'chip' },
-      el('span', { class: 'dot', 'aria-hidden': 'true' }), 'Data as of ' + longDate(base.asOf))) : null;
+  function pageHead(title, lede) {
+    return el('div', { class: 'page-head' }, el('h1', { text: title }), el('p', { class: 'lede', text: lede }),
+      base.asOf ? el('p', { class: 'as-of', text: 'Data as of ' + longDate(base.asOf) }) : null);
   }
   // Severity 1 to 4 as four rising pips beside its words.
   // The same in a table cell: pips and the number.
@@ -863,33 +846,28 @@
     var examined = cov.with_any_record + cov.with_negative_check_and_no_record;
     var view = el('div', { class: 'stack' });
 
-    view.appendChild(pageHead('National database', 'Opposition to renewable energy, nationwide',
-      'Local laws that restrict wind, solar and battery storage, the projects that met organized opposition, and the court cases about them, by state and county. Every figure shows how much of it has been verified.',
-      asOfChip()));
+    view.appendChild(pageHead('Opposition to renewable energy, nationwide',
+      'Local laws that restrict wind, solar and battery storage, the projects that met organized opposition, and the court cases about them, by state and county.'));
 
     view.appendChild(el('div', { class: 'tiles' },
       tile('headlineRestrictions', 'Restrictions on renewables', n(ren.instruments),
         n((ren.by_verification || {}).verified) + ' of them verified',
-        { part: (ren.by_verification || {}).verified || 0, whole: ren.instruments },
         'Verified means checked against the adopted text itself or the minutes that adopted it. ' +
         'Of all ' + n(ren.instruments) + ', ' + n((ren.by_currency || {}).in_force) + ' are known to be in force and ' +
         n((ren.by_currency || {}).unknown) + ' have no recorded status.' +
         (multi.instruments ? ' Another ' + n(multi.instruments) + ' restrictions also cover data centers and are not in these counts.' : '')),
-      tile('headlineSevere', 'Severe restrictions', n(ren.severe_instruments), 'bans, moratoria and likely bans', null,
+      tile('headlineSevere', 'Severe restrictions', n(ren.severe_instruments), 'bans, moratoria and likely bans',
         'Severity 3 or 4 on a scale of 1 to 4 (4 is the most severe): a ban or moratorium, or a rule rated a likely ban (such as any wind height limit). ' +
         n(ren.severe_where_state_limits_local) + ' of the ' + n(ren.severe_instruments) + ' are in states where state law can override local rules.'),
       tile('headlineProjects', 'Contested projects', n(P.projects),
         n(blocked) + ' blocked · ' + n((P.by_verification || {}).verified) + ' verified',
-        { part: (P.by_verification || {}).verified || 0, whole: P.projects },
         'Verified means backed by a news article or court record that was read: ' + n((P.by_verification || {}).verified) + ' of the ' + n(P.projects) + '. ' +
         (blocked ? 'Of the ' + n(blocked) + ' blocked, ' + n(P.by_outcome.blocked_confirmed) + ' have the outcome confirmed by a document that states it.'
                  : 'No blocked project is on record.')),
       tile('headlineCases', 'Court cases', n(M.cases.cases),
-        n((M.cases.by_verification || {}).verified) + ' with a court record',
-        { part: (M.cases.by_verification || {}).verified || 0, whole: M.cases.cases }),
+        n((M.cases.by_verification || {}).verified) + ' with a court record'),
       tile('headlineCoverage', 'Counties with a record or a checked search', [n(examined), n(cov.counties)],
         n(cov.with_neither) + ' counties not yet examined',
-        { part: examined, whole: cov.counties },
         'A county counts once it has a published record, or a search of its codes and minutes that found nothing. ' +
         'The other ' + n(cov.with_neither) + ' have neither: nothing is known either way, so they are never shown as zero.')));
 
@@ -911,7 +889,7 @@
     ];
     view.appendChild(el('section', { class: 'card', 'aria-labelledby': 'statesHeading' },
       el('h2', { id: 'statesHeading', text: 'States' }),
-      el('p', { class: 'muted small', text: 'Restrictions count renewables-only instruments. Verified means checked against the instrument or the minutes that adopted it. Select a column heading to sort, or a state for its counties.' }),
+      el('p', { class: 'muted small', text: 'Restrictions cover renewables only. Verified means checked against the adopted text or the minutes that adopted it. Select a heading to sort, or a state for its counties.' }),
       sortableTable('Every state, by its records', cols, stateRows, 'restrictions', { scroll: true })));
 
     view.appendChild(el('div', { class: 'grid-2' }, historyCard(), sourcesCard(M)));
@@ -937,7 +915,7 @@
     var table = el('div');
     var card = el('section', { class: 'card', 'aria-labelledby': 'historyHeading' },
       el('h2', { id: 'historyHeading', text: 'How the figures have changed' }),
-      el('p', { class: 'muted small', text: 'The headline figures as each data build published them, on each day they changed. A jump can mean a source was added (NREL\'s ordinance databases arrived on 2026-10-09), not that restrictions were passed that day.' }),
+      el('p', { class: 'muted small', text: 'A jump in the count can mean that a source was added (NREL\'s ordinance databases arrived on 2026-10-09), not that restrictions were passed that day.' }),
       change, grid, table);
     getJSON(PATHS.history).then(function (t) { drawHistory(grid, change, table, objects(t)); })
       .catch(function () { grid.appendChild(el('p', { class: 'muted', text: 'The history could not be loaded. Reload the page to try again.' })); });
@@ -1021,7 +999,7 @@
     var table = el('div');
     var card = el('section', { class: 'card', 'aria-labelledby': 'timelineHeading' },
       el('h2', { id: 'timelineHeading', text: 'When the restrictions date from' }),
-      el('p', { class: 'muted small', text: 'Renewables-only restrictions by year, as each source dates them. The three kinds of year are not the same measurement, so each keeps its own color. The latest year is not over yet.' }),
+      el('p', { class: 'muted small', text: 'Renewables-only restrictions by year. Sources date them in three ways, shown by color. The latest year is not over yet.' }),
       box, legend, table);
     getJSON(PATHS.timeline).then(function (t) {
       drawTimeline(box, legend, table, objects(t).filter(function (r) { return r.scope === 'renewables_only'; }));
@@ -1067,7 +1045,7 @@
         width: 'container', height: 280, autosize: { type: 'fit-x', contains: 'padding' },
         data: { values: segs },
         mark: { type: 'bar', width: { band: 0.72 },
-                cornerRadiusTopLeft: { expr: 'datum.top ? 4 : 0' }, cornerRadiusTopRight: { expr: 'datum.top ? 4 : 0' },
+                cornerRadiusTopLeft: { expr: 'datum.top ? 2 : 0' }, cornerRadiusTopRight: { expr: 'datum.top ? 2 : 0' },
                 y2Offset: { expr: 'datum.bottom ? 0 : -2' } },
         encoding: {
           x: { field: 'year', type: 'ordinal', scale: { domain: all.map(String) },
@@ -1120,7 +1098,7 @@
     var max = Math.max.apply(null, rows.map(function (r) { return r.count; }));
     return el('section', { class: 'card', 'aria-labelledby': 'sourcesHeading' },
       el('h2', { id: 'sourcesHeading', text: 'Where the records come from' }),
-      el('p', { class: 'muted small', text: 'Most records come from compiled sources: a report, a tracker or NREL\'s ordinance database. Each is verified only once someone reads the instrument itself.' }),
+      el('p', { class: 'muted small', text: 'Most records come from a report, a tracker or NREL\'s ordinance database. A restriction is verified only against the adopted text or the minutes that adopted it.' }),
       el('div', { class: 'table-wrap' }, el('table', { id: 'sourcesTable' },
         el('caption', { text: 'Records by source, and how many of them are verified' }),
         el('thead', null, el('tr', null,
@@ -1133,12 +1111,9 @@
               var bar = el('span', { class: 'bar', 'aria-hidden': 'true' });
               bar.style.width = Math.max(2, Math.round(72 * r.count / max)) + 'px';
               var pct = r.count ? Math.round(100 * r.verified / r.count) : 0;
-              var fillEl = el('span');
-              fillEl.style.width = (r.count ? 100 * r.verified / r.count : 0).toFixed(1) + '%';
               return el('tr', null, el('td', { text: r.src }),
                 el('td', { class: 'num nowrap' }, el('span', { class: 'bar-cell' }, bar, n(r.count))),
-                el('td', { class: 'num nowrap' }, el('span', { class: 'share' },
-                  el('span', { class: 'meter', 'aria-hidden': 'true' }, fillEl), n(r.verified) + ' (' + pct + '%)')));
+                el('td', { class: 'num nowrap', text: n(r.verified) + ' (' + pct + '%)' }));
             }));
         }))));
   }
@@ -1150,21 +1125,20 @@
     var s = base.byState[st];
     if (!s) throw new Error('No state ' + st + ' in the national database');
     var view = el('div', { class: 'stack' });
-    view.appendChild(el('div', { class: 'hero' },
+    view.appendChild(el('div', { class: 'page-head' },
       crumbs([['National', href('national', null, route.metric)], [s.state_name]]),
       el('h1', { text: s.state_name }),
-      el('p', { class: 'lede', text: 'Restrictions, contested projects and cases recorded in ' + s.state_name + ', and which of its counties have been examined.' })));
+      el('p', { class: 'lede', text: 'Restrictions, contested projects and court cases on record, and the counties that have been examined.' })));
 
     view.appendChild(el('div', { class: 'tiles' },
       tile('stateRestrictions', 'Restrictions on renewables', n(s.restrictions),
-        n(s.verified_restrictions) + ' verified' + alsoDC(s.multi_sector_restrictions),
-        { part: s.verified_restrictions, whole: s.restrictions }),
+        n(s.verified_restrictions) + ' verified' + alsoDC(s.multi_sector_restrictions)),
       tile('stateSevere', 'Severe restrictions', n(s.severe_restrictions), 'bans, moratoria and likely bans'),
       tile('stateProjects', 'Contested projects', n(s.contested_projects),
         n(s.blocked_projects) + ' blocked · ' + n(s.confirmed_outcomes) + ' outcomes confirmed'),
       tile('stateCases', 'Court cases', n(s.cases)),
       tile('stateCoverage', 'Counties with a record or a checked search', [n(s.counties - s.counties_not_examined), n(s.counties)],
-        n(s.counties_not_examined) + ' counties not yet examined', { part: s.counties - s.counties_not_examined, whole: s.counties })));
+        n(s.counties_not_examined) + ' counties not yet examined')));
 
     var feats = base.features.filter(function (f) { return f.id.slice(0, 2) === stateFips(st); });
     view.appendChild(mapCard('Counties of ' + s.state_name, feats, route, { label: s.state_name + ' counties' }));
@@ -1204,7 +1178,7 @@
     var heads = ['Jurisdiction', 'County', 'Type', 'Technologies', 'Status', { label: 'Severity', num: true }, 'Evidence', 'Source'];
     view.appendChild(el('section', { class: 'card', 'aria-labelledby': 'restrictionsHeading' },
       el('h2', { id: 'restrictionsHeading', text: 'Restrictions (' + n(ren.length) + ')' }),
-      longTable('Renewables-only restrictions, one row per instrument', heads, ren, restrictionRow,
+      longTable('Renewables-only restrictions', heads, ren, restrictionRow,
         'No restriction on renewables is recorded for ' + s.state_name + '.'),
       multi.length ? el('h3', { style: 'margin-top:1.5rem', text: 'Also covering data centers (' + n(multi.length) + ', counted separately)' }) : null,
       multi.length ? longTable('Restrictions that also cover data centers', heads, multi, restrictionRow, '') : null));
@@ -1299,10 +1273,10 @@
     var county = (detail.counties || []).filter(function (x) { return x.county_fips === c.county_fips; })[0] || {};
 
     var view = el('div', { class: 'stack' });
-    view.appendChild(el('div', { class: 'hero' },
+    view.appendChild(el('div', { class: 'page-head' },
       crumbs([['National', href('national', null, route.metric)], [sname, href('state', c.state_code, route.metric)], [c.county_name]]),
       el('h1', { text: c.county_name + ', ' + sname }),
-      el('p', { class: 'lede', text: 'Everything the national database records about this county. It describes the record only, with no scores and no predictions.' })));
+      el('p', { class: 'lede', text: 'Local restrictions, contested projects and siting standards on record here, with their sources.' })));
 
     var bannerText;
     if (c.coverage_status === 'not_examined') {
@@ -1321,17 +1295,15 @@
 
     view.appendChild(el('div', { class: 'tiles' },
       tile('countyRestrictions', 'Restrictions on renewables', n(c.restrictions),
-        n(c.verified_restrictions) + ' verified' + alsoDC(c.multi_sector_restrictions),
-        c.restrictions ? { part: c.verified_restrictions, whole: c.restrictions } : null),
+        n(c.verified_restrictions) + ' verified' + alsoDC(c.multi_sector_restrictions)),
       tile('countySevere', 'Severe restrictions', n(c.severe_restrictions), n(c.active_moratoria) + (c.active_moratoria === 1 ? ' active moratorium' : ' active moratoria')),
       tile('countyProjects', 'Contested projects', n(c.contested_projects),
-        n(c.blocked_projects) + ' blocked · ' + n(c.verified_projects) + ' verified',
-        c.contested_projects ? { part: c.verified_projects, whole: c.contested_projects } : null),
+        n(c.blocked_projects) + ' blocked · ' + n(c.verified_projects) + ' verified'),
       tile('countyStandards', 'Local siting standards', n(c.siting_standard_rows), 'distances, heights and other limits, as NREL compiled them')));
 
     view.appendChild(el('section', { class: 'card', 'aria-labelledby': 'inCountyHeading' },
       el('h2', { id: 'inCountyHeading', text: 'In the county' }),
-      el('p', { class: 'muted small', text: 'Listed by severity, highest first, then verified before not verified. Severity runs from 1 (a procedural step) to 4 (a ban or moratorium).' }),
+      el('p', { class: 'muted small', text: 'Most severe first. Severity runs from 1 (a procedural step) to 4 (a ban or moratorium).' }),
       el('h3', { text: 'Restrictions (' + n(ren.length) + ')' }),
       ren.length ? recList(ren.slice().sort(bySeverity).map(restrictionRecord), 8, 'restrictions')
         : el('p', { class: 'muted', text: c.coverage_status === 'not_examined' ? 'The county has not been examined, and nothing is published for it.' : 'No restriction on renewables is published for this county.' }),
@@ -1556,10 +1528,9 @@
     }
 
     var view = el('div', { class: 'stack' });
-    view.appendChild(el('div', { class: 'hero' },
-      el('p', { class: 'eyebrow' }, el('span', { class: 'dot', 'aria-hidden': 'true' }), 'Records explorer'),
+    view.appendChild(el('div', { class: 'page-head' },
       el('h1', { text: 'Explore the records' }),
-      el('p', { class: 'lede', text: 'Every published restriction, contested project and court case, one row per instrument. Filter, sort by any column, follow a row to its record, or download what you see as CSV.' }),
+      el('p', { class: 'lede', text: 'Filter and sort every published restriction, contested project and court case, or download the rows you see as CSV.' }),
       el('div', { class: 'tabs', role: 'navigation', 'aria-label': 'Record type' },
         Object.keys(EXPLORE).map(function (k) {
           return el('a', { href: '#/explore/' + k, 'aria-current': k === route.entity ? 'page' : null,
@@ -1685,12 +1656,12 @@
 
     if (route.entity === 'restriction') {
       trail.push([r.jurisdiction_name || 'Restriction']);
-      view.appendChild(el('div', { class: 'hero' }, crumbs(trail),
+      view.appendChild(el('div', { class: 'page-head' }, crumbs(trail),
         el('h1', { text: (r.jurisdiction_name || 'Unnamed jurisdiction') + ': ' + (r.restriction_types || []).map(words).join(', ') }),
         el('p', { class: 'chips' }, severity(r.severity_score), verificationPill('restriction', r.verification),
           r.scope === 'multi_sector_data_centers' ? el('span', { class: 'pill warn', text: 'also covers data centers' }) : null)));
       view.appendChild(el('section', { class: 'card', 'aria-labelledby': 'recHeading' },
-        el('h2', { id: 'recHeading', text: 'The instrument' }),
+        el('h2', { id: 'recHeading', text: 'The restriction' }),
         r.description ? el('p', { text: r.description }) : null,
         r.long_description && r.long_description !== r.description ? el('p', { class: 'muted', text: r.long_description }) : null,
         el('div', { class: 'record' }, el('dl', null,
@@ -1708,9 +1679,9 @@
           dlRow('Record id', r.instrument_id)))));
       view.appendChild(el('section', { class: 'card', 'aria-labelledby': 'rowsHeading' },
         el('h2', { id: 'rowsHeading', text: 'By technology' }),
-        el('p', { class: 'muted small', text: 'The instrument counts once, and each technology it covers is one row here.' }),
+        el('p', { class: 'muted small', text: 'The restriction counts once, however many technologies it covers.' }),
         el('div', { class: 'table-wrap' }, el('table', null,
-          el('caption', { text: 'Technology rows of this instrument' }),
+          el('caption', { text: 'Technologies this restriction covers' }),
           el('thead', null, el('tr', null, ['Technology', 'Type', 'Severity', 'Basis', 'Mechanisms'].map(function (h) {
             return el('th', { scope: 'col', text: h });
           }))),
@@ -1722,7 +1693,7 @@
     } else if (route.entity === 'project') {
       trail.push([r.project_name || 'Project']);
       var cases = (r.cases || []).map(function (id) { return rec.casesById[id]; }).filter(Boolean);
-      view.appendChild(el('div', { class: 'hero' }, crumbs(trail),
+      view.appendChild(el('div', { class: 'page-head' }, crumbs(trail),
         el('h1', { text: r.project_name || 'Unnamed project' }),
         el('p', { class: 'chips' }, el('span', { class: 'pill plain', text: OUTCOME_WORDS[r.outcome] || words(r.outcome) }),
           verificationPill('project', r.verification))));
@@ -1753,7 +1724,7 @@
       }
     } else {
       trail.push([r.case_name || 'Case']);
-      view.appendChild(el('div', { class: 'hero' }, crumbs(trail),
+      view.appendChild(el('div', { class: 'page-head' }, crumbs(trail),
         el('h1', { text: r.case_name || 'Court case' }),
         el('p', { class: 'chips' }, el('span', { class: 'pill ok', text: 'court record' }))));
       view.appendChild(el('section', { class: 'card', 'aria-labelledby': 'recHeading' },
@@ -1840,18 +1811,14 @@
     var inScope = base.states.filter(function (s) { return s.counties && s.state_code !== 'PR'; });
     var done = inScope.filter(function (s) { return !s.counties_not_examined; });
     var view = el('div', { class: 'stack' });
-    view.appendChild(el('div', { class: 'hero' },
-      el('p', { class: 'eyebrow' }, el('span', { class: 'dot', 'aria-hidden': 'true' }), 'Coverage'),
+    view.appendChild(el('div', { class: 'page-head' },
       el('h1', { text: 'Coverage and evidence' }),
-      el('p', { class: 'lede', text: 'Where the records are thin, and how much of what is published has been checked against its source. A county nobody has examined is a gap in the research, not evidence that nothing happened.' })));
+      el('p', { class: 'lede', text: 'Which counties have been examined, and how much of the record has been checked against its source. An unexamined county is a gap in the research, not evidence that nothing happened.' })));
     view.appendChild(el('div', { class: 'tiles' },
-      tile('covRecords', 'Counties with published records', n(cov.with_any_record), 'of ' + n(cov.counties),
-        { part: cov.with_any_record, whole: cov.counties }),
-      tile('covChecked', 'Checked, none found', n(cov.with_negative_check_and_no_record), 'a documented search found nothing',
-        { part: cov.with_negative_check_and_no_record, whole: cov.counties }),
+      tile('covRecords', 'Counties with published records', n(cov.with_any_record), 'of ' + n(cov.counties)),
+      tile('covChecked', 'Checked, none found', n(cov.with_negative_check_and_no_record), 'a documented search found nothing'),
       tile('covNone', 'Not examined', n(cov.with_neither), 'nothing known either way'),
-      tile('covStatesDone', 'States with every county examined', n(done.length), 'of ' + n(inScope.length) + ' (the states and DC)',
-        { part: done.length, whole: inScope.length })));
+      tile('covStatesDone', 'States with every county examined', n(done.length), 'of ' + n(inScope.length) + ' (the states and DC)')));
     view.appendChild(el('section', { class: 'card', 'aria-labelledby': 'covStatesHeading' },
       el('h2', { id: 'covStatesHeading', text: 'Examination progress by state' }),
       el('p', { class: 'muted small' }, 'A county is examined once it has a published record or a reviewed search that found nothing. A check covers every government that can zone land in the county, and searches its code, its minutes, and the news.'),
@@ -1879,7 +1846,7 @@
     var rows = objects(worklists);
     view.appendChild(el('section', { class: 'card', 'aria-labelledby': 'worklistHeading' },
       el('h2', { id: 'worklistHeading', text: 'Research still to do' }),
-      el('p', { class: 'muted small', text: 'How long each review list is. The lists themselves stay in the repository: this page shows their size, never their contents.' }),
+      el('p', { class: 'muted small', text: 'The number of items waiting on each review list.' }),
       el('div', { class: 'table-wrap' }, el('table', { id: 'worklistTable' },
         el('caption', { text: 'Review worklists and their sizes' }),
         el('thead', null, el('tr', null, el('th', { scope: 'col', text: 'List' }), el('th', { scope: 'col', class: 'num', text: 'Items' }))),
@@ -1950,10 +1917,9 @@
     var files = objects(manifest);
     var tables = parseSchema(schemaSql || '');
     var view = el('div', { class: 'stack' });
-    view.appendChild(el('div', { class: 'hero' },
-      el('p', { class: 'eyebrow' }, el('span', { class: 'dot', 'aria-hidden': 'true' }), 'Open data'),
+    view.appendChild(el('div', { class: 'page-head' },
       el('h1', { text: 'Data and downloads' }),
-      el('p', { class: 'lede', text: 'The national database as files you can download, what each table holds, and queries to start from. Everything is rebuilt from the published CSVs on every data build and checked against the headline numbers before it is published.' })));
+      el('p', { class: 'lede', text: 'Download the national database, see what each table holds, or start from an example query. The files are checked against the headline numbers before each update is published.' })));
     view.appendChild(el('section', { class: 'card', 'aria-labelledby': 'dlHeading' },
       el('h2', { id: 'dlHeading', text: 'Downloads' }),
       el('p', { class: 'muted small' }, 'Parquet opens in DuckDB, pandas, R (arrow) and most data tools. The main tables are also here as CSV: ',
@@ -1979,7 +1945,7 @@
     view.appendChild(el('section', { class: 'card', 'aria-labelledby': 'dictHeading' },
       el('h2', { id: 'dictHeading', text: 'Data dictionary' }),
       el('p', { class: 'muted small' }, 'Read from ', el('a', { href: './db/schema.sql', text: 'db/schema.sql' }),
-        '. Counts are of instruments: one ordinance, project or case, however many technology rows it has.'),
+        '. One ordinance counts once, however many technology rows it has.'),
       tables.length ? tables.map(function (t) {
         return el('details', { class: 'dict' }, el('summary', { text: t.name }),
           t.note ? el('p', { class: 'small muted', text: t.note }) : null,
@@ -2054,10 +2020,9 @@
   function renderSql(route) {
     var initial = route.params.get('q') || EXAMPLES[0].sql;
     var view = el('div', { class: 'stack' });
-    view.appendChild(el('div', { class: 'hero' },
-      el('p', { class: 'eyebrow' }, el('span', { class: 'dot', 'aria-hidden': 'true' }), 'Open data'),
+    view.appendChild(el('div', { class: 'page-head' },
       el('h1', { text: 'SQL console' }),
-      el('p', { class: 'lede', text: 'Query the whole national database in your browser. Every table and view on the data page is here by its name. Nothing you run leaves your browser or changes the published data.' })));
+      el('p', { class: 'lede', text: 'Query the national database in your browser, using the table names on the data page. Nothing you run leaves your browser or changes the published data.' })));
     var box = el('textarea', { class: 'sql', id: 'sqlInput', spellcheck: 'false', 'aria-describedby': 'sqlHelp' });
     box.value = initial;
     var run = el('button', { type: 'button', class: 'btn', id: 'sqlRun', text: 'Run query' });

@@ -7,16 +7,12 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 72 72'%3E%3Crect x='-4' y='-4' width='72' height='72' rx='14' fill='%231d3b2c'/%3E%3Cpath d='M8 14H28 M18 14V50 M34 20V50 M18 34H34 M55 22C51 15 39 15 35.5 22 M34 44C37 52 52 53 56 45V36H46' fill='none' stroke='%23f6efe2' stroke-width='5.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle fill='%23e9c873' cx='55.5' cy='21.5' r='4.2'/%3E%3C/svg%3E">
   <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAADlUlEQVR4nMSXa0hTYRjH/+9xNtPKWheNtHRGls51IbvN/FIxDYMgKkv6VFFEUVGQBWV+6kIQfYhuIEpkFBKWEKEfNEKyqVDeSlNxTVPRwuu2mDtv7/Ho2jqbO1NxP9jZc573Oe/z8DzvVQEnlm3VpBGCgyBIJEAsphEKNLKHAZTPb//Y8G5cT4TH4sS4cGUgeUIIScMMQEHzrVb+Ym/1106FoGDOc5lzPWYIAnJ4tpILYeJeskynOckBD+APKD3EEYp0+AkKclLBBsFq+A0apWAFCXNWBSmV0MSsBBcQMOGnfQMDaDK2YSqwGReu+F/5OCsbm7VayOFY1lV8qK7G5CFKSQA85SEXSqlDjo2KxoEUPTbExSMmIgL9Q8No/mHE+8pKFJQUY8hsdh9CpE5DnRWzg4IQr45xlCBFp0NG2p5R+cjlTIedUIKWdhP26/VYNH8BTh1MR4CHsrUZG1BQlIM3Fa3o7rO6tEkyYLFaUdVQ73iPU6sdsqG2xsV2U4IW2adOu+i+G434VPsFYapF2KRNwFwlj4XWEpzYFYkjyUuhzy6F5Q/vOQBfUIXOc8hmixXnb91EWZXBoWOLG15mZSB6rvgezCq+MyEcRVU/HTacNycU1HPbWNOIfQTHr19zcS62Uxy9/QIWm1ia5s5h5rzDxcZrBjjiOUaOI2InAQqYurvc2gyYbUi+/BbqsBC0dA1jbPuRH8B0IGRKdC7FawDOU00YdM7ERC7HVPEpA09v3JRltzFegy3atS7Z5nkeZQYDGlpbJh+AXO5eysQSlUqi37F5C/adP4tJBxCbttvlPSUpCfcyr0jsquvrkLo9WaJXhYZKdF6noTCXfW07x9YDIdjxX+7rQtGZG3uvGZhob+B5Cjnwdvvov91NX14zIJdUXZJbvbA/rIoWl3PnGTWO1wwQTFSCf3LmseOYExwCQ10tapoaEcw2tURNAtJTU7Ft3fpRm+Lyct8DkIswHs5kZHhsF84Nd/Jy4XMAbR3ixtFiMrlp6/D2OYbNFuQUvsL95/luSyA5D7hj1YoodPb0YNAsXU7VEZH43d+HvsFBzAoMxNrY1diwZg1sbOCZujphqKlhh5Mhj32TCJ3m23TfguQi3JaEY/ln+AnBN8cT+gh+gi0LD7mO8vpSJuZhxqF57RV1ZaMLkd1qu8hOPr2YIdhs+MXb7BcE2WWVEa/n9DATE9m8XolpZOx6Xsny/sz5ev4XAAD//wCjdagAAAAGSURBVAMA5Xs6kNrBEOgAAAAASUVORK5CYII=">
   <meta name="description" content="State bills on solar, wind, and battery storage: what each one would do to siting, how far it got, and when it dies." />
-  <link rel="preconnect" href="https://api.fontshare.com" />
-  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./site.css" />
   <style>
     /* Only what this page adds to site.css. */
     :root { --tile-ink-low: #171614; --tile-ink-high: #ffffff; }
     [data-theme="dark"] { --tile-ink-high: #171614; }
     @media (prefers-color-scheme: dark) { :root:not([data-theme]) { --tile-ink-high: #171614; } }
-
-    main.wrap { padding-top: var(--space-8); padding-bottom: var(--space-12); }
 
     /* The board: one square per bill, effect by furthest stage. */
     .board { display: grid; grid-template-columns: minmax(110px, 150px) 5fr 2fr 1.4fr 2fr; gap: 0 var(--space-4); }
@@ -41,7 +37,7 @@
     .ranks a:hover .name { text-decoration: underline; }
     .ranks .num { font-weight: 700; font-variant-numeric: tabular-nums; }
     .ranks .track { grid-column: 1 / -1; height: 6px; }
-    .ranks .track i { display: block; height: 100%; min-width: 3px; border-radius: 0 4px 4px 0; background: var(--map-c2); }
+    .ranks .track i { display: block; height: 100%; min-width: 3px; border-radius: 0 2px 2px 0; background: var(--map-c2); }
 
     .plain { list-style: none; margin: 0; padding: 0; }
     .plain > li { padding: var(--space-3) 0; border-bottom: 1px solid var(--color-divider); }
@@ -49,7 +45,6 @@
     .plain p { margin: 2px 0 0; }
 
     .compact th, .compact td { padding-left: var(--space-2); padding-right: var(--space-2); }
-    .compact th { text-transform: none; letter-spacing: 0; }
 
     /* State tiles in rough map position. */
     .statemap { display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); gap: 4px; max-width: 760px; }
@@ -65,8 +60,8 @@
     .effect { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
     .effect::before { content: ""; width: 9px; height: 9px; border-radius: 50%; flex: none; background: var(--color-text-faint); }
     .effect.limits::before { background: var(--series-2); }
-    .effect.conditions::before { background: var(--series-1); }
-    .effect.eases::before { background: var(--series-3); }
+    .effect.conditions::before { background: var(--series-3); }
+    .effect.eases::before { background: var(--series-1); }
     .effect.unclear::before, .effect.unread::before { background: transparent; border: 1.5px solid var(--color-text-faint); }
     .bills td.what { min-width: 260px; }
     .bills .billno { font-weight: 700; white-space: nowrap; }
@@ -94,7 +89,7 @@
   <header class="site">
     <div class="wrap">
       <a class="brand" href="#/">
-        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke="#f6efe2" d="M8 14H28 M18 14V50 M34 20V50 M18 34H34 M55 22C51 15 39 15 35.5 22 M34 44C37 52 52 53 56 45V36H46"/><circle fill="#e9c873" cx="55.5" cy="21.5" r="4.2"/></svg>
         <span class="brand-text"><span class="brand-name">Renewable Opposition</span><span class="brand-sub">Legislation tracker</span></span>
       </a>
       <nav class="site-nav" aria-label="Sections">
