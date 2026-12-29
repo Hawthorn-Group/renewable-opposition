@@ -92,7 +92,7 @@ county_fips,state,county,check,route,instrument_id,detail
 13247,GA,Rockdale,PAST_END_DATE,status,mn:ga-rockdale-county-undated,"Rockdale County (battery_storage): runs to 2026-10-01 (record); nothing on record says whether it was extended, replaced or lapsed"
 15003,HI,Honolulu,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0066,"Honolulu City (wind): severity 3 in force, not yet read against its source"
 15003,HI,Honolulu,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-6185,"Honolulu County (wind): severity 3 in force, not yet read against its source"
-16005,ID,Bannock,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 29.05, national rank 185 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+16005,ID,Bannock,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 29.08, national rank 185 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 16031,ID,Cassia,BAN_OR_PAUSE_UNCLEAR,restriction,sabin:S26R-6181,Cassia County (solar): the source files it as 'ban or moratorium' without saying which
 16047,ID,Gooding,PAUSE_NO_START_DATE,restriction,sabin:S26R-6178,"Gooding County (solar;wind): no enactment date, so its time in force is unknown"
 16047,ID,Gooding,BAN_OR_PAUSE_UNCLEAR,restriction,sabin:S26R-6178,Gooding County (solar;wind): the source files it as 'ban or moratorium' without saying which
@@ -1110,5 +1110,5 @@ county_fips,state,county,check,route,instrument_id,detail
 55081,WI,Monroe,UNVERIFIED_IN_HEADLINE,restriction,mn:wi-monroe-county-2026,"Monroe County (battery_storage): severity 4 in force, not yet read against its source"
 55105,WI,Rock,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0490,"Town of Union (wind): severity 3 in force, not yet read against its source"
 56011,WY,Crook,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0492,"Crook County (wind): severity 3 in force, not yet read against its source"
-56015,WY,Goshen,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 27.79, national rank 219 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+56015,WY,Goshen,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 27.8, national rank 219 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 56037,WY,Sweetwater,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 34.88, national rank 92 of 3144) with no severe instrument in force; a reader will ask what puts it there"

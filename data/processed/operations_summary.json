@@ -2,11 +2,11 @@
  "generated": "2026-12-29",
  "note": "Every number counts rows another module wrote; check it against the file named in the key.",
  "headline": {
-  "restriction_instruments": 3155,
-  "severe": 1129,
-  "verified": 586,
+  "restriction_instruments": 3165,
+  "severe": 1130,
+  "verified": 596,
   "lapsed_unconfirmed": 41,
-  "severe_where_state_limits_local": 785,
+  "severe_where_state_limits_local": 786,
   "projects": 599,
   "projects_confirmed": 260,
   "decided": {
@@ -48,13 +48,13 @@
   "cases": 45,
   "county_coverage": {
    "counties": 3144,
-   "with_any_record": 1451,
-   "with_restriction": 1212,
+   "with_any_record": 1456,
+   "with_restriction": 1217,
    "with_contested_project": 464,
    "with_siting_standard": 1158,
    "with_negative_check": 1,
    "with_negative_check_and_no_record": 1,
-   "with_neither": 1692
+   "with_neither": 1687
   }
  },
  "quarantine": {
@@ -99,9 +99,9 @@
    "flagged": 411
   },
   "negative_checks": {
-   "rows": 50,
+   "rows": 51,
    "by_reason": {
-    "no check on record": 50
+    "no check on record": 51
    }
   },
   "adjacency": {
@@ -117,16 +117,16 @@
   }
  },
  "promotion_trail": {
-  "decisions": 501,
+  "decisions": 512,
   "by_action": {
-   "promoted": 343,
+   "promoted": 353,
    "held": 66,
    "rejected": 62,
-   "awaiting_review": 29,
+   "awaiting_review": 30,
    "unpublished": 1
   },
   "by_file": {
-   "queue.csv": 447,
+   "queue.csv": 458,
    "cases_candidates.csv": 54
   },
   "first": "2026-10-13",
@@ -136,71 +136,71 @@
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "TX Tyler",
+    "what": "NC Spindale",
     "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "TN Fayette County",
+    "what": "NC Forest City",
     "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "PA Susquehanna County",
+    "what": "NC New Hanover County",
     "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "PA Susquehanna County",
+    "what": "NC Durham",
     "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "ND Williams County",
+    "what": "NC Durham County",
     "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "ND Williams County",
+    "what": "NC Siler City",
     "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
     "action": "promoted",
-    "what": "NC Carrboro",
+    "what": "NC Pittsboro",
     "reason": ""
    },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
-    "action": "promoted",
-    "what": "NC Orange County",
-    "reason": ""
+    "action": "awaiting_review",
+    "what": "NC Chatham County",
+    "reason": "awaiting review by someone other than its drafter"
    }
   ]
  },
  "review": {
   "queue_by_status": {
-   "promoted": 293,
+   "promoted": 303,
    "rejected": 62,
    "confirmed": 53,
    "pending": 5,
-   "awaiting_review": 21,
+   "awaiting_review": 22,
    "lead": 133
   },
   "queue_by_entity": {
-   "restriction": 474,
+   "restriction": 485,
    "contested_project": 79,
    "case": 14
   },
@@ -209,15 +209,15 @@
   "case_candidates_promoted": 46
  },
  "history": {
-  "snapshot_rows": 368,
+  "snapshot_rows": 371,
   "snapshot_files": 5,
   "headline_history_rows": 39,
   "headline_first_change": "2026-09-29",
   "headline_last_change": "2026-12-29",
   "latest": {
-   "restrictions": "3155",
-   "severe_restrictions": "1129",
-   "verified_restrictions": "586",
+   "restrictions": "3165",
+   "severe_restrictions": "1130",
+   "verified_restrictions": "596",
    "multi_sector_restrictions": "78",
    "contested_projects": "599",
    "confirmed_outcomes": "260",
@@ -225,14 +225,14 @@
    "cases": "45",
    "siting_standard_rows": "23778",
    "state_policies": "125",
-   "counties_with_records": "1451",
-   "counties_not_examined": "1692"
+   "counties_with_records": "1456",
+   "counties_not_examined": "1687"
   }
  },
  "source_archive": {
-  "sources": 314,
+  "sources": 323,
   "archived": 64,
-  "archived_share": 0.204
+  "archived_share": 0.198
  },
  "evidence_checks": {
   "restriction_sources": {

@@ -10,10 +10,10 @@ Written by `scripts/county_record_score.py` from `config/county_record_score.jso
 |---|---:|---|
 | closed | 63 | Closed: a moratorium or ban in force, or rules that act as one, county-wide |
 | severe | 238 | Severe: rules likely to block most projects |
-| restrictive | 323 | Restrictive: material rules, or blocked projects |
-| regulated | 712 | Regulated but open: rules in force, projects approved under them |
+| restrictive | 326 | Restrictive: material rules, or blocked projects |
+| regulated | 713 | Regulated but open: rules in force, projects approved under them |
 | open | 555 | Open: nothing restrictive on record |
-| no_record | 1253 | No record and no negative check: scored on the profile prior alone |
+| no_record | 1249 | No record and no negative check: scored on the profile prior alone |
 
 ## Reference counties
 
@@ -62,10 +62,10 @@ Each rule in `state_preemption` caps the severity a local instrument counts at (
 |---|---:|---:|---:|---:|---:|---:|
 | closed | 63 | 10 | 10 | 6 | 1 | 0 |
 | severe | 0 | 228 | 41 | 55 | 4 | 0 |
-| restrictive | 0 | 0 | 272 | 61 | 20 | 0 |
-| regulated | 0 | 0 | 0 | 590 | 43 | 0 |
+| restrictive | 0 | 0 | 275 | 61 | 20 | 0 |
+| regulated | 0 | 0 | 0 | 591 | 43 | 0 |
 | open | 0 | 0 | 0 | 0 | 487 | 0 |
-| no_record | 0 | 0 | 0 | 0 | 0 | 1253 |
+| no_record | 0 | 0 | 0 | 0 | 0 | 1249 |
 
 Rows are the tier with no cap, columns the tier scored.
 
@@ -83,16 +83,16 @@ Rows are the tier with no cap, columns the tier scored.
 | Anoka, MN | severe to regulated | 39.06 to 4.2 | 42.38 | MN-local_preemption-1 |
 | Berrien, MI | closed to regulated | 41.38 to 6.62 | 34.76 | MI-local_preemption-1 |
 | Morrison, MN | severe to regulated | 39.19 to 4.5 | 42.15 | MN-local_preemption-1 |
-| Ramsey, MN | severe to regulated | 38.77 to 4.2 | 44.5 | MN-local_preemption-1 |
+| Ramsey, MN | severe to regulated | 38.79 to 4.2 | 44.5 | MN-local_preemption-1 |
 | Allegan, MI | severe to regulated | 37.1 to 3.2 | 33.9 | MI-local_preemption-1 |
 | Santa Clara, CA | severe to regulated | 36.39 to 3.04 | 41.85 | CA-local_preemption-1 |
-| El Dorado, CA | severe to regulated | 37.18 to 4.2 | 42.38 | CA-local_preemption-1 |
+| El Dorado, CA | severe to regulated | 37.2 to 4.2 | 42.38 | CA-local_preemption-1 |
 | Clinton, MI | severe to open | 35.52 to 2.92 | 32.6 | MI-local_preemption-1 |
-| Butte, CA | severe to regulated | 36.22 to 4.5 | 40.7 | CA-local_preemption-1 |
+| Butte, CA | severe to regulated | 36.24 to 4.5 | 40.7 | CA-local_preemption-1 |
 | Shasta, CA | severe to regulated | 34.0 to 3.4 | 30.6 | CA-local_preemption-1 |
 | Merced, CA | severe to open | 33.16 to 2.7 | 38.0 | CA-local_preemption-1 |
-| Effingham, IL | closed to restrictive | 41.8 to 12.29 | 39.35 | IL-local_preemption-1;IL-local_preemption-3 |
-| Iosco, MI | severe to regulated | 33.55 to 4.76 | 36.8 | MI-local_preemption-1 |
+| Effingham, IL | closed to restrictive | 41.83 to 12.32 | 39.35 | IL-local_preemption-1;IL-local_preemption-3 |
+| Iosco, MI | severe to regulated | 33.58 to 4.76 | 36.8 | MI-local_preemption-1 |
 
 ### Partial exemptions
 
@@ -121,13 +121,13 @@ Deciles of U.S. counties ranked by combined score, ties broken by Headwind score
 |---:|---:|---|---|
 | 1 | 315 | 0.0 to 0.69 | -3.542 to -1.281 |
 | 2 | 314 | 0.69 to 1.7 | -1.279 to -0.842 |
-| 3 | 315 | 1.87 to 2.6 | -0.841 to -0.524 |
-| 4 | 314 | 2.6 to 3.88 | -0.523 to -0.253 |
+| 3 | 315 | 1.87 to 2.62 | -0.841 to -0.524 |
+| 4 | 314 | 2.62 to 3.88 | -0.523 to -0.253 |
 | 5 | 314 | 3.88 to 5.36 | -0.253 to 0.0 |
 | 6 | 315 | 5.36 to 6.81 | 0.0 to 0.253 |
-| 7 | 314 | 6.81 to 9.96 | 0.254 to 0.524 |
-| 8 | 315 | 9.96 to 12.65 | 0.525 to 0.842 |
-| 9 | 314 | 12.65 to 24.52 | 0.843 to 1.281 |
+| 7 | 314 | 6.81 to 9.97 | 0.254 to 0.524 |
+| 8 | 315 | 9.97 to 12.72 | 0.525 to 0.842 |
+| 9 | 314 | 12.72 to 24.52 | 0.843 to 1.281 |
 | 10 | 314 | 24.52 to 62.55 | 1.283 to 3.542 |
 
 ## Highest combined scores
@@ -151,10 +151,10 @@ Deciles of U.S. counties ranked by combined score, ties broken by Headwind score
 | Osage, KS | closed | 49.0 | sabin:REC-0133 (ban, severity 4, in_force, Osage County) |
 ## Build-out
 
-763 counties have at least one uncontested plant counted as an approval (1775 plants); for 380 of them it is the only evidence on record.
+763 counties have at least one uncontested plant counted as an approval (1775 plants); for 379 of them it is the only evidence on record.
 
 
 ## Record against Headwind score
 
-1368 counties have a record. Of those in the top three Headwind deciles, 344 are open or regulated on their record; of those in the bottom three, 19 are closed or severe. These are the counties where the two scores disagree most.
+1373 counties have a record. Of those in the top three Headwind deciles, 344 are open or regulated on their record; of those in the bottom three, 19 are closed or severe. These are the counties where the two scores disagree most.
 
