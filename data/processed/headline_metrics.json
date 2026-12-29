@@ -117,39 +117,39 @@
   "contested_projects": {
     "rows": 599,
     "projects": 599,
-    "confirmed_outcomes": 260,
+    "confirmed_outcomes": 316,
     "by_outcome": {
-      "advanced_confirmed": 109,
-      "advanced_unverified": 34,
-      "blocked_confirmed": 151,
-      "blocked_unverified": 77,
-      "needs_review": 25,
-      "pending": 201,
+      "advanced_confirmed": 139,
+      "advanced_unverified": 25,
+      "blocked_confirmed": 177,
+      "blocked_unverified": 57,
+      "needs_review": 22,
+      "pending": 177,
       "restricted_conditional": 2
     },
     "by_evidence_level": {
-      "confirmed": 260,
-      "report_citation": 339
+      "confirmed": 316,
+      "report_citation": 283
     },
     "by_verification": {
-      "unverified": 301,
-      "verified": 298
+      "unverified": 239,
+      "verified": 360
     },
     "by_source": {
       "Sabin 2026": {
         "instruments": 568,
-        "severe_instruments": 389,
+        "severe_instruments": 394,
         "by_verification": {
-          "unverified": 290,
-          "verified": 278
+          "unverified": 229,
+          "verified": 339
         }
       },
       "Sabin 2025 (not in 2026 edition)": {
         "instruments": 6,
         "severe_instruments": 3,
         "by_verification": {
-          "unverified": 3,
-          "verified": 3
+          "unverified": 2,
+          "verified": 4
         }
       },
       "review queue": {
@@ -170,16 +170,16 @@
     "facility_conflicts": 10,
     "decided": {
       "guard_days": 90,
-      "young_excluded": 4,
+      "young_excluded": 7,
       "all": {
-        "projects": 369,
-        "blocked": 227,
-        "blocked_share": 0.615
+        "projects": 393,
+        "blocked": 233,
+        "blocked_share": 0.593
       },
       "confirmed_only": {
-        "projects": 258,
-        "blocked": 151,
-        "blocked_share": 0.585
+        "projects": 311,
+        "blocked": 177,
+        "blocked_share": 0.569
       },
       "by_technology": {
         "battery_storage": {
@@ -188,19 +188,19 @@
           "blocked_share": 0.483
         },
         "solar": {
-          "projects": 195,
-          "blocked": 133,
-          "blocked_share": 0.682
+          "projects": 212,
+          "blocked": 137,
+          "blocked_share": 0.646
         },
         "transmission": {
-          "projects": 8,
+          "projects": 9,
           "blocked": 3,
-          "blocked_share": 0.375
+          "blocked_share": 0.333
         },
         "wind": {
-          "projects": 157,
-          "blocked": 84,
-          "blocked_share": 0.535
+          "projects": 163,
+          "blocked": 86,
+          "blocked_share": 0.528
         }
       }
     },

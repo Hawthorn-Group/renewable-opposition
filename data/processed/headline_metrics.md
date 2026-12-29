@@ -33,16 +33,16 @@ Currency: in_force means the status is active or extended and no end date has pa
 
 ## Contested projects
 
-599 projects; 260 with a confirmed outcome; 298 verified (backed by a news article or court record that was read), 301 resting on a compiled report only.
+599 projects; 316 with a confirmed outcome; 360 verified (backed by a news article or court record that was read), 239 resting on a compiled report only.
 
 | Outcome | Projects |
 |---|---:|
-| advanced_confirmed | 109 |
-| advanced_unverified | 34 |
-| blocked_confirmed | 151 |
-| blocked_unverified | 77 |
-| needs_review | 25 |
-| pending | 201 |
+| advanced_confirmed | 139 |
+| advanced_unverified | 25 |
+| blocked_confirmed | 177 |
+| blocked_unverified | 57 |
+| needs_review | 22 |
+| pending | 177 |
 | restricted_conditional | 2 |
 
 139 projects match a plant in the federal inventories (EIA-860M, USWTDB, USPVDB) by name, county and size. What the inventories record for that plant:
@@ -58,16 +58,16 @@ Currency: in_force means the status is active or extended and no end date has pa
 
 ### Decided projects
 
-This dataset holds projects because they drew opposition, so every rate below is conditional on a fight visible enough to enter the record; projects that proceeded without tracked opposition are absent by construction. Decided means an outcome of blocked_confirmed, blocked_unverified, advanced_confirmed, advanced_unverified, restricted_conditional; a project whose event is younger than 90 days is left out (4 today), since the freshest decisions are the least likely to be final.
+This dataset holds projects because they drew opposition, so every rate below is conditional on a fight visible enough to enter the record; projects that proceeded without tracked opposition are absent by construction. Decided means an outcome of blocked_confirmed, blocked_unverified, advanced_confirmed, advanced_unverified, restricted_conditional; a project whose event is younger than 90 days is left out (7 today), since the freshest decisions are the least likely to be final.
 
 | | Decided projects | Blocked | Blocked share |
 |---|---:|---:|---:|
-| All decided | 369 | 227 | 62% |
-| Confirmed outcomes only | 258 | 151 | 58% |
+| All decided | 393 | 233 | 59% |
+| Confirmed outcomes only | 311 | 177 | 57% |
 | battery_storage | 29 | 14 | 48% |
-| solar | 195 | 133 | 68% |
-| transmission | 8 | 3 | 38% |
-| wind | 157 | 84 | 54% |
+| solar | 212 | 137 | 65% |
+| transmission | 9 | 3 | 33% |
+| wind | 163 | 86 | 53% |
 
 Quote the confirmed-only figure when the claim is about what happened; the all-decided figure rests partly on the source's label alone.
 
@@ -121,8 +121,8 @@ Instruments (restrictions) and projects by the source they came from, with their
 | Restrictions | NREL | 2186 | 539 | 224 | 0 | 1962 |
 | Restrictions | Moratorium Nation | 153 | 142 | 69 | 0 | 84 |
 | Restrictions | review queue | 277 | 123 | 273 | 0 | 4 |
-| Contested projects | Sabin 2026 | 568 |  | 278 | 0 | 290 |
-| Contested projects | Sabin 2025 (not in 2026 edition) | 6 |  | 3 | 0 | 3 |
+| Contested projects | Sabin 2026 | 568 |  | 339 | 0 | 229 |
+| Contested projects | Sabin 2025 (not in 2026 edition) | 6 |  | 4 | 0 | 2 |
 | Contested projects | review queue | 25 |  | 17 | 0 | 8 |
 
 ## Siting standards (NREL)
