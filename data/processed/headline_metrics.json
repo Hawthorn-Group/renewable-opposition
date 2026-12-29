@@ -1,35 +1,35 @@
 {
   "restrictions": {
-    "rows": 3338,
-    "instruments": 3171,
+    "rows": 3342,
+    "instruments": 3174,
     "by_scope": {
       "renewables_only": {
-        "instruments": 3094,
-        "severe_instruments": 1108,
+        "instruments": 3097,
+        "severe_instruments": 1109,
         "states": 51,
         "by_status": {
-          "active": 882,
+          "active": 885,
           "extended": 63,
           "pending": 7,
           "unknown": 2142
         },
         "by_technology": {
-          "battery_storage": 132,
-          "solar": 1555,
-          "wind": 1536
+          "battery_storage": 133,
+          "solar": 1556,
+          "wind": 1538
         },
         "by_evidence_level": {
-          "compiled_flagged": 1968,
+          "compiled_flagged": 1967,
           "compiled_record": 20,
-          "primary_source": 523,
+          "primary_source": 527,
           "report_citation": 583
         },
         "by_verification": {
-          "unverified": 2571,
-          "verified": 523
+          "unverified": 2570,
+          "verified": 527
         },
         "by_currency": {
-          "in_force": 904,
+          "in_force": 907,
           "lapsed_unconfirmed": 41,
           "pending": 7,
           "unknown": 2142
@@ -88,8 +88,8 @@
         "instruments": 2187,
         "severe_instruments": 539,
         "by_verification": {
-          "unverified": 1964,
-          "verified": 223
+          "unverified": 1963,
+          "verified": 224
         }
       },
       "Moratorium Nation": {
@@ -101,17 +101,17 @@
         }
       },
       "review queue": {
-        "instruments": 201,
-        "severe_instruments": 99,
+        "instruments": 204,
+        "severe_instruments": 100,
         "by_verification": {
           "unverified": 4,
-          "verified": 197
+          "verified": 200
         }
       }
     },
     "by_verification": {
-      "unverified": 2631,
-      "verified": 540
+      "unverified": 2630,
+      "verified": 544
     }
   },
   "contested_projects": {
@@ -271,12 +271,12 @@
   },
   "county_coverage": {
     "counties": 3144,
-    "with_any_record": 1428,
-    "with_restriction": 1188,
+    "with_any_record": 1430,
+    "with_restriction": 1190,
     "with_contested_project": 464,
     "with_siting_standard": 1158,
     "with_negative_check": 1,
     "with_negative_check_and_no_record": 1,
-    "with_neither": 1715
+    "with_neither": 1713
   }
 }

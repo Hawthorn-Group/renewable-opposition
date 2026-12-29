@@ -8,12 +8,12 @@ Written by `scripts/county_record_score.py` from `config/county_record_score.jso
 
 | Tier | Counties | Meaning |
 |---|---:|---|
-| closed | 59 | Closed: a moratorium or ban in force, or rules that act as one, county-wide |
-| severe | 238 | Severe: rules likely to block most projects |
+| closed | 60 | Closed: a moratorium or ban in force, or rules that act as one, county-wide |
+| severe | 237 | Severe: rules likely to block most projects |
 | restrictive | 312 | Restrictive: material rules, or blocked projects |
-| regulated | 713 | Regulated but open: rules in force, projects approved under them |
+| regulated | 714 | Regulated but open: rules in force, projects approved under them |
 | open | 558 | Open: nothing restrictive on record |
-| no_record | 1264 | No record and no negative check: scored on the profile prior alone |
+| no_record | 1263 | No record and no negative check: scored on the profile prior alone |
 
 ## Reference counties
 
@@ -60,12 +60,12 @@ Each rule in `state_preemption` caps the severity a local instrument counts at (
 
 | Tier with no cap | closed | severe | restrictive | regulated | open | no_record |
 |---|---:|---:|---:|---:|---:|---:|
-| closed | 59 | 10 | 10 | 6 | 1 | 0 |
-| severe | 0 | 228 | 41 | 54 | 4 | 0 |
+| closed | 60 | 10 | 10 | 6 | 1 | 0 |
+| severe | 0 | 227 | 41 | 54 | 4 | 0 |
 | restrictive | 0 | 0 | 261 | 59 | 19 | 0 |
-| regulated | 0 | 0 | 0 | 594 | 44 | 0 |
+| regulated | 0 | 0 | 0 | 595 | 44 | 0 |
 | open | 0 | 0 | 0 | 0 | 490 | 0 |
-| no_record | 0 | 0 | 0 | 0 | 0 | 1264 |
+| no_record | 0 | 0 | 0 | 0 | 0 | 1263 |
 
 Rows are the tier with no cap, columns the tier scored.
 
@@ -77,12 +77,12 @@ Rows are the tier with no cap, columns the tier scored.
 | Yolo, CA | closed to regulated | 47.27 to 4.5 | 54.52 | CA-local_preemption-1 |
 | Freeborn, MN | closed to regulated | 45.27 to 4.5 | 50.35 | MN-local_preemption-1 |
 | Genesee, MI | closed to regulated | 47.42 to 7.92 | 39.5 | MI-local_preemption-1 |
-| Chisago, MN | closed to open | 41.64 to 2.85 | 47.72 | MN-local_preemption-1 |
+| Chisago, MN | closed to open | 41.65 to 2.85 | 47.72 | MN-local_preemption-1 |
 | Marathon, WI | closed to regulated | 48.08 to 9.45 | 51.5 | WI-local_preemption-1 |
 | Kalamazoo, MI | closed to regulated | 41.28 to 4.18 | 44.19 | MI-local_preemption-1 |
 | Anoka, MN | severe to regulated | 38.99 to 4.2 | 42.38 | MN-local_preemption-1 |
 | Berrien, MI | closed to regulated | 41.38 to 6.62 | 34.76 | MI-local_preemption-1 |
-| Morrison, MN | severe to regulated | 39.11 to 4.5 | 42.15 | MN-local_preemption-1 |
+| Morrison, MN | severe to regulated | 39.12 to 4.5 | 42.15 | MN-local_preemption-1 |
 | Ramsey, MN | severe to regulated | 38.69 to 4.2 | 44.5 | MN-local_preemption-1 |
 | Allegan, MI | severe to regulated | 37.1 to 3.2 | 33.9 | MI-local_preemption-1 |
 | Santa Clara, CA | severe to regulated | 36.3 to 3.04 | 41.85 | CA-local_preemption-1 |
@@ -151,10 +151,10 @@ Deciles of U.S. counties ranked by combined score, ties broken by Headwind score
 | Marshall, IN | closed | 47.55 | sabin:REC-0099 (ban, severity 4, in_force, Marshall County) |
 ## Build-out
 
-769 counties have at least one uncontested plant counted as an approval (1785 plants); for 390 of them it is the only evidence on record.
+768 counties have at least one uncontested plant counted as an approval (1784 plants); for 390 of them it is the only evidence on record.
 
 
 ## Record against Headwind score
 
-1346 counties have a record. Of those in the top three Headwind deciles, 340 are open or regulated on their record; of those in the bottom three, 19 are closed or severe. These are the counties where the two scores disagree most.
+1347 counties have a record. Of those in the top three Headwind deciles, 340 are open or regulated on their record; of those in the bottom three, 19 are closed or severe. These are the counties where the two scores disagree most.
 

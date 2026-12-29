@@ -136,6 +136,7 @@ all,KS,Pawnee,20145,20145,adopted,0,0,res_1ab0ac9a8f
 all,KS,Pottawatomie County,20149,20149,adopted,1,0,res_3e15f302f6;res_4e8540171c
 all,KS,Riley County,20161,20161,adopted,0,1,res_5c78669185
 all,KS,Sedgwick County,20173,20173,adopted,0,0,res_6a34b6143a
+all,KS,Seneca,2063950,20131,adopted,0,0,res_2bcab1dfb3
 all,KS,South Hutchinson,2066750,20155,adopted,0,1,res_f9da48d14b
 all,KS,Wabaunsee County,20197,20197,adopted,0,0,res_fef7abd18a
 all,KS,Woodson County,20207,20207,adopted,1,0,res_70c4695157;res_89925635c6
@@ -237,7 +238,7 @@ all,MO,City of Independence,2935000,29095,adopted,0,1,res_d9e7cf22f1
 all,MO,City of New Bloomfield,2951680,29027,adopted,0,0,res_ba4ac4fe8e
 all,MO,Clinton County,29049,29049,adopted,0,0,res_39ae18ef47;res_c5fa94dc25
 all,MO,Jackson County,29095,29095,adopted,1,1,res_1ac7711660
-all,MO,Monroe County,29137,29137,expired,0,0,res_9190e01f7e
+all,MO,Monroe County,29137,17133,expired,0,0,res_9190e01f7e
 all,MO,Stone County,29209,29209,adopted,0,1,res_06095f1a6a;res_c0e713e505;res_fb095cb6d9
 all,MO,Webster County,29225,29225,adopted,0,1,res_1464729221;res_90075f68f1;res_f7ec40763c
 all,NC,City of Wilson,3774540,37195,adopted,0,1,res_75251bd006
@@ -1166,6 +1167,7 @@ wind,KS,McPherson County,20113,20113,expired,0,0,res_27516f3b4c
 wind,KS,Nemaha County,20131,20131,expired,0,0,res_775ad915fc
 wind,KS,Osage County,20139,20139,adopted,0,0,res_4f1ad470eb
 wind,KS,Pottawatomie County,20149,20149,unknown,0,0,res_3e15f302f6
+wind,KS,Seneca,2063950,20131,adopted,0,0,res_2bcab1dfb3
 wind,KS,Woodson County,20207,20207,adopted,1,0,res_89925635c6
 wind,KY,Henderson County,21101,21101,adopted,1,0,res_357bbf6c40
 wind,KY,Nicholas County,21181,21181,adopted,0,0,res_6c30dff453
@@ -1211,7 +1213,7 @@ wind,MO,Buchanan County,29021,29021,adopted,0,0,res_5348ebca02
 wind,MO,Caldwell County,29025,29025,adopted,0,0,res_1a55153c72
 wind,MO,Cedar County,29039,29039,adopted,0,1,res_79b5d401a8
 wind,MO,Clinton County,29049,29049,adopted,0,0,res_c5fa94dc25
-wind,MO,Monroe County,29137,29137,expired,0,0,res_9190e01f7e
+wind,MO,Monroe County,29137,17133,expired,0,0,res_9190e01f7e
 wind,MO,Stone County,29209,29209,adopted,0,1,res_fb095cb6d9
 wind,MO,Webster County,29225,29225,adopted,0,1,res_90075f68f1
 wind,NC,Johnston County,37101,37101,adopted,0,0,res_157feaf244

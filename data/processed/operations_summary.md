@@ -4,7 +4,7 @@ Generated 2026-12-29 by `scripts/operations_summary.py`. Every number counts row
 
 ## Published
 
-3094 renewables-only restriction instruments (1108 severe, 523 verified, 41 past their end date with no confirmed extension, 767 severe ones in states whose siting law limits local reach); 599 contested projects (260 confirmed); 45 cases.
+3097 renewables-only restriction instruments (1109 severe, 527 verified, 41 past their end date with no confirmed extension, 767 severe ones in states whose siting law limits local reach); 599 contested projects (260 confirmed); 45 cases.
 
 Decided projects (events older than 90 days): 369, of which 228 blocked; confirmed outcomes only: 258, 152 blocked. Conditional on opposition being tracked; see headline_metrics.md.
 
@@ -17,27 +17,27 @@ Decided projects (events older than 90 days): 369, of which 228 blocked; confirm
 | Worklist | Rows | Notes |
 |---|---:|---|
 | outcome_worklist.csv | 314 | 118 overdue, 8 with decision language in their text, 1 with a located source |
-| restriction_worklist.csv | 2655 | 48 lapsed, 194 sole severe in a county, 39 with a located source |
-| negative_check_worklist.csv | 41 | 41 no check on record |
-| adjacency_worklist.csv | 279 | neighbours of blocked projects not yet examined |
+| restriction_worklist.csv | 2654 | 48 lapsed, 194 sole severe in a county, 39 with a located source |
+| negative_check_worklist.csv | 45 | 45 no check on record |
+| adjacency_worklist.csv | 278 | neighbours of blocked projects not yet examined |
 | fips_misses.csv | 61 | 49 several_counties, 9 not_a_2024_county, 3 not_in_lookup |
 
 ## Review and promotion
 
-Queue: 230 promoted, 62 rejected, 48 confirmed, 5 pending, 20 awaiting_review, 122 lead. Case candidates: 233 (46 promoted, 8 started by a reviewer).
+Queue: 233 promoted, 62 rejected, 48 confirmed, 5 pending, 20 awaiting_review, 122 lead. Case candidates: 233 (46 promoted, 8 started by a reviewer).
 
-Promotion trail: 432 decisions from 2026-10-13 to 2026-12-29 (new or changed decisions only): 280 promoted, 62 rejected, 61 held, 28 awaiting_review, 1 unpublished.
+Promotion trail: 435 decisions from 2026-10-13 to 2026-12-29 (new or changed decisions only): 283 promoted, 62 rejected, 61 held, 28 awaiting_review, 1 unpublished.
 
 | Date | File | Action | What | Reason |
 |---|---|---|---|---|
+| 2026-12-29 | queue.csv | promoted | KS Seneca |  |
+| 2026-12-29 | queue.csv | promoted | CO Meeker |  |
+| 2026-12-29 | queue.csv | promoted | TX League City |  |
 | 2026-12-29 | queue.csv | promoted | NY Winfield |  |
 | 2026-12-29 | queue.csv | promoted | NY Little Falls |  |
 | 2026-12-29 | queue.csv | promoted | NY Little Falls |  |
 | 2026-12-29 | queue.csv | awaiting_review | PA Warrington Township | awaiting review by someone other than its drafter |
 | 2026-12-29 | queue.csv | awaiting_review | PA Union Township | awaiting review by someone other than its drafter |
-| 2026-12-29 | queue.csv | awaiting_review | PA Halfmoon Township | awaiting review by someone other than its drafter |
-| 2026-12-29 | queue.csv | awaiting_review | NE Utica | awaiting review by someone other than its drafter |
-| 2026-12-29 | queue.csv | promoted | NE Milford |  |
 
 ## What checking found
 
@@ -46,7 +46,7 @@ Reviewers' verdicts on primary sources, by the source family of the instrument c
 | Source family | Instruments checked | Confirmed | Contradicted | Opened | Archived | Snippet |
 |---|---:|---:|---:|---:|---:|---:|
 | Moratorium Nation | 118 | 70 | 48 | 115 | 3 | 0 |
-| NREL | 415 | 226 | 189 | 412 | 3 | 0 |
+| NREL | 416 | 227 | 189 | 413 | 3 | 0 |
 | Sabin | 227 | 52 | 175 | 222 | 5 | 0 |
 | review queue | 5 | 1 | 4 | 5 | 0 | 0 |
 
@@ -78,4 +78,4 @@ Last error by source: gdelt_renewable_news (2026-12-22: 429 Client Error: Too Ma
 
 ## History and archive
 
-345 snapshot rows over 5 published files; 39 headline changes recorded (2026-09-29 to 2026-12-29). Sources: 253, of which 64 have an Internet Archive snapshot.
+351 snapshot rows over 5 published files; 39 headline changes recorded (2026-09-29 to 2026-12-29). Sources: 256, of which 64 have an Internet Archive snapshot.
