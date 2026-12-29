@@ -511,3 +511,7 @@ decided_on,file,key,entity_type,state,place,action,reason
 2026-12-29,queue.csv,q_4e12f72aa3,restriction,NC,New Hanover County,promoted,
 2026-12-29,queue.csv,q_68e8eb6919,restriction,NC,Forest City,promoted,
 2026-12-29,queue.csv,q_1f08bdbd97,restriction,NC,Spindale,promoted,
+2026-12-29,queue.csv,q_611fb83c0d,restriction,NJ,Bloomingdale,awaiting_review,awaiting review by someone other than its drafter
+2026-12-29,queue.csv,q_f07df4b758,restriction,CA,Ventura County,promoted,
+2026-12-29,queue.csv,q_f07df4b758-2,restriction,CA,Ventura County,promoted,
+2026-12-29,queue.csv,q_a9bcb33080,restriction,MO,Holden,promoted,

@@ -41,6 +41,7 @@
     "data/reference/facilities_manifest.csv": {"layer": "raw", "writers": ["scripts/fetch_facilities.py"]},
     "data/reference/development_signals.csv": {"layer": "raw", "writers": ["scripts/development_scout.py"], "reason": "Candidate solar, wind and storage developments from FAA wind turbine filings (public domain) and OpenStreetMap construction tags (ODbL 1.0, attribution (c) OpenStreetMap contributors), placed by coordinates and sorted against facilities.csv and queue_projects.csv. Leads, never records (docs/development_scout.md). A resolved candidate carries the verdict from data/review/development_resolutions.csv."},
     "data/reference/development_signals_manifest.csv": {"layer": "raw", "writers": ["scripts/development_scout.py"]},
+    "data/reference/petition_readings.csv": {"layer": "raw", "writers": ["scripts/petition_counts.py"], "reason": "One row per petition per reading date: title, signature count, technology, position and place of petitions about solar, wind and storage on the sites that allow reading (docs/petition_counts.md). No signer, organizer or comment is kept."},
 
     "data/reference/county_covariates.csv": {
       "layer": "raw", "writers": ["scripts/fetch_county_covariates.py"],

@@ -241,6 +241,7 @@ all,MO,Cedar County,29039,29039,adopted,0,1,res_79b5d401a8;res_937d40a25c;res_a9
 all,MO,City of Independence,2935000,29095,adopted,0,1,res_d9e7cf22f1
 all,MO,City of New Bloomfield,2951680,29027,adopted,0,0,res_ba4ac4fe8e
 all,MO,Clinton County,29049,29049,adopted,0,0,res_39ae18ef47;res_c5fa94dc25
+all,MO,Holden,2932572,29101,adopted,0,0,res_5c67540a63
 all,MO,Jackson County,29095,29095,adopted,1,1,res_1ac7711660
 all,MO,Stone County,29209,29209,adopted,0,1,res_06095f1a6a;res_c0e713e505;res_fb095cb6d9
 all,MO,Webster County,29225,29225,adopted,0,1,res_1464729221;res_90075f68f1;res_f7ec40763c
@@ -1232,6 +1233,7 @@ wind,MO,Buchanan County,29021,29021,adopted,0,0,res_5348ebca02
 wind,MO,Caldwell County,29025,29025,adopted,0,0,res_1a55153c72
 wind,MO,Cedar County,29039,29039,adopted,0,1,res_79b5d401a8
 wind,MO,Clinton County,29049,29049,adopted,0,0,res_c5fa94dc25
+wind,MO,Holden,2932572,29101,adopted,0,0,res_5c67540a63
 wind,MO,Stone County,29209,29209,adopted,0,1,res_fb095cb6d9
 wind,MO,Webster County,29225,29225,adopted,0,1,res_90075f68f1
 wind,NC,Archdale,3701720,37151,adopted,0,0,res_9b805175ee
