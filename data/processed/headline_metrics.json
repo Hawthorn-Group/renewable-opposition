@@ -41,8 +41,8 @@
         "severe_instruments": 67,
         "states": 28,
         "by_status": {
-          "active": 59,
-          "extended": 10,
+          "active": 58,
+          "extended": 11,
           "pending": 8
         },
         "by_technology": {

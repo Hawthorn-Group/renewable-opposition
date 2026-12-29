@@ -48,7 +48,7 @@ Reviewers' verdicts on primary sources, by the source family of the instrument c
 | Moratorium Nation | 118 | 70 | 48 | 115 | 3 | 0 |
 | NREL | 416 | 227 | 189 | 413 | 3 | 0 |
 | Sabin | 227 | 52 | 175 | 222 | 5 | 0 |
-| review queue | 5 | 1 | 4 | 5 | 0 | 0 |
+| review queue | 6 | 2 | 4 | 6 | 0 | 0 |
 
 Outcome resolutions: 274 (148 blocked_confirmed, 105 advanced_confirmed, 19 pending, 2 restricted_conditional; by access 7 archived, 267 opened).
 
@@ -78,4 +78,4 @@ Last error by source: gdelt_renewable_news (2026-12-22: 429 Client Error: Too Ma
 
 ## History and archive
 
-351 snapshot rows over 5 published files; 39 headline changes recorded (2026-09-29 to 2026-12-29). Sources: 256, of which 64 have an Internet Archive snapshot.
+352 snapshot rows over 5 published files; 39 headline changes recorded (2026-09-29 to 2026-12-29). Sources: 256, of which 64 have an Internet Archive snapshot.
