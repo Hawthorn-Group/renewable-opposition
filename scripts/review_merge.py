@@ -7,6 +7,8 @@ append a row conflict even when the rows have nothing to do with each other,
 and GitHub then refuses the second pull request until someone edits the file
 by hand. This script merges those files by what a row is (its key) instead of
 where it sits, so any number of branches merge over each other in any order.
+The weekly live intake (.github/workflows/intake.yml) uses it too, when main
+moves while the job is fetching.
 
   python scripts/review_merge.py origin/main            bring main into this branch
   python scripts/review_merge.py origin/claude/verify-2026-11-08 origin/claude/verify-2026-11-09
@@ -20,7 +22,8 @@ committed. Any other conflicted path stops the run with the merge aborted.
 
 Rules, the same whichever branch is merged into which
 
-  log files       (verification_log.csv, examination_log.csv) have no key:
+  log files       (verification_log.csv, examination_log.csv, and the live
+                  intake's manifest.csv and parse_state.csv) have no key:
                   every line either side added is kept, once.
   keyed files     one row per key. A row only one side added, changed or
                   removed follows that side. The same change on both sides is
@@ -37,7 +40,8 @@ Rules, the same whichever branch is merged into which
                   skip window. A third branch that read the item without
                   that line in its log does not bring the row back: its row
                   is left out too, and its attempt stays in the log.
-  by column       In a file marked "columns" (state_bill_leads.csv), a row both
+  by column       In a file marked "columns" (state_bill_leads.csv, queue.csv
+                  and the two other LegiScan files), a row both
                   sides edited in different columns keeps each side's columns.
   a real conflict Both sides changed the same existing row differently, one
                   side changed a row the other removed, the header differs,
@@ -68,6 +72,15 @@ LOG_FIELDS = ["date", "queue", "key", "outcome", "note"]
 # the column carrying the date read.
 FILES: dict[str, dict] = {
     LOG: {"key": []},
+    "data/raw/manifest.csv": {"key": []},
+    "data/raw/parse_state.csv": {"key": []},
+    # A row added by hand has no queue_id until it is promoted; "unkeyed"
+    # names the columns that tell such rows apart.
+    "data/review/queue.csv": {"key": ["queue_id"], "columns": True,
+                              "unkeyed": ["source_id", "entity_type", "state", "county", "municipality",
+                                          "project_name", "technology", "source_url", "description"]},
+    "data/review/state_bill_status.csv": {"key": ["bill_id"], "columns": True},
+    "data/reference/legiscan_sessions.csv": {"key": ["session_id"], "columns": True},
     "data/review/examination_log.csv": {"key": []},
     "data/review/client_view_log.csv": {"key": []},
     "data/review/restriction_sources.csv": {"key": ["instrument_id"], "decides": ["verdict"],
@@ -153,15 +166,22 @@ def merge_rows(path: str, base: str, ours: str, theirs: str,
                 out.append(raw)
         return o[0][1] + "".join(out), disputed, notes
 
-    missing = [k for k in spec["key"] + spec.get("decides", []) if k not in header]
+    missing = [k for k in spec["key"] + spec.get("decides", []) + spec.get("unkeyed", []) if k not in header]
     if missing:
         raise Conflict(f"{path}: no column {', '.join(missing)}")
     idx = [header.index(k) for k in spec["key"]]
+    unkeyed = [header.index(k) for k in spec.get("unkeyed", [])]
+
+    def key_of(f) -> tuple:
+        k = tuple((f[i] if i < len(f) else "").strip() for i in idx)
+        if unkeyed and not any(k):
+            return k + tuple((f[i] if i < len(f) else "").strip() for i in unkeyed)
+        return k
 
     def table(recs, side):
         d: dict[tuple, tuple[list[str], str]] = {}
         for f, raw in recs[1:]:
-            k = tuple((f[i] if i < len(f) else "").strip() for i in idx)
+            k = key_of(f)
             if k in d:
                 raise Conflict(f"{path}: {'/'.join(k)} is listed twice on {side}")
             d[k] = (f, raw)
@@ -224,7 +244,7 @@ def merge_rows(path: str, base: str, ours: str, theirs: str,
         return None
 
     for f, raw in o[1:]:
-        k = tuple((f[i] if i < len(f) else "").strip() for i in idx)
+        k = key_of(f)
         mine, was, other = O[k], B.get(k), T.get(k)
         if was is None:
             if other is None:
@@ -255,7 +275,7 @@ def merge_rows(path: str, base: str, ours: str, theirs: str,
                 notes.append(f"{name}: {'/'.join(k)} changed on both sides in different columns; both kept")
                 out.append(both)
     for f, raw in t[1:]:
-        k = tuple((f[i] if i < len(f) else "").strip() for i in idx)
+        k = key_of(f)
         if k in O:
             continue
         was = B.get(k)

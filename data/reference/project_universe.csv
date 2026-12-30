@@ -5354,7 +5354,7 @@ q:caiso:734,queue_request,caiso:734,,MONTEZUMA WETLANDS,CA,06095,wind,250,2011-0
 q:caiso:830,queue_request,caiso:830,,SOLANO SOLAR,CA,06095,solar,80,2011-03-31,withdrawn,2012-03-26,,,,
 q:caiso:928,queue_request,caiso:928,,DELTA SOLANO WIND,CA,06095,wind,175,2012-04-02,withdrawn,2014-10-31,,,,
 q:caiso:956,queue_request,caiso:956,,BENICIA WIND,CA,06095,wind,65,2013-04-30,withdrawn,2014-02-25,,,,
-c:con_a08f37750a,contested_only,,,Fort Ross Pumped Storage Project,CA,06097,battery_storage,,2022-09-27,,,,,con_a08f37750a,blocked_unverified
+c:con_a08f37750a,contested_only,,,Fort Ross Pumped Storage Project,CA,06097,battery_storage,,2022-09-27,,,,,con_a08f37750a,blocked_confirmed
 eia:58889:operating,plant,,58889,ASTI,CA,06097,solar,1.2,,operating,,,2009,,
 eia:58949:operating,plant,,58949,Cloverdale Solar I,CA,06097,solar,1.5,,operating,,,2014,,
 eia:60813:operating,plant,,60813,Cloverdale Solar Center,CA,06097,solar,1,,operating,,,2019,,
@@ -17198,7 +17198,7 @@ q:miso:j512,queue_request,miso:j512,,,MN,27105,wind,250,2015-11-16,operational,,
 q:miso:j745,queue_request,miso:j745,,,MN,27105,wind,100,2016-11-14,withdrawn,2019-04-09,,,,
 q:miso:j971,queue_request,miso:j971,,,MN,27105,wind,250,2018-03-12,withdrawn,2020-03-25,,,,
 q:miso:s1085,queue_request,miso:s1085,,Surplus,MN,27105,battery_storage,200,2025-01-14,active,,,,,
-c:con_3fb3ffabd3,contested_only,,,Lemon Hill Solar,MN,27109,solar,180,2025-03-27,,,,,con_3fb3ffabd3,pending
+c:con_3fb3ffabd3,contested_only,,,Lemon Hill Solar,MN,27109,solar,180,2025-03-27,,,,,con_3fb3ffabd3,advanced_confirmed
 eia:60834:operating,plant,,60834,Hwy 14 Holdco Solar CSG,MN,27109,solar,5,,operating,,,2017,,
 eia:62979:operating,plant,,62979,Novel DeCook Solar CSG,MN,27109,solar,1,,operating,,,2020,,
 eia:62985:operating,plant,,62985,Novel Byron Solar CSG,MN,27109,solar,1,,operating,,,2020,,
@@ -30794,7 +30794,7 @@ q:iso-ne:964,queue_request,iso-ne:964,,Kenyon Substation - NG Western RI DG Area
 q:iso-ne:967,queue_request,iso-ne:967,,Old Baptist Road Substation - NG Western RI DG Area Study,RI,44009,solar,4.422,2020-03-18,withdrawn,2025-06-13,,,,
 q:iso-ne:969,queue_request,iso-ne:969,,Tower Hill Substation - NG Western RI DG Area Study,RI,44009,solar,2,2020-03-18,withdrawn,2025-06-13,,,,
 q:iso-ne:970,queue_request,iso-ne:970,,Wood River Substation - NG Western RI DG Area Study,RI,44009,solar,7.84,2020-03-18,withdrawn,2025-06-13,,,,
-c:con_cabcbf063f,contested_only,,,National Grid Renewables McCook County Solar Farm,SC,,solar,,,,,,,con_cabcbf063f,blocked_unverified
+c:con_cabcbf063f,contested_only,,,National Grid Renewables McCook County Solar Farm,SC,,solar,,,,,,,con_cabcbf063f,advanced_confirmed
 q:duke:977129,queue_request,duke:977129,,,SC,45001,solar,2.49,2025-06-24,withdrawn,,,,,
 q:s-c:104,queue_request,s-c:104,,,SC,45001,solar,75,2018-05-11,withdrawn,,,,,
 q:s-c:91,queue_request,s-c:91,,,SC,45001,solar,75,2018-04-11,withdrawn,,,,,
@@ -37048,7 +37048,7 @@ q:pjm:ac1-117,queue_request,pjm:ac1-117,,Leatherwood,VA,51089,solar,20,2016-10-2
 q:pjm:ad2-216,queue_request,pjm:ad2-216,,,VA,51089,solar,68,2018-03-30,withdrawn,2018-04-03,,,,
 q:pjm:ae1-100,queue_request,pjm:ae1-100,,Caden Energix Axton,VA,51089,solar,66,2018-09-03,operational,,2024-02-22,,,
 q:pjm:ae2-047,queue_request,pjm:ae2-047,,Henry County Solar Facility,VA,51089,solar,50,2019-01-31,active,,,,,
-q:pjm:ae2-140,queue_request,pjm:ae2-140,,Axton Solar,VA,51089,solar,201.1,2019-03-11,suspended,,,,con_ec4c3d512b,blocked_unverified
+q:pjm:ae2-140,queue_request,pjm:ae2-140,,Axton Solar,VA,51089,solar,201.1,2019-03-11,suspended,,,,con_ec4c3d512b,pending
 q:pjm:ae2-166,queue_request,pjm:ae2-166,,Rocky Ford Solar Energy Center,VA,51089,solar,90,2019-03-16,suspended,,,,con_d1b10004b0,pending
 q:pjm:ag1-468,queue_request,pjm:ag1-468,,,VA,51089,solar,14,2020-09-30,withdrawn,2021-03-31,,,,
 q:pjm:ag2-414,queue_request,pjm:ag2-414,,,VA,51089,battery_storage;solar,350,2021-03-30,withdrawn,2024-12-18,,,,
@@ -37389,7 +37389,7 @@ q:pjm:aa2-177,queue_request,pjm:aa2-177,,Fort Powhatan Solar,VA,51149,solar,80,2
 q:pjm:ab2-190,queue_request,pjm:ab2-190,,Fort Powhatan Solar,VA,51149,solar,150,2016-04-29,operational,,2022-01-19,,,
 q:pjm:ac2-078,queue_request,pjm:ac2-078,,Warwick PVI,VA,51149,solar,60,2017-02-28,withdrawn,2021-02-09,,,,
 q:pjm:ad1-156,queue_request,pjm:ad1-156,,Rives Road Solar,VA,51149,solar,19.7,2017-09-30,withdrawn,2020-01-14,,,,
-q:pjm:ae1-149,queue_request,pjm:ae1-149,,Bakers Pond Solar,VA,51149,solar,100,2018-09-24,suspended,,,,con_4f7ef7193c,blocked_unverified
+q:pjm:ae1-149,queue_request,pjm:ae1-149,,Bakers Pond Solar,VA,51149,solar,100,2018-09-24,suspended,,,,con_4f7ef7193c,blocked_confirmed
 q:pjm:ae2-052,queue_request,pjm:ae2-052,,,VA,51149,battery_storage,20,2019-01-31,withdrawn,2024-05-31,,,,
 q:pjm:ag1-544,queue_request,pjm:ag1-544,,,VA,51149,battery_storage;solar,60,2020-09-30,withdrawn,2023-09-12,,,,
 q:pjm:ag1-545,queue_request,pjm:ag1-545,,,VA,51149,battery_storage;solar,20,2020-09-30,withdrawn,2021-09-17,,,,

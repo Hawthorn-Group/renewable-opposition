@@ -5,7 +5,7 @@ all,AR,Carroll County,05015,05015,adopted,0,0,res_83371d0298;res_bdff8bd6ce
 all,AR,Madison County,05087,05087,expired,0,0,res_301dbef327
 all,AZ,Mohave County,04015,04015,adopted,1,0,res_6dcb5d629d
 all,CA,Butte County,06007,06007,adopted,0,0,res_3d2697c595
-all,CA,City of Escondido,0622804,06073,adopted,1,0,res_2664c17668
+all,CA,City of Escondido,0622804,06073,expired,0,0,res_2664c17668
 all,CA,City of Tehama,0678106,06103,adopted,0,0,res_9f7bf166b3
 all,CA,Covina,0616742,06037,expired,0,0,res_564ec0928d
 all,CA,Del Norte,06015,06015,adopted,0,0,res_67d3f2f323
@@ -254,7 +254,6 @@ all,NC,Hertford County,37091,37091,expired,0,0,res_8f590fe71e
 all,NC,Johnston County,37101,37101,adopted,0,0,res_157feaf244
 all,NC,Mineral Springs,3743360,,adopted,0,0,res_d997576457
 all,NC,Onslow County,37133,37133,adopted,0,0,res_2da2e371fb;res_ad3ebd6986;res_e1118cf25d
-all,NC,Pasquotank County (solar),37139,37139,adopted,0,1,res_121f280a3c
 all,NC,Rowan County,37159,37159,expired,0,0,res_c08639a160
 all,NC,Town of Mayodan,3742060,37157,expired,0,1,res_735e93485f
 all,NC,Town of Woodland,3775340,37131,expired,0,0,res_3dd6098c5f
@@ -580,7 +579,7 @@ all,WI,Monroe County,55081,55081,adopted,0,1,res_14d759540f
 all,WI,Town of Lincoln,5503544350,55035,expired,0,0,res_666c61bd3c
 all,WI,Vilas County,55125,55125,proposed,0,1,res_21dfae7129;res_403ca1c405
 battery_storage,AL,Fort Payne,0127616,01049,adopted,1,1,res_38e1be9a2f
-battery_storage,CA,City of Escondido,0622804,06073,adopted,1,0,res_2664c17668
+battery_storage,CA,City of Escondido,0622804,06073,expired,0,0,res_2664c17668
 battery_storage,CA,Covina,0616742,06037,expired,0,0,res_564ec0928d
 battery_storage,CA,Imperial,0636280,06025,adopted,0,1,res_683dbf36c2
 battery_storage,CA,Morgan Hill,0649278,06085,adopted,0,1,res_d800b671a0
@@ -963,7 +962,6 @@ solar,MO,Webster County,29225,29225,adopted,0,1,res_f7ec40763c
 solar,NC,Herndon,,37091,expired,0,0,res_634e7b90cf
 solar,NC,Hertford County,37091,37091,expired,0,0,res_8f590fe71e
 solar,NC,Onslow County,37133,37133,adopted,0,0,res_2da2e371fb
-solar,NC,Pasquotank County (solar),37139,37139,adopted,0,1,res_121f280a3c
 solar,NC,Rowan County,37159,37159,expired,0,0,res_c08639a160
 solar,NC,Town of Mayodan,3742060,37157,expired,0,1,res_735e93485f
 solar,NC,Town of Woodland,3775340,37131,expired,0,0,res_3dd6098c5f
