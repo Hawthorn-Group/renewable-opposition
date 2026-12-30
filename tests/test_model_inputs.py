@@ -122,12 +122,41 @@ def test_medsl_missing_column_is_refused():
         fc.read_medsl(b"year,state_po,county_fips,office,party,candidatevotes,totalvotes\n2024,AL,1001,x,y,1,2\n")
 
 
-def test_a_stale_medsl_copy_fails_with_the_steps_to_replace_it():
+def test_a_medsl_copy_that_is_not_the_recorded_one_fails_with_the_steps_to_replace_it():
     data = b"year,state_po\n"
-    meta = {"md5": "0" * 32, "version": "21.0", "license": "CC0 1.0", "file_name": "countypres_2000-2024.csv"}
     with pytest.raises(fc.SchemaError, match="guestbook"):
-        fc.check_medsl_copy(data, meta)
-    fc.check_medsl_copy(data, {**meta, "md5": hashlib.md5(data).hexdigest()})
+        fc.check_medsl_copy(data, fc.MEDSL_RELEASE)
+    fc.check_medsl_copy(data, {**fc.MEDSL_RELEASE, "sha256": hashlib.sha256(data).hexdigest()})
+
+
+def test_the_committed_medsl_copy_is_the_recorded_release():
+    fc.check_medsl_copy(fc.MEDSL_PATH.read_bytes(), fc.MEDSL_RELEASE)
+    row = next(m for m in fc.read_csv(fc.MANIFEST_PATH) if m["source"] == "medsl")
+    assert row["sha256"] == fc.MEDSL_RELEASE["sha256"]
+    assert row["release"].endswith(f"version {fc.MEDSL_RELEASE['version']}")
+    assert row["license"] == fc.MEDSL_RELEASE["license"]
+
+
+def test_the_covariate_fetch_downloads_only_from_census(monkeypatch):
+    asked = []
+
+    class Reply:
+        content = b""
+
+        def raise_for_status(self):
+            pass
+
+    def get(self, url, **kwargs):
+        asked.append(url)
+        return Reply()
+
+    monkeypatch.setattr(requests.Session, "get", get)
+    monkeypatch.setattr("sys.argv", ["fetch_county_covariates.py"])
+    monkeypatch.setattr(fc, "build", lambda acs, gaz, medsl, release: ([], [], {}))
+    monkeypatch.setattr(fc, "unchanged", lambda manifest: True)
+    assert fc.main() == 0
+    assert len(asked) == len(fc.ACS_TABLES) + 1
+    assert all(u.startswith("https://www2.census.gov/") for u in asked)
 
 
 def test_every_output_column_is_in_the_catalog_with_leakage_class_none():

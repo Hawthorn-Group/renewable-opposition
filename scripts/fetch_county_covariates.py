@@ -25,12 +25,15 @@ from this repo's own records (plant exposure, neighbouring restrictions, state
 siting law, data center events) are computed by the model's feature builder,
 not here.
 
-The MEDSL file cannot be downloaded anonymously: Dataverse asks for a
-guestbook response first. data/reference/medsl/countypres_2000-2024.csv is
-the copy pricephillips/data-center-map keeps (data/raw/medsl/), downloaded by
-a person. Each run reads Dataverse's metadata, which needs no guestbook, and
-refuses the copy when its md5 differs from the one Dataverse publishes (a new
-MEDSL release), so a stale copy fails loudly with the steps to replace it.
+The MEDSL file is read from data/reference/medsl/countypres_2000-2024.csv, a
+copy a person downloaded, because Dataverse asks for a guestbook response
+before it serves the file. Dataverse has refused automated readers since late
+December 2026, so this script never contacts it. Each run checks the copy
+against the SHA-256 recorded in MEDSL_RELEASE and refuses a file that differs.
+No run can therefore see a new MEDSL release: a person checks
+https://doi.org/10.7910/DVN/VOQCHQ, and each run prints that reminder. MEDSL
+compiles the results the state election offices certify, which are the original
+public source.
 
 The ACS and Gazetteer files are not committed (about 130 MB);
 data/reference/county_covariates_manifest.csv records each one's URL,
@@ -81,9 +84,14 @@ ACS_TABLES = {"b01003": ["B01003_E001"],
               "b15003": ["B15003_E001", "B15003_E022", "B15003_E023", "B15003_E024", "B15003_E025"]}
 GAZETTEER_URL = ("https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/"
                  "2024_Gaz_counties_national.zip")
-DATAVERSE = "https://dataverse.harvard.edu"
 MEDSL_DOI = "doi:10.7910/DVN/VOQCHQ"
-MEDSL_FILE = "countypres_2000-2024"
+MEDSL_URL = f"https://doi.org/{MEDSL_DOI.removeprefix('doi:')}"
+# The release the committed copy is, as Dataverse described it when the copy
+# was recorded. Update every value when a person replaces the file.
+MEDSL_RELEASE = {"version": "20.0",
+                 "license": "CC0 1.0",
+                 "sha256": "9299583148f5f8264baf50b5d929c260699c46d915909b13ea3c3850918946f8",
+                 "recorded_at": "2026-11-20T04:09:56+00:00"}
 MEDSL_REQUIRED = ["year", "state_po", "county_fips", "office", "party", "candidatevotes",
                   "totalvotes", "mode"]
 YEARS = [2000, 2004, 2008, 2012, 2016, 2020, 2024]
@@ -349,37 +357,21 @@ def check_political(rows: dict[str, dict]) -> None:
                           f"at least {MIN_MEDSL_2024_COUNTIES} expected")
 
 
-def dataverse_metadata(session: requests.Session) -> dict:
-    """The MEDSL file's md5, dataset version and license, from the dataset
-    metadata Dataverse serves without a guestbook."""
-    r = session.get(f"{DATAVERSE}/api/datasets/:persistentId/", params={"persistentId": MEDSL_DOI}, timeout=60)
-    r.raise_for_status()
-    ver = r.json()["data"]["latestVersion"]
-    for f in ver.get("files", []):
-        df = f.get("dataFile", {})
-        if MEDSL_FILE in f"{df.get('filename', '')} {df.get('originalFileName', '')}".lower():
-            lic = ver.get("license")
-            return {"md5": df.get("md5") or (df.get("checksum") or {}).get("value", ""),
-                    "version": f"{ver.get('versionNumber', '')}.{ver.get('versionMinorNumber', '')}",
-                    "license": lic.get("name", "") if isinstance(lic, dict) else str(lic or ""),
-                    "file_name": df.get("originalFileName") or df.get("filename", "")}
-    raise SchemaError(f"no file matching {MEDSL_FILE!r} in {MEDSL_DOI}")
-
-
-def check_medsl_copy(data: bytes, meta: dict) -> None:
-    got = hashlib.md5(data).hexdigest()
-    if meta["md5"] and meta["md5"] != got:
+def check_medsl_copy(data: bytes, release: dict) -> None:
+    got = sha256(data)
+    if got != release["sha256"]:
         raise SchemaError(
-            f"{MEDSL_PATH.relative_to(ROOT)} (md5 {got}) is not the file Dataverse publishes "
-            f"(md5 {meta['md5']}, version {meta['version']}): MEDSL has released a new version. "
-            f"Open https://doi.org/{MEDSL_DOI.removeprefix('doi:')}, fill in the guestbook, download "
-            f"{meta['file_name']} in its original CSV format, and replace the file unedited.")
+            f"{MEDSL_PATH.relative_to(ROOT)} (SHA-256 {got}) is not the recorded copy of MEDSL version "
+            f"{release['version']} (SHA-256 {release['sha256']}). If the file changed by accident, restore "
+            f"it. If it is a new release, a person opens {MEDSL_URL}, fills in the guestbook, downloads the "
+            f"original CSV, replaces the file unedited, and updates MEDSL_RELEASE in "
+            f"scripts/fetch_county_covariates.py.")
 
 
 # ── Assembly ────────────────────────────────────────────────────────────────
 
 def build(acs: dict[str, tuple[str, bytes]], gazetteer: tuple[str, bytes], medsl: bytes,
-          medsl_meta: dict, counties: dict[str, dict] | None = None) -> tuple[list[dict], list[dict], dict]:
+          medsl_release: dict, counties: dict[str, dict] | None = None) -> tuple[list[dict], list[dict], dict]:
     """(covariate rows, manifest rows, catalog). Raises SchemaError on any
     changed layout or implausible total."""
     counties = counties if counties is not None else frame()
@@ -401,16 +393,16 @@ def build(acs: dict[str, tuple[str, bytes]], gazetteer: tuple[str, bytes], medsl
                      "license": "U.S. government work (public domain)"})
     demo = demographic(tables, land, counties)
     check_demographic(demo)
-    check_medsl_copy(medsl, medsl_meta)
+    check_medsl_copy(medsl, medsl_release)
     recs = read_medsl(medsl)
     pol = political(recs, counties)
     check_political(pol)
     manifest.append({"source": "medsl", "release": f"MEDSL countypres 2000-2024, Dataverse version "
-                     f"{medsl_meta['version']}", "url": f"https://doi.org/{MEDSL_DOI.removeprefix('doi:')}",
+                     f"{medsl_release['version']}", "url": MEDSL_URL,
                      "file_name": str(MEDSL_PATH.relative_to(ROOT)), "sha256": sha256(medsl),
-                     "bytes": len(medsl), "fetched_at": now, "rows_read": len(recs),
+                     "bytes": len(medsl), "fetched_at": medsl_release["recorded_at"], "rows_read": len(recs),
                      "rows_kept": sum(1 for r in pol.values() if r["geo_basis_2024"]),
-                     "license": medsl_meta["license"] or "not stated"})
+                     "license": medsl_release["license"]})
     rows = [{"county_fips": f, "state": meta["state"], "county": meta["county"], **demo[f], **pol[f]}
             for f, meta in sorted(counties.items())]
     catalog = {
@@ -420,8 +412,8 @@ def build(acs: dict[str, tuple[str, bytes]], gazetteer: tuple[str, bytes], medsl
             "acs": f"U.S. Census Bureau, American Community Survey {ACS_RELEASE}, table-based summary files",
             "gazetteer": "U.S. Census Bureau, 2024 Gazetteer Files, counties",
             "medsl": f"MIT Election Data and Science Lab, County Presidential Election Returns 2000-2024, "
-                     f"Harvard Dataverse {MEDSL_DOI}, version {medsl_meta['version']} "
-                     f"({medsl_meta['license'] or 'license not stated'})",
+                     f"Harvard Dataverse {MEDSL_DOI}, version {medsl_release['version']} "
+                     f"({medsl_release['license']})",
         },
         "columns": {c: {"description": d, "source": s, "unit": u,
                         "leakage_class": "none"} for c, (d, s, u) in COLUMNS.items()},
@@ -449,7 +441,7 @@ def main() -> int:
         for table in ACS_TABLES:
             print(f"[dry-run] ACS: {ACS_BASE}acsdt5y{ACS_YEAR}-{table}.dat")
         print(f"[dry-run] Gazetteer: {GAZETTEER_URL}")
-        print(f"[dry-run] MEDSL: {MEDSL_PATH.relative_to(ROOT)}, md5 checked against {MEDSL_DOI}")
+        print(f"[dry-run] MEDSL: {MEDSL_PATH.relative_to(ROOT)}, SHA-256 checked against the recorded release")
         print(f"[dry-run] would write {COVARIATES_PATH.relative_to(ROOT)}, "
               f"{MANIFEST_PATH.relative_to(ROOT)} and {CATALOG_PATH.relative_to(ROOT)}")
         return 0
@@ -457,9 +449,8 @@ def main() -> int:
     session.headers["User-Agent"] = USER_AGENT
     try:
         acs, gazetteer = download(session)
-        meta = dataverse_metadata(session)
         medsl = MEDSL_PATH.read_bytes()
-        rows, manifest, catalog = build(acs, gazetteer, medsl, meta)
+        rows, manifest, catalog = build(acs, gazetteer, medsl, MEDSL_RELEASE)
     except (requests.RequestException, OSError) as exc:
         print(f"Download failed, nothing written: {exc}", file=sys.stderr)
         return 1
@@ -469,6 +460,9 @@ def main() -> int:
     for m in manifest:
         print(f"{m['source']}: {m['release']}, {m['rows_read']} rows read, {m['rows_kept']} kept "
               f"({m['sha256'][:12]})")
+    print(f"MEDSL: read from the recorded copy (version {MEDSL_RELEASE['version']}, recorded "
+          f"{MEDSL_RELEASE['recorded_at'][:10]}). This run did not look for a newer release; a person can "
+          f"check {MEDSL_URL}")
     filled = {c: sum(1 for r in rows if r[c] != "") for c in FIELDS[3:]}
     print("Filled: " + ", ".join(f"{c} {n}" for c, n in filled.items()))
     if unchanged(manifest):
