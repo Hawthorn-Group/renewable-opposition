@@ -3,9 +3,10 @@
 Written by `scripts/project_dates.py`. Do not edit by hand. Method: `docs/project_dates.md`.
 
 - Contested projects with a proposal date (month or day): 423 of 599 (71%). Basis: queue_request 142, reading 281.
-- Decided projects with a decision date (month or day): 340 of 400 (85%). Basis: reading 27, record 313.
+- Decided projects with a decision date (month or day): 340 of 400 (85%). Basis: reading 45, record 295.
 - Confirmed decided projects with both dates in order: 245 of 336 (73%).
-- Projects flagged for a fresh reading: 21.
+- Published decision dates replaced by a date two readings agreed on: 18 (the published date is kept in `record_decision_date`).
+- Projects flagged for a fresh reading: 2.
 - Agreed readings in data/review/project_date_resolutions.csv: 399; projects still missing a date: 205.
 
 | Outcome | Projects | Proposal date | Decision date | Both |

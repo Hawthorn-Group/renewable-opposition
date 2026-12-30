@@ -24,6 +24,11 @@ Where the dates come from, and nothing else:
   decision_date  the published resolution_date when it gives a month or a
                  day (the date of the event the outcome review read), else an
                  agreed reading whose decision matches the published outcome.
+                 When the two differ by more than decision_conflict_days, the
+                 agreed reading replaces the published date, because two
+                 readers opened the document. record_decision_date keeps the
+                 published date and decision_note says why it was replaced.
+                 A later construction or operation date replaces nothing.
 
 Only a month or a day counts: a bare year cannot place a project before or
 after a ban passed the same year. A queue withdrawal or operation date is
@@ -79,7 +84,7 @@ FIELDS = ["id", "source_record_id", "state", "county_fips", "project_name", "tec
           "proposed_date", "proposed_precision", "proposed_basis", "proposed_url",
           "decision_date", "decision_precision", "decision_basis", "decision_url",
           "queue_first_request_date", "queue_last_withdrawn_date", "queue_first_operational_date",
-          "flag"]
+          "flag", "record_decision_date", "record_decision_url", "decision_note"]
 WORKLIST_FIELDS = ["rank", "key", "source_record_id", "state", "county", "project_name", "technology",
                    "outcome", "needs"]
 RESOLUTION_FIELDS = ["key", "project_name", "proposed_date", "proposed_event", "proposed_url", "proposed_access",
@@ -158,11 +163,31 @@ def load_resolutions(path: Path = RESOLUTIONS_PATH) -> dict[str, dict]:
             cur.update({"proposed_date": r["proposed_date"], "proposed_url": r.get("proposed_url", "")})
         if usable(r.get("decision_date", "")) or r.get("decision_status") == "pending":
             cur.update({"decision_status": r.get("decision_status", ""), "decision_date": r.get("decision_date", ""),
-                        "decision_url": r.get("decision_url", "")})
+                        "decision_url": r.get("decision_url", ""), "decision_event": r.get("decision_event", ""),
+                        "checked_on": r.get("checked_on", "")})
     return out
 
 
+def settle(dec: str, res: dict, direction: str, outcome: str, cfg: dict) -> tuple[bool, str, str]:
+    """(the reading replaces the published decision date, note, flag) for a
+    project that has both. A replaced date is kept beside the project, and
+    reading_replaces_record false in the config puts every one back."""
+    read, event = usable(res["decision_date"]), res.get("decision_event", "")
+    if abs((floor(dec) - floor(read)).days) <= cfg["decision_conflict_days"]:
+        return False, "", ""
+    if res.get("decision_status") != direction:
+        return False, "", (f"a reading found the project {res.get('decision_status')} on {read}; the record says "
+                           f"{outcome} on {dec}")
+    if event in cfg["later_stage_events"] and floor(read) > floor(dec):
+        return False, f"kept the record's date {dec}: the reading's {read} is a later stage ({event})", ""
+    if not cfg["reading_replaces_record"]:
+        return False, "", f"the record's decision date {dec} and a reading's {read} differ"
+    checked = f", checked on {res['checked_on']}" if res.get("checked_on") else ""
+    return True, f"two readings agreed on {read} ({event or 'no event given'}{checked}); the record gave {dec}", ""
+
+
 def build(projects: list[dict], matches: list[dict], resolutions: dict[str, dict]) -> list[dict]:
+    cfg = load_config()
     strong = {}
     for m in matches:
         if _s(m.get("match")) == "strong":
@@ -186,7 +211,7 @@ def build(projects: list[dict], matches: list[dict], resolutions: dict[str, dict
         # decision: the published resolution date, else an agreed reading that
         # names the published outcome's direction
         direction = DIRECTION.get(outcome, "")
-        dec, basis, url = "", "", ""
+        dec, basis, url, note, kept = "", "", "", "", ("", "")
         if direction and usable(p.get("resolution_date", "")):
             dec, basis, url = usable(p["resolution_date"]), "record", _s(p.get("resolution_url"))
         elif direction and usable(res.get("decision_date", "")):
@@ -195,9 +220,12 @@ def build(projects: list[dict], matches: list[dict], resolutions: dict[str, dict
             else:
                 flags.append(f"a reading found a {res.get('decision_status')} decision; the record says {outcome}")
         if direction and basis == "record" and usable(res.get("decision_date", "")):
-            a, b = floor(dec), floor(res["decision_date"])
-            if abs((a - b).days) > 62:
-                flags.append(f"the record's decision date {dec} and a reading's {res['decision_date']} differ")
+            replaces, note, conflict = settle(dec, res, direction, outcome, cfg)
+            if conflict:
+                flags.append(conflict)
+            if replaces:
+                kept = (dec, url)
+                dec, basis, url = usable(res["decision_date"]), "reading", res.get("decision_url", "")
         if prop[0] and dec and floor(dec) < prop[0]:
             flags.append("decision before proposal")
         rows.append({
@@ -211,6 +239,7 @@ def build(projects: list[dict], matches: list[dict], resolutions: dict[str, dict
             "queue_last_withdrawn_date": _s(m.get("last_withdrawn_date")),
             "queue_first_operational_date": _s(m.get("first_operational_date")),
             "flag": "; ".join(flags),
+            "record_decision_date": kept[0], "record_decision_url": kept[1], "decision_note": note,
         })
     rows.sort(key=lambda r: (r["state"], r["project_name"], r["id"]))
     return rows
@@ -261,6 +290,7 @@ def coverage(rows: list[dict]) -> dict:
         "confirmed_with_both": len(both),
         "proposed_by_basis": dict(Counter(r["proposed_basis"] for r in rows if r["proposed_basis"])),
         "decision_by_basis": dict(Counter(r["decision_basis"] for r in rows if r["decision_basis"])),
+        "replaced": sum(1 for r in rows if r["record_decision_date"]),
         "flagged": sum(1 for r in rows if r["flag"]),
     }
 
@@ -282,6 +312,8 @@ def report(rows: list[dict], n_resolutions: int, todo: int) -> str:
         f"{_pct(c['decided_with_decision_date'], c['decided'])}. "
         f"Basis: {', '.join(f'{k} {v}' for k, v in sorted(c['decision_by_basis'].items())) or 'none'}.",
         f"- Confirmed decided projects with both dates in order: {_pct(c['confirmed_with_both'], c['confirmed_decided'])}.",
+        f"- Published decision dates replaced by a date two readings agreed on: {c['replaced']} "
+        f"(the published date is kept in `record_decision_date`).",
         f"- Projects flagged for a fresh reading: {c['flagged']}.",
         f"- Agreed readings in data/review/project_date_resolutions.csv: {n_resolutions}; "
         f"projects still missing a date: {todo}.",
