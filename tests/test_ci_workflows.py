@@ -73,6 +73,16 @@ def test_intake_runs_the_intake_stages_and_commits_only_their_files():
     assert not any("upload-artifact" in s.get("uses", "") for s in job["steps"])
 
 
+def test_intake_merges_a_moved_branch_by_row_and_covers_every_file_it_commits():
+    """A line merge of queue.csv conflicts whenever a pull request added a
+    review row while the job fetched, and the run's leads are lost."""
+    import review_merge
+    runs = "\n".join(s.get("run", "") for s in load("intake.yml")["jobs"]["intake"]["steps"])
+    assert 'python scripts/review_merge.py "origin/$GITHUB_REF_NAME"' in runs and "git rebase" not in runs
+    committed = re.search(r"for f in data/raw/ (.+?); do", runs).group(1).split()
+    assert set(committed) | {"data/raw/manifest.csv", "data/raw/parse_state.csv"} <= set(review_merge.FILES)
+
+
 def test_the_build_commits_the_queue_matches_and_the_monthly_fetch_still_reruns_them():
     """Every build rewrites the queue matches from the contested projects it
     just built and commits them, so a merged outcome change never leaves them

@@ -26,6 +26,11 @@ on:
         description: "Test only the LegiScan feed for these states (e.g. VT,NH); nothing is committed"
         required: false
         default: ""
+      skip_legiscan:
+        description: "Run every other source and commit as usual, without spending LegiScan queries"
+        type: boolean
+        required: false
+        default: false
   schedule:
     # Tuesdays 07:23 UTC: clear of source-archive (Mon 09:17), build-data
     # (the 3rd, 06:17) and data-center-map's harvest (06:00 to 09:15).
@@ -48,7 +53,8 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          # HEAD~1 for the rebase in the push loop. Credentials are kept
+          # The merge in the push loop needs this commit as its base, and a
+          # later fetch brings what came after it. Credentials are kept
           # (zizmor: artipacked) because the last step pushes.
           fetch-depth: 2
 
@@ -87,7 +93,8 @@ jobs:
         env:
           COURTLISTENER_API_TOKEN: ${{ secrets.COURTLISTENER_API_TOKEN }}
           GH_API_TOKEN: ${{ github.token }}
-          LEGISCAN_API_KEY: ${{ secrets.LEGISCAN_API_KEY }}
+          # Without the key, fetch_legiscan.py says so and stops at once.
+          LEGISCAN_API_KEY: ${{ !inputs.skip_legiscan && secrets.LEGISCAN_API_KEY || '' }}
         run: python scripts/run_pipeline.py intake --summary "$GITHUB_STEP_SUMMARY"
 
       # GitHub does not start validate.yml for this job's own push, so the
@@ -113,13 +120,17 @@ jobs:
           done
           git diff --cached --quiet && exit 0
           git commit -m "Live intake: raw copies, review-queue leads and state bill leads"
-          # Another workflow may have moved the branch since checkout. Rebase
-          # and retry; never force-push.
+          # A merge may have moved the branch since checkout (the fetch takes
+          # about ten minutes). Both sides append to the same files, so they
+          # are merged row by row, not line by line: a rebase stopped here on
+          # 2026-12-29 and lost the run. The merged queue is checked again.
+          # Never force-push.
           for i in 1 2 3; do
             git push origin HEAD:"$GITHUB_REF_NAME" && exit 0
-            echo "Push rejected (attempt $i); rebasing on the latest branch"
+            echo "Push rejected (attempt $i); merging the latest branch"
             git fetch --no-tags origin "$GITHUB_REF_NAME"
-            git rebase "origin/$GITHUB_REF_NAME" || { git rebase --abort; echo "::error::rebase conflict"; exit 1; }
+            python scripts/review_merge.py "origin/$GITHUB_REF_NAME" || { echo "::error::merge conflict"; exit 1; }
+            python -m pytest -q -p no:cacheprovider tests/test_intake_registry.py tests/test_brain.py -k "lead_contract or queue_keeps or committed_review_row" || { echo "::error::the merged queue failed its check"; exit 1; }
             sleep $((i * 5))
           done
           echo "::error::push failed after 3 attempts"; exit 1

@@ -76,3 +76,73 @@ def test_state_law_rows_from_two_branches_merge_by_policy():
     merged, disputed, _ = rm.merge_rows(path, base, ours, theirs)
     assert merged == head + "ME-other-1,ME,new\nVA-other-1,VA,new\nOR-other-2,OR,x\nVA-local_preemption-1,VA,y\n"
     assert disputed == []
+
+
+QUEUE = "data/review/queue.csv"
+QUEUE_HEAD = "queue_id,source_id,entity_type,state,county,municipality,project_name,technology,source_url,description,review_status\n"
+
+
+def lead(qid, name, status="lead", county=""):
+    return f"{qid},s,restriction,KS,{county},,,wind,https://example.gov/{name},{name},{status}\n"
+
+
+def test_new_intake_leads_and_rows_merged_meanwhile_are_all_kept():
+    base = QUEUE_HEAD + lead("q_1", "old") + lead("", "by hand", "confirmed")
+    ours = base + lead("q_2", "new lead")
+    # Meanwhile main gained two rows without an id, triaged q_1, and the build
+    # promoted the hand-added row, which gives it its id.
+    theirs = (QUEUE_HEAD + lead("q_1", "old", "pending", "Ellis County") + lead("q_9", "by hand", "promoted")
+              + lead("", "x", "confirmed") + lead("", "y", "confirmed"))
+    merged, disputed, _ = rm.merge_rows(QUEUE, base, ours, theirs)
+    assert sorted(merged.splitlines()) == sorted((theirs + lead("q_2", "new lead")).splitlines())
+    assert merged.startswith(QUEUE_HEAD) and disputed == []
+
+
+def test_every_merged_file_that_exists_has_the_key_columns_and_no_repeated_key():
+    for path in rm.FILES:
+        f = rm.ROOT / path
+        if f.exists():
+            text = f.read_text(encoding="utf-8")
+            assert rm.merge_rows(path, text, text, text)[0].count("\n") == text.count("\n"), path
+
+
+def test_the_intake_push_survives_a_merge_to_main_from_its_shallow_checkout(tmp_path, monkeypatch):
+    """The live intake of 2026-12-29: main gained queue rows, through a merge
+    of a branch older than the job's two-commit checkout, while it fetched."""
+    def git(where, *a):
+        return subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@example.org", *a], cwd=where,
+                              check=True, capture_output=True, text=True).stdout
+
+    def commit(where, msg, text, manifest):
+        (where / "data/raw").mkdir(parents=True, exist_ok=True)
+        (where / "data/review").mkdir(parents=True, exist_ok=True)
+        (where / QUEUE).write_text(text, newline="")
+        (where / "data/raw/manifest.csv").write_text(manifest, newline="")
+        git(where, "add", "-A")
+        git(where, "commit", "-q", "-m", msg)
+
+    up, job = tmp_path / "up", tmp_path / "job"
+    up.mkdir()
+    git(up, "init", "-q", "-b", "main")
+    git(up, "config", "receive.denyCurrentBranch", "ignore")
+    q, m = QUEUE_HEAD + lead("q_1", "old"), "source_id,url\ns,1\n"
+    commit(up, "first", q, m)
+    git(up, "branch", "research")
+    for i in (2, 3, 4):
+        m += f"s,{i}\n"
+        commit(up, f"later {i}", q, m)
+    git(tmp_path, "clone", "-q", "--depth", "2", up.as_uri(), "job")
+    git(job, "config", "user.name", "t")
+    git(job, "config", "user.email", "t@example.org")
+    git(up, "checkout", "-q", "research")
+    commit(up, "reviewed row", q + lead("", "reviewed", "confirmed"), "source_id,url\ns,1\n")
+    git(up, "checkout", "-q", "main")
+    git(up, "merge", "-q", "--no-ff", "--no-edit", "research")
+    commit(job, "intake", q + lead("q_2", "new lead"), m + "s,5\n")
+
+    git(job, "fetch", "-q", "--no-tags", "origin", "main")
+    monkeypatch.setattr(rm, "ROOT", job)
+    assert rm.merge_ref("origin/main") == 0
+    git(job, "push", "-q", "origin", "HEAD:main")
+    assert git(up, "show", f"main:{QUEUE}") == q + lead("q_2", "new lead") + lead("", "reviewed", "confirmed")
+    assert git(up, "show", "main:data/raw/manifest.csv") == m + "s,5\n"
