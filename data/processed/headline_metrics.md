@@ -33,16 +33,16 @@ Currency: in_force means the status is active or extended and no end date has pa
 
 ## Contested projects
 
-599 projects; 320 with a confirmed outcome; 364 verified (backed by a news article or court record that was read), 235 resting on a compiled report only.
+599 projects; 334 with a confirmed outcome; 370 verified (backed by a news article or court record that was read), 229 resting on a compiled report only.
 
 | Outcome | Projects |
 |---|---:|
-| advanced_confirmed | 139 |
-| advanced_unverified | 25 |
-| blocked_confirmed | 181 |
-| blocked_unverified | 53 |
-| needs_review | 22 |
-| pending | 177 |
+| advanced_confirmed | 150 |
+| advanced_unverified | 13 |
+| blocked_confirmed | 184 |
+| blocked_unverified | 51 |
+| needs_review | 20 |
+| pending | 179 |
 | restricted_conditional | 2 |
 
 139 projects match a plant in the federal inventories (EIA-860M, USWTDB, USPVDB) by name, county and size. What the inventories record for that plant:
@@ -62,12 +62,12 @@ This dataset holds projects because they drew opposition, so every rate below is
 
 | | Decided projects | Blocked | Blocked share |
 |---|---:|---:|---:|
-| All decided | 393 | 233 | 59% |
-| Confirmed outcomes only | 315 | 181 | 57% |
-| battery_storage | 29 | 14 | 48% |
-| solar | 212 | 137 | 65% |
+| All decided | 393 | 234 | 60% |
+| Confirmed outcomes only | 329 | 184 | 56% |
+| battery_storage | 28 | 14 | 50% |
+| solar | 210 | 137 | 65% |
 | transmission | 9 | 3 | 33% |
-| wind | 163 | 86 | 53% |
+| wind | 165 | 87 | 53% |
 
 Quote the confirmed-only figure when the claim is about what happened; the all-decided figure rests partly on the source's label alone.
 
@@ -123,7 +123,7 @@ Instruments (restrictions) and projects by the source they came from, with their
 | Restrictions | review queue | 282 | 125 | 278 | 0 | 4 |
 | Contested projects | Sabin 2026 | 568 |  | 343 | 0 | 225 |
 | Contested projects | Sabin 2025 (not in 2026 edition) | 6 |  | 4 | 0 | 2 |
-| Contested projects | review queue | 25 |  | 17 | 0 | 8 |
+| Contested projects | review queue | 25 |  | 23 | 0 | 2 |
 
 ## Siting standards (NREL)
 

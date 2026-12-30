@@ -117,23 +117,23 @@
   "contested_projects": {
     "rows": 599,
     "projects": 599,
-    "confirmed_outcomes": 320,
+    "confirmed_outcomes": 334,
     "by_outcome": {
-      "advanced_confirmed": 139,
-      "advanced_unverified": 25,
-      "blocked_confirmed": 181,
-      "blocked_unverified": 53,
-      "needs_review": 22,
-      "pending": 177,
+      "advanced_confirmed": 150,
+      "advanced_unverified": 13,
+      "blocked_confirmed": 184,
+      "blocked_unverified": 51,
+      "needs_review": 20,
+      "pending": 179,
       "restricted_conditional": 2
     },
     "by_evidence_level": {
-      "confirmed": 320,
-      "report_citation": 279
+      "confirmed": 334,
+      "report_citation": 265
     },
     "by_verification": {
-      "unverified": 235,
-      "verified": 364
+      "unverified": 229,
+      "verified": 370
     },
     "by_source": {
       "Sabin 2026": {
@@ -154,10 +154,10 @@
       },
       "review queue": {
         "instruments": 25,
-        "severe_instruments": 3,
+        "severe_instruments": 4,
         "by_verification": {
-          "unverified": 8,
-          "verified": 17
+          "unverified": 2,
+          "verified": 23
         }
       }
     },
@@ -173,24 +173,24 @@
       "young_excluded": 7,
       "all": {
         "projects": 393,
-        "blocked": 233,
-        "blocked_share": 0.593
+        "blocked": 234,
+        "blocked_share": 0.595
       },
       "confirmed_only": {
-        "projects": 315,
-        "blocked": 181,
-        "blocked_share": 0.575
+        "projects": 329,
+        "blocked": 184,
+        "blocked_share": 0.559
       },
       "by_technology": {
         "battery_storage": {
-          "projects": 29,
+          "projects": 28,
           "blocked": 14,
-          "blocked_share": 0.483
+          "blocked_share": 0.5
         },
         "solar": {
-          "projects": 212,
+          "projects": 210,
           "blocked": 137,
-          "blocked_share": 0.646
+          "blocked_share": 0.652
         },
         "transmission": {
           "projects": 9,
@@ -198,9 +198,9 @@
           "blocked_share": 0.333
         },
         "wind": {
-          "projects": 163,
-          "blocked": 86,
-          "blocked_share": 0.528
+          "projects": 165,
+          "blocked": 87,
+          "blocked_share": 0.527
         }
       }
     },
