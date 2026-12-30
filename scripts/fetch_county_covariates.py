@@ -28,9 +28,18 @@ not here.
 The MEDSL file cannot be downloaded anonymously: Dataverse asks for a
 guestbook response first. data/reference/medsl/countypres_2000-2024.csv is
 the copy pricephillips/data-center-map keeps (data/raw/medsl/), downloaded by
-a person. Each run reads Dataverse's metadata, which needs no guestbook, and
-refuses the copy when its md5 differs from the one Dataverse publishes (a new
-MEDSL release), so a stale copy fails loudly with the steps to replace it.
+a person. Each run checks that the copy is still the published release:
+
+  1. DataCite, the registry that issued the dataset's DOI, gives the dataset
+     version. When it is the version in the manifest and the copy is the file
+     the manifest records, the copy is current and Dataverse is not asked.
+  2. Otherwise Dataverse's metadata, which needs no guestbook, gives the
+     file's md5. A copy with another md5 is refused with the steps to replace
+     it.
+  3. When Dataverse does not answer either (it refused this job with a 403 on
+     2026-12-28 and a 429 on 2026-12-29), the copy the manifest records is
+     kept and the run prints a warning. A copy the manifest does not record
+     has never been checked, so it is refused.
 
 The ACS and Gazetteer files are not committed (about 130 MB);
 data/reference/county_covariates_manifest.csv records each one's URL,
@@ -82,7 +91,9 @@ ACS_TABLES = {"b01003": ["B01003_E001"],
 GAZETTEER_URL = ("https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/"
                  "2024_Gaz_counties_national.zip")
 DATAVERSE = "https://dataverse.harvard.edu"
+DATACITE = "https://api.datacite.org"
 MEDSL_DOI = "doi:10.7910/DVN/VOQCHQ"
+MEDSL_RELEASE = "MEDSL countypres 2000-2024, Dataverse version "
 MEDSL_FILE = "countypres_2000-2024"
 MEDSL_REQUIRED = ["year", "state_po", "county_fips", "office", "party", "candidatevotes",
                   "totalvotes", "mode"]
@@ -366,6 +377,46 @@ def dataverse_metadata(session: requests.Session) -> dict:
     raise SchemaError(f"no file matching {MEDSL_FILE!r} in {MEDSL_DOI}")
 
 
+def datacite_version(session: requests.Session) -> str:
+    """The dataset version DataCite holds for the DOI, or "" when it does not
+    answer: the caller then asks Dataverse."""
+    try:
+        r = session.get(f"{DATACITE}/dois/{MEDSL_DOI.removeprefix('doi:')}", timeout=60)
+        r.raise_for_status()
+        return str(r.json()["data"]["attributes"]["version"] or "")
+    except (requests.RequestException, ValueError, KeyError, TypeError) as exc:
+        print(f"DataCite gave no version for {MEDSL_DOI}: {exc}", file=sys.stderr)
+        return ""
+
+
+def recorded_medsl(data: bytes) -> dict | None:
+    """What the manifest says of the MEDSL copy, or None when the copy is not
+    the file the last good run read. The md5 is blank: that run checked it."""
+    for m in read_csv(MANIFEST_PATH) if MANIFEST_PATH.exists() else []:
+        if m["source"] == "medsl" and m["sha256"] == sha256(data) and m["release"].startswith(MEDSL_RELEASE):
+            return {"md5": "", "version": m["release"].removeprefix(MEDSL_RELEASE), "license": m["license"],
+                    "file_name": MEDSL_PATH.name}
+    return None
+
+
+def medsl_metadata(session: requests.Session, data: bytes) -> dict:
+    """The release the MEDSL copy is checked against (steps 1 to 3 above)."""
+    known = recorded_medsl(data)
+    current = datacite_version(session) if known else ""
+    if known and current == known["version"]:
+        print(f"medsl: DataCite gives version {current}, the version of the committed copy")
+        return known
+    try:
+        return dataverse_metadata(session)
+    except requests.RequestException as exc:
+        if not known:
+            raise
+        found = f"DataCite gives version {current}" if current else "DataCite did not answer"
+        print(f"::warning::fetch_county_covariates: kept the last good MEDSL copy (version {known['version']}) "
+              f"without checking it for a newer release. {found}, and Dataverse refused: {exc}")
+        return known
+
+
 def check_medsl_copy(data: bytes, meta: dict) -> None:
     got = hashlib.md5(data).hexdigest()
     if meta["md5"] and meta["md5"] != got:
@@ -405,8 +456,8 @@ def build(acs: dict[str, tuple[str, bytes]], gazetteer: tuple[str, bytes], medsl
     recs = read_medsl(medsl)
     pol = political(recs, counties)
     check_political(pol)
-    manifest.append({"source": "medsl", "release": f"MEDSL countypres 2000-2024, Dataverse version "
-                     f"{medsl_meta['version']}", "url": f"https://doi.org/{MEDSL_DOI.removeprefix('doi:')}",
+    manifest.append({"source": "medsl", "release": f"{MEDSL_RELEASE}{medsl_meta['version']}",
+                     "url": f"https://doi.org/{MEDSL_DOI.removeprefix('doi:')}",
                      "file_name": str(MEDSL_PATH.relative_to(ROOT)), "sha256": sha256(medsl),
                      "bytes": len(medsl), "fetched_at": now, "rows_read": len(recs),
                      "rows_kept": sum(1 for r in pol.values() if r["geo_basis_2024"]),
@@ -449,7 +500,7 @@ def main() -> int:
         for table in ACS_TABLES:
             print(f"[dry-run] ACS: {ACS_BASE}acsdt5y{ACS_YEAR}-{table}.dat")
         print(f"[dry-run] Gazetteer: {GAZETTEER_URL}")
-        print(f"[dry-run] MEDSL: {MEDSL_PATH.relative_to(ROOT)}, md5 checked against {MEDSL_DOI}")
+        print(f"[dry-run] MEDSL: {MEDSL_PATH.relative_to(ROOT)}, checked against {MEDSL_DOI} at DataCite, then Dataverse")
         print(f"[dry-run] would write {COVARIATES_PATH.relative_to(ROOT)}, "
               f"{MANIFEST_PATH.relative_to(ROOT)} and {CATALOG_PATH.relative_to(ROOT)}")
         return 0
@@ -457,8 +508,8 @@ def main() -> int:
     session.headers["User-Agent"] = USER_AGENT
     try:
         acs, gazetteer = download(session)
-        meta = dataverse_metadata(session)
         medsl = MEDSL_PATH.read_bytes()
+        meta = medsl_metadata(session, medsl)
         rows, manifest, catalog = build(acs, gazetteer, medsl, meta)
     except (requests.RequestException, OSError) as exc:
         print(f"Download failed, nothing written: {exc}", file=sys.stderr)
@@ -482,12 +533,13 @@ def main() -> int:
 
 
 def unchanged(manifest: list[dict]) -> bool:
-    """Whether every input file is the one the last run read, so the outputs
-    would come out the same and only the fetch times would differ."""
+    """Whether every input file and release is the one the last run read, so the
+    outputs would come out the same and only the fetch times would differ. A
+    new release number on the same file is recorded, so the next run can match it."""
     if not (MANIFEST_PATH.exists() and COVARIATES_PATH.exists() and CATALOG_PATH.exists()):
         return False
-    before = {(m["source"], m["sha256"]) for m in read_csv(MANIFEST_PATH)}
-    if before != {(m["source"], m["sha256"]) for m in manifest}:
+    before = {(m["source"], m["release"], m["sha256"]) for m in read_csv(MANIFEST_PATH)}
+    if before != {(m["source"], m["release"], m["sha256"]) for m in manifest}:
         return False
     # Same inputs but a code change that adds or drops a column (for example a
     # new election year) still rewrites the outputs.
