@@ -8,39 +8,39 @@ however many technologies it covers. Quote these, not row counts.
 
 | | Renewables only | Also covers data centers |
 |---|---:|---:|
-| Instruments | 3162 | 78 |
-| Severe (severity 3 or 4) | 1132 | 68 |
+| Instruments | 3159 | 77 |
+| Severe (severity 3 or 4) | 1131 | 67 |
 | States | 51 | 28 |
-| Evidence: compiled_flagged | 1948 | 8 |
-| Evidence: compiled_record | 20 | 52 |
-| Evidence: primary_source | 612 | 18 |
-| Evidence: report_citation | 582 | 0 |
-| Verification: verified | 612 | 18 |
+| Evidence: compiled_flagged | 1939 | 8 |
+| Evidence: compiled_record | 19 | 50 |
+| Evidence: primary_source | 622 | 19 |
+| Evidence: report_citation | 579 | 0 |
+| Verification: verified | 622 | 19 |
 | Verification: located | 0 | 0 |
-| Verification: unverified | 2550 | 60 |
-| Currency: in_force | 982 | 63 |
-| Currency: lapsed_unconfirmed | 43 | 7 |
+| Verification: unverified | 2537 | 58 |
+| Currency: in_force | 983 | 62 |
+| Currency: lapsed_unconfirmed | 42 | 7 |
 | Currency: pending | 7 | 8 |
-| Currency: unknown | 2130 | 0 |
+| Currency: unknown | 2127 | 0 |
 
 Verified: checked against the instrument itself or the minutes that adopted it, opened or read in an archived copy. Located: that document is found but not yet read. Unverified: a news article or a compiled tracker locates the instrument but does not verify it.
 
-Of the severe instruments, 787 (renewables only) and 28 (also covering data centers) sit in a state whose verified siting law limits how far a local instrument reaches for that technology (a size threshold above which a state body decides, or a preemption rule; `state_limits_local` on the row). The count is a context, not a subtraction: the law's effect on a given instrument is for a reader to judge.
+Of the severe instruments, 786 (renewables only) and 27 (also covering data centers) sit in a state whose verified siting law limits how far a local instrument reaches for that technology (a size threshold above which a state body decides, or a preemption rule; `state_limits_local` on the row). The count is a context, not a subtraction: the law's effect on a given instrument is for a reader to judge.
 
 Currency: in_force means the status is active or extended and no end date has passed. lapsed_unconfirmed means the instrument's own end date is before the build date and no reviewer has confirmed an extension; it keeps its source status and severity, so subtract it before quoting what is in force today. unknown is a row with no status (NREL ordinance features).
 
-3431 published rows describe 3240 instruments.
+3427 published rows describe 3236 instruments.
 
 ## Contested projects
 
-599 projects; 334 with a confirmed outcome; 370 verified (backed by a news article or court record that was read), 229 resting on a compiled report only.
+599 projects; 338 with a confirmed outcome; 375 verified (backed by a news article or court record that was read), 224 resting on a compiled report only.
 
 | Outcome | Projects |
 |---|---:|
-| advanced_confirmed | 150 |
+| advanced_confirmed | 152 |
 | advanced_unverified | 13 |
-| blocked_confirmed | 184 |
-| blocked_unverified | 51 |
+| blocked_confirmed | 186 |
+| blocked_unverified | 47 |
 | needs_review | 20 |
 | pending | 179 |
 | restricted_conditional | 2 |
@@ -62,10 +62,10 @@ This dataset holds projects because they drew opposition, so every rate below is
 
 | | Decided projects | Blocked | Blocked share |
 |---|---:|---:|---:|
-| All decided | 393 | 234 | 60% |
-| Confirmed outcomes only | 329 | 184 | 56% |
+| All decided | 393 | 232 | 59% |
+| Confirmed outcomes only | 333 | 186 | 56% |
 | battery_storage | 28 | 14 | 50% |
-| solar | 210 | 137 | 65% |
+| solar | 210 | 135 | 64% |
 | transmission | 9 | 3 | 33% |
 | wind | 165 | 87 | 53% |
 
@@ -94,7 +94,7 @@ What the record's own text names, by a fixed keyword table (`docs/codebook.md`);
 | traffic | 3 |
 | grid_cost | 2 |
 
-184 projects share a county with a severe renewables-only restriction for the same technology (`county_severe_restriction_ids`); a fact about the county, not a link between the records.
+182 projects share a county with a severe renewables-only restriction for the same technology (`county_severe_restriction_ids`); a fact about the county, not a link between the records.
 
 ## Cases
 
@@ -116,12 +116,12 @@ Instruments (restrictions) and projects by the source they came from, with their
 
 | Entity | Source | Count | Severe | Verified | Located | Unverified |
 |---|---|---:|---:|---:|---:|---:|
-| Restrictions | Sabin 2026 | 585 | 363 | 50 | 0 | 535 |
+| Restrictions | Sabin 2026 | 583 | 361 | 51 | 0 | 532 |
 | Restrictions | Sabin 2025 (not in 2026 edition) | 45 | 32 | 2 | 0 | 43 |
-| Restrictions | NREL | 2175 | 538 | 231 | 0 | 1944 |
-| Restrictions | Moratorium Nation | 153 | 142 | 69 | 0 | 84 |
-| Restrictions | review queue | 282 | 125 | 278 | 0 | 4 |
-| Contested projects | Sabin 2026 | 568 |  | 343 | 0 | 225 |
+| Restrictions | NREL | 2173 | 538 | 238 | 0 | 1935 |
+| Restrictions | Moratorium Nation | 152 | 141 | 71 | 0 | 81 |
+| Restrictions | review queue | 283 | 126 | 279 | 0 | 4 |
+| Contested projects | Sabin 2026 | 568 |  | 348 | 0 | 220 |
 | Contested projects | Sabin 2025 (not in 2026 edition) | 6 |  | 4 | 0 | 2 |
 | Contested projects | review queue | 25 |  | 23 | 0 | 2 |
 

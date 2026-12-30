@@ -352,7 +352,8 @@ starts from `main` plus the open batches.
   conflict in a review file, run `python scripts/review_merge.py origin/main`
   on the branch and push. The next morning's run does the same for the open
   verification batches by stacking on them.
-- `scripts/review_merge.py` merges the review files by key, not by line. A
+- `scripts/review_merge.py` merges the review files, the review queue among
+  them, by key, not by line. A
   log keeps every line either side added. A keyed file keeps one row per key.
   When two batches each wrote a row for the same item and the rows reach the
   same verdict or outcome, the earlier row is kept and the later reading stays

@@ -222,7 +222,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 06067,CA,Sacramento,yes,contested_projects_only,0,0,0,0,0,0,0,,,1,0,0,1,0,,8,4,hybrid,yes,1594006,1651.34
 06069,CA,San Benito,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,1,0,1,0,1,,5,4,hybrid,yes,67290,48.46
 06071,CA,San Bernardino,yes,severe_rules_in_force,3,1,1,0,0,2,0,solar;wind,,13,4,6,3,2,,8,3,hybrid,yes,2197104,109.48
-06073,CA,San Diego,yes,restrictions_status_unknown,2,0,0,0,0,2,0,,,5,2,1,2,1,,3,2,hybrid,yes,3288774,781.1
+06073,CA,San Diego,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,5,2,1,2,1,,3,2,hybrid,yes,3288774,781.1
 06075,CA,San Francisco,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,1,0,hybrid,yes,830235,17783.76
 06077,CA,San Joaquin,yes,rules_in_force,2,2,0,0,0,0,0,solar;wind,2023,0,0,0,0,0,,6,1,hybrid,yes,797334,572.7
 06079,CA,San Luis Obispo,yes,moratorium_in_force,1,1,1,1,0,0,0,battery_storage,2025,1,0,0,1,0,,4,1,hybrid,yes,281555,85.3
@@ -736,7 +736,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 18071,IN,Jackson,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,7,0,solar:local_government;wind:local_government,solar:yes;wind:yes;battery_storage:unknown,46660,91.49
 18073,IN,Jasper,yes,rules_in_force,3,1,0,0,0,2,0,wind,,0,0,0,0,2,,7,3,solar:local_government;wind:local_government,solar:yes;wind:yes;battery_storage:unknown,33234,59.38
 18075,IN,Jay,yes,rules_in_force,4,3,0,0,0,1,0,solar;wind;battery_storage,2026,0,0,0,0,2,,7,3,solar:local_government;wind:local_government,solar:yes;wind:yes;battery_storage:unknown,20229,52.69
-18077,IN,Jefferson,yes,severe_rules_in_force,2,1,1,0,0,1,0,wind,2023,2,1,0,1,1,,7,1,solar:local_government;wind:local_government,solar:yes;wind:yes;battery_storage:unknown,32998,91.48
+18077,IN,Jefferson,yes,severe_rules_in_force,2,2,1,0,0,0,0,solar;wind,2023,2,1,0,1,1,,7,1,solar:local_government;wind:local_government,solar:yes;wind:yes;battery_storage:unknown,32998,91.48
 18079,IN,Jennings,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,2,solar:local_government;wind:local_government,solar:yes;wind:yes;battery_storage:unknown,27562,73.19
 18081,IN,Johnson,yes,restrictions_status_unknown,2,0,0,0,0,2,0,,,0,0,0,0,2,,5,0,solar:local_government;wind:local_government,solar:yes;wind:yes;battery_storage:unknown,166315,519.06
 18083,IN,Knox,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,8,1,solar:local_government;wind:local_government,solar:yes;wind:yes;battery_storage:unknown,36007,69.8
@@ -886,7 +886,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 19187,IA,Webster,yes,restrictions_status_unknown,2,0,0,0,0,2,0,,,0,0,0,0,2,,7,1,hybrid,yes,36886,51.54
 19189,IA,Winnebago,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,5,2,hybrid,yes,10583,26.43
 19191,IA,Winneshiek,yes,rules_in_force,2,1,0,0,0,1,0,solar,,0,0,0,0,2,,6,2,hybrid,yes,19873,28.81
-19193,IA,Woodbury,yes,severe_rules_in_force,2,1,1,0,0,1,0,wind,,1,1,0,0,2,,7,4,hybrid,yes,106247,121.72
+19193,IA,Woodbury,yes,severe_rules_in_force,2,1,1,0,0,1,0,wind,2022,1,1,0,0,2,,7,4,hybrid,yes,106247,121.72
 19195,IA,Worth,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,0,0,0,0,1,,5,3,hybrid,yes,7350,18.37
 19197,IA,Wright,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,0,0,0,0,1,,5,0,hybrid,yes,12791,22.04
 20001,KS,Allen,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,0,0,0,0,1,,4,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,12483,24.95
@@ -1369,7 +1369,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 27103,MN,Nicollet,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,0,0,0,0,1,,5,2,hybrid,yes,34411,76.72
 27105,MN,Nobles,yes,restrictions_status_unknown,2,0,0,0,0,2,0,,,0,0,0,0,2,,6,0,hybrid,yes,22041,30.82
 27107,MN,Norman,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,0,0,0,0,1,,6,0,hybrid,yes,6367,7.3
-27109,MN,Olmsted,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,1,0,0,1,1,,6,2,hybrid,yes,164498,251.71
+27109,MN,Olmsted,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,1,0,1,0,1,,6,2,hybrid,yes,164498,251.71
 27111,MN,Otter Tail,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,0,0,0,0,1,,7,2,hybrid,yes,60475,30.67
 27113,MN,Pennington,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,5,0,hybrid,yes,13791,22.37
 27115,MN,Pine,yes,restrictions_status_unknown,2,0,0,0,0,2,0,,,0,0,0,0,2,,6,1,hybrid,yes,29640,21.0
@@ -1534,7 +1534,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 29095,MO,Jackson,yes,moratorium_in_force,0,1,1,1,0,1,2,battery_storage,2026,0,0,0,0,0,,7,3,solar:hybrid;wind:hybrid,unknown,719976,1190.99
 29097,MO,Jasper,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,2,solar:hybrid;wind:hybrid,unknown,124357,194.76
 29099,MO,Jefferson,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,1,solar:hybrid;wind:hybrid,unknown,229458,349.64
-29101,MO,Johnson,yes,severe_rules_in_force,1,1,1,0,0,0,0,wind,,0,0,0,0,0,,5,2,solar:hybrid;wind:hybrid,unknown,54732,66.0
+29101,MO,Johnson,yes,severe_rules_in_force,1,1,1,0,0,0,0,wind,2023,0,0,0,0,0,,5,2,solar:hybrid;wind:hybrid,unknown,54732,66.0
 29103,MO,Knox,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,0,solar:hybrid;wind:hybrid,unknown,3756,7.45
 29105,MO,Laclede,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,1,solar:hybrid;wind:hybrid,unknown,36390,47.59
 29107,MO,Lafayette,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,2,solar:hybrid;wind:hybrid,unknown,33115,52.71
@@ -1960,7 +1960,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 37133,NC,Onslow,yes,severe_rules_in_force,3,1,1,0,0,2,0,solar;wind,2018,0,0,0,0,2,,4,1,solar:hybrid;wind:hybrid,solar:yes;wind:yes;battery_storage:unknown,207906,272.81
 37135,NC,Orange,yes,rules_in_force,2,2,0,0,0,0,0,solar,2017,0,0,0,0,0,,5,4,solar:hybrid;wind:hybrid,solar:yes;wind:yes;battery_storage:unknown,149678,376.51
 37137,NC,Pamlico,yes,rules_in_force,3,1,0,0,0,2,0,wind,,0,0,0,0,2,,2,1,solar:hybrid;wind:hybrid,solar:yes;wind:yes;battery_storage:unknown,12390,36.82
-37139,NC,Pasquotank,yes,moratorium_in_force,2,2,2,1,0,1,1,solar,2026,0,0,0,0,2,,3,1,solar:hybrid;wind:hybrid,solar:yes;wind:yes;battery_storage:unknown,40834,179.98
+37139,NC,Pasquotank,yes,severe_rules_in_force,2,1,1,0,0,1,0,solar,2026,0,0,0,0,2,,3,1,solar:hybrid;wind:hybrid,solar:yes;wind:yes;battery_storage:unknown,40834,179.98
 37141,NC,Pender,yes,contested_projects_only,0,0,0,0,0,0,0,,,1,1,0,0,0,,7,5,solar:hybrid;wind:hybrid,solar:yes;wind:yes;battery_storage:unknown,65550,75.23
 37143,NC,Perquimans,yes,restrictions_status_unknown,2,0,0,0,0,2,0,,,0,0,0,0,2,,3,2,solar:hybrid;wind:hybrid,solar:yes;wind:yes;battery_storage:unknown,13244,53.58
 37145,NC,Person,yes,severe_rules_in_force,1,1,1,0,0,0,0,solar,2020,0,0,0,0,0,,5,4,solar:hybrid;wind:hybrid,solar:yes;wind:yes;battery_storage:unknown,39542,100.79
@@ -2255,7 +2255,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 42015,PA,Bradford,yes,rules_in_force,4,1,0,0,0,3,0,wind,,0,0,0,0,3,,7,4,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,59858,52.17
 42017,PA,Bucks,yes,moratorium_in_force,10,3,3,1,0,8,1,solar;wind,2026,0,0,0,0,10,,8,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,647461,1071.16
 42019,PA,Butler,yes,restrictions_status_unknown,10,0,0,0,0,10,0,,,0,0,0,0,10,,7,5,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,197254,249.85
-42021,PA,Cambria,yes,severe_rules_in_force,8,3,2,0,0,5,0,wind,2020,0,0,0,0,5,,6,3,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,131538,191.2
+42021,PA,Cambria,yes,severe_rules_in_force,7,3,2,0,0,4,0,wind,2020,0,0,0,0,5,,6,3,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,131538,191.2
 42023,PA,Cameron,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,5,1,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,4427,11.17
 42025,PA,Carbon,yes,restrictions_status_unknown,3,0,0,0,0,3,0,,,2,1,0,1,3,,5,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,65382,171.45
 42027,PA,Centre,yes,rules_in_force,11,2,0,0,0,9,0,solar;wind,,0,0,0,0,12,,6,4,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,158576,143.21
@@ -2266,7 +2266,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 42037,PA,Columbia,yes,restrictions_status_unknown,6,0,0,0,0,6,0,,,0,0,0,0,6,,6,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,65362,135.25
 42039,PA,Crawford,yes,restrictions_status_unknown,11,0,0,0,0,11,0,,,0,0,0,0,11,,6,3,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,82716,81.71
 42041,PA,Cumberland,yes,restrictions_status_unknown,21,0,0,0,0,21,0,,,0,0,0,0,22,,5,3,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,268323,491.9
-42043,PA,Dauphin,yes,severe_rules_in_force,13,4,2,0,0,9,0,solar;wind,2019,0,0,0,0,9,,7,5,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,289593,551.74
+42043,PA,Dauphin,yes,severe_rules_in_force,12,4,2,0,0,8,0,solar;wind,2019,0,0,0,0,9,,7,5,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,289593,551.74
 42045,PA,Delaware,yes,restrictions_status_unknown,2,0,0,0,0,2,0,,,0,0,0,0,2,,5,3,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,579222,3151.23
 42047,PA,Elk,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,5,1,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,30506,36.89
 42049,PA,Erie,yes,restrictions_status_unknown,14,0,0,0,0,14,0,,,1,0,0,1,15,,4,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,269052,336.78
@@ -2284,7 +2284,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 42073,PA,Lawrence,yes,severe_rules_in_force,5,1,1,0,0,4,0,solar,,1,0,0,1,4,,5,3,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,85024,237.9
 42075,PA,Lebanon,yes,restrictions_status_unknown,11,0,0,0,0,11,0,,2017,1,1,0,0,11,,4,4,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,144186,398.49
 42077,PA,Lehigh,yes,severe_rules_in_force,10,5,3,0,0,5,0,solar;wind,2019,0,0,0,0,8,,6,4,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,378792,1096.88
-42079,PA,Luzerne,yes,restrictions_status_unknown,24,0,0,0,0,24,0,,,1,1,0,0,25,,7,3,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,327675,368.25
+42079,PA,Luzerne,yes,restrictions_status_unknown,24,0,0,0,0,24,0,,2021,1,1,0,0,25,,7,3,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,327675,368.25
 42081,PA,Lycoming,yes,restrictions_status_unknown,9,0,0,0,0,9,0,,2020,1,0,1,0,9,,9,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,113489,92.35
 42083,PA,McKean,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,39904,40.73
 42085,PA,Mercer,yes,restrictions_status_unknown,5,0,0,0,0,5,0,,,1,1,0,0,6,,6,4,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,109257,162.45
@@ -2864,7 +2864,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 51083,VA,Halifax,yes,severe_rules_in_force,2,1,1,0,0,1,0,solar,,3,0,1,1,1,,7,3,hybrid,yes,33639,41.14
 51085,VA,Hanover,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,1,1,0,0,1,,7,3,hybrid,yes,112879,241.41
 51087,VA,Henrico,yes,restrictions_status_unknown,2,0,0,0,0,2,0,,,0,0,0,0,2,,6,1,hybrid,yes,335744,1436.65
-51089,VA,Henry,yes,rules_in_force,1,1,0,0,0,0,0,solar,,2,1,0,1,0,,6,2,hybrid,yes,49980,130.72
+51089,VA,Henry,yes,rules_in_force,1,1,0,0,0,0,0,solar,,2,0,0,2,0,,6,2,hybrid,yes,49980,130.72
 51091,VA,Highland,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,4,1,hybrid,yes,2296,5.53
 51093,VA,Isle of Wight,yes,rules_in_force,1,1,0,0,0,0,0,solar,,2,2,0,0,0,,4,3,hybrid,yes,39974,126.63
 51095,VA,James City,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,1,1,0,0,1,,7,0,hybrid,yes,81013,569.32
