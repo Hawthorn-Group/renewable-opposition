@@ -55,7 +55,7 @@ all,IA,Cherokee County,19035,19035,expired,0,0,res_7cb558afca
 all,IA,City of Council Bluffs,1916860,19155,adopted,0,0,res_16afb8f807
 all,IA,Clarke County,19039,19039,adopted,0,0,res_06983fc527
 all,IA,Emmet County,19063,19063,adopted,0,0,res_04f17fbf13;res_22100e1f7c;res_dbb0169a99
-all,IA,Floyd County,19067,19067,adopted,0,0,res_1321979d78;res_8760f2ed84;res_9a872ba7a7
+all,IA,Floyd County,19067,19067,adopted,1,0,res_1321979d78;res_8760f2ed84;res_9a872ba7a7
 all,IA,Hardin County,19083,19083,adopted,0,0,res_e998c83519
 all,IA,Henry County,19087,19087,adopted,0,0,res_55a77dd03c;res_5d11452623;res_d534ffce1b
 all,IA,Humboldt County,19091,19091,expired,0,0,res_40e1036395;res_54712ccfe6
@@ -206,7 +206,7 @@ all,MI,Gun Plain,2600535720,26005,adopted,0,0,res_500949e068;res_afc4608b28
 all,MI,Hazelton Township,2615537440,26155,expired,0,0,res_859f0f6eb4
 all,MI,Hillsdale Township (Hillsdale County),2605938480,26059,adopted,0,1,res_17332b412a;res_47f6518d82;res_c2a43ef06b
 all,MI,Howard Charter Township (Cass County),2602739480,26027,proposed,0,1,res_573f136196
-all,MI,Huron County,26063,26063,adopted,0,0,res_2a180b4ea5;res_56fcf2fc81;res_698588ff4b
+all,MI,Huron County,26063,26063,adopted,1,0,res_2a180b4ea5;res_56fcf2fc81;res_698588ff4b
 all,MI,Iosco County,26069,26069,unknown,0,0,res_11df46c8be
 all,MI,Iosco Township,2609340900,26093,adopted,1,0,res_9405ea9316;res_9b22c847ab
 all,MI,Kalamazoo,2642160,26077,adopted,0,1,res_daead303c0
@@ -471,7 +471,7 @@ all,OH,Madison County,39097,39097,adopted,0,0,res_35502e0602;res_639e509077
 all,OH,Marion County,39101,39101,adopted,0,0,res_1c9ae8c5e6;res_286b388378
 all,OH,Medina County,39103,39103,adopted,0,0,res_1dcac400fc;res_ad709b3fd6
 all,OH,Ottawa County,39123,39123,adopted,0,0,res_48d88f0d2b;res_50ccb5f9d1
-all,OH,Plymouth Township,3900763772,39007,adopted,0,0,res_e50a890c75
+all,OH,Plymouth Township,3900763772,39007,expired,0,0,res_e50a890c75
 all,OH,Putnam County,39137,39137,adopted,0,0,res_6f2d115a4b;res_def00ab242
 all,OH,Richland County,39139,39139,adopted,0,0,res_a26caa37c0;res_d348ad349e
 all,OH,"Shalersville, Nelson, Rootstown Townships",,39133,expired,0,0,res_d7438ad6f0;res_fd696f96b7
@@ -601,7 +601,7 @@ battery_storage,IA,Audubon County,19009,19009,adopted,0,0,res_eb3be1294e
 battery_storage,IA,Buchanan County,19019,19019,adopted,0,1,res_95e862cde6
 battery_storage,IA,Cherokee County,19035,19035,expired,0,0,res_7cb558afca
 battery_storage,IA,Emmet County,19063,19063,adopted,0,0,res_04f17fbf13
-battery_storage,IA,Floyd County,19067,19067,adopted,0,0,res_8760f2ed84
+battery_storage,IA,Floyd County,19067,19067,adopted,1,0,res_8760f2ed84
 battery_storage,IA,Henry County,19087,19087,adopted,0,1,res_55a77dd03c
 battery_storage,IA,Jackson County,19097,19097,adopted,0,0,res_3d9daa14e1
 battery_storage,IA,Jones County,19105,19105,expired,0,1,res_908c5012c9
@@ -653,7 +653,7 @@ battery_storage,MI,Fayette Township (Hillsdale County),2605927580,26059,proposed
 battery_storage,MI,Gun Plain Charter Township,2600535720,26005,adopted,1,0,res_afc4608b28
 battery_storage,MI,Hillsdale Township (Hillsdale County),2605938480,26059,adopted,0,1,res_c2a43ef06b
 battery_storage,MI,Howard Charter Township (Cass County),2602739480,26027,proposed,0,1,res_573f136196
-battery_storage,MI,Huron County (solar and battery storage),26063,26063,adopted,0,0,res_56fcf2fc81
+battery_storage,MI,Huron County (solar and battery storage),26063,26063,adopted,1,0,res_56fcf2fc81
 battery_storage,MI,Kalamazoo,2642160,26077,adopted,0,1,res_daead303c0
 battery_storage,MI,Kalamazoo Township,2607742180,26077,adopted,0,0,res_20b5316c49
 battery_storage,MI,Portage,2665560,26077,adopted,0,1,res_bc38ac7804
@@ -939,7 +939,7 @@ solar,MI,Elmwood Township,2608925700,26089,adopted,1,0,res_47dc719881
 solar,MI,Gun Plain,2600535720,26005,adopted,0,0,res_500949e068
 solar,MI,Hazelton Township,2615537440,26155,expired,0,0,res_859f0f6eb4
 solar,MI,Hillsdale Township (Hillsdale County),2605938480,26059,adopted,0,1,res_17332b412a
-solar,MI,Huron County (solar and battery storage),26063,26063,adopted,0,0,res_2a180b4ea5
+solar,MI,Huron County (solar and battery storage),26063,26063,adopted,1,0,res_2a180b4ea5
 solar,MI,Iosco Township,2609340900,26093,adopted,1,0,res_9b22c847ab
 solar,MI,LaSalle Township,,26115,adopted,0,0,res_a8c7e25317
 solar,MI,Locke Township,2606549040,26065,expired,0,0,res_9e9f541dd3
@@ -1071,7 +1071,7 @@ solar,OH,Madison County,39097,39097,adopted,0,0,res_35502e0602
 solar,OH,Marion County,39101,39101,adopted,0,0,res_1c9ae8c5e6
 solar,OH,Medina County,39103,39103,adopted,0,0,res_ad709b3fd6
 solar,OH,Ottawa County,39123,39123,adopted,0,0,res_50ccb5f9d1
-solar,OH,Plymouth Township,3900763772,39007,adopted,0,0,res_e50a890c75
+solar,OH,Plymouth Township,3900763772,39007,expired,0,0,res_e50a890c75
 solar,OH,Putnam County,39137,39137,adopted,0,0,res_6f2d115a4b
 solar,OH,Richland County,39139,39139,adopted,0,0,res_d348ad349e
 solar,OH,"Shalersville, Nelson, Rootstown Townships",,39133,expired,0,0,res_d7438ad6f0

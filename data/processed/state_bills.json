@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "bills_checked_on": "2026-12-22",
  "screened_out": 22,
  "topics": {
@@ -2485,7 +2485,7 @@
    "stage": "introduced",
    "stage_label": "Introduced or in committee",
    "status_detail": "Pending: the term has not ended (bills die 2027-01-13 unless passed)",
-   "quiet": "no",
+   "quiet": "yes",
    "dies_on": "2027-01-13",
    "law_checked": "",
    "state_policy_id": "",
@@ -2826,7 +2826,7 @@
    "stage": "introduced",
    "stage_label": "Introduced or in committee",
    "status_detail": "Pending: the term has not ended (bills die 2027-01-13 unless passed)",
-   "quiet": "no",
+   "quiet": "yes",
    "dies_on": "2027-01-13",
    "law_checked": "",
    "state_policy_id": "",
