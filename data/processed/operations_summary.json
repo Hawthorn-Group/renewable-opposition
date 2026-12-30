@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "note": "Every number counts rows another module wrote; check it against the file named in the key.",
  "headline": {
-  "restriction_instruments": 3157,
-  "severe": 1129,
-  "verified": 607,
-  "lapsed_unconfirmed": 41,
-  "severe_where_state_limits_local": 784,
+  "restriction_instruments": 3162,
+  "severe": 1132,
+  "verified": 612,
+  "lapsed_unconfirmed": 43,
+  "severe_where_state_limits_local": 787,
   "projects": 599,
   "projects_confirmed": 320,
   "decided": {
@@ -48,13 +48,13 @@
   "cases": 45,
   "county_coverage": {
    "counties": 3144,
-   "with_any_record": 1458,
-   "with_restriction": 1219,
+   "with_any_record": 1462,
+   "with_restriction": 1223,
    "with_contested_project": 464,
    "with_siting_standard": 1158,
    "with_negative_check": 1,
    "with_negative_check_and_no_record": 1,
-   "with_neither": 1685
+   "with_neither": 1681
   }
  },
  "quarantine": {
@@ -89,19 +89,19 @@
     "report_citation": 582,
     "primary_source": 24
    },
-   "lapsed": 48,
+   "lapsed": 50,
    "by_county_impact": {
     "none": 2177,
     "sole_severe": 193,
     "sole_record": 264
    },
    "with_located_url": 23,
-   "flagged": 393
+   "flagged": 395
   },
   "negative_checks": {
-   "rows": 55,
+   "rows": 57,
    "by_reason": {
-    "no check on record": 55
+    "no check on record": 57
    }
   },
   "adjacency": {
@@ -117,21 +117,56 @@
   }
  },
  "promotion_trail": {
-  "decisions": 517,
+  "decisions": 522,
   "by_action": {
-   "promoted": 357,
+   "promoted": 362,
    "held": 66,
    "rejected": 62,
    "awaiting_review": 31,
    "unpublished": 1
   },
   "by_file": {
-   "queue.csv": 463,
+   "queue.csv": 468,
    "cases_candidates.csv": 54
   },
   "first": "2026-10-13",
-  "last": "2026-12-29",
+  "last": "2026-12-30",
   "recent": [
+   {
+    "date": "2026-12-30",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "NC Hoke County",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-30",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "NC Person County",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-30",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "NC Kinston",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-30",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "NC North Wilkesboro",
+    "reason": ""
+   },
+   {
+    "date": "2026-12-30",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "NC Wilkes County",
+    "reason": ""
+   },
    {
     "date": "2026-12-29",
     "file": "queue.csv",
@@ -152,56 +187,21 @@
     "action": "promoted",
     "what": "CA Ventura County",
     "reason": ""
-   },
-   {
-    "date": "2026-12-29",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "CA Ventura County",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-29",
-    "file": "queue.csv",
-    "action": "awaiting_review",
-    "what": "NJ Bloomingdale",
-    "reason": "awaiting review by someone other than its drafter"
-   },
-   {
-    "date": "2026-12-29",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "NC Spindale",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-29",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "NC Forest City",
-    "reason": ""
-   },
-   {
-    "date": "2026-12-29",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "NC New Hanover County",
-    "reason": ""
    }
   ]
  },
  "review": {
   "queue_by_status": {
-   "promoted": 307,
+   "promoted": 312,
    "rejected": 62,
    "confirmed": 53,
    "pending": 5,
    "awaiting_review": 23,
-   "lead": 134
+   "lead": 137
   },
   "queue_by_entity": {
-   "restriction": 490,
-   "contested_project": 80,
+   "restriction": 495,
+   "contested_project": 83,
    "case": 14
   },
   "case_candidates": 233,
@@ -209,15 +209,15 @@
   "case_candidates_promoted": 46
  },
  "history": {
-  "snapshot_rows": 383,
+  "snapshot_rows": 386,
   "snapshot_files": 5,
-  "headline_history_rows": 39,
+  "headline_history_rows": 40,
   "headline_first_change": "2026-09-29",
-  "headline_last_change": "2026-12-29",
+  "headline_last_change": "2026-12-30",
   "latest": {
-   "restrictions": "3157",
-   "severe_restrictions": "1129",
-   "verified_restrictions": "607",
+   "restrictions": "3162",
+   "severe_restrictions": "1132",
+   "verified_restrictions": "612",
    "multi_sector_restrictions": "78",
    "contested_projects": "599",
    "confirmed_outcomes": "320",
@@ -225,14 +225,14 @@
    "cases": "45",
    "siting_standard_rows": "23778",
    "state_policies": "125",
-   "counties_with_records": "1458",
-   "counties_not_examined": "1685"
+   "counties_with_records": "1462",
+   "counties_not_examined": "1681"
   }
  },
  "source_archive": {
-  "sources": 326,
+  "sources": 331,
   "archived": 64,
-  "archived_share": 0.196
+  "archived_share": 0.193
  },
  "evidence_checks": {
   "restriction_sources": {
