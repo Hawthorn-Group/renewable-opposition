@@ -47,6 +47,36 @@ def test_a_reading_in_the_other_direction_is_flagged_not_used():
     assert r["decision_date"] == "" and "advanced" in r["flag"]
 
 
+def conflict(event="permit_denied", status="blocked", date="2021-07-06"):
+    return {"con_a": {"decision_status": status, "decision_date": date, "decision_event": event,
+                      "decision_url": "https://example.org/d", "checked_on": "2026-12-18"}}
+
+
+def test_an_agreed_reading_replaces_a_conflicting_record_and_keeps_it():
+    r = pd.build([project("con_a", resolution_date="2022-03-01")], [], conflict())[0]
+    assert (r["decision_date"], r["decision_basis"], r["decision_url"]) == ("2021-07-06", "reading", "https://example.org/d")
+    assert (r["record_decision_date"], r["record_decision_url"]) == ("2022-03-01", "https://example.org/r")
+    assert r["flag"] == "" and "2022-03-01" in r["decision_note"]
+
+
+def test_a_close_or_later_stage_or_opposite_reading_replaces_nothing():
+    record = project("con_a", resolution_date="2021-06-01")
+    close = pd.build([record], [], conflict())[0]
+    assert close["decision_date"] == "2021-06-01" and close["decision_note"] == close["flag"] == ""
+    built = dict(record, outcome="advanced_confirmed")
+    later = pd.build([built], [], conflict("commercial_operation", "advanced", "2024-03-14"))[0]
+    assert later["decision_date"] == "2021-06-01" and "later stage" in later["decision_note"] and later["flag"] == ""
+    other = pd.build([record], [], conflict("permit_approved", "advanced", "2020-06-11"))[0]
+    assert other["decision_date"] == "2021-06-01" and "project advanced on 2020-06-11" in other["flag"]
+
+
+def test_the_config_switch_puts_the_record_back(monkeypatch):
+    cfg = {**pd.load_config(), "reading_replaces_record": False}
+    monkeypatch.setattr(pd, "load_config", lambda: cfg)
+    r = pd.build([project("con_a", resolution_date="2022-03-01")], [], conflict())[0]
+    assert r["decision_date"] == "2022-03-01" and "differ" in r["flag"] and r["record_decision_date"] == ""
+
+
 def test_worklist_puts_confirmed_decided_projects_first():
     rows = pd.build([project("con_p", outcome="pending"), project("con_u", outcome="blocked_unverified"),
                      project("con_c")], [], {})
