@@ -6,14 +6,14 @@ and left out of the published outputs; lower severities are reported only.
 
 | Entity | Records | Quarantined |
 |---|---:|---:|
-| restrictions | 3927 | 503 |
+| restrictions | 3934 | 503 |
 | contested_projects | 599 | 0 |
 | cases | 46 | 0 |
 
 | Code | Severity | Issues |
 |---|---|---:|
 | PRIMARY_SOURCE_CONTRADICTS | HIGH | 495 |
-| END_DATE_PASSED | MEDIUM | 15 |
+| END_DATE_PASSED | MEDIUM | 18 |
 | SCOPE_DATA_CENTER_ONLY | HIGH | 8 |
 
 ## Quarantined rows

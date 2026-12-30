@@ -130,6 +130,75 @@ def test_a_stale_medsl_copy_fails_with_the_steps_to_replace_it():
     fc.check_medsl_copy(data, {**meta, "md5": hashlib.md5(data).hexdigest()})
 
 
+class Site:
+    """A session that answers DataCite and Dataverse from fixtures and records
+    who was asked. An int is an HTTP error status; a dict is the JSON served."""
+
+    def __init__(self, datacite, dataverse):
+        self.answers = {"api.datacite.org": datacite, "dataverse.harvard.edu": dataverse}
+        self.asked = []
+
+    def get(self, url, **_):
+        host = url.split("/")[2]
+        self.asked.append(host)
+        answer = self.answers[host]
+        r = requests.Response()
+        r.url, r.status_code = url, answer if isinstance(answer, int) else 200
+        r._content = b"" if isinstance(answer, int) else json.dumps(answer).encode()
+        return r
+
+
+def datacite(version: str) -> dict:
+    return {"data": {"attributes": {"version": version}}}
+
+
+def dataverse(version: int, md5: str) -> dict:
+    return {"data": {"latestVersion": {
+        "versionNumber": version, "versionMinorNumber": 0, "license": {"name": "CC0 1.0"},
+        "files": [{"dataFile": {"filename": "countypres_2000-2024.tab", "md5": md5,
+                                "originalFileName": "countypres_2000-2024.csv"}}]}}}
+
+
+@pytest.fixture
+def copy(tmp_path, monkeypatch) -> bytes:
+    """A MEDSL copy that the manifest records as version 20.0."""
+    data = b"year,state_po\n"
+    monkeypatch.setattr(fc, "MANIFEST_PATH", tmp_path / "manifest.csv")
+    fc.write_csv(fc.MANIFEST_PATH, [{"source": "medsl", "release": f"{fc.MEDSL_RELEASE}20.0",
+                                     "sha256": fc.sha256(data), "license": "CC0 1.0"}], fc.MANIFEST_FIELDS)
+    return data
+
+
+def test_a_current_medsl_copy_never_asks_dataverse(copy):
+    site = Site(datacite("20.0"), 403)
+    meta = fc.medsl_metadata(site, copy)
+    assert (meta["version"], meta["license"]) == ("20.0", "CC0 1.0")
+    assert site.asked == ["api.datacite.org"]
+    fc.check_medsl_copy(copy, meta)
+
+
+def test_a_new_medsl_release_is_still_refused_with_the_steps_to_replace_it(copy):
+    meta = fc.medsl_metadata(Site(datacite("21.0"), dataverse(21, "0" * 32)), copy)
+    with pytest.raises(fc.SchemaError, match="guestbook"):
+        fc.check_medsl_copy(copy, meta)
+
+
+@pytest.mark.parametrize("registry, said", [(datacite("21.0"), "DataCite gives version 21.0"),
+                                            (503, "DataCite did not answer"),
+                                            ({"data": {}}, "DataCite did not answer")])
+@pytest.mark.parametrize("status", [403, 429])
+def test_the_last_good_medsl_copy_is_kept_with_a_warning_when_dataverse_refuses(copy, capsys, registry, said, status):
+    meta = fc.medsl_metadata(Site(registry, status), copy)
+    assert meta["version"] == "20.0"
+    out = capsys.readouterr().out
+    assert out.startswith("::warning::") and said in out and str(status) in out
+
+
+def test_a_medsl_copy_never_checked_is_refused_when_dataverse_refuses(copy):
+    with pytest.raises(requests.HTTPError):
+        fc.medsl_metadata(Site(datacite("20.0"), 403), copy + b"2024,AL\n")
+
+
 def test_every_output_column_is_in_the_catalog_with_leakage_class_none():
     assert set(fc.FIELDS) == set(fc.COLUMNS)
 

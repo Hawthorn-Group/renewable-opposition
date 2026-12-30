@@ -137,3 +137,14 @@ def test_a_decision_two_date_readings_agreed_on_locates_the_outcome_document():
     assert rows["P0"]["outcome"] == ps[0]["outcome"]                     # a lead, never a change
     later = {"P0": {"url": "https://a.example.com/2", "note": "2026-12-16 Withdrawn"}}
     assert vw.outcome_rows(ps, set(), dated=dated, later=later)[0]["located_url"] == "https://a.example.com/2"
+
+
+def test_projects_with_no_source_record_id_each_get_their_own_row(tmp_path):
+    ps = [project("Laramie Range Wind Project", id="con_1", source_record_id=""),
+          project("Open Solar", id="con_2", source_record_id="", outcome="advanced_unverified")]
+    dated = vw.dated_decisions(ps, [{"key": "con_2", "decision_status": "advanced", "decision_url": "https://county.gov/a"}])
+    later, _ = ln.later_news(ps, [], one(tmp_path, "Laramie Range wind farm withdrawn"))
+    rows = {r["source_record_id"]: r for r in vw.outcome_rows(ps, set(), dated=dated, later=later)}
+    assert rows["con_2"]["located_url"] == "https://county.gov/a"
+    assert rows["con_1"]["later_news"] and not rows["con_2"]["later_news"]
+    assert set(vw.outcome_rows(ps, {"con_1"})[0].items()) >= {("source_record_id", "con_2")}

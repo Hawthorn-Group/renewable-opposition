@@ -111,6 +111,7 @@ from common import (  # noqa: E402
     PROCESSED_DIR, REVIEW_DIR, ROOT, STATE_NAMES, jurisdiction_key, jurisdiction_kind, read_csv, write_csv,
 )
 from later_news import headlines, later_news  # noqa: E402
+from resolutions import record_key  # noqa: E402
 
 OUTCOME_WORKLIST = REVIEW_DIR / "outcome_worklist.csv"
 VERIFICATION_LOG = REVIEW_DIR / "verification_log.csv"
@@ -220,7 +221,7 @@ def approval_checks(projects: list[dict], notes: dict[str, str], log: list[dict]
     asked = {_s(r.get("key")) for r in log if r.get("queue") == "outcome" and _s(r.get("date")) > since}
     out = set()
     for p in projects:
-        rid, when = _s(p.get("source_record_id")), latest_date(_s(p.get("resolution_date")))
+        rid, when = record_key(p), latest_date(_s(p.get("resolution_date")))
         if (_s(p.get("outcome")) == "advanced_confirmed" and rid not in asked
                 and when and (today - when).days > APPROVAL_DAYS
                 and _techs(p.get("technology")) not in ([], ["transmission"])
@@ -230,20 +231,19 @@ def approval_checks(projects: list[dict], notes: dict[str, str], log: list[dict]
 
 
 def dated_decisions(projects: list[dict], readings: list[dict]) -> dict[str, str]:
-    """source_record_id -> the document in which two readings of the project's
+    """record_key -> the document in which two readings of the project's
     dates agreed on a decision. A reading that found none (pending) names no
     document that could settle the outcome."""
     urls = {_s(r.get("key")): _s(r.get("decision_url")) for r in readings
             if _s(r.get("decision_status")) in DECIDED and _s(r.get("decision_url"))}
-    return {_s(p.get("source_record_id")): urls[_s(p.get("id"))] for p in projects
-            if _s(p.get("source_record_id")) and _s(p.get("id")) in urls}
+    return {record_key(p): urls[_s(p.get("id"))] for p in projects if _s(p.get("id")) in urls}
 
 
 def outcome_rows(projects: list[dict], resolved: set[str], located: dict[str, str] | None = None,
                  today: date | None = None, queue_conflicts: dict[str, str] | None = None,
                  later: dict[str, dict] | None = None, old_approvals: set[str] | None = None,
                  dated: dict[str, str] | None = None) -> list[dict]:
-    """queue_conflicts: source_record_id -> the conflict scripts/queue_matches.py
+    """queue_conflicts: record_key -> the conflict scripts/queue_matches.py
     found between a strong queue match and the published outcome.
     old_approvals: the ids approval_checks() returns.
     dated: the documents dated_decisions() returns."""
@@ -251,7 +251,7 @@ def outcome_rows(projects: list[dict], resolved: set[str], located: dict[str, st
     queue_conflicts, later = queue_conflicts or {}, later or {}
     seen, rows = set(), []
     for p in projects:
-        rid, outcome = _s(p.get("source_record_id")), _s(p.get("outcome"))
+        rid, outcome = record_key(p), _s(p.get("outcome"))
         old = rid in (old_approvals or ())
         if rid in seen or not old and (outcome not in OUTCOME_TIERS or rid in resolved):
             continue
@@ -450,7 +450,7 @@ def main() -> int:
         if r.get("verdict") in ("contradicts", "unverifiable"):
             sample.setdefault(_s(r.get("instrument_id")), []).append(
                 f"NREL sample: {r['feature']} {r['verdict']}")
-    queue_conflicts = {_s(m.get("source_record_id")): _s(m.get("conflict"))
+    queue_conflicts = {record_key(m): _s(m.get("conflict"))
                        for m in read_csv(QUEUE_MATCHES) if m.get("match") == "strong" and _s(m.get("conflict"))}
     project_news, rule_news = later_news(projects, restrictions, headlines())
     notes = {_s(r.get("source_record_id")): _s(r.get("evidence_note"))

@@ -12,10 +12,10 @@ Written by `scripts/queue_matches.py`. Do not edit by hand.
 
 | Outcome | Strong matches | With a request date | With a withdrawal date | With an operation date |
 |---|---:|---:|---:|---:|
-| advanced_confirmed | 48 | 48 | 8 | 19 |
-| advanced_unverified | 10 | 10 | 2 | 3 |
+| advanced_confirmed | 53 | 53 | 9 | 20 |
+| advanced_unverified | 4 | 4 | 1 | 2 |
 | blocked_confirmed | 41 | 41 | 30 | 0 |
 | blocked_unverified | 8 | 8 | 1 | 0 |
-| pending | 37 | 37 | 3 | 1 |
+| pending | 38 | 38 | 3 | 1 |
 
 A match never changes an outcome; a conflict is a prompt to review the project, not a correction.

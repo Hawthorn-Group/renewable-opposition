@@ -551,6 +551,46 @@
       "ordinance_url": "https://townoflittlefallsny.com/wp-content/uploads/2023/12/1-2020-1-Solar-Energy-Regulations-Law-AMENDMENT-TO-LAW-2017-2-2.pdf",
       "checked_on": "2026-12-29",
       "why": "The limit matches. The law says it was enacted February 27, 2020; 2023 is only in the file's web address."
+    },
+    {
+      "standard_id": "nrel:wind:4207933408:maximum_height",
+      "nrel_value": "450",
+      "ordinance_year": "2021",
+      "ordinance_url": "https://mail.hazletoncity.org/images/FINAL_2021_Hazleton_City_Zoning_Ordinance_6421.pdf",
+      "checked_on": "2026-12-30",
+      "why": "Every limit in the record matches the ordinance; only NREL's year is wrong. 2020 comes from an unadopted draft. Council passed Ordinance 2021-9 by 4 to 1 on September 8, 2021, and Ordinance 2022-13 recites that council adopted it."
+    },
+    {
+      "standard_id": "nrel:wind:4207933408:noise",
+      "nrel_value": "42",
+      "ordinance_year": "2021",
+      "ordinance_url": "https://mail.hazletoncity.org/images/FINAL_2021_Hazleton_City_Zoning_Ordinance_6421.pdf",
+      "checked_on": "2026-12-30",
+      "why": "Every limit in the record matches the ordinance; only NREL's year is wrong. 2020 comes from an unadopted draft. Council passed Ordinance 2021-9 by 4 to 1 on September 8, 2021, and Ordinance 2022-13 recites that council adopted it."
+    },
+    {
+      "standard_id": "nrel:wind:4207933408:property_line_non_participating",
+      "nrel_value": "2",
+      "ordinance_year": "2021",
+      "ordinance_url": "https://mail.hazletoncity.org/images/FINAL_2021_Hazleton_City_Zoning_Ordinance_6421.pdf",
+      "checked_on": "2026-12-30",
+      "why": "Every limit in the record matches the ordinance; only NREL's year is wrong. 2020 comes from an unadopted draft. Council passed Ordinance 2021-9 by 4 to 1 on September 8, 2021, and Ordinance 2022-13 recites that council adopted it."
+    },
+    {
+      "standard_id": "nrel:wind:4207933408:shadow_flicker",
+      "nrel_value": "20",
+      "ordinance_year": "2021",
+      "ordinance_url": "https://mail.hazletoncity.org/images/FINAL_2021_Hazleton_City_Zoning_Ordinance_6421.pdf",
+      "checked_on": "2026-12-30",
+      "why": "Every limit in the record matches the ordinance; only NREL's year is wrong. 2020 comes from an unadopted draft. Council passed Ordinance 2021-9 by 4 to 1 on September 8, 2021, and Ordinance 2022-13 recites that council adopted it."
+    },
+    {
+      "standard_id": "nrel:wind:4207933408:structures_non_participating",
+      "nrel_value": "5",
+      "ordinance_year": "2021",
+      "ordinance_url": "https://mail.hazletoncity.org/images/FINAL_2021_Hazleton_City_Zoning_Ordinance_6421.pdf",
+      "checked_on": "2026-12-30",
+      "why": "Every limit in the record matches the ordinance; only NREL's year is wrong. 2020 comes from an unadopted draft. Council passed Ordinance 2021-9 by 4 to 1 on September 8, 2021, and Ordinance 2022-13 recites that council adopted it."
     }
   ],
   "places": [
