@@ -14,11 +14,20 @@ A project model needs two dates for each contested project:
 | Date | Source, in order | Rule |
 |---|---|---|
 | `proposed_date` | the first request date of the project's agreed Queued Up requests (a strong match in `data/reference/queue_matches.csv`); a date two readings agreed on (`data/review/project_date_resolutions.csv`) | the earliest of the two. Each is a date by which the project was public, so the earlier one is the better bound. |
-| `decision_date` | the published `resolution_date` (the date of the event the outcome review read); a date two readings agreed on | the published date when it gives a month or a day; otherwise the agreed reading, only when its decision has the published outcome's direction (blocked, advanced, restricted). |
+| `decision_date` | the published `resolution_date` (the date of the event the outcome review read); a date two readings agreed on | the published date when it gives a month or a day; otherwise the agreed reading. The agreed reading also replaces a published date more than 62 days away from it (see "When the two decision dates differ"). A reading counts only when its decision has the published outcome's direction (blocked, advanced, restricted). |
 
 Only a month or a day counts as a date. A bare year cannot place a project before or after a ban passed in the same year. A queue withdrawal or operation date is kept beside the project as a bound (`queue_last_withdrawn_date`, `queue_first_operational_date`), never as a decision date. No date is ever inferred.
 
-A project is flagged (`flag`) when its decision date falls before its proposal date, when a reading found a decision in the other direction from the published outcome, or when the published decision date and a reading's differ by more than two months. A project whose decision date falls before its proposal date is left out of the models; the other flags are prompts for a fresh reading.
+A project is flagged (`flag`) when its decision date falls before its proposal date, when a reading found a decision in the other direction from the published outcome, or when the switch described below is off and the two decision dates differ by more than 62 days. A project whose decision date falls before its proposal date is left out of the models; the other flags are prompts for a fresh reading.
+
+### When the two decision dates differ
+
+Two readers opened a document that gives the decision, so their agreed date replaces a published date more than 62 days away from it. Of the first 18 dates replaced (2026-12-30), six came from the federal plant inventory and two from a later state supreme court ruling, and every new date is earlier. The change is made only in `project_dates.csv`, and the published record keeps its own date.
+
+- `record_decision_date` and `record_decision_url` keep the published date and its source. `decision_note` says why it was replaced.
+- A reading of construction or operation that is later than the published date replaces nothing, because the project was approved before then.
+- A reading in the other direction (blocked against advanced, for example) replaces nothing, and the project stays flagged.
+- To put every published date back, set `reading_replaces_record` to `false` in `config/project_dates.json` and run the script again.
 
 ## The reading
 
