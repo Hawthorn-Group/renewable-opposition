@@ -77,6 +77,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import facility_matches as fm  # noqa: E402
 from common import PROCESSED_DIR, ROOT, read_csv, write_csv  # noqa: E402
+from resolutions import record_key  # noqa: E402
 
 QUEUE_PATH = ROOT / "data" / "reference" / "queue_projects.csv"
 PROJECTS_PATH = PROCESSED_DIR / "contested_projects.csv"
@@ -110,12 +111,6 @@ CARD_REQUEST = ["queue_project_id", "entity", "utility", "q_id", "project_name",
 
 def load_config(path: Path = CONFIG_PATH) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
-
-
-def key_of(project: dict) -> str:
-    """The review key: the source record id, or the record id where the
-    source gave none (as the outcome review keys projects)."""
-    return (project.get("source_record_id") or "").strip() or (project.get("id") or "").strip()
 
 
 def _ids(text: str) -> list[str]:
@@ -242,7 +237,7 @@ def match_rows(projects: list[dict], by_state: dict[str, list[dict]],
     by_id = {r["queue_project_id"]: r for rows in by_state.values() for r in rows}
     out = []
     for p in projects:
-        res = resolutions.get(key_of(p))
+        res = resolutions.get(record_key(p))
         found = reviewed(candidates(p, by_state), res, by_id)
         level = "strong" if found["strong"] else "possible" if found["possible"] else ""
         if not level:
@@ -292,7 +287,7 @@ def worklist(rows: list[dict]) -> list[dict]:
             why = "strong match that contradicts the outcome"
         else:
             continue
-        out.append({**{k: r.get(k, "") for k in WORKLIST_FIELDS}, "key": key_of(r), "why": why})
+        out.append({**{k: r.get(k, "") for k in WORKLIST_FIELDS}, "key": record_key(r), "why": why})
     decided = ("blocked", "advanced", "restricted")
     out.sort(key=lambda w: (w["match"] != "strong", not (w["outcome"] or "").startswith(decided),
                             w["state"] or "", w["project_name"] or ""))
@@ -351,7 +346,7 @@ def card(key: str, projects: list[dict] | None = None, by_state: dict | None = N
     never the matcher's level or a reading."""
     cfg = load_config()
     projects = read_csv(PROJECTS_PATH) if projects is None else projects
-    p = next((x for x in projects if key_of(x) == key), None)
+    p = next((x for x in projects if record_key(x) == key), None)
     if p is None:
         raise SystemExit(f"{key}: no contested project has this key")
     found = candidates(p, load() if by_state is None else by_state)

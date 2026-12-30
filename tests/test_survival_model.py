@@ -29,3 +29,11 @@ def test_only_confirmed_decisions_are_events():
                 {"id": "b", "source_record_id": "R", "outcome": "advanced_confirmed", "resolution_date": "2021-05-02"}]
     rows, _ = sm.frame(projects, [m], [], [], [])
     assert [(r["id"], r["event"]) for r in rows] == [("a", 0), ("b", 1)]
+
+
+def test_projects_with_no_source_record_id_take_only_their_own_queue_match():
+    import survival_model as sm
+    p = {"source_record_id": "", "outcome": "advanced_confirmed", "resolution_date": "2022-01-01"}
+    match = {"id": "con_2", "source_record_id": "", "match": "strong", "first_request_date": "2020-01-01"}
+    rows, left = sm.frame([{**p, "id": "con_1"}, {**p, "id": "con_2"}], [match], [], [], [])
+    assert len(rows) == 1 and left["no_announcement"] == 1

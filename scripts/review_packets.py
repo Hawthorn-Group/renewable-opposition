@@ -26,7 +26,8 @@ from every *.draft.json.
 
 Packet fields (draft and review)
   packet         draft | review
-  queue, key     restriction + instrument_id, outcome + source_record_id, or
+  queue, key     restriction + instrument_id, outcome + source_record_id (the
+                 published id, con_..., where the source gave none), or
                  status + instrument_id (is the instrument still in force?), or
                  date + instrument_id (when did the body adopt it?)
   agent          who read it: agent:<role>-<n> (Claude Code, YYYY-MM-DD)
@@ -128,7 +129,7 @@ from promote_reviewed import QUEUE_RESTRICTION_STATUS  # noqa: E402
 from common import PROCESSED_DIR, REVIEW_DIR, read_csv  # noqa: E402
 from resolutions import (  # noqa: E402
     DATE_FIELDS, DATE_PATH, NOT_IN_FORCE, OUTCOME_FIELDS, OUTCOME_PATH, RESOLVED_STATUSES, RESTRICTION_FIELDS,
-    RESTRICTION_PATH, STATUS_FIELDS, STATUS_PATH, VERDICTS, access_error,
+    RESTRICTION_PATH, STATUS_FIELDS, STATUS_PATH, VERDICTS, access_error, record_key,
 )
 from verification_batch import LOG, LOG_FIELDS  # noqa: E402
 
@@ -254,6 +255,11 @@ def _join(rows: list[dict], col: str) -> str:
     return "; ".join(vals)
 
 
+def _key(row: dict, column: str) -> str:
+    """The row's review key. A project whose source gave no record id is keyed on its published id."""
+    return record_key(row) if column == "source_record_id" else _s(row.get(column))
+
+
 def build_card(queue: str, key: str, records: list[dict], worklist: list[dict],
                review_rows: list[dict], log_rows: list[dict], held: list[dict] | None = None) -> dict:
     """held: the build's quarantined records (quarantine.json). A record the QC
@@ -261,10 +267,10 @@ def build_card(queue: str, key: str, records: list[dict], worklist: list[dict],
     reading (a contradicted status, for one); its card says why it is held."""
     spec = QUEUES[queue]
     kcol = spec["key"]
-    mine = [r for r in records if _s(r.get(kcol)) == key]
+    mine = [r for r in records if _key(r, kcol) == key]
     quarantined = []
     if not mine:
-        mine = [r for r in held or [] if r.get("entity") == spec["entity"] and _s(r.get(kcol)) == key]
+        mine = [r for r in held or [] if r.get("entity") == spec["entity"] and _key(r, kcol) == key]
         quarantined = sorted({_s(i.get("code")) for r in mine for i in r.get("qc_issues") or []} - {""})
     if not mine:
         raise ValueError(f"no published or quarantined {queue} record has {kcol} {key!r}")

@@ -27,3 +27,11 @@ def test_no_model_is_left_behind_when_no_window_is_feasible():
     assert feas
     if all(r["feasible"] == "no" for r in feas):
         assert not (ROOT / "data" / "model" / "landmark_metrics.json").exists()
+
+
+def test_a_project_with_no_source_record_id_never_takes_another_projects_queue_match():
+    import landmark_model as lm
+    ps = [{"id": "con_1", "source_record_id": "", "outcome": lm.POS},
+          {"id": "con_2", "source_record_id": "", "outcome": lm.NEG}]
+    rows = lm.anchors(ps, [{"id": "con_2", "source_record_id": "", "match": "strong", "first_request_date": "2020-01-01"}])
+    assert [bool(r["match"]) for r in rows] == [False, True]

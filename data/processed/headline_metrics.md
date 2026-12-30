@@ -8,41 +8,41 @@ however many technologies it covers. Quote these, not row counts.
 
 | | Renewables only | Also covers data centers |
 |---|---:|---:|
-| Instruments | 3157 | 78 |
-| Severe (severity 3 or 4) | 1129 | 68 |
+| Instruments | 3162 | 78 |
+| Severe (severity 3 or 4) | 1132 | 68 |
 | States | 51 | 28 |
 | Evidence: compiled_flagged | 1948 | 8 |
 | Evidence: compiled_record | 20 | 52 |
-| Evidence: primary_source | 607 | 18 |
+| Evidence: primary_source | 612 | 18 |
 | Evidence: report_citation | 582 | 0 |
-| Verification: verified | 607 | 18 |
+| Verification: verified | 612 | 18 |
 | Verification: located | 0 | 0 |
 | Verification: unverified | 2550 | 60 |
-| Currency: in_force | 979 | 63 |
-| Currency: lapsed_unconfirmed | 41 | 7 |
+| Currency: in_force | 982 | 63 |
+| Currency: lapsed_unconfirmed | 43 | 7 |
 | Currency: pending | 7 | 8 |
 | Currency: unknown | 2130 | 0 |
 
 Verified: checked against the instrument itself or the minutes that adopted it, opened or read in an archived copy. Located: that document is found but not yet read. Unverified: a news article or a compiled tracker locates the instrument but does not verify it.
 
-Of the severe instruments, 784 (renewables only) and 28 (also covering data centers) sit in a state whose verified siting law limits how far a local instrument reaches for that technology (a size threshold above which a state body decides, or a preemption rule; `state_limits_local` on the row). The count is a context, not a subtraction: the law's effect on a given instrument is for a reader to judge.
+Of the severe instruments, 787 (renewables only) and 28 (also covering data centers) sit in a state whose verified siting law limits how far a local instrument reaches for that technology (a size threshold above which a state body decides, or a preemption rule; `state_limits_local` on the row). The count is a context, not a subtraction: the law's effect on a given instrument is for a reader to judge.
 
 Currency: in_force means the status is active or extended and no end date has passed. lapsed_unconfirmed means the instrument's own end date is before the build date and no reviewer has confirmed an extension; it keeps its source status and severity, so subtract it before quoting what is in force today. unknown is a row with no status (NREL ordinance features).
 
-3424 published rows describe 3235 instruments.
+3431 published rows describe 3240 instruments.
 
 ## Contested projects
 
-599 projects; 320 with a confirmed outcome; 364 verified (backed by a news article or court record that was read), 235 resting on a compiled report only.
+599 projects; 334 with a confirmed outcome; 370 verified (backed by a news article or court record that was read), 229 resting on a compiled report only.
 
 | Outcome | Projects |
 |---|---:|
-| advanced_confirmed | 139 |
-| advanced_unverified | 25 |
-| blocked_confirmed | 181 |
-| blocked_unverified | 53 |
-| needs_review | 22 |
-| pending | 177 |
+| advanced_confirmed | 150 |
+| advanced_unverified | 13 |
+| blocked_confirmed | 184 |
+| blocked_unverified | 51 |
+| needs_review | 20 |
+| pending | 179 |
 | restricted_conditional | 2 |
 
 139 projects match a plant in the federal inventories (EIA-860M, USWTDB, USPVDB) by name, county and size. What the inventories record for that plant:
@@ -62,12 +62,12 @@ This dataset holds projects because they drew opposition, so every rate below is
 
 | | Decided projects | Blocked | Blocked share |
 |---|---:|---:|---:|
-| All decided | 393 | 233 | 59% |
-| Confirmed outcomes only | 315 | 181 | 57% |
-| battery_storage | 29 | 14 | 48% |
-| solar | 212 | 137 | 65% |
+| All decided | 393 | 234 | 60% |
+| Confirmed outcomes only | 329 | 184 | 56% |
+| battery_storage | 28 | 14 | 50% |
+| solar | 210 | 137 | 65% |
 | transmission | 9 | 3 | 33% |
-| wind | 163 | 86 | 53% |
+| wind | 165 | 87 | 53% |
 
 Quote the confirmed-only figure when the claim is about what happened; the all-decided figure rests partly on the source's label alone.
 
@@ -120,10 +120,10 @@ Instruments (restrictions) and projects by the source they came from, with their
 | Restrictions | Sabin 2025 (not in 2026 edition) | 45 | 32 | 2 | 0 | 43 |
 | Restrictions | NREL | 2175 | 538 | 231 | 0 | 1944 |
 | Restrictions | Moratorium Nation | 153 | 142 | 69 | 0 | 84 |
-| Restrictions | review queue | 277 | 122 | 273 | 0 | 4 |
+| Restrictions | review queue | 282 | 125 | 278 | 0 | 4 |
 | Contested projects | Sabin 2026 | 568 |  | 343 | 0 | 225 |
 | Contested projects | Sabin 2025 (not in 2026 edition) | 6 |  | 4 | 0 | 2 |
-| Contested projects | review queue | 25 |  | 17 | 0 | 8 |
+| Contested projects | review queue | 25 |  | 23 | 0 | 2 |
 
 ## Siting standards (NREL)
 
@@ -139,12 +139,12 @@ Of 3144 counties and county equivalents (50 states and DC):
 
 | | Counties |
 |---|---:|
-| Any published record | 1458 |
-| A restriction | 1219 |
+| Any published record | 1462 |
+| A restriction | 1223 |
 | A contested project | 464 |
 | An NREL siting standard | 1158 |
 | A documented negative check | 1 |
 | A negative check and no record | 1 |
-| Neither a record nor a check | 1685 |
+| Neither a record nor a check | 1681 |
 
 A county with neither has not been looked at; it is not evidence that nothing happened.

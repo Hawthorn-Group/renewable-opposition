@@ -4444,10 +4444,10 @@ q:caiso:534,queue_request,caiso:534,,PANOCHE VALLEY SOLAR FARM,CA,06069,solar,20
 q:caiso:54595,queue_request,caiso:54595,,Foothills,CA,06069,battery_storage;solar,207,2023-04-17,withdrawn,2024-12-02,,,,
 q:caiso:829,queue_request,caiso:829,,PV2 PANOCHE VALLEY SOLAR (AKA SGE PANOCHE VALLEY SOLAR),CA,06069,solar,140,2011-03-31,operational,,2018-11-26,,con_3f85f07642,advanced_confirmed
 c:con_0c57b822fa,contested_only,,,Silurian Valley Solar Development,CA,06071,solar,200,,,,,,con_0c57b822fa,pending
-c:con_57b6ac5154,contested_only,,,Black Lava Butte Wind Project,CA,06071,wind,,2011-07,,,,,con_57b6ac5154,needs_review
-c:con_781a588a97,contested_only,,,Resurgence Solar I & II Power Facility,CA,06071,solar;battery_storage,,2021-03-09,,,,,con_781a588a97,advanced_unverified
+c:con_57b6ac5154,contested_only,,,Black Lava Butte Wind Project,CA,06071,wind,,2011-07,,,,,con_57b6ac5154,blocked_confirmed
+c:con_781a588a97,contested_only,,,Resurgence Solar I & II Power Facility,CA,06071,solar;battery_storage,,2021-03-09,,,,,con_781a588a97,advanced_confirmed
 c:con_9d2d4d4faa,contested_only,,,E-Group Solar,CA,06071,solar,50,2024-02-27,,,,,con_9d2d4d4faa,pending
-c:con_afd750e368,contested_only,,,BMT Minneola Solar Project,CA,06071,solar,,2023-05-26,,,,,con_afd750e368,advanced_unverified
+c:con_afd750e368,contested_only,,,BMT Minneola Solar Project,CA,06071,solar,,2023-05-26,,,,,con_afd750e368,advanced_confirmed
 c:con_cd831d7a6b,contested_only,,,Joshua Tree Solar Farm,CA,06071,solar,,2014-11,,,,,con_cd831d7a6b,advanced_unverified
 eia:10437:operating,plant,,10437,Sunray 2,CA,06071,solar,20,,operating,,,2017,,
 eia:10437:retired,plant,,10437,Sunray 2,CA,06071,solar,13.8,,retired,,,2015,,
@@ -4634,9 +4634,9 @@ q:caiso:1307,queue_request,caiso:1307,,SAND SOLAR,CA,06071,solar,309.28,2016-05-
 q:caiso:1308,queue_request,caiso:1308,,BARSTOW SOLAR 1,CA,06071,solar,211,2016-05-02,withdrawn,2019-03-18,,,,
 q:caiso:1309,queue_request,caiso:1309,,SEGS10 SOLAR,CA,06071,solar,81.4,2016-05-02,withdrawn,2017-02-14,,,,
 q:caiso:131,queue_request,caiso:131,,DPT 1,CA,06071,solar,132,2006-09-25,operational,,2013-12-30,,,
-q:caiso:1312,queue_request,caiso:1312,,DAGGETT SOLAR 1,CA,06071,battery_storage,113.5,2016-05-02,operational,,2025-09-09,,con_7e90ee6e12,advanced_unverified
-q:caiso:1313,queue_request,caiso:1313,,DAGGETT SOLAR 2,CA,06071,battery_storage;solar,300,2016-05-02,operational,,2023-11-22,,con_7e90ee6e12,advanced_unverified
-q:caiso:1314,queue_request,caiso:1314,,DAGGETT SOLAR 3,CA,06071,battery_storage;solar,521.88,2016-05-02,active,,,,con_7e90ee6e12,advanced_unverified
+q:caiso:1312,queue_request,caiso:1312,,DAGGETT SOLAR 1,CA,06071,battery_storage,113.5,2016-05-02,operational,,2025-09-09,,con_7e90ee6e12,advanced_confirmed
+q:caiso:1313,queue_request,caiso:1313,,DAGGETT SOLAR 2,CA,06071,battery_storage;solar,300,2016-05-02,operational,,2023-11-22,,con_7e90ee6e12,advanced_confirmed
+q:caiso:1314,queue_request,caiso:1314,,DAGGETT SOLAR 3,CA,06071,battery_storage;solar,521.88,2016-05-02,active,,,,con_7e90ee6e12,advanced_confirmed
 q:caiso:1316,queue_request,caiso:1316,,HIGH DESERT VIEW SOLAR PROJECT,CA,06071,battery_storage;solar,166.75,2016-05-02,withdrawn,2017-05-02,,,,
 q:caiso:133,queue_request,caiso:133,,CROSSROADS WIND,CA,06071,wind,140,2006-10-03,withdrawn,2006-12-21,,,,
 q:caiso:135,queue_request,caiso:135,,GRANITE MOUNTAIN WIND FARM,CA,06071,wind,60,2006-10-10,withdrawn,2013-10-08,,,con_a1a6ea95bb,blocked_confirmed
@@ -4655,7 +4655,7 @@ q:caiso:1521,queue_request,caiso:1521,,MOORHEN ENERGY STORAGE,CA,06071,battery_s
 q:caiso:156,queue_request,caiso:156,,DAGGETT WIND PROJECT II,CA,06071,wind,201,2006-12-05,withdrawn,2012-03-14,,,,
 q:caiso:160,queue_request,caiso:160,,CALIFORNIA SOLAR ONE,CA,06071,solar,220,2006-12-29,withdrawn,2007-09-17,,,,
 q:caiso:1607,queue_request,caiso:1607,,RANCHO 2 ENERGY STORAGE,CA,06071,battery_storage,250,2019-04-15,withdrawn,2019-07-18,,,,
-q:caiso:1617,queue_request,caiso:1617,,LOCKHART SOLAR 2,CA,06071,battery_storage;solar,164.7,2019-04-15,active,,,,con_2630b3cf37,advanced_unverified
+q:caiso:1617,queue_request,caiso:1617,,LOCKHART SOLAR 2,CA,06071,battery_storage;solar,164.7,2019-04-15,active,,,,con_2630b3cf37,advanced_confirmed
 q:caiso:162,queue_request,caiso:162,,DPT 2,CA,06071,solar,126,2007-01-05,operational,,2013-12-30,,,
 q:caiso:163,queue_request,caiso:163,,DESERT STATELINE PROJECT,CA,06071,solar,300,2007-01-09,operational,,2016-08-30,,,
 q:caiso:1641,queue_request,caiso:1641,,RAMPA,CA,06071,battery_storage,100.98,2019-04-15,operational,,2024-09-20,,,
@@ -4764,7 +4764,7 @@ q:caiso:451,queue_request,caiso:451,,ALTA 13,CA,06071,solar,1150,2008-05-30,with
 q:caiso:461,queue_request,caiso:461,,DUNN SIDING SOLAR I,CA,06071,solar,40,2008-06-02,withdrawn,2008-09-10,,,,
 q:caiso:474,queue_request,caiso:474,,AFTON CANYON PV,CA,06071,solar,19.9,2008-09-15,withdrawn,2011-08-26,,,,
 q:caiso:491,queue_request,caiso:491,,RIVER BLUFF SOLAR ENERGY PARK,CA,06071,solar,230,2009-07-31,withdrawn,2011-12-14,,,,
-q:caiso:497,queue_request,caiso:497,,IVANPAH 1- EXPANSION,CA,06071,solar,6,2009-07-31,withdrawn,2010-11-20,,,con_5d4f5413bb,blocked_unverified
+q:caiso:497,queue_request,caiso:497,,IVANPAH 1- EXPANSION,CA,06071,solar,6,2009-07-31,withdrawn,2010-11-20,,,con_5d4f5413bb,blocked_confirmed
 q:caiso:498,queue_request,caiso:498,,IVANPAH 2 - EXPANSION,CA,06071,solar,20,2009-07-31,withdrawn,2010-11-20,,,,
 q:caiso:499,queue_request,caiso:499,,IVANPAH SEGS 3 - EXPANSION,CA,06071,solar,40,2009-07-31,withdrawn,2010-07-12,,,,
 q:caiso:524,queue_request,caiso:524,,LUCERNE SOLAR ENERGY CENTER,CA,06071,solar,20,2009-09-02,withdrawn,2010-12-15,,,,
@@ -4778,7 +4778,7 @@ q:caiso:589,queue_request,caiso:589,,NRG SOLAR VICTOR 1,CA,06071,solar,1,2010-02
 q:caiso:68,queue_request,caiso:68,,K ROAD CALICO SOLAR LLC (KRCS) (FKA CALICO SOLAR 1; SES SOLAR ONE),CA,06071,solar,850,2005-05-11,withdrawn,2013-06-05,,,con_99f95a0203,blocked_confirmed
 q:caiso:704,queue_request,caiso:704,,FORT MOJAVE SOLAR FARMS 2,CA,06071,solar,240,2011-03-31,withdrawn,2012-03-12,,,,
 q:caiso:782,queue_request,caiso:782,,CSED BARSTOW ROAD 100 MW PV GENERATING STATION,CA,06071,solar,100,2011-03-31,withdrawn,2012-04-27,,,,
-q:caiso:783,queue_request,caiso:783,,DAGGETT SOLAR PROJECT,CA,06071,solar,200,2011-03-31,withdrawn,2012-04-11,,,con_7e90ee6e12,advanced_unverified
+q:caiso:783,queue_request,caiso:783,,DAGGETT SOLAR PROJECT,CA,06071,solar,200,2011-03-31,withdrawn,2012-04-11,,,con_7e90ee6e12,advanced_confirmed
 q:caiso:792,queue_request,caiso:792,,SILURIAN VALLEY WIND,CA,06071,wind,200,2011-03-31,withdrawn,2012-04-14,,,,
 q:caiso:83,queue_request,caiso:83,,WEST FRY WIND ENERGY PROJECT,CA,06071,wind,60,2005-09-16,withdrawn,2008-10-08,,,,
 q:caiso:842,queue_request,caiso:842,,JASPER SEGS (FKA SONORAN WEST II),CA,06071,solar,540,2011-03-31,withdrawn,2012-03-31,,,,
@@ -4928,7 +4928,7 @@ q:caiso:1428,queue_request,caiso:1428,,MAVERICK,CA,06073,battery_storage,10,2017
 q:caiso:1429,queue_request,caiso:1429,,MOUNT LAGUNA WIND 2,CA,06073,wind,400,2017-05-01,active,,,,,
 q:caiso:1430,queue_request,caiso:1430,,OCEANSIDE ENERGY STORAGE,CA,06073,battery_storage,40,2017-05-01,withdrawn,2018-03-02,,,,
 q:caiso:1431,queue_request,caiso:1431,,ROSEBUD,CA,06073,battery_storage,10,2017-05-01,withdrawn,2021-03-25,,,,
-q:caiso:1432,queue_request,caiso:1432,,STARLIGHT SOLAR,CA,06073,battery_storage;solar,37.4,2017-05-01,active,,,,con_94c8e21fac,advanced_unverified
+q:caiso:1432,queue_request,caiso:1432,,STARLIGHT SOLAR,CA,06073,battery_storage;solar,37.4,2017-05-01,active,,,,con_94c8e21fac,pending
 q:caiso:1434,queue_request,caiso:1434,,TOP GUN ENERGY STORAGE,CA,06073,battery_storage,30,2017-05-01,operational,,2021-06-30,,,
 q:caiso:1532,queue_request,caiso:1532,,KETTLE SOLAR ONE,CA,06073,battery_storage;solar,180,2018-04-16,active,,,,,
 q:caiso:1533,queue_request,caiso:1533,,SAN VICENTE ENERGY STORAGE FACILITY,CA,06073,battery_storage,500,2018-04-16,withdrawn,2019-03-11,,,,
@@ -10665,7 +10665,7 @@ q:pjm:o68,queue_request,pjm:o68,,,IL,17141,wind,100,2005-07-31,withdrawn,2011-11
 q:pjm:r54,queue_request,pjm:r54,,,IL,17141,wind,100,2006-12-11,withdrawn,2011-06-10,,,,
 q:pjm:r55,queue_request,pjm:r55,,,IL,17141,wind,100,2006-12-11,withdrawn,2011-06-10,,,,
 q:pjm:r65,queue_request,pjm:r65,,,IL,17141,wind,100,2007-01-12,withdrawn,2010-01-28,,,,
-c:con_ba2cd0310f,contested_only,,,Four Creeks Wind,IL,17143,wind,,2026-03-12,,,,,con_ba2cd0310f,pending
+c:con_ba2cd0310f,contested_only,,,Four Creeks Wind,IL,17143,wind,,2026-03-12,,,,,con_ba2cd0310f,advanced_confirmed
 eia:63656:operating,plant,,63656,CED Peoria Solar,IL,17143,solar,2,,operating,,,2021,,
 eia:63790:operating,plant,,63790,Illinois PV Fulton 1 CSG,IL,17143,solar,2,,operating,,,2020,,
 eia:65415:operating,plant,,65415,"SCS Galena 012589 Peoria, LLC",IL,17143,solar,2,,operating,,,2021,,
@@ -10960,7 +10960,7 @@ q:pjm:ag2-363,queue_request,pjm:ag2-363,,,IL,17179,solar,300,2025-03-04,active,,
 q:pjm:ag2-364,queue_request,pjm:ag2-364,,,IL,17179,solar,200,2025-03-04,active,,,,,
 q:pjm:ah1-191,queue_request,pjm:ah1-191,,,IL,17179,battery_storage;solar,20.9,2021-09-01,withdrawn,2024-12-18,,,,
 eia:69843:operating,plant,,69843,Wild Cat Solar 22 LLC,IL,17181,solar,2.3,,operating,,,2026,,
-c:con_0c7a6292cc,contested_only,,,Invenergy wind farm (Vermilion and Champaign counties),IL,17183,wind,,,,,,,con_0c7a6292cc,advanced_unverified
+c:con_0c7a6292cc,contested_only,,,Invenergy wind farm (Vermilion and Champaign counties),IL,17183,wind,,,,,,,con_0c7a6292cc,advanced_confirmed
 eia:59021:operating,plant,,59021,Hoopeston Wind LLC,IL,17183,wind,98,,operating,,,2015,,
 eia:63946:operating,plant,,63946,"Vermilion Solar 1, LLC CSG",IL,17183,solar,2,,operating,,,2020,,
 eia:63952:operating,plant,,63952,Ridge Farm,IL,17183,solar,2,,operating,,,2020,,
@@ -21154,7 +21154,7 @@ q:iso-ne:176,queue_request,iso-ne:176,,Wind,NH,33007,wind,145.5,2006-10-20,withd
 q:iso-ne:200,queue_request,iso-ne:200,,Wind Project,NH,33007,wind,34,2007-02-21,withdrawn,2013-08-07,,,,
 q:iso-ne:280,queue_request,iso-ne:280,,Wind,NH,33007,wind,180,2008-10-02,withdrawn,2010-09-24,,,,
 q:iso-ne:392,queue_request,iso-ne:392,,Wind,NH,33007,wind,2.7,2012-03-28,withdrawn,2012-07-11,,,,
-q:iso-ne:415,queue_request,iso-ne:415,,Jericho Wind,NH,33007,wind,8.55,2013-04-12,operational,,,,con_bd52357a27,advanced_unverified
+q:iso-ne:415,queue_request,iso-ne:415,,Jericho Wind,NH,33007,wind,8.55,2013-04-12,operational,,,,con_bd52357a27,advanced_confirmed
 q:iso-ne:416,queue_request,iso-ne:416,,Wind,NH,33007,wind,18,2013-04-23,withdrawn,2013-07-17,,,,
 q:iso-ne:437,queue_request,iso-ne:437,,Jericho Wind expansion,NH,33007,wind,3.5,2014-02-10,operational,,,,,
 q:iso-ne:685,queue_request,iso-ne:685,,Solar,NH,33007,solar,20,2017-10-20,withdrawn,2019-11-26,,,,
@@ -24492,7 +24492,7 @@ eia:70458:under_construction,plant,,70458,Sapphire Solar NY,NY,36045,solar,2.4,,
 q:nyiso:1062,queue_request,nyiso:1062,,Hounsfield,NY,36045,solar,19.8,2020-07-31,withdrawn,2022-11-30,,,,
 q:nyiso:1063,queue_request,nyiso:1063,,Morrow Farms LLC,NY,36045,solar,19.8,2020-07-31,withdrawn,2022-09-30,,,,
 q:nyiso:1074,queue_request,nyiso:1074,,Honey Ridge Solar,NY,36045,solar,80,2020-08-11,withdrawn,2020-10-31,,,,
-q:nyiso:1077,queue_request,nyiso:1077,,Rutland Center Solar,NY,36045,solar,110,2020-08-14,withdrawn,,,,con_1805204732,advanced_unverified
+q:nyiso:1077,queue_request,nyiso:1077,,Rutland Center Solar,NY,36045,solar,110,2020-08-14,withdrawn,,,,con_1805204732,pending
 q:nyiso:1103,queue_request,nyiso:1103,,Thousand Island Solar,NY,36045,solar,110,2020-10-06,withdrawn,,,,,
 q:nyiso:1109,queue_request,nyiso:1109,,Worth Wind,NY,36045,wind,92,2020-10-27,withdrawn,,,,,
 q:nyiso:1134,queue_request,nyiso:1134,,Tracy Storage,NY,36045,battery_storage,5,2021-02-11,withdrawn,,,,,
@@ -27412,7 +27412,7 @@ q:spp:gen-2023-211,queue_request,spp:gen-2023-211,,,OK,40071,battery_storage;sol
 q:spp:gen-2023-sr3,queue_request,spp:gen-2023-sr3,,,OK,40071,battery_storage,50,2022-12-15,withdrawn,2023-04-27,2024-12-31,,,
 q:spp:gen-2024-gr6,queue_request,spp:gen-2024-gr6,,,OK,40071,wind,300,2024-07-25,active,,,,,
 q:spp:gen-2024-sr17,queue_request,spp:gen-2024-sr17,,,OK,40071,battery_storage,50,2024-12-26,active,,,,,
-eia:58902:operating,plant,,58902,Kingfisher Wind LLC,OK,40073,wind,298,,operating,,,2016,con_6e199bde90,advanced_unverified
+eia:58902:operating,plant,,58902,Kingfisher Wind LLC,OK,40073,wind,298,,operating,,,2016,con_6e199bde90,advanced_confirmed
 q:aec:gi-58,queue_request,aec:gi-58,,,OK,40073,wind,200,2016-07-06,withdrawn,,,,,
 q:aec:gi-69,queue_request,aec:gi-69,,,OK,40073,solar,105,2018-05-31,withdrawn,,,,,
 q:spp:gen-2008-106,queue_request,spp:gen-2008-106,,,OK,40073,wind,100,2008-09-04,withdrawn,,,,,
@@ -33524,7 +33524,7 @@ q:miso:j2112,queue_request,miso:j2112,,,TX,48199,solar,115,2021-12-01,withdrawn,
 q:miso:j2683,queue_request,miso:j2683,,,TX,48199,solar,120,2022-09-14,withdrawn,2025-07-31,,,,
 q:miso:j3169,queue_request,miso:j3169,,,TX,48199,battery_storage,200,2022-09-14,active,,,,,
 q:miso:j3194,queue_request,miso:j3194,,,TX,48199,solar,198,2022-09-15,withdrawn,2023-02-27,,,,
-c:con_270a2a4d5c,contested_only,,,Pitchford Road BESS,TX,48201,battery_storage,,2023-04-18,,,,,con_270a2a4d5c,blocked_unverified
+c:con_270a2a4d5c,contested_only,,,Pitchford Road BESS,TX,48201,battery_storage,,2023-04-18,,,,,con_270a2a4d5c,blocked_confirmed
 eia:10670:retired,plant,,10670,AES Deepwater,TX,48201,battery_storage,1,,retired,,,2013,,
 eia:66338:operating,plant,,66338,Callisto I Energy Center,TX,48201,battery_storage,223.4,,operating,,,2024,,
 eia:66517:canceled_or_postponed,plant,,66517,TX Houston 7080 Express Lane,TX,48201,battery_storage,1.5,,canceled_or_postponed,,,,,
@@ -33554,7 +33554,7 @@ q:ercot:24inr0397,queue_request,ercot:24inr0397,,Rhapsody Storage,TX,48201,batte
 q:ercot:24inr0413,queue_request,ercot:24inr0413,,Furay Battery Energy Storage System,TX,48201,battery_storage,304,2022-09-02,active,,,,,
 q:ercot:24inr0419,queue_request,ercot:24inr0419,,High Plains Storage,TX,48201,battery_storage,157.7,2022-09-02,active,,,,,
 q:ercot:24inr0481,queue_request,ercot:24inr0481,,Little York BESS,TX,48201,battery_storage,9.96,,active,,,,,
-q:ercot:24inr0500,queue_request,ercot:24inr0500,,Claire BESS,TX,48201,battery_storage,406.01,2023-02-09,active,,,,con_f8379528ac,advanced_unverified
+q:ercot:24inr0500,queue_request,ercot:24inr0500,,Claire BESS,TX,48201,battery_storage,406.01,2023-02-09,active,,,,con_f8379528ac,advanced_confirmed
 q:ercot:24inr0546,queue_request,ercot:24inr0546,,Crosby BESS,TX,48201,battery_storage,9.9,2023-03-09,operational,,2025-01-21,,,
 q:ercot:24inr0584,queue_request,ercot:24inr0584,,Houston IV BESS,TX,48201,battery_storage,164.6,2023-07-10,active,,,,,
 q:ercot:24inr0594,queue_request,ercot:24inr0594,,Hidden Valley BESS,TX,48201,battery_storage,9.9,,active,,,,,
@@ -33576,7 +33576,7 @@ q:ercot:26inr0610,queue_request,ercot:26inr0610,,Mica BESS,TX,48201,battery_stor
 q:ercot:27inr0243,queue_request,ercot:27inr0243,,Brookview Road BESS,TX,48201,battery_storage,203.2,2024-04-09,active,,,,,
 q:ercot:27inr0245,queue_request,ercot:27inr0245,,Pez Rojo BESS,TX,48201,battery_storage,217.23,2024-07-01,active,,,,,
 q:ercot:27inr0436,queue_request,ercot:27inr0436,,Coati Energy Storage,TX,48201,battery_storage,202.8,2024-12-19,active,,,,,
-q:ercot:28inr0074,queue_request,ercot:28inr0074,,Massey Storage,TX,48201,battery_storage,102.86,2024-07-30,active,,,,con_e7913e7fe3,advanced_unverified
+q:ercot:28inr0074,queue_request,ercot:28inr0074,,Massey Storage,TX,48201,battery_storage,102.86,2024-07-30,active,,,,con_e7913e7fe3,advanced_confirmed
 q:ercot:28inr0097,queue_request,ercot:28inr0097,,Catamount Storage,TX,48201,battery_storage,515.44,2024-09-04,active,,,,,
 q:ercot:28inr0154,queue_request,ercot:28inr0154,,Pamela Heights I,TX,48201,battery_storage,101.65,2024-09-10,active,,,,,
 q:miso:j3596,queue_request,miso:j3596,,,TX,48201,solar,460,2024-04-19,withdrawn,2025-04-17,,,,
@@ -36228,7 +36228,7 @@ q:pacificorp:1224,queue_request,pacificorp:1224,,,UT,49037,battery_storage;solar
 q:pacificorp:219-a,queue_request,pacificorp:219-a,,,UT,49037,wind,100,2008-05-05,withdrawn,,,,,
 q:pacificorp:219-b,queue_request,pacificorp:219-b,,,UT,49037,wind,100,2008-05-05,withdrawn,,,,,
 q:pacificorp:320,queue_request,pacificorp:320,,,UT,49037,solar,3,2010-02-12,withdrawn,,,,,
-q:pacificorp:384,queue_request,pacificorp:384,,,UT,49037,wind,60,2011-03-30,operational,,,,con_3100e56dc7,advanced_unverified
+q:pacificorp:384,queue_request,pacificorp:384,,,UT,49037,wind,60,2011-03-30,operational,,,,con_3100e56dc7,advanced_confirmed
 q:pacificorp:400,queue_request,pacificorp:400,,,UT,49037,wind,80,2011-09-08,withdrawn,,,,,
 q:pacificorp:416,queue_request,pacificorp:416,,,UT,49037,wind,80,2012-03-14,withdrawn,,,,,
 q:pacificorp:418,queue_request,pacificorp:418,,,UT,49037,wind,80,2012-03-22,withdrawn,,,,,
@@ -38367,7 +38367,7 @@ q:pse:60,queue_request,pse:60,,,WA,53053,battery_storage,200,2018-08-15,active,,
 q:pse:80,queue_request,pse:80,,,WA,53053,battery_storage,100,2020-02-12,withdrawn,,,,,
 q:pse:81,queue_request,pse:81,,,WA,53053,battery_storage,100,2020-04-27,suspended,,,,,
 q:pse:98,queue_request,pse:98,,,WA,53053,battery_storage,200,2021-03-19,active,,,,,
-c:con_bf2b0f9f5a,contested_only,,,Decatur Solar Expansion,WA,53055,solar,,2025-05-10,,,,,con_bf2b0f9f5a,needs_review
+c:con_bf2b0f9f5a,contested_only,,,Decatur Solar Expansion,WA,53055,solar,,2025-05-10,,,,,con_bf2b0f9f5a,pending
 q:bpa:g0587,queue_request,bpa:g0587,,Decatur Island Solar,WA,53055,solar,1,2018-04-11,operational,,,,,
 q:bpa:g0631,queue_request,bpa:g0631,,Decatur Island Battery Storage,WA,53055,battery_storage,2,2019-11-04,operational,,,,,
 c:con_e92bc6d5c8,contested_only,,,Mount Vernon Energy Storage,WA,53057,battery_storage,200,2023-08-23,,,,,con_e92bc6d5c8,pending

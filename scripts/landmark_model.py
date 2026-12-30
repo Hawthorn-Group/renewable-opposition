@@ -53,6 +53,7 @@ import numpy as np
 
 import calibration_gate as cg
 from common import PROCESSED_DIR, REVIEW_DIR, ROOT, read_csv, write_csv
+from resolutions import record_key
 
 REGISTRATION = ROOT / "config" / "landmark_registration.json"
 MATCHES = ROOT / "data" / "reference" / "queue_matches.csv"
@@ -106,14 +107,14 @@ def anchors(projects, matches, dates=None) -> list[dict]:
     when missing). With data/reference/project_dates.csv (amendment
     2026-12-18), its proposal and decision dates are used, a month date
     floored to the 1st; without it, the original anchor."""
-    strong = {_s(m.get("source_record_id")): m for m in matches if _s(m.get("match")) == "strong"}
+    strong = {record_key(m): m for m in matches if _s(m.get("match")) == "strong"}
     by_id = {_s(d.get("id")): d for d in (dates or [])}
     out = []
     for p in projects:
         o = _s(p.get("outcome"))
         if o not in (POS, NEG):
             continue
-        m = strong.get(_s(p.get("source_record_id")))
+        m = strong.get(record_key(p))
         d = by_id.get(_s(p.get("id")))
         if d is not None:
             announced, decided = floor_date(d.get("proposed_date")), floor_date(d.get("decision_date"))
@@ -174,7 +175,7 @@ def features(a: dict, window: int, cov: dict, activity: dict, actions: dict) -> 
         "pct_bachelors_plus": _f(c.get("pct_bachelors_plus")),
         "dem_share_2p_2020": _f(c.get("dem_share_2p_2020")),
         "groups_in_window": float(dated(activity.get(_s(p.get("id")), []))),
-        "actions_in_window": float(dated(actions.get(_s(p.get("source_record_id")), []))),
+        "actions_in_window": float(dated(actions.get(record_key(p), []))),
     }
 
 
