@@ -107,7 +107,8 @@ advanced claims first) and `data/review/restriction_worklist.csv` (instruments
 without a primary source, weakest evidence first). Each row names the evidence
 that would settle it and a search query to start from. Record what you find in:
 
-- `data/review/outcome_resolutions.csv`: `source_record_id`, the `outcome` the
+- `data/review/outcome_resolutions.csv`: `source_record_id` (the published `id`
+  for a project that came through the review queue and has none), the `outcome` the
   evidence supports, and a required `evidence_url` (plus `evidence_date`,
   `evidence_note`, `reviewer`, `access`, `archived_url`). With `access` of
   `opened` or `archived`, the build sets the outcome, marks

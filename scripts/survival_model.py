@@ -69,13 +69,13 @@ KM_FIELDS = ["days", "survival", "low", "high", "at_risk", "events"]
 def frame(projects, matches, covariates, activity, actions) -> tuple[list[dict], dict]:
     """One row per project with an announcement date: duration in days,
     event flag, outcome and inputs; and the counts of what was left out."""
-    strong = {lm._s(m.get("source_record_id")): m for m in matches if lm._s(m.get("match")) == "strong"}
+    strong = {lm.record_key(m): m for m in matches if lm._s(m.get("match")) == "strong"}
     cov = {lm._s(r.get("county_fips")): r for r in covariates}
     act = lm._index(activity, "record", "date")
     acts = lm._index(actions, "source_record_id", "date", read_only=True)
     rows, left = [], {"no_announcement": 0, "decided_no_usable_date": 0, "no_activity_after_announcement": 0}
     for p in projects:
-        m = strong.get(lm._s(p.get("source_record_id")))
+        m = strong.get(lm.record_key(p))
         ann = lm.floor_date(m.get("first_request_date")) if m else None
         if not ann:
             left["no_announcement"] += 1
@@ -89,7 +89,7 @@ def frame(projects, matches, covariates, activity, actions) -> tuple[list[dict],
             event = 1
         else:
             dates = [lm.floor_date(p.get("event_date_text")), lm.floor_date(p.get("resolution_date")),
-                     *act.get(lm._s(p.get("id")), []), *acts.get(lm._s(p.get("source_record_id")), [])]
+                     *act.get(lm._s(p.get("id")), []), *acts.get(lm.record_key(p), [])]
             end = max((d for d in dates if d), default=None)
             if not end or end <= ann:
                 left["no_activity_after_announcement"] += 1
