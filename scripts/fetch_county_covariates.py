@@ -50,7 +50,8 @@ unit and leakage class.
 Guards, before anything is written: every file must have the columns this
 script reads, the ACS must cover at least 3,140 frame counties with a national
 population between 300 and 360 million, and MEDSL must give a county-basis
-2024 result for at least 3,000 counties. A failure writes nothing.
+2024 result for at least 3,000 counties. A failure writes nothing. When the
+Census Bureau refuses a download, the last good outputs stay and the run warns.
 
 Usage
   python scripts/fetch_county_covariates.py              fetch and write
@@ -73,7 +74,7 @@ import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import geo  # noqa: E402
-from common import ROOT, read_csv, write_csv  # noqa: E402
+from common import ROOT, download_failed, read_csv, write_csv  # noqa: E402
 
 REFERENCE_DIR = ROOT / "data" / "reference"
 COVARIATES_PATH = REFERENCE_DIR / "county_covariates.csv"
@@ -512,8 +513,7 @@ def main() -> int:
         meta = medsl_metadata(session, medsl)
         rows, manifest, catalog = build(acs, gazetteer, medsl, meta)
     except (requests.RequestException, OSError) as exc:
-        print(f"Download failed, nothing written: {exc}", file=sys.stderr)
-        return 1
+        return download_failed("fetch_county_covariates", exc, [COVARIATES_PATH, MANIFEST_PATH, CATALOG_PATH])
     except SchemaError as exc:
         print(f"Refused by the schema guard, nothing written: {exc}", file=sys.stderr)
         return 1

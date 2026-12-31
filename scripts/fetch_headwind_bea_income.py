@@ -23,7 +23,12 @@ counties, as in BEA's file.
 Guards before anything is written: the file has the columns read, and every
 year 2008 to 2022 covers at least 3,000 counties. A failure writes nothing.
 
-Usage: python scripts/fetch_headwind_bea_income.py [--selftest | --dry-run]
+BEA's robots.txt closes /regional/zip/ to automated readers, so this script
+does not download the file (it did until 2026-12-31). The committed copy runs
+to 2025. After BEA's yearly release, a person downloads CAINC1.zip in a
+browser and passes it with --file; without it the committed copy stays.
+
+Usage: python scripts/fetch_headwind_bea_income.py [--selftest | --dry-run | --file PATH]
 """
 from __future__ import annotations
 
@@ -34,7 +39,7 @@ import zipfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import ROOT, read_csv, write_csv  # noqa: E402
+from common import ROOT, closed_source, read_csv, write_csv  # noqa: E402
 
 URL = "https://apps.bea.gov/regional/zip/CAINC1.zip"
 MEMBER = "CAINC1__ALL_AREAS_"
@@ -43,8 +48,6 @@ COVARIATES_PATH = ROOT / "data" / "reference" / "county_covariates.csv"
 FIXTURE = ROOT / "tests" / "fixtures" / "headwind_inputs" / "cainc1_sample.csv"
 FIRST_YEAR, GUARD_YEARS, MIN_COUNTIES = 2000, range(2008, 2023), 3000
 FIELDS = ["county_fips", "year", "income_pc", "population", "pop_growth_5y"]
-USER_AGENT = ("renewable-opposition-pipeline/0.1 "
-              "(research; contact: github.com/Hawthorn-Group/renewable-opposition)")
 
 
 def _clean(v: str) -> str:
@@ -124,11 +127,8 @@ def guard(rows: list[dict], min_counties: int = MIN_COUNTIES) -> list[str]:
     return out
 
 
-def download() -> str:
-    import requests
-    resp = requests.get(URL, headers={"User-Agent": USER_AGENT}, timeout=300)
-    resp.raise_for_status()
-    with zipfile.ZipFile(io.BytesIO(resp.content)) as z:
+def read_zip(path: Path) -> str:
+    with zipfile.ZipFile(path) as z:
         name = next(n for n in z.namelist() if n.startswith(MEMBER))
         return z.read(name).decode("latin-1")
 
@@ -155,13 +155,11 @@ def main() -> int:
     if "--selftest" in sys.argv:
         return _selftest()
     if "--dry-run" in sys.argv:
-        print(f"[dry-run] {URL} -> {OUT_PATH.relative_to(ROOT)}")
+        print(f"[dry-run] {URL}, saved by hand -> {OUT_PATH.relative_to(ROOT)}")
         return 0
-    try:
-        text = download()
-    except Exception as exc:  # noqa: BLE001 - any download failure writes nothing
-        print(f"Download failed, nothing written: {exc}", file=sys.stderr)
-        return 1
+    if "--file" not in sys.argv:
+        return closed_source("fetch_headwind_bea_income", "apps.bea.gov", OUT_PATH)
+    text = read_zip(Path(sys.argv[sys.argv.index("--file") + 1]))
     rows = build(text, read_csv(COVARIATES_PATH))
     bad = guard(rows)
     if bad:
