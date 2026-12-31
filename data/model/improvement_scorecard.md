@@ -1,17 +1,17 @@
 # Improvement scorecard
 
-Graded 2026-12-21 by `scripts/improvement_scorecard.py` against the targets in `config/improvement_program.json`. Internal. A measure is met, on pace (on or above a straight line from its first grade to its target date) or behind.
+Graded 2026-12-31 by `scripts/improvement_scorecard.py` against the targets in `config/improvement_program.json`. Internal. A measure is met, on pace (on or above a straight line from its first grade to its target date) or behind.
 
 ## Pipeline depth: a complete, sourced and dated record
 
 | Goal | Measure | Value | Target | By | Status | Moved by |
 |---|---|---:|---:|---|---|---|
-| R1 | Severe restrictions (severity 3 or 4) checked against a document read | 0.145 | 0.5 | 2027-06-30 | behind | Renewable Daily Check (docs/VERIFICATION_ROUTINE.md); /verify-evidence |
-| R2 | Counties with a record or a negative check | 0.439 | 0.75 | 2027-12-31 | behind | /sweep-counties (county-examiner, docs/COUNTY_CHECK.md) |
-| R2 | Counties in the county check log | 0.008 | 0.25 | 2027-12-31 | behind | /sweep-counties (county-examiner, docs/COUNTY_CHECK.md) |
-| R3 | Severe restrictions with an enactment year | 0.830 | 0.95 | 2027-06-30 | behind | instrument-reader and status-checker readings (/verify-evidence, /check-status) |
-| R1 | Sources with an archived copy | 0.500 | 0.9 | 2027-03-31 | behind | source-archive.yml |
-| R3 | Contested project outcomes overdue for a reading | 120 | 20 | 2027-06-30 | behind | Renewable Daily Check, outcome half (outcome-reader) |
+| R1 | Severe restrictions (severity 3 or 4) checked against a document read | 0.295 | 0.5 | 2027-06-30 | on pace | Renewable Daily Check (docs/VERIFICATION_ROUTINE.md); /verify-evidence |
+| R2 | Counties with a record or a negative check | 0.455 | 0.75 | 2027-12-31 | behind | /sweep-counties (county-examiner, docs/COUNTY_CHECK.md) |
+| R2 | Counties in the county check log | 0.033 | 0.25 | 2027-12-31 | behind | /sweep-counties (county-examiner, docs/COUNTY_CHECK.md) |
+| R3 | Severe restrictions with an enactment year | 0.822 | 0.95 | 2027-06-30 | behind | instrument-reader and status-checker readings (/verify-evidence, /check-status) |
+| R1 | Sources with an archived copy | 0.190 | 0.9 | 2027-03-31 | behind | source-archive.yml |
+| R3 | Contested project outcomes overdue for a reading | 95 | 20 | 2027-06-30 | on pace | Renewable Daily Check, outcome half (outcome-reader) |
 | R3 | Development scout candidates resolved by a reading | 5 | 300 | 2027-06-30 | behind | Renewable Daily Check, development candidates (docs/development_scout.md) |
 | R3 | Uncertain queue matches waiting for a reading | 92 | 0 | 2027-03-31 | on pace | Renewable Daily Check, queue matches (docs/VERIFICATION_ROUTINE.md, section 5e) |
 

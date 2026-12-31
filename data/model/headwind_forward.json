@@ -11,272 +11,272 @@
     "auc_reference": "window_annualized",
     "auc_tolerance": 0.0
   },
-  "reference_median_auc": 0.7374,
+  "reference_median_auc": 0.7328,
   "results": {
     "window_annualized": {
       "2022": {
-        "n": 2767,
-        "events": 69,
-        "auc": 0.7449,
-        "brier_skill": 0.0041,
-        "ece": 0.0146,
-        "mean_chance": 0.0111,
-        "brier_skill_ceiling": 0.0313
+        "n": 2779,
+        "events": 64,
+        "auc": 0.738,
+        "brier_skill": 0.0027,
+        "ece": 0.0125,
+        "mean_chance": 0.0106,
+        "brier_skill_ceiling": 0.0272
       },
       "2023": {
-        "n": 2698,
-        "events": 69,
-        "auc": 0.7184,
-        "brier_skill": -0.0017,
-        "ece": 0.006,
-        "mean_chance": 0.0212,
-        "brier_skill_ceiling": 0.0254
+        "n": 2715,
+        "events": 66,
+        "auc": 0.7276,
+        "brier_skill": -0.0097,
+        "ece": 0.0073,
+        "mean_chance": 0.0199,
+        "brier_skill_ceiling": 0.0262
       },
       "2024": {
-        "n": 2629,
-        "events": 65,
-        "auc": 0.7451,
-        "brier_skill": -0.0129,
-        "ece": 0.0087,
-        "mean_chance": 0.0334,
-        "brier_skill_ceiling": 0.0323
+        "n": 2649,
+        "events": 62,
+        "auc": 0.7433,
+        "brier_skill": -0.0247,
+        "ece": 0.0072,
+        "mean_chance": 0.0306,
+        "brier_skill_ceiling": 0.0288
       },
       "2025": {
-        "n": 2564,
-        "events": 43,
-        "auc": 0.7299,
-        "brier_skill": -0.1574,
-        "ece": 0.0279,
-        "mean_chance": 0.0447,
-        "brier_skill_ceiling": 0.0165
+        "n": 2587,
+        "events": 39,
+        "auc": 0.7211,
+        "brier_skill": -0.1765,
+        "ece": 0.0255,
+        "mean_chance": 0.0406,
+        "brier_skill_ceiling": 0.0133
       }
     },
     "yearly": {
       "2022": {
-        "n": 2767,
-        "events": 69,
-        "auc": 0.7489,
-        "brier_skill": 0.0046,
-        "ece": 0.0143,
-        "mean_chance": 0.0114,
-        "brier_skill_ceiling": 0.0317
+        "n": 2779,
+        "events": 64,
+        "auc": 0.7415,
+        "brier_skill": 0.0029,
+        "ece": 0.0132,
+        "mean_chance": 0.0101,
+        "brier_skill_ceiling": 0.0292
       },
       "2023": {
-        "n": 2698,
-        "events": 69,
-        "auc": 0.7088,
-        "brier_skill": -0.0082,
-        "ece": 0.0043,
-        "mean_chance": 0.0244,
-        "brier_skill_ceiling": 0.0249
+        "n": 2715,
+        "events": 66,
+        "auc": 0.7156,
+        "brier_skill": -0.0118,
+        "ece": 0.0058,
+        "mean_chance": 0.0222,
+        "brier_skill_ceiling": 0.0257
       },
       "2024": {
-        "n": 2629,
-        "events": 65,
-        "auc": 0.7284,
-        "brier_skill": -0.011,
-        "ece": 0.0055,
-        "mean_chance": 0.0303,
-        "brier_skill_ceiling": 0.0298
+        "n": 2649,
+        "events": 62,
+        "auc": 0.7247,
+        "brier_skill": -0.018,
+        "ece": 0.005,
+        "mean_chance": 0.0284,
+        "brier_skill_ceiling": 0.0271
       },
       "2025": {
-        "n": 2564,
-        "events": 43,
-        "auc": 0.7277,
-        "brier_skill": -0.0546,
-        "ece": 0.0139,
-        "mean_chance": 0.0307,
-        "brier_skill_ceiling": 0.0167
+        "n": 2587,
+        "events": 39,
+        "auc": 0.7212,
+        "brier_skill": -0.0675,
+        "ece": 0.0138,
+        "mean_chance": 0.0289,
+        "brier_skill_ceiling": 0.0128
       }
     },
     "yearly_recal": {
       "2022": {
-        "n": 2767,
-        "events": 69,
-        "auc": 0.7489,
-        "brier_skill": 0.0082,
-        "ece": 0.0065,
-        "mean_chance": 0.0199,
-        "brier_skill_ceiling": 0.0317
+        "n": 2779,
+        "events": 64,
+        "auc": 0.7415,
+        "brier_skill": -0.0022,
+        "ece": 0.0111,
+        "mean_chance": 0.0141,
+        "brier_skill_ceiling": 0.0292
       },
       "2023": {
-        "n": 2698,
-        "events": 69,
-        "auc": 0.7088,
-        "brier_skill": -0.0323,
-        "ece": 0.0193,
-        "mean_chance": 0.0448,
-        "brier_skill_ceiling": 0.0249
+        "n": 2715,
+        "events": 66,
+        "auc": 0.7156,
+        "brier_skill": -0.0159,
+        "ece": 0.0157,
+        "mean_chance": 0.04,
+        "brier_skill_ceiling": 0.0257
       },
       "2024": {
-        "n": 2629,
-        "events": 65,
-        "auc": 0.7284,
-        "brier_skill": 0.0143,
-        "ece": 0.005,
-        "mean_chance": 0.0297,
-        "brier_skill_ceiling": 0.0298
+        "n": 2649,
+        "events": 62,
+        "auc": 0.7247,
+        "brier_skill": 0.0108,
+        "ece": 0.0054,
+        "mean_chance": 0.0288,
+        "brier_skill_ceiling": 0.0271
       },
       "2025": {
-        "n": 2564,
-        "events": 43,
-        "auc": 0.7277,
-        "brier_skill": -0.0012,
-        "ece": 0.0082,
-        "mean_chance": 0.025,
-        "brier_skill_ceiling": 0.0167
+        "n": 2587,
+        "events": 39,
+        "auc": 0.7212,
+        "brier_skill": -0.0057,
+        "ece": 0.0087,
+        "mean_chance": 0.0238,
+        "brier_skill_ceiling": 0.0128
       }
     },
     "yearly_level": {
       "2022": {
-        "n": 2767,
-        "events": 69,
-        "auc": 0.7489,
-        "brier_skill": 0.0071,
-        "ece": 0.0111,
-        "mean_chance": 0.0143,
-        "brier_skill_ceiling": 0.0317
+        "n": 2779,
+        "events": 64,
+        "auc": 0.7415,
+        "brier_skill": 0.0035,
+        "ece": 0.012,
+        "mean_chance": 0.0114,
+        "brier_skill_ceiling": 0.0292
       },
       "2023": {
-        "n": 2698,
-        "events": 69,
-        "auc": 0.7088,
-        "brier_skill": -0.0092,
-        "ece": 0.0038,
-        "mean_chance": 0.0249,
-        "brier_skill_ceiling": 0.0249
+        "n": 2715,
+        "events": 66,
+        "auc": 0.7156,
+        "brier_skill": -0.0134,
+        "ece": 0.0052,
+        "mean_chance": 0.023,
+        "brier_skill_ceiling": 0.0257
       },
       "2024": {
-        "n": 2629,
-        "events": 65,
-        "auc": 0.7284,
-        "brier_skill": -0.0022,
-        "ece": 0.0015,
-        "mean_chance": 0.0256,
-        "brier_skill_ceiling": 0.0298
+        "n": 2649,
+        "events": 62,
+        "auc": 0.7247,
+        "brier_skill": -0.0087,
+        "ece": 0.0018,
+        "mean_chance": 0.0243,
+        "brier_skill_ceiling": 0.0271
       },
       "2025": {
-        "n": 2564,
-        "events": 43,
-        "auc": 0.7277,
-        "brier_skill": -0.0274,
-        "ece": 0.008,
-        "mean_chance": 0.0247,
-        "brier_skill_ceiling": 0.0167
+        "n": 2587,
+        "events": 39,
+        "auc": 0.7212,
+        "brier_skill": -0.0386,
+        "ece": 0.0083,
+        "mean_chance": 0.0234,
+        "brier_skill_ceiling": 0.0128
       }
     },
     "yearly_recent": {
       "2022": {
-        "n": 2767,
-        "events": 69,
-        "auc": 0.7559,
-        "brier_skill": 0.0069,
-        "ece": 0.0146,
-        "mean_chance": 0.0109,
-        "brier_skill_ceiling": 0.0316
+        "n": 2779,
+        "events": 64,
+        "auc": 0.7436,
+        "brier_skill": 0.0042,
+        "ece": 0.0137,
+        "mean_chance": 0.0097,
+        "brier_skill_ceiling": 0.025
       },
       "2023": {
-        "n": 2698,
-        "events": 69,
-        "auc": 0.7064,
-        "brier_skill": -0.0054,
-        "ece": 0.0012,
-        "mean_chance": 0.0267,
-        "brier_skill_ceiling": 0.0235
+        "n": 2715,
+        "events": 66,
+        "auc": 0.7163,
+        "brier_skill": -0.0076,
+        "ece": 0.002,
+        "mean_chance": 0.0242,
+        "brier_skill_ceiling": 0.0234
       },
       "2024": {
-        "n": 2629,
-        "events": 65,
-        "auc": 0.7315,
-        "brier_skill": 0.0057,
-        "ece": 0.0063,
-        "mean_chance": 0.0311,
-        "brier_skill_ceiling": 0.0308
+        "n": 2649,
+        "events": 62,
+        "auc": 0.7236,
+        "brier_skill": -0.0025,
+        "ece": 0.0057,
+        "mean_chance": 0.0291,
+        "brier_skill_ceiling": 0.0266
       },
       "2025": {
-        "n": 2564,
-        "events": 43,
-        "auc": 0.73,
-        "brier_skill": -0.0217,
-        "ece": 0.0109,
-        "mean_chance": 0.0277,
-        "brier_skill_ceiling": 0.0169
+        "n": 2587,
+        "events": 39,
+        "auc": 0.7185,
+        "brier_skill": -0.0317,
+        "ece": 0.0111,
+        "mean_chance": 0.0261,
+        "brier_skill_ceiling": 0.0134
       }
     },
     "yearly_sparse": {
       "2022": {
-        "n": 2767,
-        "events": 69,
-        "auc": 0.755,
-        "brier_skill": 0.0058,
-        "ece": 0.0139,
-        "mean_chance": 0.0113,
-        "brier_skill_ceiling": 0.0311
+        "n": 2779,
+        "events": 64,
+        "auc": 0.7387,
+        "brier_skill": 0.0034,
+        "ece": 0.0129,
+        "mean_chance": 0.0101,
+        "brier_skill_ceiling": 0.0285
       },
       "2023": {
-        "n": 2698,
-        "events": 69,
-        "auc": 0.7139,
-        "brier_skill": -0.0046,
-        "ece": 0.0054,
-        "mean_chance": 0.0218,
-        "brier_skill_ceiling": 0.0239
+        "n": 2715,
+        "events": 66,
+        "auc": 0.7234,
+        "brier_skill": -0.0082,
+        "ece": 0.007,
+        "mean_chance": 0.0197,
+        "brier_skill_ceiling": 0.0246
       },
       "2024": {
-        "n": 2629,
-        "events": 65,
-        "auc": 0.7497,
-        "brier_skill": 0.0042,
-        "ece": 0.0041,
-        "mean_chance": 0.022,
-        "brier_skill_ceiling": 0.029
+        "n": 2649,
+        "events": 62,
+        "auc": 0.7539,
+        "brier_skill": 0.0009,
+        "ece": 0.0042,
+        "mean_chance": 0.0204,
+        "brier_skill_ceiling": 0.0276
       },
       "2025": {
-        "n": 2564,
-        "events": 43,
-        "auc": 0.7386,
-        "brier_skill": -0.016,
-        "ece": 0.0088,
-        "mean_chance": 0.0255,
-        "brier_skill_ceiling": 0.019
+        "n": 2587,
+        "events": 39,
+        "auc": 0.7343,
+        "brier_skill": -0.02,
+        "ece": 0.0087,
+        "mean_chance": 0.0238,
+        "brier_skill_ceiling": 0.0153
       }
     }
   },
   "verdicts": {
     "window_annualized": {
       "years_at_target": 0,
-      "median_auc": 0.7374,
-      "median_brier_skill": -0.0073,
+      "median_auc": 0.7328,
+      "median_brier_skill": -0.0172,
       "passes": false
     },
     "yearly": {
       "years_at_target": 0,
-      "median_auc": 0.7281,
-      "median_brier_skill": -0.0096,
+      "median_auc": 0.7229,
+      "median_brier_skill": -0.0149,
       "passes": false
     },
     "yearly_recal": {
       "years_at_target": 0,
-      "median_auc": 0.7281,
-      "median_brier_skill": 0.0035,
+      "median_auc": 0.7229,
+      "median_brier_skill": -0.004,
       "passes": false
     },
     "yearly_level": {
       "years_at_target": 0,
-      "median_auc": 0.7281,
-      "median_brier_skill": -0.0057,
+      "median_auc": 0.7229,
+      "median_brier_skill": -0.0111,
       "passes": false
     },
     "yearly_recent": {
       "years_at_target": 0,
-      "median_auc": 0.7308,
-      "median_brier_skill": 0.0001,
+      "median_auc": 0.721,
+      "median_brier_skill": -0.005,
       "passes": false
     },
     "yearly_sparse": {
       "years_at_target": 0,
-      "median_auc": 0.7442,
-      "median_brier_skill": -0.0002,
+      "median_auc": 0.7365,
+      "median_brier_skill": -0.0037,
       "passes": false
     }
   },
@@ -287,13 +287,17 @@
       "log_density",
       "log_income",
       "pct_bachelors_plus",
+      "margin",
+      "log1p_solar_mw",
       "log1p_wind_mw",
       "neighbor_severe_share",
       "log1p_queue_mw",
       "state_severe_share",
+      "in_income_pc",
       "in_pop_growth_5y",
       "in_hpi_growth_5y",
       "in_poverty_pct",
+      "in_median_hh_income_yr",
       "in_employment",
       "in_construction_est_share",
       "in_utilities_est_share",
@@ -301,7 +305,6 @@
       "in_local_govts"
     ],
     "2023": [
-      "log_population",
       "log_density",
       "log_income",
       "margin",

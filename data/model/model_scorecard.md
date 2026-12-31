@@ -1,6 +1,6 @@
 # Model scorecard
 
-Built 2026-12-21 by `scripts/model_scorecard.py` from the frozen vintages in `data/model/vintages/` and the targets in `config/model_program.json`. Internal.
+Built 2026-12-31 by `scripts/model_scorecard.py` from the frozen vintages in `data/model/vintages/` and the targets in `config/model_program.json`. Internal.
 
 Each vintage is scored on the outcomes recorded since it was frozen. A **provisional** row's horizon has not ended, so its counts are still growing. A **backtest** row was made after its date. Neither kind opens a stage; only matured live vintages do.
 
@@ -10,8 +10,8 @@ Horizon 12 months. Rank score `has_severe__queue`, chance score `forward__queue`
 
 | Vintage | Kind | Horizon ends | Status | Counties | Events | Left out | AUC | AUC (chance) | Brier skill | ECE |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|---:|
-| backtest_2025-12-31 | backtest | 2026-12-31 | provisional | 2540 | 49 | 0 | 0.750 | 0.702 | 0.010 | 0.001 |
-| 2026-12-06 | live | 2027-12-06 | provisional | 2489 | 0 | 0 |  |  |  | 0.019 |
+| backtest_2025-12-31 | backtest | 2026-12-31 | matured | 2520 | 55 | 20 | 0.759 | 0.710 | 0.014 | 0.002 |
+| 2026-12-06 | live | 2027-12-06 | provisional | 2463 | 0 | 26 |  |  |  | 0.019 |
 
 | Stage | Targets (AUC, Brier skill, ECE) | Periods needed | State | Passes in a row |
 |---|---|---:|---|---:|

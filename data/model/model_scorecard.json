@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-31",
   "program_version": "2026-11-29",
   "models": {
     "headwind_county": {
@@ -11,16 +11,19 @@
           "kind": "backtest",
           "as_of": "2025-12-31",
           "horizon_end": "2026-12-31",
-          "matured": false,
+          "matured": true,
           "measures": {
-            "n": 2540,
-            "positives": 49,
-            "excluded": {},
-            "auc": 0.7502,
-            "auc_chance": 0.7023,
-            "brier_skill": 0.0099,
-            "ece": 0.0005,
-            "base_rate": 0.0193
+            "n": 2520,
+            "positives": 55,
+            "excluded": {
+              "on_or_before_vintage": 15,
+              "undated": 5
+            },
+            "auc": 0.7586,
+            "auc_chance": 0.7095,
+            "brier_skill": 0.0141,
+            "ece": 0.0021,
+            "base_rate": 0.0218
           }
         },
         {
@@ -30,13 +33,16 @@
           "horizon_end": "2027-12-06",
           "matured": false,
           "measures": {
-            "n": 2489,
+            "n": 2463,
             "positives": 0,
-            "excluded": {},
+            "excluded": {
+              "on_or_before_vintage": 21,
+              "undated": 5
+            },
             "auc": null,
             "auc_chance": null,
             "brier_skill": null,
-            "ece": 0.0195,
+            "ece": 0.0194,
             "base_rate": 0.0
           }
         }

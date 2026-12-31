@@ -13,130 +13,130 @@
     "resemblance": {
       "2022": {
         "n": 2977,
-        "events": 78,
-        "auc": 0.7498,
-        "brier_skill": -0.1976,
-        "ece": 0.0443,
-        "mean_chance": 0.0705,
-        "repeat_events": 9
+        "events": 74,
+        "auc": 0.7441,
+        "brier_skill": -0.2114,
+        "ece": 0.0417,
+        "mean_chance": 0.0665,
+        "repeat_events": 10
       },
       "2023": {
         "n": 2977,
-        "events": 88,
-        "auc": 0.7476,
-        "brier_skill": -0.3112,
-        "ece": 0.0643,
-        "mean_chance": 0.0938,
-        "repeat_events": 19
+        "events": 84,
+        "auc": 0.747,
+        "brier_skill": -0.3019,
+        "ece": 0.0599,
+        "mean_chance": 0.0881,
+        "repeat_events": 18
       },
       "2024": {
         "n": 2977,
-        "events": 89,
-        "auc": 0.7469,
-        "brier_skill": -0.5026,
-        "ece": 0.087,
-        "mean_chance": 0.1169,
-        "repeat_events": 24
+        "events": 82,
+        "auc": 0.7358,
+        "brier_skill": -0.547,
+        "ece": 0.0826,
+        "mean_chance": 0.1102,
+        "repeat_events": 20
       },
       "2025": {
         "n": 2977,
-        "events": 78,
-        "auc": 0.7489,
-        "brier_skill": -0.9338,
-        "ece": 0.1126,
-        "mean_chance": 0.1388,
-        "repeat_events": 35
+        "events": 75,
+        "auc": 0.7615,
+        "brier_skill": -0.8621,
+        "ece": 0.1058,
+        "mean_chance": 0.131,
+        "repeat_events": 36
       }
     },
     "forward_pool": {
       "2022": {
         "n": 2977,
-        "events": 78,
-        "auc": 0.7515,
-        "brier_skill": 0.0083,
-        "ece": 0.0123,
-        "mean_chance": 0.0154,
-        "repeat_events": 9
+        "events": 74,
+        "auc": 0.7461,
+        "brier_skill": 0.0054,
+        "ece": 0.012,
+        "mean_chance": 0.0141,
+        "repeat_events": 10
       },
       "2023": {
         "n": 2977,
-        "events": 88,
-        "auc": 0.7376,
-        "brier_skill": -0.0001,
-        "ece": 0.0061,
-        "mean_chance": 0.0277,
-        "repeat_events": 19
+        "events": 84,
+        "auc": 0.7422,
+        "brier_skill": -0.006,
+        "ece": 0.0069,
+        "mean_chance": 0.0264,
+        "repeat_events": 18
       },
       "2024": {
         "n": 2977,
-        "events": 89,
-        "auc": 0.7356,
-        "brier_skill": 0.0046,
-        "ece": 0.0054,
-        "mean_chance": 0.0353,
-        "repeat_events": 24
+        "events": 82,
+        "auc": 0.728,
+        "brier_skill": -0.0146,
+        "ece": 0.0066,
+        "mean_chance": 0.0341,
+        "repeat_events": 20
       },
       "2025": {
         "n": 2977,
-        "events": 78,
-        "auc": 0.7631,
-        "brier_skill": -0.0066,
-        "ece": 0.0108,
-        "mean_chance": 0.037,
-        "repeat_events": 35
+        "events": 75,
+        "auc": 0.7708,
+        "brier_skill": 0.0036,
+        "ece": 0.0097,
+        "mean_chance": 0.0349,
+        "repeat_events": 36
       }
     },
     "forward_prior": {
       "2022": {
         "n": 2977,
-        "events": 78,
-        "auc": 0.7373,
-        "brier_skill": -0.001,
+        "events": 74,
+        "auc": 0.7443,
+        "brier_skill": -0.0053,
         "ece": 0.0124,
-        "mean_chance": 0.016,
-        "repeat_events": 9
+        "mean_chance": 0.015,
+        "repeat_events": 10
       },
       "2023": {
         "n": 2977,
-        "events": 88,
-        "auc": 0.7277,
-        "brier_skill": 0.0017,
-        "ece": 0.0074,
-        "mean_chance": 0.0283,
-        "repeat_events": 19
+        "events": 84,
+        "auc": 0.7336,
+        "brier_skill": -0.0106,
+        "ece": 0.0091,
+        "mean_chance": 0.0271,
+        "repeat_events": 18
       },
       "2024": {
         "n": 2977,
-        "events": 89,
-        "auc": 0.7363,
-        "brier_skill": 0.0116,
-        "ece": 0.006,
-        "mean_chance": 0.0359,
-        "repeat_events": 24
+        "events": 82,
+        "auc": 0.73,
+        "brier_skill": -0.0195,
+        "ece": 0.0073,
+        "mean_chance": 0.0348,
+        "repeat_events": 20
       },
       "2025": {
         "n": 2977,
-        "events": 78,
-        "auc": 0.7797,
-        "brier_skill": 0.0043,
-        "ece": 0.0114,
-        "mean_chance": 0.0376,
-        "repeat_events": 35
+        "events": 75,
+        "auc": 0.7886,
+        "brier_skill": 0.0165,
+        "ece": 0.0104,
+        "mean_chance": 0.0356,
+        "repeat_events": 36
       }
     }
   },
   "verdicts": {
     "resemblance": {
-      "median_auc": 0.7483,
-      "median_brier_skill": -0.4069
+      "median_auc": 0.7455,
+      "median_brier_skill": -0.4244
     },
     "forward_pool": {
-      "median_auc": 0.7446,
-      "median_brier_skill": 0.0022
+      "median_auc": 0.7441,
+      "median_brier_skill": -0.0012
     },
     "forward_prior": {
-      "median_auc": 0.7368,
-      "median_brier_skill": 0.003
+      "median_auc": 0.7389,
+      "median_brier_skill": -0.008
     }
   },
   "forward_prior_wins": {
