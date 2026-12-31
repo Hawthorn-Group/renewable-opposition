@@ -28,7 +28,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import ROOT, write_csv  # noqa: E402
+from common import ROOT, download_failed, write_csv  # noqa: E402
 
 URL = "https://www.fhfa.gov/hpi/download/annual/hpi_at_county.csv"
 OUT_PATH = ROOT / "data" / "reference" / "headwind_inputs" / "fhfa_hpi.csv"
@@ -115,9 +115,8 @@ def main() -> int:
         return 0
     try:
         sheet = download()
-    except Exception as exc:  # noqa: BLE001 - any download failure writes nothing
-        print(f"Download failed, nothing written: {exc}", file=sys.stderr)
-        return 1
+    except Exception as exc:  # noqa: BLE001 - no download failure writes anything
+        return download_failed("fetch_headwind_fhfa_hpi", exc, [OUT_PATH])
     rows = build(sheet)
     bad = guard(rows)
     if bad:

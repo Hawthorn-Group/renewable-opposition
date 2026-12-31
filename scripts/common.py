@@ -6,6 +6,7 @@ import gzip
 import hashlib
 import math
 import re
+import sys
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
@@ -89,6 +90,36 @@ def strip_tracking(url: str) -> str:
     parts = urlsplit((url or "").strip())
     query = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True) if not TRACKING_PARAMS.match(k)]
     return urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(query), ""))
+
+
+def source_refused(exc: Exception) -> bool:
+    """Whether a download failed because the source did not serve it now: no
+    connection, a refusal (401, 403, 429) or a server error. A missing page or
+    a changed file is not that: it needs a fix here."""
+    import requests
+    if isinstance(exc, requests.HTTPError) and exc.response is not None:
+        return exc.response.status_code in (401, 403, 429) or exc.response.status_code >= 500
+    return isinstance(exc, (requests.ConnectionError, requests.Timeout,
+                            requests.exceptions.ChunkedEncodingError))
+
+
+def download_failed(script: str, exc: Exception, outputs: list[Path]) -> int:
+    """The exit code after a failed download, which never writes anything. When
+    the source refused and the last good copy is here, the run goes on with
+    that copy and says so; anything else stops it."""
+    if source_refused(exc) and all(p.exists() for p in outputs):
+        print(f"::warning::{script}: kept the last good copy, because the source refused the download: {exc}")
+        return 0
+    print(f"Download failed, nothing written: {exc}", file=sys.stderr)
+    return 1
+
+
+def closed_source(script: str, site: str, output: Path) -> int:
+    """The exit code for a source whose robots.txt closes the file to automated
+    readers: nothing is fetched, and the committed copy stays."""
+    print(f"{script}: not fetched. {site} closes this file to automated readers in its robots.txt; "
+          f"to update {output.name}, download the file in a browser and pass it with --file")
+    return 0 if output.exists() else 1
 
 
 def read_raw(path: Path) -> bytes:

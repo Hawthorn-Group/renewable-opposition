@@ -30,7 +30,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import ROOT, write_csv  # noqa: E402
+from common import ROOT, download_failed, write_csv  # noqa: E402
 
 URL = "https://www2.census.gov/programs-surveys/saipe/datasets/{y}/{y}-state-and-county/est{yy}all.txt"
 YEARS = range(2005, 2024)
@@ -90,9 +90,8 @@ def main() -> int:
             resp = requests.get(URL.format(y=y, yy=str(y)[2:]), headers={"User-Agent": USER_AGENT}, timeout=120)
             resp.raise_for_status()
             rows += parse(resp.content.decode("latin-1"), y)
-    except Exception as exc:  # noqa: BLE001 - any download failure writes nothing
-        print(f"Download failed, nothing written: {exc}", file=sys.stderr)
-        return 1
+    except Exception as exc:  # noqa: BLE001 - no download failure writes anything
+        return download_failed("fetch_headwind_saipe", exc, [OUT_PATH])
     bad = guard(rows)
     if bad:
         print("Guard failed, nothing written:\n  " + "\n  ".join(bad), file=sys.stderr)

@@ -1,5 +1,10 @@
 """Plug-in inputs for the Renewable Headwind Model (config/headwind_inputs.json)."""
+import importlib
 import json
+import sys
+
+import pytest
+import requests
 
 import headwind_history as hh
 import headwind_inputs as hi
@@ -64,3 +69,39 @@ def test_opposition_inputs_read_only_earlier_years():
     inp = hi.Input(entries[0], [{"county_fips": "19113", "year": "1990", "conflicts": "0"},
                                 {"county_fips": "19113", "year": "2021", "conflicts": "3"}])
     assert inp.value("19113", "IA", 2021) == 0.0 and inp.value("19113", "IA", 2022) > 1.0
+
+
+# ── A source that refuses, and a source closed to automated readers ─────────
+
+def _refuse(status):
+    def get(url, **_):
+        r = requests.Response()
+        r.url, r.status_code = url, status
+        return r
+    return get
+
+
+@pytest.mark.parametrize("name", ["fetch_headwind_fhfa_hpi", "fetch_headwind_saipe", "fetch_headwind_cbp"])
+def test_a_refused_download_keeps_the_last_good_copy_and_a_missing_page_stops(name, tmp_path, monkeypatch, capsys):
+    mod = importlib.import_module(name)
+    out = tmp_path / "copy.csv"
+    monkeypatch.setattr(mod, "OUT_PATH", out)
+    monkeypatch.setattr(sys, "argv", [name])
+    monkeypatch.setattr(requests, "get", _refuse(403))
+    assert mod.main() == 1, "no copy to keep"
+    out.write_text("good\n")
+    assert mod.main() == 0
+    assert "::warning::" + name in capsys.readouterr().out
+    monkeypatch.setattr(requests, "get", _refuse(404))
+    assert mod.main() == 1
+    assert out.read_text() == "good\n"
+
+
+@pytest.mark.parametrize("name", ["fetch_headwind_bea_income", "fetch_headwind_nass_census"])
+def test_a_source_closed_to_automated_readers_is_never_requested(name, monkeypatch, capsys):
+    mod = importlib.import_module(name)
+    monkeypatch.setattr(sys, "argv", [name])
+    monkeypatch.setattr(requests.Session, "request", lambda *a, **k: pytest.fail("a request was made"))
+    before = mod.OUT_PATH.read_bytes()
+    assert mod.main() == 0
+    assert "robots.txt" in capsys.readouterr().out and mod.OUT_PATH.read_bytes() == before

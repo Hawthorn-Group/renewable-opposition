@@ -45,6 +45,9 @@ name: Fetch model inputs
 # input file's SHA-256 matches its manifest, so a week with no new release
 # commits only the refit model outputs. Nothing in the build reads these files, so this
 # job never runs the build; it runs only the queue_matches build stage.
+# A source that refuses a download does not stop the job: that script keeps its
+# last good copy and prints a warning. BEA's and NASS's files are closed to
+# automated readers, so their scripts keep the committed copies.
 #
 # On main the fetched files are committed. On any other branch nothing is
 # pushed: the job fails if the live fetch does not reproduce the files
