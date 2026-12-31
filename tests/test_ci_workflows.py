@@ -9,6 +9,8 @@ from pathlib import Path
 
 import yaml
 
+import run_pipeline
+
 ROOT = Path(__file__).resolve().parent.parent
 WORKFLOWS = ROOT / ".github" / "workflows"
 
@@ -148,3 +150,19 @@ def test_build_failure_issues_are_reused_and_closed_on_success():
     assert title in closer["with"]["script"] and "state: 'closed'" in closer["with"]["script"]
     names = list(steps)
     assert names.index(closer["name"]) > names.index("Commit processed data")
+
+
+def test_the_model_inputs_job_commits_every_file_its_stages_write():
+    """A file the job changes but does not add stops the rebase when main has
+    moved during the run, and the whole refit is lost (2026-12-31)."""
+    text = (WORKFLOWS / "model-inputs.yml").read_text(encoding="utf-8")
+    added = re.search(r"^ +git add (.+)$", text, re.M).group(1).split()
+    commands = {name: cmd[0] for name, cmd, *_ in run_pipeline.STAGES["refresh"]}
+    scripts = {commands[name] for name in re.findall(r"--only (\w+)", text)}
+    declared = json.loads((ROOT / "config" / "layers.json").read_text(encoding="utf-8"))["files"]
+    # Written only by `project_dates.py apply`, which this job does not run.
+    by_apply = {"data/review/project_date_resolutions.csv"}
+    written = [path for path, entry in declared.items()
+               if scripts & set(entry.get("writers", [])) and path not in by_apply]
+    assert len(written) > 20
+    assert [p for p in written if not any(p == a or (a.endswith("/") and p.startswith(a)) for a in added)] == []

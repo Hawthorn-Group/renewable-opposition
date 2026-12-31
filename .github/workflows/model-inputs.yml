@@ -160,16 +160,18 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/reference/county_covariates.csv data/reference/county_covariates_manifest.csv data/reference/county_covariates_catalog.json data/reference/queue_projects.csv data/reference/queued_up_manifest.csv data/reference/queue_matches.csv data/reference/queue_matches_report.md data/review/queue_match_worklist.csv data/reference/project_dates.csv data/reference/project_dates_report.md data/review/project_date_worklist.csv data/reference/project_universe.csv data/reference/project_universe_report.md data/reference/headwind_inputs/ data/model/
+          git add data/reference/county_covariates.csv data/reference/county_covariates_manifest.csv data/reference/county_covariates_catalog.json data/reference/queue_projects.csv data/reference/queued_up_manifest.csv data/reference/queue_matches.csv data/reference/queue_matches_report.md data/review/queue_match_worklist.csv data/reference/project_dates.csv data/reference/project_dates_report.md data/review/project_date_worklist.csv data/review/announce_date_worklist.csv data/review/decision_date_worklist.csv data/reference/project_universe.csv data/reference/project_universe_report.md data/reference/headwind_inputs/ data/model/
           git diff --cached --quiet && exit 0
           git commit -m "Fetch model inputs"
           # Another workflow may have moved the branch since checkout. Rebase
-          # and retry; never force-push.
+          # and retry; never force-push. --autostash sets aside a changed file
+          # missing from the list above, which would otherwise stop the rebase
+          # and lose the refit.
           for i in 1 2 3; do
             git push origin HEAD:"$GITHUB_REF_NAME" && exit 0
             echo "Push rejected (attempt $i); rebasing on the latest branch"
             git fetch --no-tags origin "$GITHUB_REF_NAME"
-            git rebase "origin/$GITHUB_REF_NAME" || { git rebase --abort; echo "::error::rebase conflict"; exit 1; }
+            git rebase --autostash "origin/$GITHUB_REF_NAME" || { git rebase --abort; echo "::error::rebase conflict"; exit 1; }
             sleep $((i * 5))
           done
           echo "::error::push failed after 3 attempts"; exit 1
