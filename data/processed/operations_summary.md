@@ -4,7 +4,7 @@ Generated 2027-01-01 by `scripts/operations_summary.py`. Every number counts row
 
 ## Published
 
-3164 renewables-only restriction instruments (1132 severe, 627 verified, 45 past their end date with no confirmed extension, 787 severe ones in states whose siting law limits local reach); 599 contested projects (338 confirmed); 45 cases.
+3167 renewables-only restriction instruments (1134 severe, 630 verified, 45 past their end date with no confirmed extension, 789 severe ones in states whose siting law limits local reach); 599 contested projects (338 confirmed); 45 cases.
 
 Decided projects (events older than 90 days): 393, of which 232 blocked; confirmed outcomes only: 333, 186 blocked. Conditional on opposition being tracked; see headline_metrics.md.
 
@@ -18,26 +18,26 @@ Decided projects (events older than 90 days): 393, of which 232 blocked; confirm
 |---|---:|---|
 | outcome_worklist.csv | 251 | 131 overdue, 6 with decision language in their text, 22 with a located source |
 | restriction_worklist.csv | 2623 | 55 lapsed, 191 sole severe in a county, 9 with a located source |
-| negative_check_worklist.csv | 60 | 60 no check on record |
-| adjacency_worklist.csv | 289 | neighbours of blocked projects not yet examined |
+| negative_check_worklist.csv | 63 | 63 no check on record |
+| adjacency_worklist.csv | 292 | neighbours of blocked projects not yet examined |
 | fips_misses.csv | 61 | 49 several_counties, 9 not_a_2024_county, 3 not_in_lookup |
 
 ## Review and promotion
 
-Queue: 318 promoted, 62 rejected, 53 confirmed, 5 pending, 24 awaiting_review, 214 lead. Case candidates: 233 (46 promoted, 8 started by a reviewer).
+Queue: 321 promoted, 62 rejected, 53 confirmed, 5 pending, 24 awaiting_review, 216 lead. Case candidates: 233 (46 promoted, 8 started by a reviewer).
 
-Promotion trail: 529 decisions from 2026-10-13 to 2026-12-31 (new or changed decisions only): 368 promoted, 66 held, 62 rejected, 32 awaiting_review, 1 unpublished.
+Promotion trail: 532 decisions from 2026-10-13 to 2027-01-01 (new or changed decisions only): 371 promoted, 66 held, 62 rejected, 32 awaiting_review, 1 unpublished.
 
 | Date | File | Action | What | Reason |
 |---|---|---|---|---|
+| 2027-01-01 | queue.csv | promoted | SC Anderson County |  |
+| 2027-01-01 | queue.csv | promoted | NC Tyrrell County |  |
+| 2027-01-01 | queue.csv | promoted | NC White Lake |  |
 | 2026-12-31 | queue.csv | promoted | NC Windsor |  |
 | 2026-12-31 | queue.csv | promoted | NC Broadway |  |
 | 2026-12-31 | queue.csv | promoted | NC Sanford |  |
 | 2026-12-31 | queue.csv | promoted | NC Lee County |  |
 | 2026-12-31 | queue.csv | promoted | NC Yanceyville |  |
-| 2026-12-31 | queue.csv | awaiting_review | NC Caswell County | awaiting review by someone other than its drafter |
-| 2026-12-30 | queue.csv | promoted | IA Woodbury County |  |
-| 2026-12-30 | queue.csv | promoted | NC Hoke County |  |
 
 ## What checking found
 
@@ -79,4 +79,4 @@ Last error by source: gdelt_renewable_news (2026-12-30: 429 Client Error: Too Ma
 
 ## History and archive
 
-396 snapshot rows over 5 published files; 41 headline changes recorded (2026-09-29 to 2026-12-31). Sources: 336, of which 64 have an Internet Archive snapshot.
+399 snapshot rows over 5 published files; 42 headline changes recorded (2026-09-29 to 2027-01-01). Sources: 339, of which 64 have an Internet Archive snapshot.

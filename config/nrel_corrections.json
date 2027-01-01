@@ -591,6 +591,38 @@
       "ordinance_url": "https://mail.hazletoncity.org/images/FINAL_2021_Hazleton_City_Zoning_Ordinance_6421.pdf",
       "checked_on": "2026-12-30",
       "why": "Every limit in the record matches the ordinance; only NREL's year is wrong. 2020 comes from an unadopted draft. Council passed Ordinance 2021-9 by 4 to 1 on September 8, 2021, and Ordinance 2022-13 recites that council adopted it."
+    },
+    {
+      "standard_id": "nrel:solar:51191:maximum_height",
+      "nrel_value": "15",
+      "ordinance_year": "2024",
+      "ordinance_url": "https://washingtoncountyva.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=9619&MeetingID=3606",
+      "checked_on": "2027-01-01",
+      "why": "The limit matches the ordinance; only NREL's year is wrong. 2025 comes from a draft. The Board of Supervisors adopted the ordinance on June 11, 2024."
+    },
+    {
+      "standard_id": "nrel:solar:51191:noise",
+      "nrel_value": "50",
+      "ordinance_year": "2024",
+      "ordinance_url": "https://washingtoncountyva.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=9619&MeetingID=3606",
+      "checked_on": "2027-01-01",
+      "why": "The limit matches the ordinance; only NREL's year is wrong. 2025 comes from a draft. The Board of Supervisors adopted the ordinance on June 11, 2024."
+    },
+    {
+      "standard_id": "nrel:solar:51191:property_line_non_participating",
+      "nrel_value": "50",
+      "ordinance_year": "2024",
+      "ordinance_url": "https://washingtoncountyva.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=9619&MeetingID=3606",
+      "checked_on": "2027-01-01",
+      "why": "The limit matches the ordinance; only NREL's year is wrong. 2025 comes from a draft. The Board of Supervisors adopted the ordinance on June 11, 2024."
+    },
+    {
+      "standard_id": "nrel:solar:51191:structures_non_participating",
+      "nrel_value": "100",
+      "ordinance_year": "2024",
+      "ordinance_url": "https://washingtoncountyva.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=9619&MeetingID=3606",
+      "checked_on": "2027-01-01",
+      "why": "The limit matches the ordinance; only NREL's year is wrong. 2025 comes from a draft. The Board of Supervisors adopted the ordinance on June 11, 2024."
     }
   ],
   "places": [

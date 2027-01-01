@@ -9,11 +9,11 @@ Written by `scripts/county_record_score.py` from `config/county_record_score.jso
 | Tier | Counties | Meaning |
 |---|---:|---|
 | closed | 64 | Closed: a moratorium or ban in force, or rules that act as one, county-wide |
-| severe | 239 | Severe: rules likely to block most projects |
-| restrictive | 340 | Restrictive: material rules, or blocked projects |
+| severe | 240 | Severe: rules likely to block most projects |
+| restrictive | 341 | Restrictive: material rules, or blocked projects |
 | regulated | 700 | Regulated but open: rules in force, projects approved under them |
 | open | 559 | Open: nothing restrictive on record |
-| no_record | 1242 | No record and no negative check: scored on the profile prior alone |
+| no_record | 1240 | No record and no negative check: scored on the profile prior alone |
 
 ## Reference counties
 
@@ -21,7 +21,7 @@ Written by `scripts/county_record_score.py` from `config/county_record_score.jso
 |---|---|---|---:|---:|---:|---:|---:|---|---|
 | Nicholas, KY | closed | 43.32 (98.7) | 43.32 | 43.32 | 0.0 | 0 | 0.0 | 0.0302 (1) | queue:q_ef439d5e2f (setback, severity 3, in_force, Nicholas County) |
 | Cherokee, KS | closed | 55.36 (99.8) | 55.36 | 46.36 | 9.0 | 0 | 0.0 | 0.2662 (8) | queue:q_011039b3ee (moratorium, severity 4, in_force, Cherokee County) |
-| Harris, TX | restrictive | 21.5 (87.7) | 21.5 | 15.0 | 0.0 | 10 | 7.5 | 0.2969 (8) | queue:q_bbb012a590-2 (setback, severity 3, in_force, Pasadena) |
+| Harris, TX | restrictive | 21.5 (87.6) | 21.5 | 15.0 | 0.0 | 10 | 7.5 | 0.2969 (8) | queue:q_bbb012a590-2 (setback, severity 3, in_force, Pasadena) |
 | Linn, IA | restrictive | 16.0 (83.3) | 16.0 | 18.0 | 0.0 | 0 | 9.0 | 0.666 (10) | queue:q_67a202417a (setback, severity 2, in_force, Linn County) |
 
 ## State preemption
@@ -61,11 +61,11 @@ Each rule in `state_preemption` caps the severity a local instrument counts at (
 | Tier with no cap | closed | severe | restrictive | regulated | open | no_record |
 |---|---:|---:|---:|---:|---:|---:|
 | closed | 64 | 11 | 10 | 5 | 1 | 0 |
-| severe | 0 | 228 | 42 | 53 | 3 | 0 |
-| restrictive | 0 | 0 | 288 | 59 | 21 | 0 |
+| severe | 0 | 229 | 42 | 53 | 3 | 0 |
+| restrictive | 0 | 0 | 289 | 59 | 21 | 0 |
 | regulated | 0 | 0 | 0 | 583 | 46 | 0 |
 | open | 0 | 0 | 0 | 0 | 488 | 0 |
-| no_record | 0 | 0 | 0 | 0 | 0 | 1242 |
+| no_record | 0 | 0 | 0 | 0 | 0 | 1240 |
 
 Rows are the tier with no cap, columns the tier scored.
 
@@ -83,15 +83,15 @@ Rows are the tier with no cap, columns the tier scored.
 | Kalamazoo, MI | severe to regulated | 38.45 to 3.8 | 40.53 | MI-local_preemption-1 |
 | Morrison, MN | severe to regulated | 39.07 to 4.5 | 42.15 | MN-local_preemption-1 |
 | Santa Clara, CA | severe to regulated | 37.38 to 3.04 | 41.85 | CA-local_preemption-1 |
-| Ramsey, MN | severe to regulated | 38.2 to 4.2 | 44.5 | MN-local_preemption-1 |
+| Ramsey, MN | severe to regulated | 38.21 to 4.2 | 44.5 | MN-local_preemption-1 |
 | Allegan, MI | severe to regulated | 37.1 to 3.2 | 33.9 | MI-local_preemption-1 |
-| El Dorado, CA | severe to regulated | 37.0 to 4.2 | 42.38 | CA-local_preemption-1 |
-| Butte, CA | severe to regulated | 36.04 to 4.5 | 40.7 | CA-local_preemption-1 |
+| El Dorado, CA | severe to regulated | 37.01 to 4.2 | 42.38 | CA-local_preemption-1 |
+| Butte, CA | severe to regulated | 36.05 to 4.5 | 40.7 | CA-local_preemption-1 |
 | Yakima, WA | severe to regulated | 38.0 to 7.28 | 30.72 | WA-local_preemption-1 |
 | Shasta, CA | severe to regulated | 34.0 to 3.4 | 30.6 | CA-local_preemption-1 |
 | Merced, CA | severe to open | 33.13 to 2.7 | 38.0 | CA-local_preemption-1 |
 | Iosco, MI | severe to regulated | 34.29 to 4.76 | 36.8 | MI-local_preemption-1 |
-| Effingham, IL | closed to restrictive | 41.63 to 12.11 | 39.35 | IL-local_preemption-1;IL-local_preemption-3 |
+| Effingham, IL | closed to restrictive | 41.63 to 12.12 | 39.35 | IL-local_preemption-1;IL-local_preemption-3 |
 | Crow Wing, MN | severe to regulated | 33.0 to 4.4 | 28.6 | MN-local_preemption-1 |
 
 ### Partial exemptions
@@ -123,12 +123,12 @@ Deciles of U.S. counties ranked by combined score, ties broken by Headwind score
 | 2 | 314 | 0.98 to 1.65 | -1.279 to -0.842 |
 | 3 | 315 | 1.65 to 2.7 | -0.841 to -0.524 |
 | 4 | 314 | 2.79 to 3.81 | -0.523 to -0.253 |
-| 5 | 314 | 3.81 to 5.21 | -0.253 to 0.0 |
-| 6 | 315 | 5.25 to 7.29 | 0.0 to 0.253 |
-| 7 | 314 | 7.29 to 10.0 | 0.254 to 0.524 |
-| 8 | 315 | 10.0 to 13.01 | 0.525 to 0.842 |
-| 9 | 314 | 13.07 to 24.48 | 0.843 to 1.281 |
-| 10 | 314 | 24.5 to 62.55 | 1.283 to 3.542 |
+| 5 | 314 | 3.81 to 5.27 | -0.253 to 0.0 |
+| 6 | 315 | 5.35 to 7.33 | 0.0 to 0.253 |
+| 7 | 314 | 7.33 to 10.0 | 0.254 to 0.524 |
+| 8 | 315 | 10.0 to 13.08 | 0.525 to 0.842 |
+| 9 | 314 | 13.08 to 24.5 | 0.843 to 1.281 |
+| 10 | 314 | 24.51 to 62.55 | 1.283 to 3.542 |
 
 ## Highest combined scores
 
@@ -151,10 +151,10 @@ Deciles of U.S. counties ranked by combined score, ties broken by Headwind score
 | Osage, KS | closed | 49.0 | sabin:REC-0133 (ban, severity 4, in_force, Osage County) |
 ## Build-out
 
-755 counties have at least one uncontested plant counted as an approval (1767 plants); for 377 of them it is the only evidence on record.
+755 counties have at least one uncontested plant counted as an approval (1767 plants); for 376 of them it is the only evidence on record.
 
 
 ## Record against Headwind score
 
-1382 counties have a record. Of those in the top three Headwind deciles, 320 are open or regulated on their record; of those in the bottom three, 21 are closed or severe. These are the counties where the two scores disagree most.
+1385 counties have a record. Of those in the top three Headwind deciles, 320 are open or regulated on their record; of those in the bottom three, 21 are closed or severe. These are the counties where the two scores disagree most.
 
