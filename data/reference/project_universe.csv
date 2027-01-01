@@ -26807,7 +26807,7 @@ q:pjm:ac1-068,queue_request,pjm:ac1-068,,Pickaway County Solar,OH,39129,solar,49
 q:pjm:ac1-069,queue_request,pjm:ac1-069,,Pickaway County II Solar,OH,39129,solar,49.9,2016-09-28,operational,,2025-01-17,,,
 q:pjm:ac1-165,queue_request,pjm:ac1-165,,Buckeye Plains II Solar,OH,39129,solar,49.9,2016-11-02,operational,,2025-01-17,,,
 q:pjm:ac1-166,queue_request,pjm:ac1-166,,Buckeye Plains Solar,OH,39129,solar,49.9,2016-11-02,operational,,2025-01-17,,,
-q:pjm:ac2-029,queue_request,pjm:ac2-029,,Circleville Solar Energy,OH,39129,solar,70,2017-02-02,suspended,,,,con_aa9895edc3,pending
+q:pjm:ac2-029,queue_request,pjm:ac2-029,,Circleville Solar Energy,OH,39129,solar,70,2017-02-02,suspended,,,,con_aa9895edc3,blocked_confirmed
 q:pjm:ac2-051,queue_request,pjm:ac2-051,,,OH,39129,solar,10,2017-02-13,withdrawn,2017-03-24,,,,
 q:pjm:ad2-162,queue_request,pjm:ad2-162,,Scioto Farms Solar Project,OH,39129,solar,110,2018-03-27,withdrawn,2023-06-21,,,con_74592f9013,blocked_confirmed
 q:pjm:ae2-149,queue_request,pjm:ae2-149,,,OH,39129,battery_storage;solar,400,2019-03-14,withdrawn,2023-02-14,,,,
@@ -36772,7 +36772,7 @@ q:pjm:ac2-121,queue_request,pjm:ac2-121,,,VA,51047,solar,150,2017-03-23,withdraw
 q:pjm:ad1-049,queue_request,pjm:ad1-049,,,VA,51047,solar,20,2017-08-03,withdrawn,2018-09-11,,,,
 q:pjm:ad1-115,queue_request,pjm:ad1-115,,Greenwood Solar,VA,51047,solar,50,2017-09-27,active,,,,,
 q:pjm:ae1-057,queue_request,pjm:ae1-057,,,VA,51047,solar,5,2018-07-26,withdrawn,2018-11-07,,,,
-q:pjm:ae1-153,queue_request,pjm:ae1-153,,Maroon Solar,VA,51047,solar,149,2018-09-25,suspended,,,,con_6bda829f04,blocked_unverified
+q:pjm:ae1-153,queue_request,pjm:ae1-153,,Maroon Solar,VA,51047,solar,149,2018-09-25,suspended,,,,con_6bda829f04,blocked_confirmed
 q:pjm:ae1-180,queue_request,pjm:ae1-180,,,VA,51047,solar,20,2018-09-25,withdrawn,2019-08-07,,,,
 q:pjm:ae2-188,queue_request,pjm:ae2-188,,,VA,51047,battery_storage,40,2019-03-18,withdrawn,2020-03-27,,,,
 q:pjm:af2-401,queue_request,pjm:af2-401,,Stevensburg Road Solar,VA,51047,solar,9.272,2020-03-31,withdrawn,2021-05-11,,,,
@@ -37197,9 +37197,9 @@ q:pjm:ai1-123,queue_request,pjm:ai1-123,,,VA,51111,solar,59,2022-09-08,active,,,
 q:pjm:ai1-124,queue_request,pjm:ai1-124,,,VA,51111,solar,125,2022-09-08,active,,,,,
 q:pjm:ai1-203,queue_request,pjm:ai1-203,,,VA,51111,solar,300,2022-09-10,active,,,,,
 q:pjm:ag2-680,queue_request,pjm:ag2-680,,,VA,51113,solar,202,2021-03-31,withdrawn,2024-12-18,,,,
-c:con_86fcc0dbaf,contested_only,,,New Hope Agrisolar Project,VA,51117,solar,,,,,,,con_86fcc0dbaf,blocked_unverified
+c:con_86fcc0dbaf,contested_only,,,New Hope Agrisolar Project,VA,51117,solar,,,,,,,con_86fcc0dbaf,blocked_confirmed
 c:con_dd617d6622,contested_only,,,7 Bridges Solar Project,VA,51117,solar,105,,,,,,con_dd617d6622,blocked_unverified
-c:con_e261469cb2,contested_only,,,Lone Oak Agrisolar Project,VA,51117,solar,,,,,,,con_e261469cb2,blocked_unverified
+c:con_e261469cb2,contested_only,,,Lone Oak Agrisolar Project,VA,51117,solar,,,,,,,con_e261469cb2,blocked_confirmed
 eia:63909:operating,plant,,63909,Otter Creek Solar,VA,51117,solar,60,,operating,,,2023,,
 q:pjm:ab2-043,queue_request,pjm:ab2-043,,Bluestone Farm Solar,VA,51117,solar,49.9,2016-02-29,operational,,2021-04-03,,,
 q:pjm:ab2-060,queue_request,pjm:ab2-060,,Chase City Solar,VA,51117,solar,80,2016-03-25,operational,,2020-07-21,,,
