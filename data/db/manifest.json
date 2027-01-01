@@ -1,5 +1,5 @@
 {"columns":["file","name","kind","rows","bytes"],"rows":[
-["parquet/build_info.parquet","build_info","table",14,2972],
+["parquet/build_info.parquet","build_info","table",14,2970],
 ["parquet/case_project.parquet","case_project","table",46,1776],
 ["parquet/contested_project.parquet","contested_project","table",599,195683],
 ["parquet/county.parquet","county","table",3222,17953],

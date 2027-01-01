@@ -57,7 +57,7 @@ all,IA,Clarke County,19039,19039,adopted,0,0,res_06983fc527
 all,IA,Emmet County,19063,19063,adopted,0,0,res_04f17fbf13;res_22100e1f7c;res_dbb0169a99
 all,IA,Floyd County,19067,19067,adopted,1,0,res_1321979d78;res_8760f2ed84;res_9a872ba7a7
 all,IA,Hardin County,19083,19083,adopted,0,0,res_e998c83519
-all,IA,Henry County,19087,19087,adopted,0,0,res_55a77dd03c;res_5d11452623;res_d534ffce1b
+all,IA,Henry County,19087,19087,adopted,1,0,res_55a77dd03c;res_5d11452623;res_d534ffce1b
 all,IA,Humboldt County,19091,19091,expired,0,0,res_40e1036395;res_54712ccfe6
 all,IA,Jackson County,19097,19097,adopted,0,0,res_3d9daa14e1;res_b9d79a84ed
 all,IA,Johnson County,19103,19103,expired,0,0,res_a8ea9ee1a8
@@ -122,9 +122,9 @@ all,KS,Barton County,20009,20009,adopted,0,0,res_7f2ce9b3a9
 all,KS,Bourbon County,20011,20011,adopted,0,1,res_41dacebc09;res_fdbf3b9e3d
 all,KS,Brown County,20013,20013,adopted,0,0,res_0d2122ecfe;res_76dc1c25f4;res_af963b1c8d
 all,KS,Cherokee County,20021,20021,adopted,0,1,res_87d3ae709d;res_b87383a66e;res_ef13884340
-all,KS,Crawford County,20037,20037,adopted,0,0,res_514a7eba39;res_bcee17309a;res_ea5a10d01b
+all,KS,Crawford County,20037,20037,adopted,1,0,res_514a7eba39;res_bcee17309a;res_ea5a10d01b
 all,KS,Dickinson County,20041,20041,adopted,0,1,res_4386dd0d91;res_e4af898e31;res_faab116695
-all,KS,Franklin County,20059,20059,adopted,0,0,res_09bc3d83e9
+all,KS,Franklin County,20059,20059,adopted,1,0,res_09bc3d83e9
 all,KS,Geary County,20061,20061,adopted,0,1,res_269dd1c227;res_949e3cedbe;res_e9c575db43
 all,KS,Halstead,2029600,20079,adopted,0,0,res_7ebe2d2b49
 all,KS,Jefferson County,20087,20087,unknown,0,0,res_cde1d38773
@@ -219,7 +219,7 @@ all,MI,Montrose City,2655280,26049,adopted,0,0,res_56074b5856;res_c82c927541
 all,MI,Ogden Township,2609160260,26091,expired,0,0,res_e61b009909
 all,MI,Oshtemo Charter Township,2607761400,26077,adopted,0,0,res_78310c4fca
 all,MI,Plainfield,2606964640,26069,adopted,0,0,res_48626b4873
-all,MI,Portage,2665560,26077,adopted,0,1,res_bc38ac7804
+all,MI,Portage,2665560,26077,adopted,1,1,res_bc38ac7804
 all,MI,Riley Township,2614768620,26147,expired,0,0,res_f6bee2cd3c
 all,MI,Sanilac Township,2615171580,26151,adopted,0,0,res_594aefeac0
 all,MI,Stanton Township,2606176200,26061,expired,0,0,res_dd690b5df7
@@ -293,7 +293,7 @@ all,NY,Bedford,3611905320,36119,adopted,0,0,res_25f533c224
 all,NY,Benson,3604105958,36041,adopted,0,0,res_ac4e90f582
 all,NY,Berne,3600106211,36001,adopted,0,0,res_337e1aa287;res_db4c9ecfa0
 all,NY,Boston (Erie County),3602907454,36029,adopted,0,0,res_f13f600cdc
-all,NY,Broome County,36007,36007,adopted,0,0,res_00d7467877;res_bf2650c977
+all,NY,Broome County,36007,36007,adopted,1,0,res_00d7467877;res_bf2650c977
 all,NY,Busti,3601311451,36013,adopted,0,0,res_58a1580ff9;res_c43cbdccc2;res_ebed74a068
 all,NY,Butternuts,3607711528,36077,adopted,0,0,res_06569ad8d7
 all,NY,Byron,3603711572,36037,adopted,0,0,res_b0e70bce37;res_b2812cb359
@@ -320,7 +320,7 @@ all,NY,Clymer,3601316595,36013,adopted,0,0,res_f225823338
 all,NY,Cochecton,3610516661,36105,adopted,0,0,res_ed78758d58
 all,NY,Concord,3602917585,36029,adopted,0,0,res_37c3bfed00;res_9ad9908322
 all,NY,Corning,3610118267,36101,adopted,0,0,res_718ec32d7b
-all,NY,Cortlandt,3611918410,36119,adopted,0,0,res_b32907bff7
+all,NY,Cortlandt,3611918410,36119,adopted,1,0,res_b32907bff7
 all,NY,Cuyler,3602319499,36023,adopted,0,0,res_84b58a43a0;res_869e0cb0dd
 all,NY,De Witt Town,3606720478,36067,unknown,0,0,res_1b609d98aa
 all,NY,DeWitt,,36067,adopted,0,0,res_c78efe6872;res_e460616150
@@ -601,7 +601,7 @@ battery_storage,IA,Buchanan County,19019,19019,adopted,0,1,res_95e862cde6
 battery_storage,IA,Cherokee County,19035,19035,expired,0,0,res_7cb558afca
 battery_storage,IA,Emmet County,19063,19063,adopted,0,0,res_04f17fbf13
 battery_storage,IA,Floyd County,19067,19067,adopted,1,0,res_8760f2ed84
-battery_storage,IA,Henry County,19087,19087,adopted,0,1,res_55a77dd03c
+battery_storage,IA,Henry County,19087,19087,adopted,1,1,res_55a77dd03c
 battery_storage,IA,Jackson County,19097,19097,adopted,0,0,res_3d9daa14e1
 battery_storage,IA,Jones County,19105,19105,expired,0,1,res_908c5012c9
 battery_storage,IA,Madison County,19121,19121,adopted,0,1,res_f2c9ca8cc1
@@ -655,7 +655,7 @@ battery_storage,MI,Howard Charter Township (Cass County),2602739480,26027,propos
 battery_storage,MI,Huron County (solar and battery storage),26063,26063,adopted,1,0,res_56fcf2fc81
 battery_storage,MI,Kalamazoo,2642160,26077,adopted,0,1,res_daead303c0
 battery_storage,MI,Kalamazoo Township,2607742180,26077,adopted,0,0,res_20b5316c49
-battery_storage,MI,Portage,2665560,26077,adopted,0,1,res_bc38ac7804
+battery_storage,MI,Portage,2665560,26077,adopted,1,1,res_bc38ac7804
 battery_storage,MI,Riley Township,2614768620,26147,expired,0,0,res_f6bee2cd3c
 battery_storage,MI,Wales Township,2614782900,26147,expired,0,0,res_e48b4190ac
 battery_storage,MI,Webster Township,2616185100,26161,adopted,0,1,res_7c97b89755
@@ -687,7 +687,7 @@ battery_storage,NY,Bedford,3611905320,36119,adopted,0,0,res_25f533c224
 battery_storage,NY,Benson,3604105958,36041,adopted,0,0,res_ac4e90f582
 battery_storage,NY,Berne,3600106211,36001,adopted,0,0,res_337e1aa287
 battery_storage,NY,Boston (Erie County),3602907454,36029,adopted,0,0,res_f13f600cdc
-battery_storage,NY,Broome County,36007,36007,adopted,0,0,res_00d7467877
+battery_storage,NY,Broome County,36007,36007,adopted,1,0,res_00d7467877
 battery_storage,NY,Busti,3601311451,36013,adopted,0,0,res_c43cbdccc2
 battery_storage,NY,Butternuts,3607711528,36077,adopted,0,0,res_06569ad8d7
 battery_storage,NY,Byron,3603711572,36037,adopted,0,0,res_b2812cb359
@@ -705,7 +705,7 @@ battery_storage,NY,Claverack,3602116045,36021,adopted,0,0,res_696d66789d
 battery_storage,NY,Clymer,3601316595,36013,adopted,0,0,res_f225823338
 battery_storage,NY,Concord,3602917585,36029,adopted,0,0,res_37c3bfed00
 battery_storage,NY,Corning,3610118267,36101,adopted,0,0,res_718ec32d7b
-battery_storage,NY,Cortlandt,3611918410,36119,adopted,0,0,res_b32907bff7
+battery_storage,NY,Cortlandt,3611918410,36119,adopted,1,0,res_b32907bff7
 battery_storage,NY,Cuyler,3602319499,36023,adopted,0,0,res_84b58a43a0
 battery_storage,NY,Denmark,3604920214,36049,adopted,0,0,res_856ff7985d
 battery_storage,NY,Dover,3602720819,36027,adopted,0,0,res_8020fa9166
@@ -892,7 +892,7 @@ solar,KS,Barton County,20009,20009,adopted,0,0,res_7f2ce9b3a9
 solar,KS,Bourbon County,20011,20011,adopted,0,1,res_41dacebc09
 solar,KS,Brown County,20013,20013,adopted,0,1,res_0d2122ecfe
 solar,KS,Cherokee County,20021,20021,adopted,0,1,res_b87383a66e
-solar,KS,Crawford County,20037,20037,adopted,0,1,res_ea5a10d01b
+solar,KS,Crawford County,20037,20037,adopted,1,1,res_ea5a10d01b
 solar,KS,Dickinson County,20041,20041,adopted,0,1,res_faab116695
 solar,KS,Geary County,20061,20061,adopted,0,1,res_269dd1c227
 solar,KS,Linn County,20107,20107,expired,0,0,res_9b591697c4
@@ -1175,9 +1175,9 @@ wind,IN,Wells County,18179,18179,adopted,0,0,res_a06f5b2632
 wind,KS,Bourbon County,20011,20011,adopted,0,1,res_fdbf3b9e3d
 wind,KS,Brown County,20013,20013,expired,0,0,res_76dc1c25f4
 wind,KS,Cherokee County,20021,20021,adopted,0,1,res_87d3ae709d
-wind,KS,Crawford County,20037,20037,adopted,0,0,res_514a7eba39;res_bcee17309a
+wind,KS,Crawford County,20037,20037,adopted,1,0,res_514a7eba39;res_bcee17309a
 wind,KS,Dickinson County,20041,20041,adopted,0,1,res_e4af898e31
-wind,KS,Franklin County,20059,20059,adopted,0,0,res_09bc3d83e9
+wind,KS,Franklin County,20059,20059,adopted,1,0,res_09bc3d83e9
 wind,KS,Geary County,20061,20061,adopted,0,1,res_949e3cedbe
 wind,KS,Jefferson County,20087,20087,unknown,0,0,res_cde1d38773
 wind,KS,McPherson County,20113,20113,expired,0,0,res_27516f3b4c

@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "note": "Every number counts rows another module wrote; check it against the file named in the key.",
  "headline": {
   "restriction_instruments": 3164,
   "severe": 1132,
   "verified": 627,
-  "lapsed_unconfirmed": 42,
+  "lapsed_unconfirmed": 45,
   "severe_where_state_limits_local": 787,
   "projects": 599,
   "projects_confirmed": 338,
@@ -69,34 +69,34 @@
  },
  "worklists": {
   "outcomes": {
-   "rows": 250,
+   "rows": 251,
    "by_tier": {
     "pending": 150,
     "needs_review": 20,
+    "approval_check": 21,
     "blocked_unverified": 47,
-    "advanced_unverified": 13,
-    "approval_check": 20
+    "advanced_unverified": 13
    },
-   "overdue": 95,
+   "overdue": 131,
    "with_decision_language": 6,
    "with_located_url": 22
   },
   "restrictions": {
-   "rows": 2621,
+   "rows": 2623,
    "by_tier": {
     "compiled_flagged": 1947,
     "report_citation": 579,
     "compiled_record": 69,
-    "primary_source": 26
+    "primary_source": 28
    },
-   "lapsed": 49,
+   "lapsed": 55,
    "by_county_impact": {
-    "none": 2165,
+    "none": 2167,
     "sole_severe": 191,
     "sole_record": 265
    },
-   "with_located_url": 15,
-   "flagged": 384
+   "with_located_url": 9,
+   "flagged": 387
   },
   "negative_checks": {
    "rows": 60,
@@ -209,7 +209,7 @@
   "case_candidates_promoted": 46
  },
  "history": {
-  "snapshot_rows": 395,
+  "snapshot_rows": 396,
   "snapshot_files": 5,
   "headline_history_rows": 41,
   "headline_first_change": "2026-09-29",

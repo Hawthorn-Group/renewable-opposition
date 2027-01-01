@@ -13,7 +13,7 @@ and left out of the published outputs; lower severities are reported only.
 | Code | Severity | Issues |
 |---|---|---:|
 | PRIMARY_SOURCE_CONTRADICTS | HIGH | 499 |
-| END_DATE_PASSED | MEDIUM | 18 |
+| END_DATE_PASSED | MEDIUM | 22 |
 | SCOPE_DATA_CENTER_ONLY | HIGH | 8 |
 
 ## Quarantined rows
