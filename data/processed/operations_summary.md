@@ -4,40 +4,40 @@ Generated 2027-01-01 by `scripts/operations_summary.py`. Every number counts row
 
 ## Published
 
-3167 renewables-only restriction instruments (1134 severe, 630 verified, 45 past their end date with no confirmed extension, 789 severe ones in states whose siting law limits local reach); 599 contested projects (338 confirmed); 45 cases.
+3150 renewables-only restriction instruments (1119 severe, 630 verified, 31 past their end date with no confirmed extension, 776 severe ones in states whose siting law limits local reach); 599 contested projects (342 confirmed); 45 cases.
 
-Decided projects (events older than 90 days): 393, of which 232 blocked; confirmed outcomes only: 333, 186 blocked. Conditional on opposition being tracked; see headline_metrics.md.
+Decided projects (events older than 90 days): 394, of which 233 blocked; confirmed outcomes only: 337, 190 blocked. Conditional on opposition being tracked; see headline_metrics.md.
 
 ## Held back
 
-507 rows quarantined by the QC gate (`data/processed/qc_report.md` lists each with what releases it): 499 PRIMARY_SOURCE_CONTRADICTS, 8 SCOPE_DATA_CENTER_ONLY.
+531 rows quarantined by the QC gate (`data/processed/qc_report.md` lists each with what releases it): 523 PRIMARY_SOURCE_CONTRADICTS, 8 SCOPE_DATA_CENTER_ONLY.
 
 ## Worklists
 
 | Worklist | Rows | Notes |
 |---|---:|---|
-| outcome_worklist.csv | 251 | 131 overdue, 6 with decision language in their text, 22 with a located source |
-| restriction_worklist.csv | 2623 | 55 lapsed, 191 sole severe in a county, 9 with a located source |
+| outcome_worklist.csv | 246 | 130 overdue, 6 with decision language in their text, 21 with a located source |
+| restriction_worklist.csv | 2599 | 40 lapsed, 185 sole severe in a county, 8 with a located source |
 | negative_check_worklist.csv | 63 | 63 no check on record |
-| adjacency_worklist.csv | 292 | neighbours of blocked projects not yet examined |
+| adjacency_worklist.csv | 290 | neighbours of blocked projects not yet examined |
 | fips_misses.csv | 61 | 49 several_counties, 9 not_a_2024_county, 3 not_in_lookup |
 
 ## Review and promotion
 
-Queue: 321 promoted, 62 rejected, 53 confirmed, 5 pending, 24 awaiting_review, 216 lead. Case candidates: 233 (46 promoted, 8 started by a reviewer).
+Queue: 323 promoted, 62 rejected, 53 confirmed, 5 pending, 24 awaiting_review, 216 lead. Case candidates: 233 (46 promoted, 8 started by a reviewer).
 
-Promotion trail: 532 decisions from 2026-10-13 to 2027-01-01 (new or changed decisions only): 371 promoted, 66 held, 62 rejected, 32 awaiting_review, 1 unpublished.
+Promotion trail: 534 decisions from 2026-10-13 to 2027-01-01 (new or changed decisions only): 373 promoted, 66 held, 62 rejected, 32 awaiting_review, 1 unpublished.
 
 | Date | File | Action | What | Reason |
 |---|---|---|---|---|
+| 2027-01-01 | queue.csv | promoted | KS Wabaunsee County |  |
+| 2027-01-01 | queue.csv | promoted | NY Milton |  |
 | 2027-01-01 | queue.csv | promoted | SC Anderson County |  |
 | 2027-01-01 | queue.csv | promoted | NC Tyrrell County |  |
 | 2027-01-01 | queue.csv | promoted | NC White Lake |  |
 | 2026-12-31 | queue.csv | promoted | NC Windsor |  |
 | 2026-12-31 | queue.csv | promoted | NC Broadway |  |
 | 2026-12-31 | queue.csv | promoted | NC Sanford |  |
-| 2026-12-31 | queue.csv | promoted | NC Lee County |  |
-| 2026-12-31 | queue.csv | promoted | NC Yanceyville |  |
 
 ## What checking found
 
@@ -45,12 +45,12 @@ Reviewers' verdicts on primary sources, by the source family of the instrument c
 
 | Source family | Instruments checked | Confirmed | Contradicted | Opened | Archived | Snippet |
 |---|---:|---:|---:|---:|---:|---:|
-| Moratorium Nation | 121 | 72 | 49 | 118 | 3 | 0 |
-| NREL | 443 | 241 | 202 | 440 | 3 | 0 |
-| Sabin | 231 | 55 | 176 | 226 | 5 | 0 |
-| review queue | 8 | 4 | 4 | 6 | 2 | 0 |
+| Moratorium Nation | 122 | 69 | 53 | 119 | 3 | 0 |
+| NREL | 448 | 242 | 206 | 445 | 3 | 0 |
+| Sabin | 243 | 58 | 185 | 238 | 5 | 0 |
+| review queue | 12 | 5 | 7 | 10 | 2 | 0 |
 
-Outcome resolutions: 362 (182 blocked_confirmed, 149 advanced_confirmed, 29 pending, 2 restricted_conditional; by access 7 archived, 355 opened).
+Outcome resolutions: 366 (186 blocked_confirmed, 149 advanced_confirmed, 29 pending, 2 restricted_conditional; by access 7 archived, 359 opened).
 
 ## Live intake and fetched sources
 
@@ -79,4 +79,4 @@ Last error by source: gdelt_renewable_news (2026-12-30: 429 Client Error: Too Ma
 
 ## History and archive
 
-399 snapshot rows over 5 published files; 42 headline changes recorded (2026-09-29 to 2027-01-01). Sources: 339, of which 64 have an Internet Archive snapshot.
+403 snapshot rows over 5 published files; 42 headline changes recorded (2026-09-29 to 2027-01-01). Sources: 338, of which 64 have an Internet Archive snapshot.

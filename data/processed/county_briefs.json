@@ -298,8 +298,8 @@
    }
   },
   {
-   "as_of": "2026-12-29",
-   "facts_digest": "4b0f6960d1788f6730455f3cae93c74f1c5baf3452811b1bb89bcfa6b48e7c46",
+   "as_of": "2027-01-01",
+   "facts_digest": "be13274802ac20e394502c39521815b8ddff6c353159d5e13987afde0ba1c245",
    "fips": "36029",
    "format": "county_brief",
    "format_version": 1,
@@ -308,36 +308,37 @@
      "facts": [
       "nrel:wind:3602975000"
      ],
-     "text": "The Town of Tonawanda has a wind energy ban in force. It applies in that town, not county-wide."
+     "text": "The Town of Tonawanda has a wind siting ordinance in force, enacted April 9, 2024, that includes a prohibition. It applies in that town, not county-wide."
     },
     {
      "facts": [
-      "NY-siting_authority-1"
+      "NY-siting_authority-1",
+      "NY-local_preemption-1"
      ],
-     "text": "Under New York law, renewable energy facilities of 25 MW or more need a siting permit from the Office of Renewable Energy Siting and Electric Transmission (ORES). Smaller facilities stay under municipal land use control, and battery storage that is not co-located with a facility of that size is outside the ORES rules."
+     "text": "New York's Office of Renewable Energy Siting and Electric Transmission (ORES) permits renewable energy facilities of 25 MW or more, with any co-located storage. Smaller facilities stay under municipal land use control, and ORES may decline to apply a local law it finds unreasonably burdensome to a facility under its review."
     },
     {
      "facts": [
       "mn:ny-boston-erie-county-2024",
       "mn:ny-eden-2025"
      ],
-     "text": "Two towns have battery storage moratoriums in force with end dates on record. The Town of Boston moratorium runs to June 8, 2027, and the Town of Eden moratorium runs to June 15, 2027."
+     "text": "The Town of Boston's battery storage moratorium runs to June 8, 2027, and the Town of Eden's runs to June 15, 2027."
     },
     {
      "facts": [
       "mn:ny-concord-2024",
       "mn:ny-concord-2024-2"
      ],
-     "text": "The Town of Concord adopted separate moratoriums on battery storage and solar energy. The Town Board extended both for six months on June 11, 2026, which takes the battery storage moratorium to approximately December 2026."
+     "text": "The Town of Concord extended its separate battery storage and solar energy moratoriums by six months at its June 11, 2026 Town Board meeting. The record puts the battery storage end date at approximately December 2026."
     }
    ],
    "made_by": {
-    "commit": "bb76d9c",
+    "commit": "9a4ddbd",
     "config_version": "2026-11-24",
-    "drafted_on": "2026-12-29",
-    "drafter": "agent:brief-drafter-2 (Claude Code, 2026-12-29)",
-    "reviewed_on": "2026-12-29",
-    "reviewer": "agent:blind-reviewer-12 (Claude Code, 2026-12-29)"
+    "drafted_on": "2027-01-01",
+    "drafter": "agent:brief-drafter-1 (Claude Code, 2027-01-01)",
+    "reviewed_on": "2027-01-01",
+    "reviewer": "agent:blind-reviewer-3 (Claude Code, 2027-01-01)"
    },
    "product": "renewables",
    "sections": {
@@ -351,15 +352,14 @@
       "nrel:solar:3602955277",
       "nrel:wind:3602903199"
      ],
-     "text": "Tonawanda bans wind energy, Boston and Eden have battery storage moratoriums, and Concord extended its battery storage and solar moratoriums in June 2026, each within its own town. NREL's compilation also lists a solar prohibition in Orchard Park (Unverified lead) and a wind prohibition in Aurora (Unverified lead)."
+     "text": "Town rules on record include Tonawanda's wind prohibition, battery storage moratoriums in Boston, Eden, and Concord, and a solar moratorium in Concord. Solar and wind siting ordinances compiled by NREL include prohibitions on solar in Orchard Park (Unverified lead) and wind in Aurora (Unverified lead), and each rule applies only in its own town."
     },
     "state_rules": {
      "facts": [
       "NY-siting_authority-1",
-      "NY-local_preemption-1",
       "NY-state_setback_standard-1"
      ],
-     "text": "ORES permits renewable energy facilities of 25 MW or more under uniform state setbacks and noise limits, and it may decline to apply a local law it finds unreasonably burdensome. Smaller facilities stay under municipal land use control."
+     "text": "Renewable energy facilities of 25 MW or more need an ORES siting permit, and smaller facilities stay under municipal land use control. ORES applies uniform setbacks and noise limits to the wind and solar facilities it permits, and battery storage not co-located with such a facility is outside its rules."
     }
    }
   }
