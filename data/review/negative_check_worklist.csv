@@ -1,4 +1,7 @@
 county_fips,state,county,reason,last_requested,requests,suggested_sources
+45075,SC,Orangeburg,no check on record,2026-12-31,1,"county code library or ordinance page; commission minutes for the last 3 years; news search for solar, wind and battery storage; state PSC or siting dockets"
+45055,SC,Kershaw,no check on record,2026-12-31,1,"county code library or ordinance page; commission minutes for the last 3 years; news search for solar, wind and battery storage; state PSC or siting dockets"
+37103,NC,Jones,no check on record,2026-12-31,1,"county code library or ordinance page; commission minutes for the last 3 years; news search for solar, wind and battery storage; state PSC or siting dockets"
 37175,NC,Transylvania,no check on record,2026-12-30,1,"county code library or ordinance page; commission minutes for the last 3 years; news search for solar, wind and battery storage; state PSC or siting dockets"
 37117,NC,Martin,no check on record,2026-12-30,1,"county code library or ordinance page; commission minutes for the last 3 years; news search for solar, wind and battery storage; state PSC or siting dockets"
 37113,NC,Macon,no check on record,2026-12-30,1,"county code library or ordinance page; commission minutes for the last 3 years; news search for solar, wind and battery storage; state PSC or siting dockets"
