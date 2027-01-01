@@ -530,6 +530,29 @@ def test_a_verified_sibling_instrument_lends_its_primary_source_as_a_lead():
     assert out["mn:ks-y"]["located_url"] == "" and "sabin:REC-7" not in out["mn:ks-y"]["flags"]
 
 
+def test_a_township_borrows_a_source_only_from_its_own_county():
+    def town(mid, fips, url="", state="PA", kind="Township", name="Jackson Township"):
+        row = classify.stamp("restrictions", mn("wind", "wind", moratorium_id=mid, jurisdiction=name,
+                                                jurisdiction_type=kind, state=state), T)
+        return {**row, "county_fips_all": fips, "verification": "verified" if url else "unverified",
+                "primary_source_url": url}
+    cambria = town("cambria", "42021", "https://cambria.gov/o.pdf")
+    york = town("york", "42133", "https://york.gov/o.pdf")
+    lebanon, york_2 = town("lebanon", "42075"), town("york-2", "42133", kind="Municipality")
+    # Same name and state, another county: no lead. The same county's document
+    # is found even when another county's comes first.
+    assert vw.sibling_sources([cambria, york, lebanon, york_2]) == {"mn:york-2": ("mn:york", "https://york.gov/o.pdf")}
+    out = {r["instrument_id"]: r for r in vw.restriction_rows([cambria, york, lebanon, york_2], checked=set(), today=T)}
+    assert out["mn:lebanon"]["located_url"] == "" and "primary source held" not in out["mn:lebanon"]["flags"]
+    # A place in two counties matches on either; one with no county matches nothing.
+    assert vw.sibling_sources([york, town("both", "42001;42133")]) == {"mn:both": ("mn:york", "https://york.gov/o.pdf")}
+    assert vw.sibling_sources([york, town("nowhere", "")]) == {}
+    # A county's name is unique in its state, so it needs no county code.
+    county = town("c1", "", "https://c.gov/o.pdf", kind="County", name="York County")
+    assert vw.sibling_sources([county, town("c2", "42133", kind="County", name="York")]) == {
+        "mn:c2": ("mn:c1", "https://c.gov/o.pdf")}
+
+
 def test_concerns_come_from_the_text_by_a_fixed_table_with_word_boundaries():
     assert classify.concerns({"description": "Neighbors cited prime farmland, property values and shadow flicker."}) \
         == "farmland;property_value;shadow_flicker"

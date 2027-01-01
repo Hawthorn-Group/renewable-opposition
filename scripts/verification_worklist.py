@@ -67,6 +67,7 @@ reports the decision:
                 against a primary source, that document almost certainly
                 covers this one too. Its URL goes in located_url when the
                 row has none, and flags says which instrument holds it. A
+                town, city or township matches only within its own county. A
                 lead for the reviewer: the row stays unverified until someone
                 reads the document against it.
   Outcomes      age_days counts from the latest date in event_date_text (the
@@ -336,28 +337,36 @@ def county_impacts(restrictions: list[dict]) -> dict[str, str]:
     return out
 
 
-def _place_key(row: dict) -> tuple | None:
+def _place_keys(row: dict) -> set[tuple]:
+    """The places a row can match on. A municipality's name repeats within a
+    state (Pennsylvania has a Jackson Township in many counties), so it gets
+    one key per county it lies in, and none when its county is unknown. A
+    county's or state's own name is unique, so it needs no county code."""
+    kind = jurisdiction_kind(_s(row.get("jurisdiction_type")))
     try:
-        return (jurisdiction_key(_s(row.get("state")), jurisdiction_kind(_s(row.get("jurisdiction_type"))),
-                                 _s(row.get("jurisdiction"))), _s(row.get("technology")))
+        key = (jurisdiction_key(_s(row.get("state")), kind, _s(row.get("jurisdiction"))), _s(row.get("technology")))
     except ValueError:
-        return None
+        return set()
+    return {(*key, f) for f in _fips(row)} if kind == "municipal" else {(*key, "")}
 
 
 def sibling_sources(restrictions: list[dict]) -> dict[str, tuple[str, str]]:
     """instrument_id -> (sibling instrument_id, its primary_source_url) for
-    every unverified instrument that shares jurisdiction and technology with a
-    verified one from another instrument."""
+    every unverified instrument that shares jurisdiction (a municipality within
+    its county) and technology with a verified one from another instrument."""
     held: dict[tuple, tuple[str, str]] = {}
     for r in restrictions:
-        key = _place_key(r)
-        if key and _s(r.get("verification")) == "verified" and _s(r.get("primary_source_url")):
-            held.setdefault(key, (_s(r.get("instrument_id")), _s(r.get("primary_source_url"))))
+        if _s(r.get("verification")) == "verified" and _s(r.get("primary_source_url")):
+            for key in _place_keys(r):
+                held.setdefault(key, (_s(r.get("instrument_id")), _s(r.get("primary_source_url"))))
     out: dict[str, tuple[str, str]] = {}
     for r in restrictions:
-        key, iid = _place_key(r), _s(r.get("instrument_id"))
-        if key in held and held[key][0] != iid and _s(r.get("verification")) != "verified":
-            out.setdefault(iid, held[key])
+        iid = _s(r.get("instrument_id"))
+        if _s(r.get("verification")) == "verified":
+            continue
+        for key in sorted(_place_keys(r)):
+            if key in held and held[key][0] != iid:
+                out.setdefault(iid, held[key])
     return out
 
 
