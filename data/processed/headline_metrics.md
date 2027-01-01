@@ -8,17 +8,17 @@ however many technologies it covers. Quote these, not row counts.
 
 | | Renewables only | Also covers data centers |
 |---|---:|---:|
-| Instruments | 3150 | 76 |
-| Severe (severity 3 or 4) | 1119 | 66 |
+| Instruments | 3151 | 76 |
+| Severe (severity 3 or 4) | 1120 | 66 |
 | States | 51 | 28 |
 | Evidence: compiled_flagged | 1934 | 8 |
 | Evidence: compiled_record | 19 | 49 |
-| Evidence: primary_source | 630 | 19 |
+| Evidence: primary_source | 631 | 19 |
 | Evidence: report_citation | 567 | 0 |
-| Verification: verified | 630 | 19 |
+| Verification: verified | 631 | 19 |
 | Verification: located | 0 | 0 |
 | Verification: unverified | 2520 | 57 |
-| Currency: in_force | 989 | 59 |
+| Currency: in_force | 990 | 59 |
 | Currency: lapsed_unconfirmed | 31 | 9 |
 | Currency: pending | 7 | 8 |
 | Currency: unknown | 2123 | 0 |
@@ -29,7 +29,7 @@ Of the severe instruments, 776 (renewables only) and 27 (also covering data cent
 
 Currency: in_force means the status is active or extended and no end date has passed. lapsed_unconfirmed means the instrument's own end date is before the build date and no reviewer has confirmed an extension; it keeps its source status and severity, so subtract it before quoting what is in force today. unknown is a row with no status (NREL ordinance features).
 
-3419 published rows describe 3226 instruments.
+3420 published rows describe 3227 instruments.
 
 ## Contested projects
 
@@ -120,7 +120,7 @@ Instruments (restrictions) and projects by the source they came from, with their
 | Restrictions | Sabin 2025 (not in 2026 edition) | 44 | 31 | 2 | 0 | 42 |
 | Restrictions | NREL | 2169 | 536 | 239 | 0 | 1930 |
 | Restrictions | Moratorium Nation | 148 | 137 | 68 | 0 | 80 |
-| Restrictions | review queue | 290 | 128 | 286 | 0 | 4 |
+| Restrictions | review queue | 291 | 129 | 287 | 0 | 4 |
 | Contested projects | Sabin 2026 | 568 |  | 352 | 0 | 216 |
 | Contested projects | Sabin 2025 (not in 2026 edition) | 6 |  | 4 | 0 | 2 |
 | Contested projects | review queue | 25 |  | 23 | 0 | 2 |

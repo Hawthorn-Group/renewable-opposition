@@ -232,6 +232,8 @@ county_fips,state,county,trigger_instrument_id,trigger_jurisdiction,trigger_stat
 18047,IN,Franklin,mn:in-dearborn-county-2026,Dearborn County,IN,moratorium,active,2026-02-24,battery_storage;solar,"""Franklin County"" Indiana moratorium OR ordinance solar OR wind OR ""battery storage"""
 31033,NE,Cheyenne,queue:q_97db31510f,Logan County,CO,setback,active,2026-02-17,solar,"""Cheyenne County"" Nebraska moratorium OR ordinance solar OR wind OR ""battery storage"""
 31033,NE,Cheyenne,queue:q_97d13b5f41,Logan County,CO,setback,active,2026-02-17,battery_storage,"""Cheyenne County"" Nebraska moratorium OR ordinance solar OR wind OR ""battery storage"""
+20127,KS,Morris,queue:q_100d9565d4,Marion County,KS,moratorium,active,2026-02-17,battery_storage,"""Morris County"" Kansas moratorium OR ordinance solar OR wind OR ""battery storage"""
+20017,KS,Chase,queue:q_100d9565d4,Marion County,KS,moratorium,active,2026-02-17,battery_storage,"""Chase County"" Kansas moratorium OR ordinance solar OR wind OR ""battery storage"""
 08125,CO,Yuma,queue:q_97db31510f,Logan County,CO,setback,active,2026-02-17,solar,"""Yuma County"" Colorado moratorium OR ordinance solar OR wind OR ""battery storage"""
 08125,CO,Yuma,queue:q_97d13b5f41,Logan County,CO,setback,active,2026-02-17,battery_storage,"""Yuma County"" Colorado moratorium OR ordinance solar OR wind OR ""battery storage"""
 42123,PA,Warren,queue:q_00434dcdfe,North Harmony,NY,zoning_restriction,active,2026-01-26,battery_storage,"""Warren County"" Pennsylvania moratorium OR ordinance solar OR wind OR ""battery storage"""

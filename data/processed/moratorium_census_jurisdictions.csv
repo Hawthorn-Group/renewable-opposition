@@ -127,6 +127,7 @@ all,KS,Halstead,2029600,20079,adopted,0,0,res_7ebe2d2b49
 all,KS,Jefferson County,20087,20087,unknown,0,0,res_cde1d38773
 all,KS,Leavenworth County,20103,20103,expired,0,1,res_cb9b492901
 all,KS,Linn County,20107,20107,expired,0,0,res_9b591697c4
+all,KS,Marion County,20115,20115,adopted,0,0,res_c746353573
 all,KS,McPherson County,20113,20113,adopted,0,0,res_27516f3b4c;res_a523c8c5f5;res_db802b554d
 all,KS,Nemaha County,20131,20131,expired,0,0,res_775ad915fc
 all,KS,Neosho County,20133,20133,adopted,0,1,res_80626f807b
@@ -618,6 +619,7 @@ battery_storage,KS,Dickinson County,20041,20041,adopted,0,1,res_4386dd0d91
 battery_storage,KS,Geary County,20061,20061,adopted,0,1,res_e9c575db43
 battery_storage,KS,Halstead,2029600,20079,adopted,0,0,res_7ebe2d2b49
 battery_storage,KS,Leavenworth County,20103,20103,expired,0,1,res_cb9b492901
+battery_storage,KS,Marion County,20115,20115,adopted,0,0,res_c746353573
 battery_storage,KS,McPherson County,20113,20113,expired,0,1,res_a523c8c5f5
 battery_storage,KS,Neosho County,20133,20133,adopted,0,1,res_80626f807b
 battery_storage,KS,Riley County,20161,20161,adopted,0,1,res_5c78669185

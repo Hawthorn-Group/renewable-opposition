@@ -946,7 +946,7 @@
 ["20109","KS","Logan",true,0,0,0,0,0,null,0,0,0,0,0,0,0,null,null,null,"not_examined"],
 ["20111","KS","Lyon",true,1,0,1,0,0,2,0,0,0,0,16,2,0,null,null,null,"has_records"],
 ["20113","KS","McPherson",true,1,1,0,0,1,4,1,1,0,0,1,1,0,null,null,null,"has_records"],
-["20115","KS","Marion",true,2,0,0,0,0,2,0,0,0,0,21,1,0,null,null,null,"has_records"],
+["20115","KS","Marion",true,3,1,1,0,1,4,0,0,0,0,21,1,0,null,null,null,"has_records"],
 ["20117","KS","Marshall",true,0,0,0,0,0,null,0,0,0,0,0,0,0,null,null,null,"not_examined"],
 ["20119","KS","Meade",true,0,0,0,0,0,null,0,0,0,0,0,0,0,null,null,null,"not_examined"],
 ["20121","KS","Miami",true,1,0,1,0,0,2,0,0,0,0,9,1,0,null,null,null,"has_records"],

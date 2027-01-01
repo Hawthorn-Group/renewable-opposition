@@ -896,8 +896,8 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 20009,KS,Barton,yes,moratorium_in_force,1,1,1,1,0,0,0,solar,,1,1,0,0,0,,6,1,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,25097,28.03
 20011,KS,Bourbon,yes,moratorium_in_force,0,1,1,1,0,0,1,solar;wind,2026,0,0,0,0,0,,5,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,14394,22.65
 20013,KS,Brown,yes,moratorium_in_force,1,2,2,1,0,0,1,solar;battery_storage,2026,0,0,0,0,1,,5,1,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,9343,16.37
-20015,KS,Butler,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,1,1,0,0,1,,7,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,68287,47.76
-20017,KS,Chase,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,5,0,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,2561,3.31
+20015,KS,Butler,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,1,1,0,0,1,,7,3,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,68287,47.76
+20017,KS,Chase,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,5,1,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,2561,3.31
 20019,KS,Chautauqua,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,5,0,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,3370,5.27
 20021,KS,Cherokee,yes,moratorium_in_force,1,2,2,1,0,0,1,solar;wind;battery_storage,2025,1,0,0,1,1,,6,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,19151,32.59
 20023,KS,Cheyenne,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,5,1,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,2628,2.58
@@ -909,7 +909,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 20035,KS,Cowley,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,1,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,34411,30.57
 20037,KS,Crawford,yes,moratorium_in_force,2,1,1,1,1,1,1,solar;wind,2026,0,0,0,0,1,,7,4,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,39008,66.14
 20039,KS,Decatur,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,1,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,2726,3.05
-20041,KS,Dickinson,yes,moratorium_in_force,0,1,1,1,0,0,1,solar;wind;battery_storage,2026,1,0,0,1,0,,6,1,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,18445,21.78
+20041,KS,Dickinson,yes,moratorium_in_force,0,1,1,1,0,0,1,solar;wind;battery_storage,2026,1,0,0,1,0,,6,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,18445,21.78
 20043,KS,Doniphan,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,7503,19.07
 20045,KS,Douglas,yes,rules_in_force,3,2,0,0,0,1,0,solar;wind,,1,0,0,1,2,,6,3,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,120302,263.96
 20047,KS,Edwards,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,2779,4.47
@@ -928,7 +928,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 20073,KS,Greenwood,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,7,0,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,5919,5.18
 20075,KS,Hamilton,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,5,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,2471,2.48
 20077,KS,Harper,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,5,0,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,5400,6.74
-20079,KS,Harvey,yes,severe_rules_in_force,2,1,1,0,0,1,0,battery_storage,2025,0,0,0,0,1,,5,3,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,33756,62.54
+20079,KS,Harvey,yes,severe_rules_in_force,2,1,1,0,0,1,0,battery_storage,2025,0,0,0,0,1,,5,4,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,33756,62.54
 20081,KS,Haskell,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,0,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,3641,6.3
 20083,KS,Hodgeman,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,1,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,1652,1.92
 20085,KS,Jackson,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,1,0,0,1,1,,6,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,13341,20.33
@@ -945,14 +945,14 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 20107,KS,Linn,yes,siting_standards_only,0,0,0,0,0,0,0,,,0,0,0,0,1,,5,1,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,9767,16.44
 20109,KS,Logan,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,0,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,2707,2.52
 20111,KS,Lyon,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,0,0,0,0,2,,6,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,32186,37.98
-20113,KS,McPherson,yes,moratorium_in_force,1,1,1,1,0,0,0,solar,,1,1,0,0,1,,6,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,30205,33.63
-20115,KS,Marion,yes,restrictions_status_unknown,2,0,0,0,0,2,0,,,0,0,0,0,2,,6,3,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,11754,12.45
+20113,KS,McPherson,yes,moratorium_in_force,1,1,1,1,0,0,0,solar,,1,1,0,0,1,,6,3,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,30205,33.63
+20115,KS,Marion,yes,moratorium_in_force,3,1,1,1,0,2,0,battery_storage,2026,0,0,0,0,2,,6,3,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,11754,12.45
 20117,KS,Marshall,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,9993,11.1
 20119,KS,Meade,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,0,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,3903,3.99
 20121,KS,Miami,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,0,0,0,0,1,,5,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,34938,60.67
 20123,KS,Mitchell,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,5,0,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,5779,8.23
 20125,KS,Montgomery,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,7,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,30940,48.07
-20127,KS,Morris,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,3,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,5340,7.68
+20127,KS,Morris,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,4,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,5340,7.68
 20129,KS,Morton,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,5,0,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,2611,3.58
 20131,KS,Nemaha,yes,severe_rules_in_force,1,1,1,0,0,0,0,wind,2022,0,0,0,0,0,,6,1,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,10160,14.16
 20133,KS,Neosho,yes,moratorium_in_force,0,1,1,1,0,0,1,battery_storage,2026,1,0,1,0,0,,6,3,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,15656,27.4

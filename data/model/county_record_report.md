@@ -9,9 +9,9 @@ Written by `scripts/county_record_score.py` from `config/county_record_score.jso
 | Tier | Counties | Meaning |
 |---|---:|---|
 | closed | 67 | Closed: a moratorium or ban in force, or rules that act as one, county-wide |
-| severe | 235 | Severe: rules likely to block most projects |
+| severe | 236 | Severe: rules likely to block most projects |
 | restrictive | 340 | Restrictive: material rules, or blocked projects |
-| regulated | 701 | Regulated but open: rules in force, projects approved under them |
+| regulated | 700 | Regulated but open: rules in force, projects approved under them |
 | open | 560 | Open: nothing restrictive on record |
 | no_record | 1241 | No record and no negative check: scored on the profile prior alone |
 
@@ -61,9 +61,9 @@ Each rule in `state_preemption` caps the severity a local instrument counts at (
 | Tier with no cap | closed | severe | restrictive | regulated | open | no_record |
 |---|---:|---:|---:|---:|---:|---:|
 | closed | 67 | 11 | 10 | 5 | 1 | 0 |
-| severe | 0 | 224 | 42 | 53 | 3 | 0 |
+| severe | 0 | 225 | 42 | 53 | 3 | 0 |
 | restrictive | 0 | 0 | 288 | 59 | 21 | 0 |
-| regulated | 0 | 0 | 0 | 584 | 46 | 0 |
+| regulated | 0 | 0 | 0 | 583 | 46 | 0 |
 | open | 0 | 0 | 0 | 0 | 489 | 0 |
 | no_record | 0 | 0 | 0 | 0 | 0 | 1241 |
 
@@ -76,13 +76,13 @@ Rows are the tier with no cap, columns the tier scored.
 | Yolo, CA | closed to regulated | 47.32 to 4.5 | 54.52 | CA-local_preemption-1 |
 | Freeborn, MN | closed to regulated | 44.2 to 4.5 | 50.36 | MN-local_preemption-1 |
 | Genesee, MI | closed to regulated | 47.42 to 7.92 | 39.5 | MI-local_preemption-1 |
-| Chisago, MN | closed to open | 41.59 to 2.85 | 47.72 | MN-local_preemption-1 |
+| Chisago, MN | closed to open | 41.61 to 2.85 | 47.72 | MN-local_preemption-1 |
 | Marathon, WI | closed to regulated | 48.13 to 9.51 | 51.5 | WI-local_preemption-1 |
 | Berrien, MI | closed to regulated | 41.38 to 6.62 | 34.76 | MI-local_preemption-1 |
-| Anoka, MN | severe to regulated | 38.94 to 4.2 | 42.38 | MN-local_preemption-1 |
+| Anoka, MN | severe to regulated | 38.96 to 4.2 | 42.38 | MN-local_preemption-1 |
 | Kalamazoo, MI | severe to regulated | 38.45 to 3.8 | 40.53 | MI-local_preemption-1 |
-| Morrison, MN | severe to regulated | 39.06 to 4.5 | 42.15 | MN-local_preemption-1 |
-| Santa Clara, CA | severe to regulated | 37.37 to 3.04 | 41.85 | CA-local_preemption-1 |
+| Morrison, MN | severe to regulated | 39.09 to 4.5 | 42.15 | MN-local_preemption-1 |
+| Santa Clara, CA | severe to regulated | 37.4 to 3.04 | 41.85 | CA-local_preemption-1 |
 | Ramsey, MN | severe to regulated | 38.18 to 4.2 | 44.5 | MN-local_preemption-1 |
 | Allegan, MI | severe to regulated | 37.1 to 3.2 | 33.9 | MI-local_preemption-1 |
 | El Dorado, CA | severe to regulated | 36.98 to 4.2 | 42.38 | CA-local_preemption-1 |
@@ -127,8 +127,8 @@ Deciles of U.S. counties ranked by combined score, ties broken by Headwind score
 | 6 | 315 | 5.27 to 7.22 | 0.0 to 0.253 |
 | 7 | 314 | 7.22 to 10.0 | 0.254 to 0.524 |
 | 8 | 315 | 10.0 to 13.0 | 0.525 to 0.842 |
-| 9 | 314 | 13.0 to 24.4 | 0.843 to 1.281 |
-| 10 | 314 | 24.4 to 62.55 | 1.283 to 3.542 |
+| 9 | 314 | 13.01 to 24.43 | 0.843 to 1.281 |
+| 10 | 314 | 24.48 to 62.55 | 1.283 to 3.542 |
 
 ## Highest combined scores
 
@@ -151,10 +151,10 @@ Deciles of U.S. counties ranked by combined score, ties broken by Headwind score
 | Lackawanna, PA | closed | 50.0 | nrel:wind:4206911240 (setback, severity 3, unknown, Carbondale Township) |
 ## Build-out
 
-756 counties have at least one uncontested plant counted as an approval (1768 plants); for 377 of them it is the only evidence on record.
+755 counties have at least one uncontested plant counted as an approval (1767 plants); for 377 of them it is the only evidence on record.
 
 
 ## Record against Headwind score
 
-1383 counties have a record. Of those in the top three Headwind deciles, 321 are open or regulated on their record; of those in the bottom three, 21 are closed or severe. These are the counties where the two scores disagree most.
+1383 counties have a record. Of those in the top three Headwind deciles, 320 are open or regulated on their record; of those in the bottom three, 21 are closed or severe. These are the counties where the two scores disagree most.
 

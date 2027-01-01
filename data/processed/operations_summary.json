@@ -2,9 +2,9 @@
  "generated": "2027-01-01",
  "note": "Every number counts rows another module wrote; check it against the file named in the key.",
  "headline": {
-  "restriction_instruments": 3150,
-  "severe": 1119,
-  "verified": 630,
+  "restriction_instruments": 3151,
+  "severe": 1120,
+  "verified": 631,
   "lapsed_unconfirmed": 31,
   "severe_where_state_limits_local": 776,
   "projects": 599,
@@ -105,7 +105,7 @@
    }
   },
   "adjacency": {
-   "rows": 290
+   "rows": 292
   },
   "fips_misses": {
    "rows": 61,
@@ -117,21 +117,28 @@
   }
  },
  "promotion_trail": {
-  "decisions": 534,
+  "decisions": 535,
   "by_action": {
-   "promoted": 373,
+   "promoted": 374,
    "held": 66,
    "rejected": 62,
    "awaiting_review": 32,
    "unpublished": 1
   },
   "by_file": {
-   "queue.csv": 480,
+   "queue.csv": 481,
    "cases_candidates.csv": 54
   },
   "first": "2026-10-13",
   "last": "2027-01-01",
   "recent": [
+   {
+    "date": "2027-01-01",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "KS Marion County",
+    "reason": ""
+   },
    {
     "date": "2027-01-01",
     "file": "queue.csv",
@@ -180,19 +187,12 @@
     "action": "promoted",
     "what": "NC Broadway",
     "reason": ""
-   },
-   {
-    "date": "2026-12-31",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "NC Sanford",
-    "reason": ""
    }
   ]
  },
  "review": {
   "queue_by_status": {
-   "promoted": 323,
+   "promoted": 324,
    "rejected": 62,
    "confirmed": 53,
    "pending": 5,
@@ -200,7 +200,7 @@
    "lead": 216
   },
   "queue_by_entity": {
-   "restriction": 533,
+   "restriction": 534,
    "contested_project": 134,
    "case": 16
   },
@@ -209,15 +209,15 @@
   "case_candidates_promoted": 46
  },
  "history": {
-  "snapshot_rows": 403,
+  "snapshot_rows": 406,
   "snapshot_files": 5,
   "headline_history_rows": 42,
   "headline_first_change": "2026-09-29",
   "headline_last_change": "2027-01-01",
   "latest": {
-   "restrictions": "3150",
-   "severe_restrictions": "1119",
-   "verified_restrictions": "630",
+   "restrictions": "3151",
+   "severe_restrictions": "1120",
+   "verified_restrictions": "631",
    "multi_sector_restrictions": "76",
    "contested_projects": "599",
    "confirmed_outcomes": "342",
@@ -230,7 +230,7 @@
   }
  },
  "source_archive": {
-  "sources": 338,
+  "sources": 339,
   "archived": 64,
   "archived_share": 0.189
  },

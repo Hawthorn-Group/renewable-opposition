@@ -1,35 +1,35 @@
 {
   "restrictions": {
-    "rows": 3419,
-    "instruments": 3226,
+    "rows": 3420,
+    "instruments": 3227,
     "by_scope": {
       "renewables_only": {
-        "instruments": 3150,
-        "severe_instruments": 1119,
+        "instruments": 3151,
+        "severe_instruments": 1120,
         "states": 51,
         "by_status": {
-          "active": 957,
+          "active": 958,
           "extended": 63,
           "pending": 7,
           "unknown": 2123
         },
         "by_technology": {
-          "battery_storage": 139,
+          "battery_storage": 140,
           "solar": 1610,
           "wind": 1554
         },
         "by_evidence_level": {
           "compiled_flagged": 1934,
           "compiled_record": 19,
-          "primary_source": 630,
+          "primary_source": 631,
           "report_citation": 567
         },
         "by_verification": {
           "unverified": 2520,
-          "verified": 630
+          "verified": 631
         },
         "by_currency": {
-          "in_force": 989,
+          "in_force": 990,
           "lapsed_unconfirmed": 31,
           "pending": 7,
           "unknown": 2123
@@ -101,17 +101,17 @@
         }
       },
       "review queue": {
-        "instruments": 290,
-        "severe_instruments": 128,
+        "instruments": 291,
+        "severe_instruments": 129,
         "by_verification": {
           "unverified": 4,
-          "verified": 286
+          "verified": 287
         }
       }
     },
     "by_verification": {
       "unverified": 2577,
-      "verified": 649
+      "verified": 650
     }
   },
   "contested_projects": {
