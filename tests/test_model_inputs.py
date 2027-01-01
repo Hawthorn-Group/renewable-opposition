@@ -421,3 +421,15 @@ def test_group_status_prefers_operational_then_still_queued():
     assert qm.group_status([{"status": "withdrawn"}, {"status": "operational"}]) == "operational"
     assert qm.group_status([{"status": "withdrawn"}, {"status": "suspended"}]) == "active"
     assert qm.group_status([{"status": "withdrawn"}]) == "withdrawn"
+
+
+def test_a_refused_census_or_lbnl_download_keeps_the_last_good_copy(monkeypatch, capsys):
+    def refuse(self, url, **_):
+        r = requests.Response()
+        r.url, r.status_code = url, 429
+        return r
+    monkeypatch.setattr(requests.Session, "get", refuse)
+    for mod in (fc, fq):
+        monkeypatch.setattr("sys.argv", [mod.__name__])
+        assert mod.main() == 0
+        assert f"::warning::{mod.__name__}" in capsys.readouterr().out

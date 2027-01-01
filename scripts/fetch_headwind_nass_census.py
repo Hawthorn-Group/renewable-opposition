@@ -23,6 +23,11 @@ The census comes out about a year and a half after its reference year, so the
 config reads it with lag_years 2. The next census (2027) is due in 2029; until
 then a rerun gives the same file.
 
+The robots.txt of www.nass.usda.gov closes the whole site to automated
+readers, so this script does not download the file (it did until 2026-12-31).
+When the 2027 census is out, a person downloads the file in a browser and
+passes it with --file; without it the committed copy stays.
+
 Guards before anything is written: the 2012, 2017 and 2022 censuses each have
 at least 2,500 counties with cropland, and each year's median cropland share
 lies between 0.02 and 0.6. A failure writes nothing.
@@ -34,16 +39,14 @@ from __future__ import annotations
 import csv
 import gzip
 import io
-import re
 import statistics
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import ROOT, read_csv, write_csv  # noqa: E402
+from common import ROOT, closed_source, read_csv, write_csv  # noqa: E402
 
 INDEX_URL = "https://www.nass.usda.gov/datasets/index.php"
-FILE_RE = re.compile(r"/sites/default/files/datasets/qs\.economics_\d{8}\.txt\.gz")
 OUT_PATH = ROOT / "data" / "reference" / "headwind_inputs" / "nass_census.csv"
 COVARIATES_PATH = ROOT / "data" / "reference" / "county_covariates.csv"
 FIXTURE = ROOT / "tests" / "fixtures" / "headwind_inputs" / "nass_census_sample.txt"
@@ -51,8 +54,6 @@ CROPLAND = "AG LAND, CROPLAND - ACRES"
 VALUE = "AG LAND, INCL BUILDINGS - ASSET VALUE, MEASURED IN $ / ACRE"
 GUARD_YEARS, MIN_COUNTIES = (2012, 2017, 2022), 2500
 FIELDS = ["county_fips", "year", "cropland_acres", "cropland_share", "land_value_per_acre"]
-USER_AGENT = ("renewable-opposition-pipeline/0.1 "
-              "(research; contact: github.com/Hawthorn-Group/renewable-opposition)")
 
 
 def _num(v: str) -> float | None:
@@ -134,29 +135,12 @@ def main() -> int:
     if "--selftest" in sys.argv:
         return _selftest()
     if "--dry-run" in sys.argv:
-        print(f"[dry-run] {INDEX_URL} -> qs.economics_<date>.txt.gz -> {OUT_PATH.relative_to(ROOT)}")
+        print(f"[dry-run] qs.economics_<date>.txt.gz from {INDEX_URL}, saved by hand -> {OUT_PATH.relative_to(ROOT)}")
         return 0
-    try:
-        if "--file" in sys.argv:
-            path = Path(sys.argv[sys.argv.index("--file") + 1])
-            with gzip.open(path, "rt", encoding="latin-1", newline="") as f:
-                found = parse(f)
-        else:
-            import requests
-            page = requests.get(INDEX_URL, headers={"User-Agent": USER_AGENT}, timeout=60)
-            page.raise_for_status()
-            m = FILE_RE.search(page.text)
-            if not m:
-                raise ValueError("no qs.economics file named on the datasets page")
-            with requests.get("https://www.nass.usda.gov" + m.group(0), headers={"User-Agent": USER_AGENT},
-                              stream=True, timeout=600) as resp:
-                resp.raise_for_status()
-                resp.raw.decode_content = False
-                with gzip.open(resp.raw, "rt", encoding="latin-1", newline="") as f:
-                    found = parse(f)
-    except Exception as exc:  # noqa: BLE001 - any download failure writes nothing
-        print(f"Download failed, nothing written: {exc}", file=sys.stderr)
-        return 1
+    if "--file" not in sys.argv:
+        return closed_source("fetch_headwind_nass_census", "www.nass.usda.gov", OUT_PATH)
+    with gzip.open(Path(sys.argv[sys.argv.index("--file") + 1]), "rt", encoding="latin-1", newline="") as f:
+        found = parse(f)
     rows = rows_from(found, land_area())
     bad = guard(rows)
     if bad:

@@ -75,7 +75,7 @@ def tree(tmp_path):
         restriction("r_shared", f"{HOME};{NEXT}", id="r_shared"),            # shared: never diffusion
     ])
     _write(data / "processed" / "contested_projects.csv", [
-        project("p_home_pending", HOME, "pending"),
+        project("p_home_pending", HOME, "pending", event_date_text=iso(18)),
         project("p_next_blocked", NEXT, "blocked_confirmed", finality_evidence="court_ruling: x",
                 verification="verified", evidence_level="confirmed", resolution_date="2024-03-01"),
         project("p_far_advanced", FAR, "advanced_unverified", event_date_text="2023"),
@@ -188,7 +188,7 @@ def test_recent_activity_counts_by_window_and_places_records_at_the_centroid(tre
     a = p["readings"]["recent_activity"]
     assert a["available"] and a["radius_mi"] == 25 and a["context_radius_mi"] == 50
     windows = {w["label"]: (w["restrictions"], w["projects"]) for w in a["windows"]}
-    # Allen (distance zero): two undated instruments, projects dated 2024 and 2022. Bourbon's centroid is
+    # Allen (distance zero): two undated instruments, projects dated 18 months ago and 2022. Bourbon's centroid is
     # 24.8 miles away: one instrument enacted three months ago and a project decided 2024-03-01.
     assert windows["undated"] == (2, 0) and windows["the last 12 months"] == (1, 0)
     assert windows["12 to 24 months ago"] == (0, 1) and windows["older"] == (0, 2)

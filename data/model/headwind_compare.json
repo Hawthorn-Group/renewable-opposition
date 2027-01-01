@@ -30,24 +30,24 @@
      0.7093
     ],
     "auc_full": [
-     0.6155,
-     0.6335
+     0.6182,
+     0.6297
     ],
     "brier_skill": [
-     -0.0175,
-     -0.0404
+     -0.0182,
+     -0.0444
     ],
-    "ece": 0.0783,
+    "ece": 0.085,
     "gain": [
-     -0.0161,
-     -0.0758
+     -0.0134,
+     -0.0796
     ],
     "gate": "HOLD",
     "gate_reasons": [
-     "NO_SKILL: Brier skill -0.039 < 0.05"
+     "NO_SKILL: Brier skill -0.042 < 0.05"
     ],
-    "mean_auc_full": 0.6245,
-    "mean_gain": -0.0459
+    "mean_auc_full": 0.624,
+    "mean_gain": -0.0465
    },
    "logistic": {
     "auc_base": [
@@ -55,24 +55,24 @@
      0.5293
     ],
     "auc_full": [
-     0.5987,
-     0.5441
+     0.5909,
+     0.5447
     ],
     "brier_skill": [
-     0.0032,
-     -0.2258
+     -0.008,
+     -0.2215
     ],
-    "ece": 0.1338,
+    "ece": 0.1315,
     "gain": [
-     0.0071,
-     0.0148
+     -0.0007,
+     0.0154
     ],
     "gate": "HOLD",
     "gate_reasons": [
-     "NO_SKILL: Brier skill -0.141 < 0.05"
+     "NO_SKILL: Brier skill -0.143 < 0.05"
     ],
-    "mean_auc_full": 0.5714,
-    "mean_gain": 0.0109
+    "mean_auc_full": 0.5678,
+    "mean_gain": 0.0073
    },
    "neural": {
     "auc_base": [
@@ -80,24 +80,24 @@
      0.5791
     ],
     "auc_full": [
-     0.6258,
-     0.5784
+     0.6059,
+     0.5753
     ],
     "brier_skill": [
-     0.0549,
-     -0.0617
+     0.0432,
+     -0.0572
     ],
-    "ece": 0.0778,
+    "ece": 0.0752,
     "gain": [
-     0.0148,
-     -0.0007
+     -0.0051,
+     -0.0038
     ],
     "gate": "HOLD",
     "gate_reasons": [
-     "NO_SKILL: Brier skill -0.022 < 0.05"
+     "NO_SKILL: Brier skill -0.024 < 0.05"
     ],
-    "mean_auc_full": 0.6021,
-    "mean_gain": 0.0071
+    "mean_auc_full": 0.5906,
+    "mean_gain": -0.0044
    }
   },
   "requests": 6742,
@@ -135,25 +135,25 @@
      0.5527
     ],
     "auc_full": [
-     0.5397,
-     0.5856
+     0.5323,
+     0.5845
     ],
     "brier_skill": [
-     -0.0525,
-     0.0675
+     -0.0542,
+     0.0631
     ],
-    "ece": 0.1876,
+    "ece": 0.1885,
     "gain": [
-     -0.0183,
-     0.033
+     -0.0257,
+     0.0318
     ],
     "gate": "HOLD",
     "gate_reasons": [
-     "MISCALIBRATED: ECE 0.188 > 0.15",
-     "NO_SKILL: Brier skill -0.147 < 0.05"
+     "MISCALIBRATED: ECE 0.189 > 0.15",
+     "NO_SKILL: Brier skill -0.151 < 0.05"
     ],
-    "mean_auc_full": 0.5627,
-    "mean_gain": 0.0073
+    "mean_auc_full": 0.5584,
+    "mean_gain": 0.0031
    },
    "logistic": {
     "auc_base": [
@@ -161,24 +161,24 @@
      0.5326
     ],
     "auc_full": [
-     0.5112,
-     0.5392
+     0.517,
+     0.5416
     ],
     "brier_skill": [
-     -0.0355,
-     0.133
+     -0.0324,
+     0.1324
     ],
-    "ece": 0.1417,
+    "ece": 0.1423,
     "gain": [
-     -0.0033,
-     0.0066
+     0.0025,
+     0.009
     ],
     "gate": "HOLD",
     "gate_reasons": [
      "NO_SKILL: Brier skill -0.078 < 0.05"
     ],
-    "mean_auc_full": 0.5252,
-    "mean_gain": 0.0017
+    "mean_auc_full": 0.5293,
+    "mean_gain": 0.0058
    },
    "neural": {
     "auc_base": [
@@ -186,25 +186,25 @@
      0.5373
     ],
     "auc_full": [
-     0.5134,
-     0.579
+     0.511,
+     0.5739
     ],
     "brier_skill": [
-     -0.0136,
-     0.1203
+     -0.0168,
+     0.0977
     ],
-    "ece": 0.1533,
+    "ece": 0.1653,
     "gain": [
-     -0.0087,
-     0.0417
+     -0.011,
+     0.0366
     ],
     "gate": "HOLD",
     "gate_reasons": [
-     "MISCALIBRATED: ECE 0.153 > 0.15",
-     "NO_SKILL: Brier skill -0.086 < 0.05"
+     "MISCALIBRATED: ECE 0.165 > 0.15",
+     "NO_SKILL: Brier skill -0.109 < 0.05"
     ],
-    "mean_auc_full": 0.5462,
-    "mean_gain": 0.0165
+    "mean_auc_full": 0.5425,
+    "mean_gain": 0.0128
    }
   },
   "requests": 9694,

@@ -58,7 +58,7 @@ import requests
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import classify  # noqa: E402
 import geo  # noqa: E402
-from common import ROOT, STATE_CODES, STATE_NAMES, read_csv, write_csv  # noqa: E402
+from common import ROOT, STATE_CODES, STATE_NAMES, download_failed, read_csv, write_csv  # noqa: E402
 
 REFERENCE_DIR = ROOT / "data" / "reference"
 QUEUE_PATH = REFERENCE_DIR / "queue_projects.csv"
@@ -331,8 +331,7 @@ def main() -> int:
             r = session.get(url, timeout=300)
             r.raise_for_status()
         except requests.RequestException as exc:
-            print(f"Download failed, nothing written: {exc}", file=sys.stderr)
-            return 1
+            return download_failed("fetch_queued_up", exc, [QUEUE_PATH, MANIFEST_PATH])
         data = r.content
     lookup = json.loads(FIPS_LOOKUP.read_text(encoding="utf-8"))
     try:

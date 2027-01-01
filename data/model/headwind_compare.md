@@ -17,9 +17,9 @@ A learner ships only when it has the best mean holdout AUC, passes the calibrati
 
 | Learner | Holdout AUC, request and county | Request only | Gain from the county | Brier skill | Gate |
 |---|---|---|---|---|---|
-| logistic regression | 0.599, 0.544 | 0.592, 0.529 | 0.007, 0.015 | 0.003, -0.226 | HOLD |
-| gradient-boosted trees | 0.616, 0.633 | 0.632, 0.709 | -0.016, -0.076 | -0.018, -0.040 | HOLD |
-| neural net | 0.626, 0.578 | 0.611, 0.579 | 0.015, -0.001 | 0.055, -0.062 | HOLD |
+| logistic regression | 0.591, 0.545 | 0.592, 0.529 | -0.001, 0.015 | -0.008, -0.222 | HOLD |
+| gradient-boosted trees | 0.618, 0.630 | 0.632, 0.709 | -0.013, -0.080 | -0.018, -0.044 | HOLD |
+| neural net | 0.606, 0.575 | 0.611, 0.579 | -0.005, -0.004 | 0.043, -0.057 | HOLD |
 
 ## Label: withdrawn within three years, requests made 2010 to 2022 in CAISO, ISO-NE, MISO and PJM (added after the first fit)
 
@@ -32,8 +32,8 @@ A learner ships only when it has the best mean holdout AUC, passes the calibrati
 
 | Learner | Holdout AUC, request and county | Request only | Gain from the county | Brier skill | Gate |
 |---|---|---|---|---|---|
-| logistic regression | 0.511, 0.539 | 0.514, 0.533 | -0.003, 0.007 | -0.035, 0.133 | HOLD |
-| gradient-boosted trees | 0.540, 0.586 | 0.558, 0.553 | -0.018, 0.033 | -0.052, 0.068 | HOLD |
-| neural net | 0.513, 0.579 | 0.522, 0.537 | -0.009, 0.042 | -0.014, 0.120 | HOLD |
+| logistic regression | 0.517, 0.542 | 0.514, 0.533 | 0.003, 0.009 | -0.032, 0.132 | HOLD |
+| gradient-boosted trees | 0.532, 0.585 | 0.558, 0.553 | -0.026, 0.032 | -0.054, 0.063 | HOLD |
+| neural net | 0.511, 0.574 | 0.522, 0.537 | -0.011, 0.037 | -0.017, 0.098 | HOLD |
 
 Each cell lists the holdouts in the order of the first table.

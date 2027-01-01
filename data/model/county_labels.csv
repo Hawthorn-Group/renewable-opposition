@@ -96,7 +96,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 02275,AK,Wrangell,0,0,,0,1,0,0,1,0,0,0,0,0,
 02282,AK,Yakutat,0,0,,0,1,0,0,1,0,0,0,0,0,
 02290,AK,Yukon-Koyukuk,0,0,,0,1,0,0,1,0,0,0,0,0,
-04001,AZ,Apache,1,1,2021,0,0,0,0,1,0,0,2,2,0,Sabin Center
+04001,AZ,Apache,0,0,,0,1,0,0,1,0,0,0,0,0,
 04003,AZ,Cochise,0,0,,0,1,0,0,1,0,0,0,0,0,
 04005,AZ,Coconino,1,0,2022,0,1,1,0,1,0,0,1,0,0,review queue: county_check_2026-10-22
 04007,AZ,Gila,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -107,7 +107,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 04015,AZ,Mohave,1,1,2023,0,1,1,0,1,0,0,1,1,0,Sabin Center
 04017,AZ,Navajo,1,0,2010,0,0,0,0,0,0,0,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 04019,AZ,Pima,0,0,,0,1,0,0,1,0,0,0,0,0,
-04021,AZ,Pinal,1,1,2022,0,1,1,0,1,0,0,1,1,0,Sabin Center
+04021,AZ,Pinal,0,0,,0,1,0,0,1,0,0,0,0,0,
 04023,AZ,Santa Cruz,0,0,,0,1,0,0,1,0,0,0,0,0,
 04025,AZ,Yavapai,0,0,,0,1,0,0,1,0,0,0,0,0,
 04027,AZ,Yuma,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -196,7 +196,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 06015,CA,Del Norte,1,1,,1,0,0,0,1,0,0,1,1,0,Sabin Center
 06017,CA,El Dorado,1,1,2015,1,0,0,0,0,0,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 06019,CA,Fresno,0,0,,0,1,0,0,1,0,0,0,0,0,
-06021,CA,Glenn,1,1,2016,0,0,0,0,1,0,0,1,1,0,Sabin Center
+06021,CA,Glenn,0,0,,0,1,0,0,1,0,0,0,0,0,
 06023,CA,Humboldt,0,0,,0,1,0,0,1,0,0,0,0,0,
 06025,CA,Imperial,1,1,2026,0,1,0,1,1,0,0,1,1,0,Moratorium Nation
 06027,CA,Inyo,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -222,7 +222,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 06067,CA,Sacramento,0,0,,0,1,0,0,1,0,0,0,0,0,
 06069,CA,San Benito,0,0,,0,1,0,0,1,0,0,0,0,0,
 06071,CA,San Bernardino,1,1,2019,1,0,0,0,0,0,0,3,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
-06073,CA,San Diego,1,1,2024,0,1,1,0,1,0,0,1,1,0,Sabin Center
+06073,CA,San Diego,1,1,2024,0,1,1,0,1,0,0,1,1,1,Sabin Center
 06075,CA,San Francisco,0,0,,0,1,0,0,1,0,0,0,0,0,
 06077,CA,San Joaquin,0,0,,0,1,0,0,1,0,0,0,0,0,
 06079,CA,San Luis Obispo,1,1,2025,0,1,1,0,1,0,0,1,1,0,Moratorium Nation
@@ -237,7 +237,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 06097,CA,Sonoma,0,0,,0,1,0,0,1,0,0,0,0,0,
 06099,CA,Stanislaus,0,0,,0,1,0,0,1,0,0,0,0,0,
 06101,CA,Sutter,0,0,,0,1,0,0,1,0,0,0,0,0,
-06103,CA,Tehama,1,1,2015,0,0,0,0,1,0,0,1,1,0,Sabin Center
+06103,CA,Tehama,1,1,2015,0,0,0,0,1,0,0,1,1,0,review queue: county_check_2026-12-27
 06105,CA,Trinity,0,0,,0,1,0,0,1,0,0,0,0,0,
 06107,CA,Tulare,0,0,,0,1,0,0,1,0,0,0,0,0,
 06109,CA,Tuolumne,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -313,9 +313,9 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 09130,CT,Lower Connecticut River Valley,0,0,,0,1,0,0,1,0,0,0,0,0,
 09140,CT,Naugatuck Valley,1,0,2009,1,0,0,0,1,0,0,2,0,0,Sabin Center
 09150,CT,Northeastern Connecticut,1,0,2014,0,0,0,0,1,0,0,1,0,0,Sabin Center
-09160,CT,Northwest Hills,1,1,2009,1,0,0,0,0,0,0,7,3,0,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+09160,CT,Northwest Hills,1,1,2009,1,0,0,0,0,0,0,6,2,0,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 09170,CT,South Central Connecticut,1,0,2016,0,0,0,0,1,0,0,1,0,0,Sabin Center
-09180,CT,Southeastern Connecticut,1,1,2015,0,0,0,0,1,0,0,5,1,0,Sabin Center
+09180,CT,Southeastern Connecticut,1,0,2015,0,0,0,0,1,0,0,4,0,0,Sabin Center
 09190,CT,Western Connecticut,1,1,2024,0,1,1,0,1,0,0,2,1,1,Moratorium Nation; Sabin Center
 10001,DE,Kent,1,1,2022,0,1,1,0,1,0,0,3,3,2,Moratorium Nation; Sabin Center
 10003,DE,New Castle,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -427,7 +427,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 13075,GA,Cook,0,0,,0,1,0,0,1,0,0,0,0,0,
 13077,GA,Coweta,0,0,,0,1,0,0,1,0,0,0,0,0,
 13079,GA,Crawford,0,0,,0,1,0,0,1,0,0,0,0,0,
-13081,GA,Crisp,1,1,2021,0,0,0,0,1,0,0,1,1,0,Sabin Center
+13081,GA,Crisp,0,0,,0,1,0,0,1,0,0,0,0,0,
 13083,GA,Dade,0,0,,0,1,0,0,1,0,0,0,0,0,
 13085,GA,Dawson,0,0,,0,1,0,0,1,0,0,0,0,0,
 13087,GA,Decatur,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -504,7 +504,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 13231,GA,Pike,0,0,,0,1,0,0,1,0,0,0,0,0,
 13233,GA,Polk,0,0,,0,1,0,0,1,0,0,0,0,0,
 13235,GA,Pulaski,0,0,,0,1,0,0,1,0,0,0,0,0,
-13237,GA,Putnam,0,0,,0,1,0,0,1,0,0,0,0,0,
+13237,GA,Putnam,1,1,2026,0,1,0,1,1,0,0,2,2,0,review queue: county_check_2026-12-27
 13239,GA,Quitman,0,0,,0,1,0,0,1,0,0,0,0,0,
 13241,GA,Rabun,1,1,2023,0,1,1,0,1,0,0,1,1,0,Sabin Center
 13243,GA,Randolph,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -571,7 +571,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 16033,ID,Clark,0,0,,0,1,0,0,1,0,0,0,0,0,
 16035,ID,Clearwater,0,0,,0,1,0,0,1,0,0,0,0,0,
 16037,ID,Custer,0,0,,0,1,0,0,1,0,0,0,0,0,
-16039,ID,Elmore,1,1,2023,1,0,0,0,0,0,0,3,2,0,NREL U.S. Solar Siting Regulation and Zoning Ordinances; Sabin Center
+16039,ID,Elmore,1,0,,1,0,0,0,0,0,0,1,0,0,NREL U.S. Solar Siting Regulation and Zoning Ordinances
 16041,ID,Franklin,0,0,,0,1,0,0,1,0,0,0,0,0,
 16043,ID,Fremont,0,0,,0,1,0,0,1,0,0,0,0,0,
 16045,ID,Gem,1,0,,1,0,0,0,0,0,0,1,0,0,NREL U.S. Solar Siting Regulation and Zoning Ordinances
@@ -598,7 +598,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 16087,ID,Washington,0,0,,0,1,0,0,1,0,0,0,0,0,
 17001,IL,Adams,0,0,,0,1,0,0,1,0,0,0,0,0,
 17003,IL,Alexander,0,0,,0,1,0,0,1,0,0,0,0,0,
-17005,IL,Bond,1,1,2022,0,1,1,0,1,0,0,1,1,0,Sabin Center
+17005,IL,Bond,0,0,,0,1,0,0,1,0,0,0,0,0,
 17007,IL,Boone,0,0,,0,1,0,0,1,0,0,0,0,0,
 17009,IL,Brown,0,0,,0,1,0,0,1,0,0,0,0,0,
 17011,IL,Bureau,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -633,7 +633,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 17069,IL,Hardin,0,0,,0,1,0,0,1,0,0,0,0,0,
 17071,IL,Henderson,0,0,,0,1,0,0,1,0,0,0,0,0,
 17073,IL,Henry,1,0,,1,0,0,0,0,0,0,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
-17075,IL,Iroquois,1,1,2025,0,1,1,0,1,0,0,2,2,0,Sabin Center
+17075,IL,Iroquois,0,0,,0,1,0,0,1,0,0,0,0,0,
 17077,IL,Jackson,0,0,,0,1,0,0,1,0,0,0,0,0,
 17079,IL,Jasper,0,0,,0,1,0,0,1,0,0,0,0,0,
 17081,IL,Jefferson,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -651,7 +651,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 17105,IL,Livingston,1,0,2024,0,1,1,0,1,1,1,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 17107,IL,Logan,0,0,,0,1,0,0,1,0,0,0,0,0,
 17109,IL,McDonough,0,0,,0,1,0,0,1,0,0,0,0,0,
-17111,IL,McHenry,1,1,2023,1,0,0,0,0,0,0,3,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+17111,IL,McHenry,0,0,,0,1,0,0,1,0,0,0,0,0,
 17113,IL,McLean,0,0,,0,1,0,0,1,0,0,0,0,0,
 17115,IL,Macon,0,0,,0,1,0,0,1,0,0,0,0,0,
 17117,IL,Macoupin,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -662,10 +662,10 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 17127,IL,Massac,0,0,,0,1,0,0,1,0,0,0,0,0,
 17129,IL,Menard,0,0,,0,1,0,0,1,0,0,0,0,0,
 17131,IL,Mercer,1,0,,1,0,0,0,0,0,0,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
-17133,IL,Monroe,1,0,2021,0,0,0,0,1,0,0,1,0,0,Sabin Center
+17133,IL,Monroe,1,1,2019,0,0,0,0,1,0,0,2,1,1,Sabin Center
 17135,IL,Montgomery,0,0,,0,1,0,0,1,0,0,0,0,0,
 17137,IL,Morgan,0,0,,0,1,0,0,1,0,0,0,0,0,
-17139,IL,Moultrie,1,1,2023,0,1,1,0,1,0,0,2,2,0,Sabin Center
+17139,IL,Moultrie,0,0,,0,1,0,0,1,0,0,0,0,0,
 17141,IL,Ogle,1,0,2025,0,1,1,0,1,1,1,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 17143,IL,Peoria,0,0,,0,1,0,0,1,0,0,0,0,0,
 17145,IL,Perry,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -674,12 +674,12 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 17151,IL,Pope,0,0,,0,1,0,0,1,0,0,0,0,0,
 17153,IL,Pulaski,0,0,,0,1,0,0,1,0,0,0,0,0,
 17155,IL,Putnam,0,0,,0,1,0,0,1,0,0,0,0,0,
-17157,IL,Randolph,1,1,2019,1,0,0,0,0,0,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+17157,IL,Randolph,0,0,,0,1,0,0,1,0,0,0,0,0,
 17159,IL,Richland,0,0,,0,1,0,0,1,0,0,0,0,0,
 17161,IL,Rock Island,0,0,,0,1,0,0,1,0,0,0,0,0,
 17163,IL,St. Clair,0,0,,0,1,0,0,1,0,0,0,0,0,
 17165,IL,Saline,0,0,,0,1,0,0,1,0,0,0,0,0,
-17167,IL,Sangamon,1,1,2012,0,0,0,0,1,0,0,1,1,0,Sabin Center
+17167,IL,Sangamon,0,0,,0,1,0,0,1,0,0,0,0,0,
 17169,IL,Schuyler,0,0,,0,1,0,0,1,0,0,0,0,0,
 17171,IL,Scott,0,0,,0,1,0,0,1,0,0,0,0,0,
 17173,IL,Shelby,1,0,2026,0,1,0,1,1,0,0,1,0,0,review queue: county_check_2026-10-29
@@ -687,9 +687,9 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 17177,IL,Stephenson,0,0,,0,1,0,0,1,0,0,0,0,0,
 17179,IL,Tazewell,1,1,2022,0,1,1,0,1,0,0,1,1,0,Sabin Center
 17181,IL,Union,0,0,,0,1,0,0,1,0,0,0,0,0,
-17183,IL,Vermilion,1,1,2023,0,1,1,0,1,0,0,3,3,2,Moratorium Nation; Sabin Center
+17183,IL,Vermilion,1,1,2025,0,1,1,0,1,0,0,2,2,2,Moratorium Nation
 17185,IL,Wabash,0,0,,0,1,0,0,1,0,0,0,0,0,
-17187,IL,Warren,0,0,,0,1,0,0,1,0,0,0,0,0,
+17187,IL,Warren,1,0,,1,0,0,0,1,0,0,1,0,0,review queue: detection_audit_2026-12-27
 17189,IL,Washington,0,0,,0,1,0,0,1,0,0,0,0,0,
 17191,IL,Wayne,0,0,,0,1,0,0,1,0,0,0,0,0,
 17193,IL,White,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -702,8 +702,8 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 18003,IN,Allen,1,0,2025,0,1,1,0,1,1,1,1,0,0,NREL U.S. Solar Siting Regulation and Zoning Ordinances
 18005,IN,Bartholomew,0,0,,0,1,0,0,1,0,0,0,0,0,
 18007,IN,Benton,0,0,,0,1,0,0,1,0,0,0,0,0,
-18009,IN,Blackford,1,1,2023,0,1,1,0,1,0,0,2,2,0,Sabin Center
-18011,IN,Boone,1,1,2024,0,1,1,0,1,1,0,7,6,3,Moratorium Nation; NREL U.S. Solar Siting Regulation and Zoning Ordinances; Sabin Center
+18009,IN,Blackford,0,0,,0,1,0,0,1,0,0,0,0,0,
+18011,IN,Boone,1,1,2024,0,1,1,0,1,1,0,4,3,3,Moratorium Nation; NREL U.S. Solar Siting Regulation and Zoning Ordinances
 18013,IN,Brown,0,0,,0,1,0,0,1,0,0,0,0,0,
 18015,IN,Carroll,1,0,2024,0,1,1,0,1,1,1,1,0,0,NREL U.S. Solar Siting Regulation and Zoning Ordinances
 18017,IN,Cass,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -736,7 +736,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 18071,IN,Jackson,0,0,,0,1,0,0,1,0,0,0,0,0,
 18073,IN,Jasper,1,0,,1,0,0,0,0,0,0,2,0,0,NREL U.S. Solar Siting Regulation and Zoning Ordinances; NREL U.S. Wind Siting Regulation and Zoning Ordinances
 18075,IN,Jay,0,0,,0,1,0,0,1,0,0,0,0,0,
-18077,IN,Jefferson,0,0,,0,1,0,0,1,0,0,0,0,0,
+18077,IN,Jefferson,1,0,2023,0,1,1,0,1,0,0,1,0,0,review queue: detection_audit_2026-12-29
 18079,IN,Jennings,0,0,,0,1,0,0,1,0,0,0,0,0,
 18081,IN,Johnson,0,0,,0,1,0,0,1,0,0,0,0,0,
 18083,IN,Knox,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -749,7 +749,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 18097,IN,Marion,0,0,,0,1,0,0,1,0,0,0,0,0,
 18099,IN,Marshall,1,1,2013,0,0,0,0,1,0,0,3,3,2,Moratorium Nation; Sabin Center
 18101,IN,Martin,0,0,,0,1,0,0,1,0,0,0,0,0,
-18103,IN,Miami,1,0,2018,0,0,0,0,1,0,0,1,0,0,Sabin Center
+18103,IN,Miami,0,0,,0,1,0,0,1,0,0,0,0,0,
 18105,IN,Monroe,0,0,,0,1,0,0,1,0,0,0,0,0,
 18107,IN,Montgomery,0,0,,0,1,0,0,1,0,0,0,0,0,
 18109,IN,Morgan,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -787,7 +787,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 18173,IN,Warrick,0,0,,0,1,0,0,1,0,0,0,0,0,
 18175,IN,Washington,0,0,,0,1,0,0,1,0,0,0,0,0,
 18177,IN,Wayne,1,0,2016,0,0,0,0,1,0,0,1,0,0,Sabin Center
-18179,IN,Wells,1,1,2022,0,1,1,0,1,0,0,1,1,0,Sabin Center
+18179,IN,Wells,1,1,2022,0,1,1,0,1,1,0,2,1,0,NREL U.S. Solar Siting Regulation and Zoning Ordinances; Sabin Center
 18181,IN,White,0,0,,0,1,0,0,1,0,0,0,0,0,
 18183,IN,Whitley,1,0,2016,0,0,0,0,1,0,0,1,0,0,Sabin Center
 19001,IA,Adair,1,1,2026,0,1,0,1,1,0,0,1,1,0,Moratorium Nation
@@ -836,7 +836,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 19087,IA,Henry,1,1,2024,0,1,1,0,1,0,0,3,3,2,Moratorium Nation; Sabin Center
 19089,IA,Howard,0,0,,0,1,0,0,1,0,0,0,0,0,
 19091,IA,Humboldt,1,1,2024,0,1,1,0,1,0,0,2,2,2,Sabin Center
-19093,IA,Ida,1,1,2018,0,0,0,0,1,0,0,1,1,0,Sabin Center
+19093,IA,Ida,0,0,,0,1,0,0,1,0,0,0,0,0,
 19095,IA,Iowa,1,0,2019,0,0,0,0,1,0,0,1,0,0,Sabin Center
 19097,IA,Jackson,1,1,2024,0,1,1,0,1,1,0,2,2,0,Moratorium Nation; NREL U.S. Solar Siting Regulation and Zoning Ordinances
 19099,IA,Jasper,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -875,7 +875,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 19165,IA,Shelby,1,1,2026,0,1,0,1,1,0,0,3,3,0,Moratorium Nation
 19167,IA,Sioux,1,1,2023,0,1,1,0,1,0,0,3,3,2,Moratorium Nation
 19169,IA,Story,1,1,2025,0,1,1,0,1,0,0,1,1,0,Moratorium Nation
-19171,IA,Tama,1,1,2025,0,1,1,0,1,1,0,2,1,0,Moratorium Nation; NREL U.S. Solar Siting Regulation and Zoning Ordinances
+19171,IA,Tama,1,1,2025,0,1,1,0,1,0,0,4,4,0,Moratorium Nation; review queue: detection_audit_2026-12-27
 19173,IA,Taylor,1,1,2026,0,1,0,1,1,0,0,2,2,0,Moratorium Nation
 19175,IA,Union,1,0,2023,0,1,1,0,1,0,0,1,0,0,Sabin Center
 19177,IA,Van Buren,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -883,10 +883,10 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 19181,IA,Warren,0,0,,0,1,0,0,1,0,0,0,0,0,
 19183,IA,Washington,0,0,,0,1,0,0,1,0,0,0,0,0,
 19185,IA,Wayne,0,0,,0,1,0,0,1,0,0,0,0,0,
-19187,IA,Webster,1,1,2023,0,1,1,0,1,0,0,1,1,0,Sabin Center
+19187,IA,Webster,0,0,,0,1,0,0,1,0,0,0,0,0,
 19189,IA,Winnebago,0,0,,0,1,0,0,1,0,0,0,0,0,
 19191,IA,Winneshiek,0,0,,0,1,0,0,1,0,0,0,0,0,
-19193,IA,Woodbury,1,1,2022,0,1,1,0,1,0,0,2,1,0,Sabin Center
+19193,IA,Woodbury,1,0,2022,0,1,1,0,1,0,0,1,0,0,review queue: status_review_2026-12-30
 19195,IA,Worth,1,0,2022,0,1,1,0,1,1,1,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 19197,IA,Wright,0,0,,0,1,0,0,1,0,0,0,0,0,
 20001,KS,Allen,1,1,2025,0,1,1,0,1,0,0,1,1,1,Moratorium Nation
@@ -907,7 +907,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 20031,KS,Coffey,0,0,,0,1,0,0,1,0,0,0,0,0,
 20033,KS,Comanche,0,0,,0,1,0,0,1,0,0,0,0,0,
 20035,KS,Cowley,0,0,,0,1,0,0,1,0,0,0,0,0,
-20037,KS,Crawford,1,1,2025,0,1,1,0,1,0,0,2,2,0,review queue: county_check_2026-10-22
+20037,KS,Crawford,1,1,2024,0,1,1,0,1,0,0,2,2,0,review queue: county_check_2026-10-22
 20039,KS,Decatur,0,0,,0,1,0,0,1,0,0,0,0,0,
 20041,KS,Dickinson,1,1,2026,0,1,0,1,1,0,0,3,3,0,Moratorium Nation
 20043,KS,Doniphan,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -919,7 +919,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 20055,KS,Finney,0,0,,0,1,0,0,1,0,0,0,0,0,
 20057,KS,Ford,0,0,,0,1,0,0,1,0,0,0,0,0,
 20059,KS,Franklin,1,1,2023,0,1,1,0,1,0,0,1,1,0,Sabin Center
-20061,KS,Geary,0,0,,0,1,0,0,1,0,0,0,0,0,
+20061,KS,Geary,1,1,2026,0,1,0,1,1,0,0,3,3,0,review queue: detection_audit_2026-12-29
 20063,KS,Gove,0,0,,0,1,0,0,1,0,0,0,0,0,
 20065,KS,Graham,0,0,,0,1,0,0,1,0,0,0,0,0,
 20067,KS,Grant,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -928,7 +928,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 20073,KS,Greenwood,0,0,,0,1,0,0,1,0,0,0,0,0,
 20075,KS,Hamilton,0,0,,0,1,0,0,1,0,0,0,0,0,
 20077,KS,Harper,0,0,,0,1,0,0,1,0,0,0,0,0,
-20079,KS,Harvey,0,0,,0,1,0,0,1,0,0,0,0,0,
+20079,KS,Harvey,1,1,2025,0,1,1,0,1,0,0,1,1,0,review queue: detection_audit_2026-12-29
 20081,KS,Haskell,0,0,,0,1,0,0,1,0,0,0,0,0,
 20083,KS,Hodgeman,0,0,,0,1,0,0,1,0,0,0,0,0,
 20085,KS,Jackson,1,0,2024,0,1,1,0,1,1,1,1,0,0,NREL U.S. Solar Siting Regulation and Zoning Ordinances
@@ -954,7 +954,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 20125,KS,Montgomery,0,0,,0,1,0,0,1,0,0,0,0,0,
 20127,KS,Morris,0,0,,0,1,0,0,1,0,0,0,0,0,
 20129,KS,Morton,0,0,,0,1,0,0,1,0,0,0,0,0,
-20131,KS,Nemaha,1,1,2019,0,0,0,0,1,0,0,1,1,1,Sabin Center
+20131,KS,Nemaha,1,1,2019,0,0,0,0,1,0,0,2,2,1,Sabin Center; review queue: county_check_2026-12-29
 20133,KS,Neosho,1,1,2026,0,1,0,1,1,0,0,1,1,0,Moratorium Nation
 20135,KS,Ness,0,0,,0,1,0,0,1,0,0,0,0,0,
 20137,KS,Norton,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -1066,7 +1066,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 21139,KY,Livingston,0,0,,0,1,0,0,1,0,0,0,0,0,
 21141,KY,Logan,0,0,,0,1,0,0,1,0,0,0,0,0,
 21143,KY,Lyon,0,0,,0,1,0,0,1,0,0,0,0,0,
-21145,KY,McCracken,1,1,2021,0,0,0,0,1,0,0,1,1,0,Sabin Center
+21145,KY,McCracken,0,0,,0,1,0,0,1,0,0,0,0,0,
 21147,KY,McCreary,0,0,,0,1,0,0,1,0,0,0,0,0,
 21149,KY,McLean,0,0,,0,1,0,0,1,0,0,0,0,0,
 21151,KY,Madison,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -1136,7 +1136,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 22039,LA,Evangeline,0,0,,0,1,0,0,1,0,0,0,0,0,
 22041,LA,Franklin,0,0,,0,1,0,0,1,0,0,0,0,0,
 22043,LA,Grant,0,0,,0,1,0,0,1,0,0,0,0,0,
-22045,LA,Iberia,1,1,2025,0,1,1,0,1,1,0,2,1,0,NREL U.S. Solar Siting Regulation and Zoning Ordinances; Sabin Center
+22045,LA,Iberia,1,0,2025,0,1,1,0,1,1,1,1,0,0,NREL U.S. Solar Siting Regulation and Zoning Ordinances
 22047,LA,Iberville,1,1,2026,0,1,0,1,1,0,0,1,1,0,Moratorium Nation
 22049,LA,Jackson,0,0,,0,1,0,0,1,0,0,0,0,0,
 22051,LA,Jefferson,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -1205,7 +1205,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 24019,MD,Dorchester,0,0,,0,1,0,0,1,0,0,0,0,0,
 24021,MD,Frederick,0,0,,0,1,0,0,1,0,0,0,0,0,
 24023,MD,Garrett,1,1,2021,0,0,0,0,1,0,0,1,1,0,Sabin Center
-24025,MD,Harford,1,1,2024,0,1,1,0,1,0,0,2,2,0,Sabin Center
+24025,MD,Harford,0,0,,0,1,0,0,1,0,0,0,0,0,
 24027,MD,Howard,0,0,,0,1,0,0,1,0,0,0,0,0,
 24029,MD,Kent,0,0,,0,1,0,0,1,0,0,0,0,0,
 24031,MD,Montgomery,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -1219,12 +1219,12 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 24047,MD,Worcester,0,0,,0,1,0,0,1,0,0,0,0,0,
 24510,MD,Baltimore,1,0,2017,0,0,0,0,1,0,0,1,0,0,Sabin Center
 25001,MA,Barnstable,1,0,2020,1,0,0,0,0,0,0,5,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
-25003,MA,Berkshire,1,1,2005,1,0,0,0,0,0,0,5,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
+25003,MA,Berkshire,1,1,2005,1,0,0,0,0,0,0,6,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; review queue: detection_audit_2026-12-29
 25005,MA,Bristol,1,1,2009,0,0,0,0,0,0,0,4,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
-25007,MA,Dukes,1,1,2010,1,0,0,0,0,0,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
-25009,MA,Essex,1,1,2008,1,0,0,0,0,0,0,8,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+25007,MA,Dukes,1,0,,1,0,0,0,0,0,0,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
+25009,MA,Essex,1,1,2008,1,0,0,0,0,0,0,7,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 25011,MA,Franklin,1,1,2013,0,0,0,0,0,0,0,7,7,2,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
-25013,MA,Hampden,1,1,1987,0,0,0,0,0,0,0,5,3,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+25013,MA,Hampden,1,1,1987,0,0,0,0,0,0,0,4,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 25015,MA,Hampshire,1,1,2021,0,0,0,0,0,0,0,4,2,0,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 25017,MA,Middlesex,1,1,2022,1,0,0,0,0,0,0,4,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 25019,MA,Nantucket,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -1234,15 +1234,15 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 25027,MA,Worcester,1,1,2009,1,0,0,0,0,0,0,16,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 26001,MI,Alcona,0,0,,0,1,0,0,1,0,0,0,0,0,
 26003,MI,Alger,0,0,,0,1,0,0,1,0,0,0,0,0,
-26005,MI,Allegan,1,1,2007,0,0,0,0,1,0,0,4,3,0,Moratorium Nation; Sabin Center
+26005,MI,Allegan,1,1,2007,0,0,0,0,1,0,0,3,2,0,Moratorium Nation; Sabin Center
 26007,MI,Alpena,0,0,,0,1,0,0,1,0,0,0,0,0,
 26009,MI,Antrim,0,0,,0,1,0,0,1,0,0,0,0,0,
-26011,MI,Arenac,0,0,,0,1,0,0,1,0,0,0,0,0,
+26011,MI,Arenac,1,0,,1,0,0,0,1,0,0,1,0,0,review queue: detection_audit_2026-12-29
 26013,MI,Baraga,1,0,2021,0,0,0,0,1,0,0,1,0,0,Sabin Center
 26015,MI,Barry,1,0,2008,0,0,0,0,1,0,0,1,0,0,Sabin Center
 26017,MI,Bay,1,0,2018,0,0,0,0,1,0,0,2,0,0,Sabin Center
 26019,MI,Benzie,0,0,,0,1,0,0,1,0,0,0,0,0,
-26021,MI,Berrien,1,1,2018,0,0,0,0,1,0,0,3,2,0,Sabin Center
+26021,MI,Berrien,1,1,2018,0,0,0,0,1,0,0,2,1,0,Sabin Center
 26023,MI,Branch,1,0,2019,0,0,0,0,1,0,0,3,0,0,Sabin Center
 26025,MI,Calhoun,0,0,,0,1,0,0,1,0,0,0,0,0,
 26027,MI,Cass,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -1259,13 +1259,13 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 26049,MI,Genesee,1,1,2010,1,0,0,0,0,0,0,3,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 26051,MI,Gladwin,1,0,2022,0,1,1,0,1,0,0,1,0,0,Sabin Center
 26053,MI,Gogebic,0,0,,0,1,0,0,1,0,0,0,0,0,
-26055,MI,Grand Traverse,1,1,2024,0,1,1,0,1,0,0,1,1,0,Sabin Center
+26055,MI,Grand Traverse,0,0,,0,1,0,0,1,0,0,0,0,0,
 26057,MI,Gratiot,0,0,,0,1,0,0,1,0,0,0,0,0,
 26059,MI,Hillsdale,1,1,2026,0,1,0,1,1,0,0,3,3,0,Moratorium Nation
 26061,MI,Houghton,1,1,2021,0,0,0,0,1,0,0,1,1,1,Sabin Center
 26063,MI,Huron,1,1,2015,0,0,0,0,1,0,0,4,3,0,Moratorium Nation; Sabin Center
 26065,MI,Ingham,1,1,2022,0,1,1,0,1,0,0,4,2,2,Moratorium Nation; Sabin Center
-26067,MI,Ionia,1,1,2025,0,1,1,0,1,0,0,1,1,0,Sabin Center
+26067,MI,Ionia,0,0,,0,1,0,0,1,0,0,0,0,0,
 26069,MI,Iosco,1,1,2018,0,0,0,0,0,0,0,2,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 26071,MI,Iron,0,0,,0,1,0,0,1,0,0,0,0,0,
 26073,MI,Isabella,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -1278,34 +1278,34 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 26087,MI,Lapeer,1,0,2022,0,1,1,0,1,1,1,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 26089,MI,Leelanau,1,1,2010,0,0,0,0,0,0,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 26091,MI,Lenawee,1,1,2011,0,0,0,0,1,0,0,1,1,1,Sabin Center
-26093,MI,Livingston,1,1,2021,0,0,0,0,1,0,0,7,7,2,Sabin Center
+26093,MI,Livingston,1,1,2021,0,0,0,0,1,0,0,4,4,2,Sabin Center
 26095,MI,Luce,0,0,,0,1,0,0,1,0,0,0,0,0,
 26097,MI,Mackinac,0,0,,0,1,0,0,1,0,0,0,0,0,
 26099,MI,Macomb,0,0,,0,1,0,0,1,0,0,0,0,0,
 26101,MI,Manistee,1,0,2018,0,0,0,0,1,0,0,1,0,0,Sabin Center
-26103,MI,Marquette,1,1,2020,0,0,0,0,0,0,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+26103,MI,Marquette,1,0,2020,0,0,0,0,0,0,0,2,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; review queue: county_check_2026-12-27
 26105,MI,Mason,1,0,,1,0,0,0,0,0,0,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 26107,MI,Mecosta,0,0,,0,1,0,0,1,0,0,0,0,0,
 26109,MI,Menominee,0,0,,0,1,0,0,1,0,0,0,0,0,
 26111,MI,Midland,0,0,,0,1,0,0,1,0,0,0,0,0,
 26113,MI,Missaukee,0,0,,0,1,0,0,1,0,0,0,0,0,
-26115,MI,Monroe,1,1,2012,0,0,0,0,1,0,0,11,10,0,Sabin Center
+26115,MI,Monroe,1,1,2012,0,0,0,0,1,0,0,5,4,0,Sabin Center
 26117,MI,Montcalm,1,0,2021,0,0,0,0,1,0,0,3,0,0,Sabin Center
 26119,MI,Montmorency,0,0,,0,1,0,0,1,0,0,0,0,0,
 26121,MI,Muskegon,0,0,,0,1,0,0,1,0,0,0,0,0,
 26123,MI,Newaygo,0,0,,0,1,0,0,1,0,0,0,0,0,
-26125,MI,Oakland,1,1,2021,1,0,0,0,0,0,0,3,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+26125,MI,Oakland,1,1,2021,1,0,0,0,0,0,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 26127,MI,Oceana,1,1,2019,0,0,0,0,1,1,0,3,2,1,NREL U.S. Solar Siting Regulation and Zoning Ordinances; Sabin Center
 26129,MI,Ogemaw,0,0,,0,1,0,0,1,0,0,0,0,0,
 26131,MI,Ontonagon,0,0,,0,1,0,0,1,0,0,0,0,0,
-26133,MI,Osceola,1,1,2022,0,1,1,0,1,0,0,1,1,0,Sabin Center
+26133,MI,Osceola,0,0,,0,1,0,0,1,0,0,0,0,0,
 26135,MI,Oscoda,0,0,,0,1,0,0,1,0,0,0,0,0,
 26137,MI,Otsego,1,0,2024,0,1,1,0,1,1,1,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
-26139,MI,Ottawa,1,1,2026,1,0,0,0,0,0,0,7,6,0,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances
+26139,MI,Ottawa,1,1,2026,0,1,0,1,1,0,0,6,6,0,Moratorium Nation
 26141,MI,Presque Isle,1,0,2022,0,1,1,0,1,1,0,2,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 26143,MI,Roscommon,0,0,,0,1,0,0,1,0,0,0,0,0,
 26145,MI,Saginaw,0,0,,0,1,0,0,1,0,0,0,0,0,
-26147,MI,St. Clair,1,1,2023,0,1,1,0,1,0,0,5,5,4,Moratorium Nation; Sabin Center
+26147,MI,St. Clair,1,1,2023,0,1,1,0,1,0,0,4,4,4,Moratorium Nation; Sabin Center
 26149,MI,St. Joseph,0,0,,0,1,0,0,1,0,0,0,0,0,
 26151,MI,Sanilac,1,1,2016,1,0,0,0,0,0,0,5,3,2,NREL U.S. Solar Siting Regulation and Zoning Ordinances; Sabin Center
 26153,MI,Schoolcraft,1,0,2014,1,0,0,0,0,0,0,2,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
@@ -1315,24 +1315,24 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 26161,MI,Washtenaw,1,1,2026,0,1,0,1,1,0,0,1,1,0,Moratorium Nation
 26163,MI,Wayne,0,0,,0,1,0,0,1,0,0,0,0,0,
 26165,MI,Wexford,0,0,,0,1,0,0,1,0,0,0,0,0,
-27001,MN,Aitkin,1,1,2002,1,0,0,0,0,0,0,3,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+27001,MN,Aitkin,1,0,,1,0,0,0,0,0,0,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 27003,MN,Anoka,1,1,2025,1,0,0,0,0,0,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 27005,MN,Becker,0,0,,0,1,0,0,1,0,0,0,0,0,
-27007,MN,Beltrami,1,1,2003,1,0,0,0,0,0,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+27007,MN,Beltrami,1,0,,1,0,0,0,0,0,0,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 27009,MN,Benton,0,0,,0,1,0,0,1,0,0,0,0,0,
 27011,MN,Big Stone,0,0,,0,1,0,0,1,0,0,0,0,0,
 27013,MN,Blue Earth,0,0,,0,1,0,0,1,0,0,0,0,0,
 27015,MN,Brown,0,0,,0,1,0,0,1,0,0,0,0,0,
-27017,MN,Carlton,1,1,2017,1,0,0,0,0,0,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+27017,MN,Carlton,1,0,,1,0,0,0,0,0,0,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 27019,MN,Carver,0,0,,0,1,0,0,1,0,0,0,0,0,
 27021,MN,Cass,0,0,,0,1,0,0,1,0,0,0,0,0,
 27023,MN,Chippewa,0,0,,0,1,0,0,1,0,0,0,0,0,
 27025,MN,Chisago,1,1,2024,0,1,1,0,1,1,0,3,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 27027,MN,Clay,0,0,,0,1,0,0,1,0,0,0,0,0,
 27029,MN,Clearwater,0,0,,0,1,0,0,1,0,0,0,0,0,
-27031,MN,Cook,1,1,2025,0,1,1,0,1,1,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+27031,MN,Cook,1,0,2025,0,1,1,0,1,1,1,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 27033,MN,Cottonwood,0,0,,0,1,0,0,1,0,0,0,0,0,
-27035,MN,Crow Wing,1,1,2025,0,1,1,0,1,0,0,2,2,0,Sabin Center
+27035,MN,Crow Wing,1,0,2026,0,1,0,1,1,0,0,1,0,0,review queue: county_check_2026-12-27
 27037,MN,Dakota,0,0,,0,1,0,0,1,0,0,0,0,0,
 27039,MN,Dodge,0,0,,0,1,0,0,1,0,0,0,0,0,
 27041,MN,Douglas,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -1352,9 +1352,9 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 27069,MN,Kittson,0,0,,0,1,0,0,1,0,0,0,0,0,
 27071,MN,Koochiching,0,0,,0,1,0,0,1,0,0,0,0,0,
 27073,MN,Lac qui Parle,0,0,,0,1,0,0,1,0,0,0,0,0,
-27075,MN,Lake,0,0,,0,1,0,0,1,0,0,0,0,0,
+27075,MN,Lake,1,0,2008,0,0,0,0,1,0,0,1,0,0,review queue: detection_audit_2026-12-29
 27077,MN,Lake of the Woods,0,0,,0,1,0,0,1,0,0,0,0,0,
-27079,MN,Le Sueur,1,1,2023,0,1,1,0,1,0,0,2,2,0,Sabin Center
+27079,MN,Le Sueur,0,0,,0,1,0,0,1,0,0,0,0,0,
 27081,MN,Lincoln,0,0,,0,1,0,0,1,0,0,0,0,0,
 27083,MN,Lyon,0,0,,0,1,0,0,1,0,0,0,0,0,
 27085,MN,McLeod,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -1364,18 +1364,18 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 27093,MN,Meeker,1,1,2024,0,1,1,0,1,0,0,2,2,2,Sabin Center
 27095,MN,Mille Lacs,0,0,,0,1,0,0,1,0,0,0,0,0,
 27097,MN,Morrison,1,1,2017,0,0,0,0,1,0,0,2,2,0,Sabin Center
-27099,MN,Mower,1,1,2005,0,0,0,0,1,1,0,3,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+27099,MN,Mower,0,0,,0,1,0,0,1,0,0,0,0,0,
 27101,MN,Murray,0,0,,0,1,0,0,1,0,0,0,0,0,
-27103,MN,Nicollet,1,1,2009,1,0,0,0,0,0,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+27103,MN,Nicollet,1,0,,1,0,0,0,0,0,0,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 27105,MN,Nobles,0,0,,0,1,0,0,1,0,0,0,0,0,
 27107,MN,Norman,0,0,,0,1,0,0,1,0,0,0,0,0,
-27109,MN,Olmsted,1,1,2024,0,1,1,0,1,0,0,1,1,0,Sabin Center
+27109,MN,Olmsted,0,0,,0,1,0,0,1,0,0,0,0,0,
 27111,MN,Otter Tail,0,0,,0,1,0,0,1,0,0,0,0,0,
 27113,MN,Pennington,0,0,,0,1,0,0,1,0,0,0,0,0,
-27115,MN,Pine,1,1,2022,0,1,1,0,1,1,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+27115,MN,Pine,1,0,2022,0,1,1,0,1,1,1,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 27117,MN,Pipestone,0,0,,0,1,0,0,1,0,0,0,0,0,
 27119,MN,Polk,0,0,,0,1,0,0,1,0,0,0,0,0,
-27121,MN,Pope,1,1,2006,0,0,0,0,1,0,0,2,1,0,Sabin Center
+27121,MN,Pope,1,0,2020,0,0,0,0,1,0,0,1,0,0,Sabin Center
 27123,MN,Ramsey,1,1,2023,1,0,0,0,0,0,0,2,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 27125,MN,Red Lake,0,0,,0,1,0,0,1,0,0,0,0,0,
 27127,MN,Redwood,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -1383,25 +1383,25 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 27131,MN,Rice,0,0,,0,1,0,0,1,0,0,0,0,0,
 27133,MN,Rock,0,0,,0,1,0,0,1,0,0,0,0,0,
 27135,MN,Roseau,0,0,,0,1,0,0,1,0,0,0,0,0,
-27137,MN,St. Louis,1,1,2025,0,1,1,0,1,0,0,2,2,0,Sabin Center
+27137,MN,St. Louis,0,0,,0,1,0,0,1,0,0,0,0,0,
 27139,MN,Scott,1,0,2007,0,0,0,0,1,0,0,1,0,0,Sabin Center
 27141,MN,Sherburne,0,0,,0,1,0,0,1,0,0,0,0,0,
 27143,MN,Sibley,0,0,,0,1,0,0,1,0,0,0,0,0,
 27145,MN,Stearns,0,0,,0,1,0,0,1,0,0,0,0,0,
 27147,MN,Steele,0,0,,0,1,0,0,1,0,0,0,0,0,
-27149,MN,Stevens,1,1,2024,0,1,1,0,1,0,0,2,2,0,Sabin Center
+27149,MN,Stevens,1,0,2024,0,1,1,0,1,0,0,1,0,0,review queue: county_check_2026-12-27
 27151,MN,Swift,0,0,,0,1,0,0,1,0,0,0,0,0,
 27153,MN,Todd,1,0,2025,0,1,1,0,1,0,0,1,0,0,Sabin Center
 27155,MN,Traverse,1,1,2023,0,1,1,0,1,1,0,5,4,1,NREL U.S. Solar Siting Regulation and Zoning Ordinances; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
-27157,MN,Wabasha,1,1,2010,1,0,0,0,0,0,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
-27159,MN,Wadena,1,1,2017,0,0,0,0,1,0,0,1,1,0,Sabin Center
+27157,MN,Wabasha,1,0,,1,0,0,0,0,0,0,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
+27159,MN,Wadena,0,0,,0,1,0,0,1,0,0,0,0,0,
 27161,MN,Waseca,0,0,,0,1,0,0,1,0,0,0,0,0,
 27163,MN,Washington,0,0,,0,1,0,0,1,0,0,0,0,0,
 27165,MN,Watonwan,0,0,,0,1,0,0,1,0,0,0,0,0,
 27167,MN,Wilkin,1,0,,1,0,0,0,1,0,0,1,0,0,review queue: wilkin_correction_2026-11-05
 27169,MN,Winona,0,0,,0,1,0,0,1,0,0,0,0,0,
 27171,MN,Wright,0,0,,0,1,0,0,1,0,0,0,0,0,
-27173,MN,Yellow Medicine,1,1,2010,1,0,0,0,0,0,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+27173,MN,Yellow Medicine,1,0,,1,0,0,0,0,0,0,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 28001,MS,Adams,0,0,,0,1,0,0,1,0,0,0,0,0,
 28003,MS,Alcorn,0,0,,0,1,0,0,1,0,0,0,0,0,
 28005,MS,Amite,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -1534,7 +1534,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 29095,MO,Jackson,1,1,2026,0,1,0,1,1,0,0,2,2,0,Moratorium Nation
 29097,MO,Jasper,0,0,,0,1,0,0,1,0,0,0,0,0,
 29099,MO,Jefferson,0,0,,0,1,0,0,1,0,0,0,0,0,
-29101,MO,Johnson,0,0,,0,1,0,0,1,0,0,0,0,0,
+29101,MO,Johnson,1,1,2023,0,1,1,0,1,0,0,1,1,0,review queue: county_check_2026-12-29
 29103,MO,Knox,0,0,,0,1,0,0,1,0,0,0,0,0,
 29105,MO,Laclede,0,0,,0,1,0,0,1,0,0,0,0,0,
 29107,MO,Lafayette,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -1552,7 +1552,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 29131,MO,Miller,0,0,,0,1,0,0,1,0,0,0,0,0,
 29133,MO,Mississippi,0,0,,0,1,0,0,1,0,0,0,0,0,
 29135,MO,Moniteau,0,0,,0,1,0,0,1,0,0,0,0,0,
-29137,MO,Monroe,1,1,2019,0,0,0,0,1,0,0,1,1,1,Sabin Center
+29137,MO,Monroe,0,0,,0,1,0,0,1,0,0,0,0,0,
 29139,MO,Montgomery,0,0,,0,1,0,0,1,0,0,0,0,0,
 29141,MO,Morgan,0,0,,0,1,0,0,1,0,0,0,0,0,
 29143,MO,New Madrid,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -1570,7 +1570,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 29167,MO,Polk,0,0,,0,1,0,0,1,0,0,0,0,0,
 29169,MO,Pulaski,0,0,,0,1,0,0,1,0,0,0,0,0,
 29171,MO,Putnam,0,0,,0,1,0,0,1,0,0,0,0,0,
-29173,MO,Ralls,1,1,2024,0,1,1,0,1,0,0,1,1,0,Sabin Center
+29173,MO,Ralls,0,0,,0,1,0,0,1,0,0,0,0,0,
 29175,MO,Randolph,0,0,,0,1,0,0,1,0,0,0,0,0,
 29177,MO,Ray,0,0,,0,1,0,0,1,0,0,0,0,0,
 29179,MO,Reynolds,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -1673,15 +1673,15 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 31031,NE,Cherry,0,0,,0,1,0,0,1,0,0,0,0,0,
 31033,NE,Cheyenne,0,0,,0,1,0,0,1,0,0,0,0,0,
 31035,NE,Clay,0,0,,0,1,0,0,1,0,0,0,0,0,
-31037,NE,Colfax,1,1,2025,1,0,0,0,0,0,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
-31039,NE,Cuming,1,1,2017,0,0,0,0,1,0,0,1,1,0,Sabin Center
+31037,NE,Colfax,1,0,,1,0,0,0,0,0,0,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
+31039,NE,Cuming,0,0,,0,1,0,0,1,0,0,0,0,0,
 31041,NE,Custer,0,0,,0,1,0,0,1,0,0,0,0,0,
 31043,NE,Dakota,1,0,2021,0,0,0,0,1,0,0,1,0,0,Sabin Center
 31045,NE,Dawes,0,0,,0,1,0,0,1,0,0,0,0,0,
 31047,NE,Dawson,1,0,2022,0,1,1,0,1,0,0,1,0,0,Sabin Center
 31049,NE,Deuel,0,0,,0,1,0,0,1,0,0,0,0,0,
 31051,NE,Dixon,0,0,,0,1,0,0,1,0,0,0,0,0,
-31053,NE,Dodge,1,1,2023,0,1,1,0,1,0,0,1,1,0,Sabin Center
+31053,NE,Dodge,0,0,,0,1,0,0,1,0,0,0,0,0,
 31055,NE,Douglas,0,0,,0,1,0,0,1,0,0,0,0,0,
 31057,NE,Dundy,0,0,,0,1,0,0,1,0,0,0,0,0,
 31059,NE,Fillmore,1,1,2024,0,1,1,0,1,1,1,2,1,0,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances
@@ -1723,7 +1723,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 31131,NE,Otoe,0,0,,0,1,0,0,1,0,0,0,0,0,
 31133,NE,Pawnee,0,0,,0,1,0,0,1,0,0,0,0,0,
 31135,NE,Perkins,0,0,,0,1,0,0,1,0,0,0,0,0,
-31137,NE,Phelps,1,1,2022,0,1,1,0,1,0,0,2,2,0,Sabin Center
+31137,NE,Phelps,0,0,,0,1,0,0,1,0,0,0,0,0,
 31139,NE,Pierce,0,0,,0,1,0,0,1,0,0,0,0,0,
 31141,NE,Platte,0,0,,0,1,0,0,1,0,0,0,0,0,
 31143,NE,Polk,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -1734,7 +1734,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 31153,NE,Sarpy,1,1,2020,0,0,0,0,1,0,0,2,2,2,Moratorium Nation; Sabin Center
 31155,NE,Saunders,0,0,,0,1,0,0,1,0,0,0,0,0,
 31157,NE,Scotts Bluff,1,1,2017,0,0,0,0,1,1,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
-31159,NE,Seward,1,1,2023,0,1,1,0,1,0,0,3,3,3,Moratorium Nation
+31159,NE,Seward,1,1,2023,0,1,1,0,1,0,0,5,3,3,Moratorium Nation; review queue: county_check_2026-12-28
 31161,NE,Sheridan,0,0,,0,1,0,0,1,0,0,0,0,0,
 31163,NE,Sherman,0,0,,0,1,0,0,1,0,0,0,0,0,
 31165,NE,Sioux,1,0,2025,0,1,1,0,1,1,1,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
@@ -1767,7 +1767,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 32510,NV,Carson City,0,0,,0,1,0,0,1,0,0,0,0,0,
 33001,NH,Belknap,0,0,,0,1,0,0,1,0,0,0,0,0,
 33003,NH,Carroll,0,0,,0,1,0,0,1,0,0,0,0,0,
-33005,NH,Cheshire,1,1,2022,0,1,1,0,1,1,0,3,3,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+33005,NH,Cheshire,1,1,2024,0,1,1,0,1,1,0,2,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 33007,NH,Coos,1,0,2023,0,1,1,0,1,1,1,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 33009,NH,Grafton,1,0,2016,0,0,0,0,0,0,0,3,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 33011,NH,Hillsborough,1,1,2015,1,0,0,0,0,0,0,5,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
@@ -1830,77 +1830,77 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 35059,NM,Union,0,0,,0,1,0,0,1,0,0,0,0,0,
 35061,NM,Valencia,0,0,,0,1,0,0,1,0,0,0,0,0,
 36001,NY,Albany,1,1,2019,1,0,0,0,0,0,0,7,6,3,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
-36003,NY,Allegany,1,1,2021,1,0,0,0,0,0,0,6,3,3,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances
+36003,NY,Allegany,1,1,2021,1,0,0,0,0,0,0,8,5,3,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; review queue: ny_dos_local_laws
 36005,NY,Bronx,0,0,,0,1,0,0,1,0,0,0,0,0,
-36007,NY,Broome,1,1,2021,0,0,0,0,1,0,0,2,2,0,Sabin Center
-36009,NY,Cattaraugus,1,1,2020,1,0,0,0,0,0,0,12,4,3,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
-36011,NY,Cayuga,1,1,2021,0,0,0,0,0,0,0,4,3,0,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances
-36013,NY,Chautauqua,1,1,2007,1,0,0,0,0,0,0,30,18,1,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center; review queue: r1_mn_corrections_2026-12-03
-36015,NY,Chemung,1,1,2003,1,0,0,0,0,0,0,11,7,2,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
-36017,NY,Chenango,1,1,2021,1,0,0,0,0,0,0,4,1,0,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances
+36007,NY,Broome,1,1,2021,0,0,0,0,1,0,0,3,3,0,Sabin Center; review queue: ny_dos_local_laws
+36009,NY,Cattaraugus,1,1,2020,1,0,0,0,0,0,0,14,6,3,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center; review queue: ny_dos_local_laws; review queue: ny_filed_laws_2026-12-28
+36011,NY,Cayuga,1,1,2021,0,0,0,0,0,0,0,5,4,0,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; review queue: ny_dos_local_laws
+36013,NY,Chautauqua,1,1,2007,1,0,0,0,0,0,0,31,19,3,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center; review queue: ny_dos_local_laws; review queue: ny_filed_laws_2026-12-28
+36015,NY,Chemung,1,1,2003,1,0,0,0,0,0,0,10,6,2,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center; review queue: county_check_2026-12-27
+36017,NY,Chenango,1,1,2021,1,0,0,0,0,0,0,5,1,1,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; review queue: ny_dos_local_laws
 36019,NY,Clinton,1,0,2005,1,0,0,0,0,0,0,2,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
-36021,NY,Columbia,1,1,2018,0,0,0,0,0,0,0,5,3,0,Moratorium Nation; NREL U.S. Solar Siting Regulation and Zoning Ordinances; NREL U.S. Wind Siting Regulation and Zoning Ordinances
-36023,NY,Cortland,1,1,2025,0,1,1,0,1,0,0,2,2,0,Moratorium Nation; Sabin Center
-36025,NY,Delaware,1,0,2012,1,0,0,0,0,0,0,4,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
-36027,NY,Dutchess,1,1,2024,0,1,1,0,1,0,0,3,3,1,Moratorium Nation
+36021,NY,Columbia,1,1,2018,0,0,0,0,0,0,0,5,3,1,Moratorium Nation; NREL U.S. Solar Siting Regulation and Zoning Ordinances; NREL U.S. Wind Siting Regulation and Zoning Ordinances
+36023,NY,Cortland,1,1,2025,0,1,1,0,1,0,0,9,9,0,Sabin Center; review queue: ny_dos_local_laws
+36025,NY,Delaware,1,1,2012,1,0,0,0,0,0,0,6,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; review queue: ny_dos_local_laws
+36027,NY,Dutchess,1,1,2024,0,1,1,0,1,0,0,5,5,1,Moratorium Nation; review queue: ny_dos_local_laws
 36029,NY,Erie,1,1,2008,1,0,0,0,0,0,0,11,7,2,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances
-36031,NY,Essex,1,1,2013,1,0,0,0,0,0,0,4,3,0,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
-36033,NY,Franklin,1,0,2007,1,0,0,0,0,0,0,4,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
-36035,NY,Fulton,1,1,2024,0,1,1,0,1,0,0,12,12,5,Moratorium Nation; Sabin Center
-36037,NY,Genesee,1,1,2015,1,0,0,0,0,0,0,11,5,0,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; review queue: r1_mn_corrections_2026-12-03
+36031,NY,Essex,1,1,2026,0,1,0,1,1,0,0,4,4,0,Moratorium Nation; review queue: ny_dos_local_laws
+36033,NY,Franklin,1,1,2007,1,0,0,0,0,0,0,5,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; review queue: ny_dos_local_laws
+36035,NY,Fulton,1,1,2024,0,1,1,0,1,0,0,12,12,5,Moratorium Nation; Sabin Center; review queue: ny_filed_laws_2026-12-28
+36037,NY,Genesee,1,1,2015,1,0,0,0,0,0,0,11,5,0,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; review queue: ny_filed_laws_2026-12-28; review queue: r1_mn_corrections_2026-12-03
 36039,NY,Greene,1,1,2017,0,0,0,0,0,0,0,5,4,1,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 36041,NY,Hamilton,1,1,2023,0,1,1,0,1,0,0,3,3,1,Moratorium Nation
-36043,NY,Herkimer,1,1,2008,0,0,0,0,0,0,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
+36043,NY,Herkimer,1,1,2008,0,0,0,0,0,0,0,7,5,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; review queue: detection_audit_2026-12-27
 36045,NY,Jefferson,1,1,2017,1,0,0,0,0,0,0,6,1,1,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances
 36047,NY,Kings,0,0,,0,1,0,0,1,0,0,0,0,0,
-36049,NY,Lewis,1,1,2009,1,0,0,0,1,1,0,19,17,3,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+36049,NY,Lewis,1,1,2022,1,0,0,0,1,1,0,13,11,3,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; review queue: ny_filed_laws_2026-12-28
 36051,NY,Livingston,1,1,2020,1,0,0,0,0,0,0,2,1,0,NREL U.S. Solar Siting Regulation and Zoning Ordinances; NREL U.S. Wind Siting Regulation and Zoning Ordinances
-36053,NY,Madison,1,1,2009,0,0,0,0,0,0,0,3,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
+36053,NY,Madison,1,1,2009,0,0,0,0,0,0,0,6,4,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; review queue: ny_dos_local_laws
 36055,NY,Monroe,1,1,2021,1,0,0,0,0,0,0,3,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 36057,NY,Montgomery,1,1,2021,1,0,0,0,0,0,0,6,5,2,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
-36059,NY,Nassau,1,1,2024,0,1,1,0,1,0,0,3,3,0,Moratorium Nation
+36059,NY,Nassau,1,1,2024,0,1,1,0,1,0,0,3,3,0,Moratorium Nation; review queue: ny_dos_local_laws
 36061,NY,New York,0,0,,0,1,0,0,1,0,0,0,0,0,
-36063,NY,Niagara,1,1,2008,1,0,0,0,0,0,0,12,10,6,Moratorium Nation; NREL U.S. Solar Siting Regulation and Zoning Ordinances; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+36063,NY,Niagara,1,1,2008,1,0,0,0,0,0,0,13,11,6,Moratorium Nation; NREL U.S. Solar Siting Regulation and Zoning Ordinances; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center; review queue: ny_dos_local_laws
 36065,NY,Oneida,1,0,,1,0,0,0,0,0,0,2,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
-36067,NY,Onondaga,1,1,2011,1,0,0,0,0,0,0,12,11,0,Moratorium Nation; NREL U.S. Solar Siting Regulation and Zoning Ordinances; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+36067,NY,Onondaga,1,1,2011,1,0,0,0,0,0,0,11,10,0,Moratorium Nation; NREL U.S. Solar Siting Regulation and Zoning Ordinances; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 36069,NY,Ontario,1,1,2018,1,0,0,0,0,0,0,5,2,1,NREL U.S. Solar Siting Regulation and Zoning Ordinances; NREL U.S. Wind Siting Regulation and Zoning Ordinances
 36071,NY,Orange,1,1,2022,1,0,0,0,0,0,0,5,5,3,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
-36073,NY,Orleans,1,1,2015,1,0,0,0,0,0,0,8,3,2,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+36073,NY,Orleans,1,1,2015,1,0,0,0,0,0,0,11,6,2,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center; review queue: ny_dos_local_laws
 36075,NY,Oswego,1,1,2018,0,0,0,0,0,0,0,6,4,0,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
-36077,NY,Otsego,1,0,,1,0,0,0,0,0,0,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
+36077,NY,Otsego,1,1,2026,1,0,0,0,0,0,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; review queue: ny_dos_local_laws
 36079,NY,Putnam,1,1,2024,0,1,1,0,1,0,0,4,4,4,Moratorium Nation
 36081,NY,Queens,0,0,,0,1,0,0,1,0,0,0,0,0,
 36083,NY,Rensselaer,1,0,2012,1,0,0,0,0,0,0,3,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 36085,NY,Richmond,0,0,,0,1,0,0,1,0,0,0,0,0,
 36087,NY,Rockland,1,1,2026,0,1,0,1,1,0,0,1,1,0,Moratorium Nation
-36089,NY,St. Lawrence,1,1,2012,0,0,0,0,0,0,0,8,2,1,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
-36091,NY,Saratoga,1,1,2021,1,0,0,0,1,0,0,9,9,1,Moratorium Nation; Sabin Center
+36089,NY,St. Lawrence,1,1,2012,0,0,0,0,0,0,0,8,2,2,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+36091,NY,Saratoga,1,1,2024,0,1,1,0,1,0,0,10,10,2,Moratorium Nation; Sabin Center; review queue: ny_dos_local_laws
 36093,NY,Schenectady,1,1,2022,1,0,0,0,0,0,0,5,4,1,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 36095,NY,Schoharie,1,1,2022,1,0,0,0,0,0,0,3,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 36097,NY,Schuyler,1,0,2023,1,0,0,0,0,0,0,2,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 36099,NY,Seneca,0,0,,0,1,0,0,1,0,0,0,0,0,
-36101,NY,Steuben,1,1,2006,1,0,0,0,0,0,0,13,5,2,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+36101,NY,Steuben,1,1,2006,1,0,0,0,0,0,0,14,5,2,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center; review queue: county_check_2026-12-27; review queue: detection_audit_2026-12-29
 36103,NY,Suffolk,1,1,2021,0,0,0,0,1,0,0,8,8,3,Moratorium Nation; Sabin Center; review queue: r1_mn_corrections_2026-12-03
 36105,NY,Sullivan,1,1,2016,0,0,0,0,0,0,0,3,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
-36107,NY,Tioga,0,0,,0,1,0,0,1,0,0,0,0,0,
+36107,NY,Tioga,1,1,2026,0,1,0,1,1,0,0,1,1,0,review queue: ny_dos_local_laws
 36109,NY,Tompkins,1,1,2016,0,0,0,0,0,0,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
-36111,NY,Ulster,1,1,2018,0,0,0,0,1,0,0,4,4,0,Moratorium Nation; Sabin Center
-36113,NY,Warren,0,0,,0,1,0,0,1,0,0,0,0,0,
-36115,NY,Washington,1,1,2024,0,1,1,0,1,1,0,3,3,0,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances
+36111,NY,Ulster,1,1,2018,0,0,0,0,1,0,0,5,5,1,Moratorium Nation; Sabin Center; review queue: ny_filed_laws_2026-12-28
+36113,NY,Warren,1,1,2026,0,1,0,1,1,0,0,1,1,0,review queue: ny_dos_local_laws
+36115,NY,Washington,1,1,2024,0,1,1,0,1,1,0,4,4,1,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; review queue: ny_dos_local_laws
 36117,NY,Wayne,1,1,2024,1,0,0,0,0,0,0,6,4,2,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances
 36119,NY,Westchester,1,1,2024,0,1,1,0,1,0,0,9,9,5,Moratorium Nation; Sabin Center
 36121,NY,Wyoming,1,1,2010,1,0,0,0,0,0,0,4,1,0,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances
-36123,NY,Yates,1,1,2007,0,0,0,0,0,0,0,3,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
-37001,NC,Alamance,0,0,,0,1,0,0,1,0,0,0,0,0,
-37003,NC,Alexander,1,1,2024,0,1,1,0,1,0,0,1,1,0,Sabin Center
+36123,NY,Yates,1,1,2007,0,0,0,0,1,0,0,2,1,0,Sabin Center; review queue: county_check_2026-12-27
+37001,NC,Alamance,1,0,2019,0,0,0,0,1,0,0,1,0,0,review queue: county_check_2026-12-29
+37003,NC,Alexander,0,0,,0,1,0,0,1,0,0,0,0,0,
 37005,NC,Alleghany,0,0,,0,1,0,0,1,0,0,0,0,0,
 37007,NC,Anson,0,0,,0,1,0,0,1,0,0,0,0,0,
 37009,NC,Ashe,1,0,2023,0,1,1,0,1,0,0,1,0,0,Sabin Center
 37011,NC,Avery,0,0,,0,1,0,0,1,0,0,0,0,0,
 37013,NC,Beaufort,0,0,,0,1,0,0,1,0,0,0,0,0,
-37015,NC,Bertie,0,0,,0,1,0,0,1,0,0,0,0,0,
+37015,NC,Bertie,1,0,,1,0,0,0,1,0,0,1,0,0,review queue: county_check_2026-12-30
 37017,NC,Bladen,0,0,,0,1,0,0,1,0,0,0,0,0,
-37019,NC,Brunswick,1,1,2021,0,0,0,0,1,0,0,1,1,0,Sabin Center
+37019,NC,Brunswick,1,0,,1,0,0,0,1,0,0,1,0,0,review queue: county_check_2026-12-27
 37021,NC,Buncombe,0,0,,0,1,0,0,1,0,0,0,0,0,
 37023,NC,Burke,0,0,,0,1,0,0,1,0,0,0,0,0,
 37025,NC,Cabarrus,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -1913,7 +1913,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 37039,NC,Cherokee,0,0,,0,1,0,0,1,0,0,0,0,0,
 37041,NC,Chowan,0,0,,0,1,0,0,1,0,0,0,0,0,
 37043,NC,Clay,0,0,,0,1,0,0,1,0,0,0,0,0,
-37045,NC,Cleveland,1,1,2016,0,0,0,0,1,0,0,2,2,0,Sabin Center
+37045,NC,Cleveland,0,0,,0,1,0,0,1,0,0,0,0,0,
 37047,NC,Columbus,0,0,,0,1,0,0,1,0,0,0,0,0,
 37049,NC,Craven,1,0,2021,1,0,0,0,0,0,0,2,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 37051,NC,Cumberland,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -1926,7 +1926,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 37065,NC,Edgecombe,0,0,,0,1,0,0,1,0,0,0,0,0,
 37067,NC,Forsyth,0,0,,0,1,0,0,1,0,0,0,0,0,
 37069,NC,Franklin,0,0,,0,1,0,0,1,0,0,0,0,0,
-37071,NC,Gaston,0,0,,0,1,0,0,1,0,0,0,0,0,
+37071,NC,Gaston,1,0,2022,0,1,1,0,1,0,0,1,0,0,review queue: county_check_2026-12-29
 37073,NC,Gates,1,0,2021,0,0,0,0,1,0,0,1,0,0,Sabin Center
 37075,NC,Graham,0,0,,0,1,0,0,1,0,0,0,0,0,
 37077,NC,Granville,1,0,1999,0,0,0,0,1,0,0,1,0,0,Sabin Center
@@ -1935,8 +1935,8 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 37083,NC,Halifax,0,0,,0,1,0,0,1,0,0,0,0,0,
 37085,NC,Harnett,1,0,2011,0,0,0,0,1,0,0,1,0,0,Sabin Center
 37087,NC,Haywood,0,0,,0,1,0,0,1,0,0,0,0,0,
-37089,NC,Henderson,1,1,2024,0,1,1,0,1,0,0,1,1,0,Sabin Center
-37091,NC,Hertford,1,1,2001,0,0,0,0,0,0,0,5,4,2,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+37089,NC,Henderson,0,0,,0,1,0,0,1,0,0,0,0,0,
+37091,NC,Hertford,1,1,2001,0,0,0,0,0,0,0,3,2,2,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 37093,NC,Hoke,0,0,,0,1,0,0,1,0,0,0,0,0,
 37095,NC,Hyde,0,0,,0,1,0,0,1,0,0,0,0,0,
 37097,NC,Iredell,1,0,2022,0,1,1,0,1,0,0,1,0,0,Sabin Center
@@ -1944,7 +1944,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 37101,NC,Johnston,1,1,2011,1,0,0,0,0,0,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 37103,NC,Jones,0,0,,0,1,0,0,1,0,0,0,0,0,
 37105,NC,Lee,0,0,,0,1,0,0,1,0,0,0,0,0,
-37107,NC,Lenoir,0,0,,0,1,0,0,1,0,0,0,0,0,
+37107,NC,Lenoir,1,0,,1,0,0,0,1,0,0,1,0,0,review queue: county_check_2026-12-29
 37109,NC,Lincoln,0,0,,0,1,0,0,1,0,0,0,0,0,
 37111,NC,McDowell,0,0,,0,1,0,0,1,0,0,0,0,0,
 37113,NC,Macon,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -1954,40 +1954,40 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 37121,NC,Mitchell,0,0,,0,1,0,0,1,0,0,0,0,0,
 37123,NC,Montgomery,0,0,,0,1,0,0,1,0,0,0,0,0,
 37125,NC,Moore,0,0,,0,1,0,0,1,0,0,0,0,0,
-37127,NC,Nash,0,0,,0,1,0,0,1,0,0,0,0,0,
+37127,NC,Nash,1,0,2026,0,1,0,1,1,0,0,1,0,0,review queue: county_check_2026-12-29
 37129,NC,New Hanover,0,0,,0,1,0,0,1,0,0,0,0,0,
 37131,NC,Northampton,1,1,2015,0,0,0,0,1,0,0,1,1,1,Sabin Center
-37133,NC,Onslow,1,1,2024,1,0,0,0,0,0,0,3,3,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+37133,NC,Onslow,1,1,2018,0,0,0,0,0,0,0,3,3,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 37135,NC,Orange,0,0,,0,1,0,0,1,0,0,0,0,0,
 37137,NC,Pamlico,1,0,2013,0,0,0,0,0,0,0,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
-37139,NC,Pasquotank,1,1,2017,0,0,0,0,0,0,0,3,2,0,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+37139,NC,Pasquotank,1,0,2021,0,0,0,0,0,0,0,2,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; review queue: county_check_2026-12-27
 37141,NC,Pender,0,0,,0,1,0,0,1,0,0,0,0,0,
-37143,NC,Perquimans,1,1,2011,0,0,0,0,0,0,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
-37145,NC,Person,0,0,,0,1,0,0,1,0,0,0,0,0,
+37143,NC,Perquimans,1,0,2011,0,0,0,0,0,0,0,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
+37145,NC,Person,1,0,2020,0,0,0,0,1,0,0,1,0,0,review queue: county_check_2026-12-29
 37147,NC,Pitt,0,0,,0,1,0,0,1,0,0,0,0,0,
 37149,NC,Polk,0,0,,0,1,0,0,1,0,0,0,0,0,
-37151,NC,Randolph,0,0,,0,1,0,0,1,0,0,0,0,0,
+37151,NC,Randolph,1,1,2023,0,1,1,0,1,0,0,1,1,0,review queue: county_check_2026-12-29
 37153,NC,Richmond,0,0,,0,1,0,0,1,0,0,0,0,0,
 37155,NC,Robeson,0,0,,0,1,0,0,1,0,0,0,0,0,
 37157,NC,Rockingham,1,1,2026,0,1,0,1,1,0,0,1,1,1,Moratorium Nation
 37159,NC,Rowan,1,1,2019,0,0,0,0,1,0,0,1,1,1,Sabin Center
 37161,NC,Rutherford,0,0,,0,1,0,0,1,0,0,0,0,0,
 37163,NC,Sampson,1,0,2025,0,1,1,0,1,0,0,1,0,0,Sabin Center
-37165,NC,Scotland,0,0,,0,1,0,0,1,0,0,0,0,0,
+37165,NC,Scotland,1,0,2015,0,0,0,0,1,0,0,1,0,0,review queue: detection_audit_2026-12-27
 37167,NC,Stanly,0,0,,0,1,0,0,1,0,0,0,0,0,
 37169,NC,Stokes,0,0,,0,1,0,0,1,0,0,0,0,0,
 37171,NC,Surry,0,0,,0,1,0,0,1,0,0,0,0,0,
 37173,NC,Swain,0,0,,0,1,0,0,1,0,0,0,0,0,
 37175,NC,Transylvania,0,0,,0,1,0,0,1,0,0,0,0,0,
 37177,NC,Tyrrell,0,0,,0,1,0,0,1,0,0,0,0,0,
-37179,NC,Union,0,0,,0,1,0,0,1,0,0,0,0,0,
+37179,NC,Union,1,0,2024,0,1,1,0,1,0,0,2,0,0,review queue: county_check_2026-12-29
 37181,NC,Vance,0,0,,0,1,0,0,1,0,0,0,0,0,
 37183,NC,Wake,0,0,,0,1,0,0,1,0,0,0,0,0,
 37185,NC,Warren,1,1,2024,0,1,1,0,1,1,1,1,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 37187,NC,Washington,0,0,,0,1,0,0,1,0,0,0,0,0,
 37189,NC,Watauga,0,0,,0,1,0,0,1,0,0,0,0,0,
 37191,NC,Wayne,0,0,,0,1,0,0,1,0,0,0,0,0,
-37193,NC,Wilkes,0,0,,0,1,0,0,1,0,0,0,0,0,
+37193,NC,Wilkes,1,0,2004,0,0,0,0,1,0,0,1,0,0,review queue: county_check_2026-12-29
 37195,NC,Wilson,1,1,2026,0,1,0,1,1,0,0,1,1,0,Moratorium Nation
 37197,NC,Yadkin,0,0,,0,1,0,0,1,0,0,0,0,0,
 37199,NC,Yancey,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -2043,12 +2043,12 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 38099,ND,Walsh,0,0,,0,1,0,0,1,0,0,0,0,0,
 38101,ND,Ward,0,0,,0,1,0,0,1,0,0,0,0,0,
 38103,ND,Wells,1,0,2025,0,1,1,0,1,1,1,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
-38105,ND,Williams,0,0,,0,1,0,0,1,0,0,0,0,0,
+38105,ND,Williams,1,1,2026,0,1,0,1,1,0,0,3,2,0,review queue: detection_audit_2026-12-29
 39001,OH,Adams,1,1,2024,0,1,1,0,1,0,0,1,1,0,Sabin Center
 39003,OH,Allen,1,1,2022,0,1,1,0,1,0,0,2,2,0,Sabin Center
 39005,OH,Ashland,0,0,,0,1,0,0,1,0,0,0,0,0,
-39007,OH,Ashtabula,0,0,,0,1,0,0,1,0,0,0,0,0,
-39009,OH,Athens,0,0,,0,1,0,0,1,0,0,0,0,0,
+39007,OH,Ashtabula,1,1,2010,1,0,0,0,1,0,0,2,2,1,review queue: detection_audit_2026-12-27
+39009,OH,Athens,1,1,2024,0,1,1,0,1,0,0,1,1,0,review queue: county_check_2026-12-27
 39011,OH,Auglaize,1,1,2022,0,1,1,0,1,0,0,2,2,0,Sabin Center
 39013,OH,Belmont,0,0,,0,1,0,0,1,0,0,0,0,0,
 39015,OH,Brown,1,1,2022,0,1,1,0,1,0,0,2,2,0,Sabin Center
@@ -2078,7 +2078,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 39063,OH,Hancock,1,1,2022,0,1,1,0,1,0,0,2,2,0,Sabin Center
 39065,OH,Hardin,0,0,,0,1,0,0,1,0,0,0,0,0,
 39067,OH,Harrison,0,0,,0,1,0,0,1,0,0,0,0,0,
-39069,OH,Henry,1,1,2024,0,1,1,0,1,0,0,2,2,0,Sabin Center
+39069,OH,Henry,1,1,2023,0,1,1,0,1,0,0,2,2,0,Sabin Center
 39071,OH,Highland,0,0,,0,1,0,0,1,0,0,0,0,0,
 39073,OH,Hocking,0,0,,0,1,0,0,1,0,0,0,0,0,
 39075,OH,Holmes,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -2240,33 +2240,33 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 41057,OR,Tillamook,0,0,,0,1,0,0,1,0,0,0,0,0,
 41059,OR,Umatilla,1,0,2024,0,1,1,0,1,1,1,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 41061,OR,Union,0,0,,0,1,0,0,1,0,0,0,0,0,
-41063,OR,Wallowa,1,1,2008,0,0,0,0,1,0,0,1,1,0,Sabin Center
+41063,OR,Wallowa,0,0,,0,1,0,0,1,0,0,0,0,0,
 41065,OR,Wasco,0,0,,0,1,0,0,1,0,0,0,0,0,
 41067,OR,Washington,1,1,2026,0,1,0,1,1,0,0,1,1,0,Moratorium Nation
 41069,OR,Wheeler,0,0,,0,1,0,0,1,0,0,0,0,0,
 41071,OR,Yamhill,0,0,,0,1,0,0,1,0,0,0,0,0,
 42001,PA,Adams,0,0,,0,1,0,0,1,0,0,0,0,0,
-42003,PA,Allegheny,1,1,2012,1,0,0,0,0,0,0,9,3,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
-42005,PA,Armstrong,1,1,2025,0,1,1,0,1,0,0,1,1,0,Sabin Center
-42007,PA,Beaver,1,1,2021,0,0,0,0,0,0,0,3,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+42003,PA,Allegheny,1,0,2012,1,0,0,0,0,0,0,6,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center; review queue: county_check_2026-12-27
+42005,PA,Armstrong,0,0,,0,1,0,0,1,0,0,0,0,0,
+42007,PA,Beaver,1,1,2021,0,0,0,0,0,0,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 42009,PA,Bedford,0,0,,0,1,0,0,1,0,0,0,0,0,
-42011,PA,Berks,1,1,2012,0,0,0,0,0,0,0,9,4,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+42011,PA,Berks,1,1,2011,0,0,0,0,0,0,0,7,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center; review queue: county_check_2026-12-27
 42013,PA,Blair,1,1,2007,0,0,0,0,1,0,0,1,1,0,Sabin Center
 42015,PA,Bradford,1,0,2022,0,1,1,0,1,1,1,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
-42017,PA,Bucks,1,1,2013,0,0,0,0,0,0,0,9,4,0,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
-42019,PA,Butler,1,1,2026,1,0,0,0,0,0,0,2,1,0,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances
-42021,PA,Cambria,1,1,2011,0,0,0,0,0,0,0,3,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+42017,PA,Bucks,1,1,2013,0,0,0,0,0,0,0,7,3,0,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+42019,PA,Butler,1,0,,1,0,0,0,0,0,0,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
+42021,PA,Cambria,1,0,2011,0,0,0,0,0,0,0,3,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; review queue: county_check_2026-12-27
 42023,PA,Cameron,0,0,,0,1,0,0,1,0,0,0,0,0,
 42025,PA,Carbon,1,0,2021,0,0,0,0,0,0,0,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
-42027,PA,Centre,1,1,2020,1,0,0,0,0,0,0,4,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
-42029,PA,Chester,1,1,2013,1,0,0,0,0,0,0,12,5,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+42027,PA,Centre,1,0,2024,1,0,0,0,0,0,0,3,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
+42029,PA,Chester,1,1,2017,1,0,0,0,0,0,0,10,3,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center; review queue: county_check_2026-12-27
 42031,PA,Clarion,0,0,,0,1,0,0,1,0,0,0,0,0,
-42033,PA,Clearfield,1,1,2021,0,0,0,0,0,0,0,3,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+42033,PA,Clearfield,1,0,2021,0,0,0,0,0,0,0,2,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 42035,PA,Clinton,0,0,,0,1,0,0,1,0,0,0,0,0,
 42037,PA,Columbia,0,0,,0,1,0,0,1,0,0,0,0,0,
 42039,PA,Crawford,1,0,2024,0,1,1,0,1,1,1,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 42041,PA,Cumberland,1,0,2020,1,0,0,0,0,0,0,5,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
-42043,PA,Dauphin,1,1,2013,1,0,0,0,0,0,0,8,5,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+42043,PA,Dauphin,1,1,2019,1,0,0,0,0,0,0,6,3,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 42045,PA,Delaware,0,0,,0,1,0,0,1,0,0,0,0,0,
 42047,PA,Elk,0,0,,0,1,0,0,1,0,0,0,0,0,
 42049,PA,Erie,1,0,2010,1,0,0,0,0,0,0,6,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
@@ -2279,11 +2279,11 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 42063,PA,Indiana,0,0,,0,1,0,0,1,0,0,0,0,0,
 42065,PA,Jefferson,0,0,,0,1,0,0,1,0,0,0,0,0,
 42067,PA,Juniata,0,0,,0,1,0,0,1,0,0,0,0,0,
-42069,PA,Lackawanna,1,1,2020,1,0,0,0,0,0,0,6,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
+42069,PA,Lackawanna,1,0,2020,1,0,0,0,0,0,0,5,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 42071,PA,Lancaster,1,1,2014,1,0,0,0,0,0,0,4,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 42073,PA,Lawrence,1,1,2021,0,0,0,0,1,0,0,1,1,0,Sabin Center
 42075,PA,Lebanon,1,1,2017,1,0,0,0,0,0,0,3,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
-42077,PA,Lehigh,1,1,2010,0,0,0,0,0,0,0,6,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+42077,PA,Lehigh,1,0,2010,0,0,0,0,0,0,0,4,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 42079,PA,Luzerne,1,0,2018,1,0,0,0,0,0,0,18,0,0,NREL U.S. Solar Siting Regulation and Zoning Ordinances; NREL U.S. Wind Siting Regulation and Zoning Ordinances
 42081,PA,Lycoming,1,1,2020,1,0,0,0,0,0,0,6,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 42083,PA,McKean,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -2298,25 +2298,25 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 42101,PA,Philadelphia,0,0,,0,1,0,0,1,0,0,0,0,0,
 42103,PA,Pike,0,0,,0,1,0,0,1,0,0,0,0,0,
 42105,PA,Potter,0,0,,0,1,0,0,1,0,0,0,0,0,
-42107,PA,Schuylkill,1,1,2013,0,0,0,0,0,0,0,7,3,0,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+42107,PA,Schuylkill,1,1,2017,0,0,0,0,0,0,0,5,1,0,Moratorium Nation; NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center; review queue: county_check_2026-12-27
 42109,PA,Snyder,0,0,,0,1,0,0,1,0,0,0,0,0,
 42111,PA,Somerset,0,0,,0,1,0,0,1,0,0,0,0,0,
 42113,PA,Sullivan,0,0,,0,1,0,0,1,0,0,0,0,0,
 42115,PA,Susquehanna,0,0,,0,1,0,0,1,0,0,0,0,0,
 42117,PA,Tioga,0,0,,0,1,0,0,1,0,0,0,0,0,
 42119,PA,Union,0,0,,0,1,0,0,1,0,0,0,0,0,
-42121,PA,Venango,1,1,2021,0,0,0,0,1,0,0,1,1,0,Sabin Center
+42121,PA,Venango,0,0,,0,1,0,0,1,0,0,0,0,0,
 42123,PA,Warren,0,0,,0,1,0,0,1,0,0,0,0,0,
 42125,PA,Washington,1,1,2016,1,0,0,0,0,0,0,7,1,0,NREL U.S. Solar Siting Regulation and Zoning Ordinances; NREL U.S. Wind Siting Regulation and Zoning Ordinances
 42127,PA,Wayne,1,0,,1,0,0,0,0,0,0,2,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 42129,PA,Westmoreland,1,0,2010,1,0,0,0,0,0,0,3,0,0,NREL U.S. Solar Siting Regulation and Zoning Ordinances; NREL U.S. Wind Siting Regulation and Zoning Ordinances
-42131,PA,Wyoming,1,0,2020,0,0,0,0,0,0,0,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
+42131,PA,Wyoming,1,0,2020,0,0,0,0,0,0,0,2,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; review queue: detection_audit_2026-12-27
 42133,PA,York,1,1,2015,1,0,0,0,0,0,0,8,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 44001,RI,Bristol,0,0,,0,1,0,0,1,0,0,0,0,0,
 44003,RI,Kent,0,0,,0,1,0,0,1,0,0,0,0,0,
 44005,RI,Newport,1,0,2023,1,0,0,0,0,0,0,2,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
-44007,RI,Providence,1,1,2020,0,0,0,0,1,0,0,1,1,0,Sabin Center
-44009,RI,Washington,1,1,2011,1,0,0,0,0,0,0,3,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+44007,RI,Providence,0,0,,0,1,0,0,1,0,0,0,0,0,
+44009,RI,Washington,1,1,2011,0,0,0,0,0,0,0,3,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 45001,SC,Abbeville,0,0,,0,1,0,0,1,0,0,0,0,0,
 45003,SC,Aiken,0,0,,0,1,0,0,1,0,0,0,0,0,
 45005,SC,Allendale,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -2425,7 +2425,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 46121,SD,Todd,0,0,,0,1,0,0,1,0,0,0,0,0,
 46123,SD,Tripp,0,0,,0,1,0,0,1,0,0,0,0,0,
 46125,SD,Turner,1,1,2025,0,1,1,0,1,0,0,2,2,0,Moratorium Nation
-46127,SD,Union,0,0,,0,1,0,0,1,0,0,0,0,0,
+46127,SD,Union,1,1,2008,0,0,0,0,1,0,0,1,1,0,review queue: detection_audit_2026-12-27
 46129,SD,Walworth,1,0,2017,0,0,0,0,1,0,0,1,0,0,Sabin Center
 46135,SD,Yankton,0,0,,0,1,0,0,1,0,0,0,0,0,
 46137,SD,Ziebach,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -2452,7 +2452,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 47041,TN,DeKalb,0,0,,0,1,0,0,1,0,0,0,0,0,
 47043,TN,Dickson,0,0,,0,1,0,0,1,0,0,0,0,0,
 47045,TN,Dyer,0,0,,0,1,0,0,1,0,0,0,0,0,
-47047,TN,Fayette,0,0,,0,1,0,0,1,0,0,0,0,0,
+47047,TN,Fayette,1,0,,1,0,0,0,1,0,0,1,0,0,review queue: detection_audit_2026-12-29
 47049,TN,Fentress,0,0,,0,1,0,0,1,0,0,0,0,0,
 47051,TN,Franklin,1,1,2022,0,1,1,0,1,0,0,2,2,0,Sabin Center
 47053,TN,Gibson,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -2809,22 +2809,22 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 49057,UT,Weber,1,1,2013,1,0,0,0,0,0,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
 50001,VT,Addison,1,1,2017,1,0,0,0,0,0,0,4,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 50003,VT,Bennington,0,0,,0,1,0,0,1,0,0,0,0,0,
-50005,VT,Caledonia,1,1,2015,0,0,0,0,1,0,0,1,1,0,Sabin Center
+50005,VT,Caledonia,0,0,,0,1,0,0,1,0,0,0,0,0,
 50007,VT,Chittenden,1,1,2023,0,1,1,0,1,1,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
-50009,VT,Essex,1,1,2015,0,0,0,0,0,0,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+50009,VT,Essex,1,0,2017,0,0,0,0,0,0,0,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 50011,VT,Franklin,1,0,2015,0,0,0,0,0,0,0,2,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 50013,VT,Grand Isle,0,0,,0,1,0,0,1,0,0,0,0,0,
 50015,VT,Lamoille,0,0,,0,1,0,0,1,0,0,0,0,0,
 50017,VT,Orange,0,0,,0,1,0,0,1,0,0,0,0,0,
-50019,VT,Orleans,1,1,2012,0,0,0,0,0,0,0,3,3,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+50019,VT,Orleans,1,1,2012,0,0,0,0,0,0,0,2,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 50021,VT,Rutland,1,1,2016,0,0,0,0,0,0,0,3,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 50023,VT,Washington,1,1,2019,0,0,0,0,0,0,0,6,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 50025,VT,Windham,1,1,2018,0,0,0,0,0,0,0,4,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
-50027,VT,Windsor,1,1,2011,0,0,0,0,0,0,0,3,2,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+50027,VT,Windsor,1,0,2020,0,0,0,0,1,0,0,1,0,0,Sabin Center
 51001,VA,Accomack,1,1,2017,0,0,0,0,1,0,0,1,1,0,Sabin Center
 51003,VA,Albemarle,0,0,,0,1,0,0,1,0,0,0,0,0,
 51005,VA,Alleghany,0,0,,0,1,0,0,1,0,0,0,0,0,
-51007,VA,Amelia,1,0,2019,0,0,0,0,0,0,0,1,0,0,NREL U.S. Solar Siting Regulation and Zoning Ordinances
+51007,VA,Amelia,0,0,,0,1,0,0,1,0,0,0,0,0,
 51009,VA,Amherst,0,0,,0,1,0,0,1,0,0,0,0,0,
 51011,VA,Appomattox,0,0,,0,1,0,0,1,0,0,0,0,0,
 51013,VA,Arlington,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -2855,7 +2855,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 51065,VA,Fluvanna,0,0,,0,1,0,0,1,0,0,0,0,0,
 51067,VA,Franklin,0,0,,0,1,0,0,1,0,0,0,0,0,
 51069,VA,Frederick,0,0,,0,1,0,0,1,0,0,0,0,0,
-51071,VA,Giles,1,1,2024,0,1,1,0,1,0,0,1,1,0,Sabin Center
+51071,VA,Giles,0,0,,0,1,0,0,1,0,0,0,0,0,
 51073,VA,Gloucester,0,0,,0,1,0,0,1,0,0,0,0,0,
 51075,VA,Goochland,0,0,,0,1,0,0,1,0,0,0,0,0,
 51077,VA,Grayson,1,1,2024,0,1,1,0,1,1,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
@@ -2867,10 +2867,10 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 51089,VA,Henry,0,0,,0,1,0,0,1,0,0,0,0,0,
 51091,VA,Highland,0,0,,0,1,0,0,1,0,0,0,0,0,
 51093,VA,Isle of Wight,0,0,,0,1,0,0,1,0,0,0,0,0,
-51095,VA,James City,1,1,2023,0,1,1,0,1,0,0,1,1,0,Sabin Center
+51095,VA,James City,1,1,2023,0,1,1,0,1,0,0,1,1,1,Sabin Center
 51097,VA,King and Queen,0,0,,0,1,0,0,1,0,0,0,0,0,
 51099,VA,King George,0,0,,0,1,0,0,1,0,0,0,0,0,
-51101,VA,King William,1,1,2021,0,0,0,0,1,0,0,2,2,0,Sabin Center
+51101,VA,King William,0,0,,0,1,0,0,1,0,0,0,0,0,
 51103,VA,Lancaster,0,0,,0,1,0,0,1,0,0,0,0,0,
 51105,VA,Lee,0,0,,0,1,0,0,1,0,0,0,0,0,
 51107,VA,Loudoun,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -2906,7 +2906,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 51173,VA,Smyth,0,0,,0,1,0,0,1,0,0,0,0,0,
 51175,VA,Southampton,1,0,2022,0,1,1,0,1,0,0,1,0,0,Sabin Center
 51177,VA,Spotsylvania,0,0,,0,1,0,0,1,0,0,0,0,0,
-51179,VA,Stafford,1,1,2023,0,1,1,0,1,0,0,1,1,0,Sabin Center
+51179,VA,Stafford,0,0,,0,1,0,0,1,0,0,0,0,0,
 51181,VA,Surry,0,0,,0,1,0,0,1,0,0,0,0,0,
 51183,VA,Sussex,0,0,,0,1,0,0,1,0,0,0,0,0,
 51185,VA,Tazewell,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -3052,7 +3052,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 55003,WI,Ashland,0,0,,0,1,0,0,1,0,0,0,0,0,
 55005,WI,Barron,0,0,,0,1,0,0,1,0,0,0,0,0,
 55007,WI,Bayfield,0,0,,0,1,0,0,1,0,0,0,0,0,
-55009,WI,Brown,1,0,2022,0,1,1,0,1,1,1,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
+55009,WI,Brown,0,0,,0,1,0,0,1,0,0,0,0,0,
 55011,WI,Buffalo,0,0,,0,1,0,0,1,0,0,0,0,0,
 55013,WI,Burnett,0,0,,0,1,0,0,1,0,0,0,0,0,
 55015,WI,Calumet,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -3060,12 +3060,12 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 55019,WI,Clark,1,0,2023,0,1,1,0,1,0,0,1,0,0,Sabin Center
 55021,WI,Columbia,1,0,2024,0,1,1,0,1,0,0,2,0,0,Sabin Center
 55023,WI,Crawford,0,0,,0,1,0,0,1,0,0,0,0,0,
-55025,WI,Dane,1,1,2021,0,0,0,0,1,0,0,2,2,0,Sabin Center
+55025,WI,Dane,0,0,,0,1,0,0,1,0,0,0,0,0,
 55027,WI,Dodge,0,0,,0,1,0,0,1,0,0,0,0,0,
 55029,WI,Door,1,1,2026,0,1,0,1,1,0,0,1,1,0,Moratorium Nation
 55031,WI,Douglas,0,0,,0,1,0,0,1,0,0,0,0,0,
 55033,WI,Dunn,0,0,,0,1,0,0,1,0,0,0,0,0,
-55035,WI,Eau Claire,1,1,2021,0,0,0,0,1,0,0,1,1,1,Sabin Center
+55035,WI,Eau Claire,1,1,2020,0,0,0,0,1,0,0,2,1,1,Sabin Center; review queue: county_check_2026-12-29
 55037,WI,Florence,0,0,,0,1,0,0,1,0,0,0,0,0,
 55039,WI,Fond du Lac,0,0,,0,1,0,0,1,0,0,0,0,0,
 55041,WI,Forest,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -3105,7 +3105,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 55107,WI,Rusk,0,0,,0,1,0,0,1,0,0,0,0,0,
 55109,WI,St. Croix,0,0,,0,1,0,0,1,0,0,0,0,0,
 55111,WI,Sauk,0,0,,0,1,0,0,1,0,0,0,0,0,
-55113,WI,Sawyer,1,1,2007,0,0,0,0,0,0,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+55113,WI,Sawyer,1,0,2007,0,0,0,0,0,0,0,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 55115,WI,Shawano,0,0,,0,1,0,0,1,0,0,0,0,0,
 55117,WI,Sheboygan,0,0,,0,1,0,0,1,0,0,0,0,0,
 55119,WI,Taylor,0,0,,0,1,0,0,1,0,0,0,0,0,
@@ -3136,7 +3136,7 @@ county_fips,state,county,has_severe,has_severity_4,first_severe_year,has_undated
 56027,WY,Niobrara,0,0,,0,1,0,0,1,0,0,0,0,0,
 56029,WY,Park,0,0,,0,1,0,0,1,0,0,0,0,0,
 56031,WY,Platte,0,0,,0,1,0,0,1,0,0,0,0,0,
-56033,WY,Sheridan,1,1,2022,1,0,0,0,0,0,0,2,1,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances; Sabin Center
+56033,WY,Sheridan,1,0,,1,0,0,0,0,0,0,1,0,0,NREL U.S. Wind Siting Regulation and Zoning Ordinances
 56035,WY,Sublette,0,0,,0,1,0,0,1,0,0,0,0,0,
 56037,WY,Sweetwater,1,0,2025,0,1,1,0,1,1,1,2,0,0,NREL U.S. Solar Siting Regulation and Zoning Ordinances; NREL U.S. Wind Siting Regulation and Zoning Ordinances
 56039,WY,Teton,0,0,,0,1,0,0,1,0,0,0,0,0,

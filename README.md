@@ -257,8 +257,9 @@ with `reason` saying so, beside the counties never checked.
 **A verified sibling lends its source.** When another instrument for the same
 jurisdiction and technology (from any source) has been verified against a
 primary source, the restriction worklist puts that document's URL in
-`located_url` for the unverified one and says which instrument holds it. The
-row stays unverified until someone reads the document against it.
+`located_url` for the unverified one and says which instrument holds it. A town,
+city or township matches only within its own county, because names repeat within
+a state. The row stays unverified until someone reads the document against it.
 
 **One file says what the pipeline did.** `data/processed/operations_summary.json`
 and `.md` (`scripts/operations_summary.py`, after data-center-map's

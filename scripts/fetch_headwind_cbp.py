@@ -27,7 +27,7 @@ import zipfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import ROOT, write_csv  # noqa: E402
+from common import ROOT, download_failed, write_csv  # noqa: E402
 
 URL = "https://www2.census.gov/programs-surveys/cbp/datasets/{y}/cbp{yy}co.zip"
 YEARS = range(2007, 2023)
@@ -111,9 +111,8 @@ def main() -> int:
             with zipfile.ZipFile(io.BytesIO(resp.content)) as z:
                 name = next(n for n in z.namelist() if n.lower().endswith(".txt"))
                 rows += parse(z.read(name).decode("latin-1"), y)
-    except Exception as exc:  # noqa: BLE001 - any download failure writes nothing
-        print(f"Download failed, nothing written: {exc}", file=sys.stderr)
-        return 1
+    except Exception as exc:  # noqa: BLE001 - no download failure writes anything
+        return download_failed("fetch_headwind_cbp", exc, [OUT_PATH])
     bad = guard(rows)
     if bad:
         print("Guard failed, nothing written:\n  " + "\n  ".join(bad), file=sys.stderr)
