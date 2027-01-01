@@ -93,7 +93,7 @@ county_fips,state,county,check,route,instrument_id,detail
 16047,ID,Gooding,BAN_OR_PAUSE_UNCLEAR,restriction,sabin:S26R-6178,Gooding County (solar;wind): the source files it as 'ban or moratorium' without saying which
 16063,ID,Lincoln,PAUSE_NO_START_DATE,restriction,nrel:solar:16063,"Lincoln County (solar): no enactment date, so its time in force is unknown"
 16063,ID,Lincoln,PAUSE_NO_START_DATE,restriction,nrel:wind:16063,"Lincoln County (wind): no enactment date, so its time in force is unknown"
-16063,ID,Lincoln,TIER_WITHOUT_INSTRUMENT,issue,,"tier closed (score 41.88, national rank 49 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+16063,ID,Lincoln,TIER_WITHOUT_INSTRUMENT,issue,,"tier closed (score 41.88, national rank 50 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 16081,ID,Teton,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-6176,"Teton County (wind): severity 3 in force, not yet read against its source"
 16083,ID,Twin Falls,PAUSE_NO_END_DATE,status,sabin:REC-0073,Twin Falls County (solar;wind): in force with no end date on record
 16083,ID,Twin Falls,PAUSE_DRAFTING_UNKNOWN,status,sabin:REC-0073,Twin Falls County (solar;wind): the record does not say whether rules are being drafted
@@ -268,7 +268,7 @@ county_fips,state,county,check,route,instrument_id,detail
 20087,KS,Jefferson,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 32.05, national rank 132 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 20093,KS,Kearny,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0127,"Kearny County (wind): severity 3 in force, not yet read against its source"
 20097,KS,Kiowa,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 28.45, national rank 210 of 3144) with no severe instrument in force; a reader will ask what puts it there"
-20099,KS,Labette,TIER_WITHOUT_INSTRUMENT,issue,,"tier closed (score 45.38, national rank 24 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+20099,KS,Labette,TIER_WITHOUT_INSTRUMENT,issue,,"tier closed (score 45.38, national rank 25 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 20103,KS,Leavenworth,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0129,"Leavenworth County (wind): severity 3 in force, not yet read against its source"
 20113,KS,McPherson,PAUSE_NO_END_DATE,status,sabin:S26R-6053,McPherson County (solar): in force with no end date on record
 20113,KS,McPherson,PAUSE_DRAFTING_UNKNOWN,status,sabin:S26R-6053,McPherson County (solar): the record does not say whether rules are being drafted
@@ -641,7 +641,7 @@ county_fips,state,county,check,route,instrument_id,detail
 36041,NY,Hamilton,PAUSE_DRAFTING_UNKNOWN,status,mn:ny-benson-2026,Benson (battery_storage): the record does not say whether rules are being drafted
 36043,NY,Herkimer,PAUSE_NO_START_DATE,restriction,nrel:wind:3604370794,"Stark Town (wind): no enactment date, so its time in force is unknown"
 36043,NY,Herkimer,PAUSE_DRAFTING_UNKNOWN,status,queue:q_9470148591-2,Little Falls (battery_storage): the record does not say whether rules are being drafted
-36045,NY,Jefferson,TIER_WITHOUT_INSTRUMENT,issue,,"tier closed (score 44.12, national rank 30 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+36045,NY,Jefferson,TIER_WITHOUT_INSTRUMENT,issue,,"tier closed (score 44.12, national rank 31 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 36049,NY,Lewis,PAUSE_DRAFTING_UNKNOWN,status,mn:ny-town-of-lewis-lewis-county-2026,Town of Lewis (Lewis County) (battery_storage;solar;wind): the record does not say whether rules are being drafted
 36049,NY,Lewis,PAUSE_DRAFTING_UNKNOWN,status,queue:q_1adca5f69c,Denmark (solar;battery_storage): the record does not say whether rules are being drafted
 36051,NY,Livingston,PAUSE_NO_START_DATE,restriction,nrel:solar:3605155508,"Ossian Town (solar): no enactment date, so its time in force is unknown"
@@ -876,18 +876,18 @@ county_fips,state,county,check,route,instrument_id,detail
 42043,PA,Dauphin,BAN_OR_PAUSE_UNCLEAR,restriction,sabin:S26R-5554,Londonderry (solar;wind): the source files it as 'ban or moratorium' without saying which
 42043,PA,Dauphin,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5554,"Londonderry (solar;wind): severity 4 in force, not yet read against its source"
 42049,PA,Erie,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 30.0, national rank 153 of 3144) with no severe instrument in force; a reader will ask what puts it there"
-42069,PA,Lackawanna,TIER_WITHOUT_INSTRUMENT,issue,,"tier closed (score 50.0, national rank 14 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+42069,PA,Lackawanna,TIER_WITHOUT_INSTRUMENT,issue,,"tier closed (score 50.0, national rank 15 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 42071,PA,Lancaster,PAUSE_NO_END_DATE,status,nrel:wind:4207121344,East Lampeter Township (wind): in force with no end date on record
 42071,PA,Lancaster,PAUSE_DRAFTING_UNKNOWN,status,nrel:wind:4207121344,East Lampeter Township (wind): the record does not say whether rules are being drafted
 42071,PA,Lancaster,PAUSE_NO_START_DATE,restriction,nrel:wind:4207121344,"East Lampeter Township (wind): no enactment date, so its time in force is unknown"
 42071,PA,Lancaster,UNVERIFIED_IN_HEADLINE,restriction,nrel:wind:4207121344,"East Lampeter Township (wind): severity 4 in force, not yet read against its source"
 42073,PA,Lawrence,PAUSE_NO_START_DATE,restriction,sabin:REC-0378,"North Beaver Township (solar): no enactment date, so its time in force is unknown"
 42073,PA,Lawrence,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0378,"North Beaver Township (solar): severity 4 in force, not yet read against its source"
-42075,PA,Lebanon,TIER_WITHOUT_INSTRUMENT,issue,,"tier closed (score 40.0, national rank 57 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+42075,PA,Lebanon,TIER_WITHOUT_INSTRUMENT,issue,,"tier closed (score 40.0, national rank 58 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 42077,PA,Lehigh,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5547,"Bethlehem (wind): severity 3 in force, not yet read against its source"
 42077,PA,Lehigh,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5546,"Macungie (wind): severity 3 in force, not yet read against its source"
 42077,PA,Lehigh,UNVERIFIED_IN_HEADLINE,restriction,sabin:S26R-5545,"Upper Saucon (wind): severity 3 in force, not yet read against its source"
-42079,PA,Luzerne,TIER_WITHOUT_INSTRUMENT,issue,,"tier closed (score 40.0, national rank 57 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+42079,PA,Luzerne,TIER_WITHOUT_INSTRUMENT,issue,,"tier closed (score 40.0, national rank 58 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 42091,PA,Montgomery,UNVERIFIED_IN_HEADLINE,restriction,nrel:wind:4209179008,"Upper Dublin Township (wind): severity 3 in force, not yet read against its source"
 42095,PA,Northampton,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 27.95, national rank 222 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 42097,PA,Northumberland,PAUSE_NO_START_DATE,restriction,sabin:REC-0379,"Ralpho Township (solar): no enactment date, so its time in force is unknown"
@@ -1004,7 +1004,7 @@ county_fips,state,county,check,route,instrument_id,detail
 51043,VA,Clarke,PAUSE_NO_START_DATE,restriction,sabin:REC-0453,"Clarke County (solar): no enactment date, so its time in force is unknown"
 51043,VA,Clarke,BAN_OR_PAUSE_UNCLEAR,restriction,sabin:REC-0453,Clarke County (solar): the source files it as 'ban or moratorium' without saying which
 51043,VA,Clarke,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0453,"Clarke County (solar): severity 4 in force, not yet read against its source"
-51047,VA,Culpeper,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 39.55, national rank 70 of 3144) with no severe instrument in force; a reader will ask what puts it there"
+51047,VA,Culpeper,TIER_WITHOUT_INSTRUMENT,issue,,"tier severe (score 39.55, national rank 71 of 3144) with no severe instrument in force; a reader will ask what puts it there"
 51077,VA,Grayson,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0457,"Grayson County (solar): severity 3 in force, not yet read against its source"
 51077,VA,Grayson,PAUSE_NO_START_DATE,restriction,nrel:wind:51077,"Grayson County (wind): no enactment date, so its time in force is unknown"
 51083,VA,Halifax,UNVERIFIED_IN_HEADLINE,restriction,sabin:REC-0459,"Halifax County (solar): severity 3 in force, not yet read against its source"

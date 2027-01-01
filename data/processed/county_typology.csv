@@ -946,7 +946,7 @@ county_fips,state,county,in_coverage_universe,category,restrictions_renewables,i
 20109,KS,Logan,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,0,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,2707,2.52
 20111,KS,Lyon,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,0,0,0,0,2,,6,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,32186,37.98
 20113,KS,McPherson,yes,moratorium_in_force,1,1,1,1,0,0,0,solar,,1,1,0,0,1,,6,3,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,30205,33.63
-20115,KS,Marion,yes,moratorium_in_force,3,1,1,1,0,2,0,battery_storage,2026,0,0,0,0,2,,6,3,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,11754,12.45
+20115,KS,Marion,yes,moratorium_in_force,4,2,2,1,0,2,0,wind;battery_storage,2026,0,0,0,0,2,,6,3,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,11754,12.45
 20117,KS,Marshall,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,9993,11.1
 20119,KS,Meade,yes,not_examined,0,0,0,0,0,0,0,,,0,0,0,0,0,,6,0,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,3903,3.99
 20121,KS,Miami,yes,restrictions_status_unknown,1,0,0,0,0,1,0,,,0,0,0,0,1,,5,2,solar:local_government;wind:local_government,solar:no;wind:no;battery_storage:unknown,34938,60.67

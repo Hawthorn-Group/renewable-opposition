@@ -21,4 +21,4 @@ No changes to outcome, status, case_status, finality_evidence, severity_score.
 
 | @@ | id | state | jurisdiction |
 |---|---|---|---|
-| +++ | res_c746353573 | KS | Marion County |
+| +++ | res_f852cb83bb | KS | Marion County |

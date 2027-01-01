@@ -216,6 +216,8 @@ county_fips,state,county,trigger_instrument_id,trigger_jurisdiction,trigger_stat
 19029,IA,Cass,mn:ia-shelby-county-2026-3,Shelby County,IA,moratorium,active,2026-03-17,battery_storage,"""Cass County"" Iowa moratorium OR ordinance solar OR wind OR ""battery storage"""
 19029,IA,Cass,mn:ia-shelby-county-2026-4,Shelby County,IA,moratorium,active,2026-03-17,wind,"""Cass County"" Iowa moratorium OR ordinance solar OR wind OR ""battery storage"""
 31141,NE,Platte,mn:ne-butler-county-2026,Butler County,NE,moratorium,extended,2026-03-16,battery_storage;solar;wind,"""Platte County"" Nebraska moratorium OR ordinance solar OR wind OR ""battery storage"""
+20127,KS,Morris,queue:q_cc21773dcc,Marion County,KS,ban,active,2026-03-16,wind,"""Morris County"" Kansas moratorium OR ordinance solar OR wind OR ""battery storage"""
+20017,KS,Chase,queue:q_cc21773dcc,Marion County,KS,ban,active,2026-03-16,wind,"""Chase County"" Kansas moratorium OR ordinance solar OR wind OR ""battery storage"""
 20191,KS,Sumner,mn:ks-sedgwick-county-2026-2,Sedgwick County,KS,moratorium,active,2026-03-11,battery_storage,"""Sumner County"" Kansas moratorium OR ordinance solar OR wind OR ""battery storage"""
 20095,KS,Kingman,mn:ks-sedgwick-county-2026-2,Sedgwick County,KS,moratorium,active,2026-03-11,battery_storage,"""Kingman County"" Kansas moratorium OR ordinance solar OR wind OR ""battery storage"""
 53061,WA,Snohomish,mn:wa-black-diamond-2026,Black Diamond,WA,moratorium,extended,2026-03-03,battery_storage,"""Snohomish County"" Washington moratorium OR ordinance solar OR wind OR ""battery storage"""

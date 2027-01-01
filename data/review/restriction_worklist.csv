@@ -905,7 +905,7 @@ priority,tier,instrument_id,state,jurisdiction,jurisdiction_type,scope,county_im
 904,compiled_flagged,nrel:wind:20079,KS,Harvey County,County,renewables_only,,wind,unknown,unknown,,2,,,,,"""Harvey County"" Kansas wind setback",values conflict with sabin:REC-0125,
 905,compiled_flagged,nrel:solar:20103,KS,Leavenworth County,County,renewables_only,,solar,unknown,unknown,,2,,,,,"""Leavenworth County"" Kansas solar height_limit",,
 906,compiled_flagged,nrel:solar:20115,KS,Marion County,County,renewables_only,,solar,unknown,unknown,,2,,,,,"""Marion County"" Kansas solar height_limit",,
-907,compiled_flagged,nrel:wind:20115,KS,Marion County,County,renewables_only,,wind,unknown,unknown,,2,,,,,"""Marion County"" Kansas wind setback",,
+907,compiled_flagged,nrel:wind:20115,KS,Marion County,County,renewables_only,,wind,unknown,unknown,,2,,,,https://www.marioncoks.net/DocumentCenter/View/2141/2026-22-Approving-Text-Amendments-to-the-Zoning-Regulationspdf,"""Marion County"" Kansas wind setback",primary source held by queue:q_cc21773dcc (same jurisdiction and technology),
 908,compiled_flagged,nrel:solar:20145,KS,Pawnee County,County,renewables_only,,solar,unknown,unknown,,2,,,,,"""Pawnee County"" Kansas solar height_limit",values conflict with sabin:REC-0134,
 909,compiled_flagged,nrel:wind:20145,KS,Pawnee County,County,renewables_only,,wind,unknown,unknown,,2,,,,,"""Pawnee County"" Kansas wind setback",,
 910,compiled_flagged,nrel:solar:20151,KS,Pratt County,County,renewables_only,,solar,unknown,unknown,,2,,,,,"""Pratt County"" Kansas solar setback",,

@@ -8,8 +8,8 @@ Written by `scripts/county_record_score.py` from `config/county_record_score.jso
 
 | Tier | Counties | Meaning |
 |---|---:|---|
-| closed | 67 | Closed: a moratorium or ban in force, or rules that act as one, county-wide |
-| severe | 236 | Severe: rules likely to block most projects |
+| closed | 68 | Closed: a moratorium or ban in force, or rules that act as one, county-wide |
+| severe | 235 | Severe: rules likely to block most projects |
 | restrictive | 340 | Restrictive: material rules, or blocked projects |
 | regulated | 700 | Regulated but open: rules in force, projects approved under them |
 | open | 560 | Open: nothing restrictive on record |
@@ -60,8 +60,8 @@ Each rule in `state_preemption` caps the severity a local instrument counts at (
 
 | Tier with no cap | closed | severe | restrictive | regulated | open | no_record |
 |---|---:|---:|---:|---:|---:|---:|
-| closed | 67 | 11 | 10 | 5 | 1 | 0 |
-| severe | 0 | 225 | 42 | 53 | 3 | 0 |
+| closed | 68 | 11 | 10 | 5 | 1 | 0 |
+| severe | 0 | 224 | 42 | 53 | 3 | 0 |
 | restrictive | 0 | 0 | 288 | 59 | 21 | 0 |
 | regulated | 0 | 0 | 0 | 583 | 46 | 0 |
 | open | 0 | 0 | 0 | 0 | 489 | 0 |
@@ -76,13 +76,13 @@ Rows are the tier with no cap, columns the tier scored.
 | Yolo, CA | closed to regulated | 47.32 to 4.5 | 54.52 | CA-local_preemption-1 |
 | Freeborn, MN | closed to regulated | 44.2 to 4.5 | 50.36 | MN-local_preemption-1 |
 | Genesee, MI | closed to regulated | 47.42 to 7.92 | 39.5 | MI-local_preemption-1 |
-| Chisago, MN | closed to open | 41.61 to 2.85 | 47.72 | MN-local_preemption-1 |
+| Chisago, MN | closed to open | 41.62 to 2.85 | 47.72 | MN-local_preemption-1 |
 | Marathon, WI | closed to regulated | 48.13 to 9.51 | 51.5 | WI-local_preemption-1 |
+| Anoka, MN | severe to regulated | 38.97 to 4.2 | 42.38 | MN-local_preemption-1 |
 | Berrien, MI | closed to regulated | 41.38 to 6.62 | 34.76 | MI-local_preemption-1 |
-| Anoka, MN | severe to regulated | 38.96 to 4.2 | 42.38 | MN-local_preemption-1 |
 | Kalamazoo, MI | severe to regulated | 38.45 to 3.8 | 40.53 | MI-local_preemption-1 |
-| Morrison, MN | severe to regulated | 39.09 to 4.5 | 42.15 | MN-local_preemption-1 |
-| Santa Clara, CA | severe to regulated | 37.4 to 3.04 | 41.85 | CA-local_preemption-1 |
+| Morrison, MN | severe to regulated | 39.1 to 4.5 | 42.15 | MN-local_preemption-1 |
+| Santa Clara, CA | severe to regulated | 37.41 to 3.04 | 41.85 | CA-local_preemption-1 |
 | Ramsey, MN | severe to regulated | 38.18 to 4.2 | 44.5 | MN-local_preemption-1 |
 | Allegan, MI | severe to regulated | 37.1 to 3.2 | 33.9 | MI-local_preemption-1 |
 | El Dorado, CA | severe to regulated | 36.98 to 4.2 | 42.38 | CA-local_preemption-1 |
@@ -143,12 +143,12 @@ Deciles of U.S. counties ranked by combined score, ties broken by Headwind score
 | Allen, OH | closed | 54.0 | sabin:REC-0340 (ban, severity 4, in_force, Allen County) |
 | Auglaize, OH | closed | 54.0 | sabin:REC-0341 (ban_or_moratorium, severity 4, in_force, Auglaize County) |
 | Adams, NE | closed | 53.88 | sabin:S26R-5809 (ban, severity 4, in_force, Adams County) |
+| Marion, KS | closed | 53.47 | queue:q_cc21773dcc (ban, severity 4, in_force, Marion County) |
 | Brown, KS | closed | 53.17 | mn:ks-brown-county-2026 (moratorium, severity 4, in_force, Brown County) |
 | Mason, KY | closed | 53.0 | nrel:wind:21161 (setback, severity 3, in_force, Mason County) |
 | Lancaster, PA | closed | 53.0 | nrel:wind:4207121344 (moratorium, severity 4, in_force, East Lampeter Township) |
 | Marion, OH | closed | 51.0 | sabin:S26R-5612 (ban_or_moratorium, severity 4, in_force, Marion County) |
 | Wabaunsee, KS | closed | 50.0 | queue:q_316ee02b19 (ban, severity 4, in_force, Wabaunsee County) |
-| Lackawanna, PA | closed | 50.0 | nrel:wind:4206911240 (setback, severity 3, unknown, Carbondale Township) |
 ## Build-out
 
 755 counties have at least one uncontested plant counted as an approval (1767 plants); for 377 of them it is the only evidence on record.

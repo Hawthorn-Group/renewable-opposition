@@ -946,7 +946,7 @@ county_fips,state,county,coverage,restrictions_renewables,restrictions_renewable
 20109,KS,Logan,none,0,0,0,0,0,0,0,0,0,0,0,,
 20111,KS,Lyon,record,1,0,1,0,0,0,0,0,0,0,2,,
 20113,KS,McPherson,record,1,1,0,0,1,1,0,0,0,0,1,,
-20115,KS,Marion,record,3,1,1,0,0,0,0,0,0,0,2,,
+20115,KS,Marion,record,4,2,2,0,0,0,0,0,0,0,2,,
 20117,KS,Marshall,none,0,0,0,0,0,0,0,0,0,0,0,,
 20119,KS,Meade,none,0,0,0,0,0,0,0,0,0,0,0,,
 20121,KS,Miami,record,1,0,1,0,0,0,0,0,0,0,1,,
