@@ -31,7 +31,7 @@
 [2010,"enacted","renewables_only",3,2],
 [2010,"ordinance_year","renewables_only",16,8],
 [2010,"year_reported","renewables_only",15,13],
-[2011,"enacted","renewables_only",3,3],
+[2011,"enacted","renewables_only",4,3],
 [2011,"ordinance_year","renewables_only",14,5],
 [2011,"year_reported","renewables_only",10,5],
 [2012,"enacted","renewables_only",2,1],
@@ -67,7 +67,7 @@
 [2022,"enacted","renewables_only",15,9],
 [2022,"ordinance_year","renewables_only",125,26],
 [2022,"year_reported","renewables_only",85,55],
-[2023,"enacted","renewables_only",32,17],
+[2023,"enacted","renewables_only",33,17],
 [2023,"ordinance_year","renewables_only",192,21],
 [2023,"year_reported","renewables_only",104,73],
 [2024,"enacted","renewables_only",46,30],
@@ -76,7 +76,7 @@
 [2025,"enacted","renewables_only",53,39],
 [2025,"ordinance_year","renewables_only",159,33],
 [2025,"year_reported","renewables_only",36,19],
-[2026,"enacted","renewables_only",107,84],
+[2026,"enacted","renewables_only",108,85],
 [2026,"ordinance_year","renewables_only",1,1],
-[null,"undated","renewables_only",1022,231]
+[null,"undated","renewables_only",1023,231]
 ]}

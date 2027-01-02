@@ -10,10 +10,10 @@ Written by `scripts/county_record_score.py` from `config/county_record_score.jso
 |---|---:|---|
 | closed | 68 | Closed: a moratorium or ban in force, or rules that act as one, county-wide |
 | severe | 236 | Severe: rules likely to block most projects |
-| restrictive | 341 | Restrictive: material rules, or blocked projects |
+| restrictive | 343 | Restrictive: material rules, or blocked projects |
 | regulated | 699 | Regulated but open: rules in force, projects approved under them |
 | open | 560 | Open: nothing restrictive on record |
-| no_record | 1240 | No record and no negative check: scored on the profile prior alone |
+| no_record | 1238 | No record and no negative check: scored on the profile prior alone |
 
 ## Reference counties
 
@@ -43,29 +43,29 @@ Each rule in `state_preemption` caps the severity a local instrument counts at (
 | FL-local_preemption-1 | replaces_local | 1 | all_local | solar: 75 MW, 74.5 MW | 0 | 0 |
 | FL-local_preemption-2 | statutory_ceiling | 2 | county | solar: any size, 74.5 MW | 0 | 0 |
 | MN-local_preemption-1 | replaces_local | 1 | all_local | solar: 50 MW, 50.0 MW; wind: 5 MW, 155.0 MW; battery_storage: 10 MW, 100 (fallback) MW | 58 | 912.53 |
-| IA-local_preemption-1 | discretionary_override | 2 | all_local | solar: 25 MW, 100.0 MW; battery_storage: 25 MWh, 100 (fallback) MW | 23 | 337.13 |
-| MI-local_preemption-1 | replaces_local | 1 | all_local | solar: 50 MW, 100.0 MW; wind: 100 MW, 159.3 MW; battery_storage: 50 MW, 118.45 MW | 65 | 950.13 |
+| IA-local_preemption-1 | discretionary_override | 2 | all_local | solar: 25 MW, 100.0 MW; battery_storage: 25 MWh, 100 (fallback) MW | 23 | 337.21 |
+| MI-local_preemption-1 | replaces_local | 1 | all_local | solar: 50 MW, 100.0 MW; wind: 100 MW, 159.3 MW; battery_storage: 50 MW, 118.45 MW | 65 | 950.15 |
 | OH-local_preemption-1 | replaces_local | 1 | non_county | solar: 50 MW, 120.0 MW; wind: 5 MW, 100 (fallback) MW | 4 | 58.23 |
 | RI-local_preemption-1 | replaces_local | 1 | all_local | solar: 40 MW, 100 (fallback) MW; wind: 40 MW, 100 (fallback) MW | 4 | 39.58 |
 | CT-local_preemption-1 | replaces_local | 1 | all_local | solar: 1 MW, 100 (fallback) MW; wind: 1 MW, 100 (fallback) MW; battery_storage: any size, 100 (fallback) MW | 6 | 100.14 |
 | VT-local_preemption-1 | replaces_local | 1 | all_local | solar: any size, 100 (fallback) MW; wind: any size, 100 (fallback) MW; battery_storage: any size, 100 (fallback) MW | 11 | 180.62 |
-| CA-local_preemption-1 | replaces_local | 1 | all_local | solar: 50 MW, 156.75 MW; wind: 50 MW, 58.85 MW; battery_storage: 200 MWh, 122.3 MW | 31 | 548.89 |
+| CA-local_preemption-1 | replaces_local | 1 | all_local | solar: 50 MW, 156.75 MW; wind: 50 MW, 58.85 MW; battery_storage: 200 MWh, 122.3 MW | 31 | 548.9 |
 | WA-local_preemption-1 | discretionary_override | 2 | all_local | solar: any size, 100 (fallback) MW; wind: any size, 100 (fallback) MW; battery_storage: any size, 100 (fallback) MW | 8 | 166.17 |
-| NY-local_preemption-1 | discretionary_override | 2 | all_local | solar: 25 MW, 20.0 MW; wind: 25 MW, 118.6 MW | 45 | 140.49 |
+| NY-local_preemption-1 | discretionary_override | 2 | all_local | solar: 25 MW, 20.0 MW; wind: 25 MW, 118.6 MW | 45 | 140.47 |
 | NM-local_preemption-1 | discretionary_override | 2 | all_local | solar: 300 MW, 193.0 MW; wind: 300 MW, 315.6 MW | 2 | 19.8 |
-| SC-local_preemption-1 | discretionary_override | 2 | all_local | solar: 75 MW, 74.95 MW; wind: 75 MW, 100 (fallback) MW | 3 | 48.6 |
+| SC-local_preemption-1 | discretionary_override | 2 | all_local | solar: 75 MW, 74.95 MW; wind: 75 MW, 100 (fallback) MW | 4 | 49.5 |
 | OR-local_preemption-1 | replaces_local | 1 | all_local | wind: 300 MW, 100 (fallback) MW | 0 | 0 |
 
-339 counties have record points removed and 67 without a record have their prior lowered by the cap; 251 change tier.
+340 counties have record points removed and 67 without a record have their prior lowered by the cap; 251 change tier.
 
 | Tier with no cap | closed | severe | restrictive | regulated | open | no_record |
 |---|---:|---:|---:|---:|---:|---:|
 | closed | 68 | 11 | 10 | 5 | 1 | 0 |
 | severe | 0 | 225 | 42 | 53 | 3 | 0 |
-| restrictive | 0 | 0 | 289 | 59 | 21 | 0 |
+| restrictive | 0 | 0 | 291 | 59 | 21 | 0 |
 | regulated | 0 | 0 | 0 | 582 | 46 | 0 |
 | open | 0 | 0 | 0 | 0 | 489 | 0 |
-| no_record | 0 | 0 | 0 | 0 | 0 | 1240 |
+| no_record | 0 | 0 | 0 | 0 | 0 | 1238 |
 
 Rows are the tier with no cap, columns the tier scored.
 
@@ -83,7 +83,7 @@ Rows are the tier with no cap, columns the tier scored.
 | Kalamazoo, MI | severe to regulated | 38.45 to 3.8 | 40.53 | MI-local_preemption-1 |
 | Morrison, MN | severe to regulated | 39.1 to 4.5 | 42.15 | MN-local_preemption-1 |
 | Santa Clara, CA | severe to regulated | 37.41 to 3.04 | 41.85 | CA-local_preemption-1 |
-| Ramsey, MN | severe to regulated | 38.18 to 4.2 | 44.5 | MN-local_preemption-1 |
+| Ramsey, MN | severe to regulated | 38.2 to 4.2 | 44.5 | MN-local_preemption-1 |
 | Allegan, MI | severe to regulated | 37.1 to 3.2 | 33.9 | MI-local_preemption-1 |
 | El Dorado, CA | severe to regulated | 37.02 to 4.2 | 42.38 | CA-local_preemption-1 |
 | Butte, CA | severe to regulated | 36.05 to 4.5 | 40.7 | CA-local_preemption-1 |
@@ -124,10 +124,10 @@ Deciles of U.S. counties ranked by combined score, ties broken by Headwind score
 | 3 | 315 | 1.65 to 2.7 | -0.841 to -0.524 |
 | 4 | 314 | 2.79 to 3.81 | -0.523 to -0.253 |
 | 5 | 314 | 3.81 to 5.27 | -0.253 to 0.0 |
-| 6 | 315 | 5.38 to 7.22 | 0.0 to 0.253 |
-| 7 | 314 | 7.22 to 10.0 | 0.254 to 0.524 |
-| 8 | 315 | 10.0 to 13.01 | 0.525 to 0.842 |
-| 9 | 314 | 13.05 to 24.48 | 0.843 to 1.281 |
+| 6 | 315 | 5.38 to 7.32 | 0.0 to 0.253 |
+| 7 | 314 | 7.32 to 10.0 | 0.254 to 0.524 |
+| 8 | 315 | 10.0 to 13.08 | 0.525 to 0.842 |
+| 9 | 314 | 13.08 to 24.48 | 0.843 to 1.281 |
 | 10 | 314 | 24.5 to 62.55 | 1.283 to 3.542 |
 
 ## Highest combined scores
@@ -156,5 +156,5 @@ Deciles of U.S. counties ranked by combined score, ties broken by Headwind score
 
 ## Record against Headwind score
 
-1385 counties have a record. Of those in the top three Headwind deciles, 320 are open or regulated on their record; of those in the bottom three, 21 are closed or severe. These are the counties where the two scores disagree most.
+1387 counties have a record. Of those in the top three Headwind deciles, 320 are open or regulated on their record; of those in the bottom three, 21 are closed or severe. These are the counties where the two scores disagree most.
 

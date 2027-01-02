@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "note": "Every number counts rows another module wrote; check it against the file named in the key.",
  "headline": {
-  "restriction_instruments": 3154,
-  "severe": 1122,
-  "verified": 634,
+  "restriction_instruments": 3158,
+  "severe": 1123,
+  "verified": 638,
   "lapsed_unconfirmed": 31,
-  "severe_where_state_limits_local": 777,
+  "severe_where_state_limits_local": 778,
   "projects": 599,
   "projects_confirmed": 342,
   "decided": {
@@ -48,13 +48,13 @@
   "cases": 45,
   "county_coverage": {
    "counties": 3144,
-   "with_any_record": 1469,
-   "with_restriction": 1228,
+   "with_any_record": 1471,
+   "with_restriction": 1230,
    "with_contested_project": 464,
    "with_siting_standard": 1158,
    "with_negative_check": 1,
    "with_negative_check_and_no_record": 1,
-   "with_neither": 1674
+   "with_neither": 1672
   }
  },
  "quarantine": {
@@ -99,13 +99,13 @@
    "flagged": 371
   },
   "negative_checks": {
-   "rows": 67,
+   "rows": 71,
    "by_reason": {
-    "no check on record": 67
+    "no check on record": 71
    }
   },
   "adjacency": {
-   "rows": 293
+   "rows": 296
   },
   "fips_misses": {
    "rows": 61,
@@ -117,21 +117,56 @@
   }
  },
  "promotion_trail": {
-  "decisions": 538,
+  "decisions": 543,
   "by_action": {
-   "promoted": 377,
-   "held": 66,
+   "promoted": 381,
+   "held": 67,
    "rejected": 62,
    "awaiting_review": 32,
    "unpublished": 1
   },
   "by_file": {
-   "queue.csv": 484,
+   "queue.csv": 489,
    "cases_candidates.csv": 54
   },
   "first": "2026-10-13",
-  "last": "2027-01-01",
+  "last": "2027-01-02",
   "recent": [
+   {
+    "date": "2027-01-02",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "SC Greenville",
+    "reason": ""
+   },
+   {
+    "date": "2027-01-02",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "SC Fountain Inn",
+    "reason": ""
+   },
+   {
+    "date": "2027-01-02",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "NC Hayesville",
+    "reason": ""
+   },
+   {
+    "date": "2027-01-02",
+    "file": "queue.csv",
+    "action": "held",
+    "what": "NC Clay County",
+    "reason": "status lifted: the instrument is no longer in force, so it is not published"
+   },
+   {
+    "date": "2027-01-02",
+    "file": "queue.csv",
+    "action": "promoted",
+    "what": "NC Clay County",
+    "reason": ""
+   },
    {
     "date": "2027-01-01",
     "file": "queue.csv",
@@ -152,55 +187,20 @@
     "action": "promoted",
     "what": "KS Marion County",
     "reason": ""
-   },
-   {
-    "date": "2027-01-01",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "KS Marion County",
-    "reason": ""
-   },
-   {
-    "date": "2027-01-01",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "KS Wabaunsee County",
-    "reason": ""
-   },
-   {
-    "date": "2027-01-01",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "NY Milton",
-    "reason": ""
-   },
-   {
-    "date": "2027-01-01",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "SC Anderson County",
-    "reason": ""
-   },
-   {
-    "date": "2027-01-01",
-    "file": "queue.csv",
-    "action": "promoted",
-    "what": "NC Tyrrell County",
-    "reason": ""
    }
   ]
  },
  "review": {
   "queue_by_status": {
-   "promoted": 327,
+   "promoted": 331,
    "rejected": 62,
-   "confirmed": 53,
+   "confirmed": 54,
    "pending": 5,
    "awaiting_review": 24,
    "lead": 216
   },
   "queue_by_entity": {
-   "restriction": 537,
+   "restriction": 542,
    "contested_project": 134,
    "case": 16
   },
@@ -209,15 +209,15 @@
   "case_candidates_promoted": 46
  },
  "history": {
-  "snapshot_rows": 412,
+  "snapshot_rows": 415,
   "snapshot_files": 5,
-  "headline_history_rows": 42,
+  "headline_history_rows": 43,
   "headline_first_change": "2026-09-29",
-  "headline_last_change": "2027-01-01",
+  "headline_last_change": "2027-01-02",
   "latest": {
-   "restrictions": "3154",
-   "severe_restrictions": "1122",
-   "verified_restrictions": "634",
+   "restrictions": "3158",
+   "severe_restrictions": "1123",
+   "verified_restrictions": "638",
    "multi_sector_restrictions": "76",
    "contested_projects": "599",
    "confirmed_outcomes": "342",
@@ -225,14 +225,14 @@
    "cases": "45",
    "siting_standard_rows": "23778",
    "state_policies": "125",
-   "counties_with_records": "1469",
-   "counties_not_examined": "1674"
+   "counties_with_records": "1471",
+   "counties_not_examined": "1672"
   }
  },
  "source_archive": {
-  "sources": 342,
+  "sources": 346,
   "archived": 64,
-  "archived_share": 0.187
+  "archived_share": 0.185
  },
  "evidence_checks": {
   "restriction_sources": {
