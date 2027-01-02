@@ -1,4 +1,8 @@
 county_fips,state,county,reason,last_requested,requests,suggested_sources
+45087,SC,Union,no check on record,2027-01-01,1,"county code library or ordinance page; commission minutes for the last 3 years; news search for solar, wind and battery storage; state PSC or siting dockets"
+45047,SC,Greenwood,no check on record,2027-01-01,1,"county code library or ordinance page; commission minutes for the last 3 years; news search for solar, wind and battery storage; state PSC or siting dockets"
+45003,SC,Aiken,no check on record,2027-01-01,1,"county code library or ordinance page; commission minutes for the last 3 years; news search for solar, wind and battery storage; state PSC or siting dockets"
+37011,NC,Avery,no check on record,2027-01-01,1,"county code library or ordinance page; commission minutes for the last 3 years; news search for solar, wind and battery storage; state PSC or siting dockets"
 45075,SC,Orangeburg,no check on record,2026-12-31,1,"county code library or ordinance page; commission minutes for the last 3 years; news search for solar, wind and battery storage; state PSC or siting dockets"
 45055,SC,Kershaw,no check on record,2026-12-31,1,"county code library or ordinance page; commission minutes for the last 3 years; news search for solar, wind and battery storage; state PSC or siting dockets"
 37103,NC,Jones,no check on record,2026-12-31,1,"county code library or ordinance page; commission minutes for the last 3 years; news search for solar, wind and battery storage; state PSC or siting dockets"

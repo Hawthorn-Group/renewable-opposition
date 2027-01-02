@@ -1,94 +1,101 @@
 {
-  "cases": 293,
-  "county_has_instrument": 182,
-  "instrument_undated": 173,
-  "auc_p10": 0.494,
-  "auc_p50": 0.502,
-  "auc_p90": 0.507,
-  "rubric_auc": 0.494,
+  "cases": 297,
+  "county_has_instrument": 186,
+  "instrument_undated": 176,
+  "auc_p10": 0.486,
+  "auc_p50": 0.494,
+  "auc_p90": 0.498,
+  "rubric_auc": 0.496,
   "features": {
     "pause_new": {
-      "coef": -0.436,
-      "min": -0.449,
-      "median": -0.44,
+      "coef": -0.442,
+      "min": -0.458,
+      "median": -0.445,
       "max": 0.0,
       "sign_stable": false,
       "cases_with": 1,
       "blocked_share_with": 0.0
     },
     "pause_long": {
-      "coef": 0.309,
+      "coef": 0.306,
       "min": 0.0,
-      "median": 0.304,
-      "max": 0.313,
+      "median": 0.302,
+      "max": 0.311,
       "sign_stable": false,
       "cases_with": 1,
       "blocked_share_with": 1.0
     },
     "pause_drafting": {
-      "coef": 0.309,
+      "coef": 0.306,
       "min": 0.0,
-      "median": 0.304,
-      "max": 0.313,
+      "median": 0.302,
+      "max": 0.311,
       "sign_stable": false,
       "cases_with": 1,
       "blocked_share_with": 1.0
     },
     "ban": {
-      "coef": -0.436,
-      "min": -0.449,
-      "median": -0.441,
+      "coef": -0.442,
+      "min": -0.458,
+      "median": -0.445,
       "max": 0.0,
       "sign_stable": false,
       "cases_with": 1,
       "blocked_share_with": 0.0
     },
     "standards": {
-      "coef": -0.124,
-      "min": -0.447,
-      "median": -0.114,
-      "max": 0.203,
+      "coef": 0.087,
+      "min": -0.399,
+      "median": 0.097,
+      "max": 0.399,
       "sign_stable": false,
-      "cases_with": 4,
-      "blocked_share_with": 0.5
+      "cases_with": 5,
+      "blocked_share_with": 0.6
     },
     "organized": {
-      "coef": -0.635,
-      "min": -0.958,
-      "median": -0.627,
-      "max": -0.151,
+      "coef": -0.651,
+      "min": -0.985,
+      "median": -0.587,
+      "max": -0.303,
       "sign_stable": true,
       "cases_with": 14,
       "blocked_share_with": 0.357
     }
   },
   "gate": {
-    "n": 293,
-    "positives": 161,
-    "base_rate": 0.5495,
-    "brier": 0.2474,
-    "brier_baseline": 0.2476,
-    "brier_skill_score": 0.0005,
-    "ece": 0.0187,
+    "n": 297,
+    "positives": 165,
+    "base_rate": 0.5556,
+    "brier": 0.2469,
+    "brier_baseline": 0.2469,
+    "brier_skill_score": 0.0001,
+    "ece": 0.0172,
     "reliability": [
       {
         "lo": 0.2,
         "hi": 0.4,
-        "count": 6,
-        "mean_pred": 0.3815,
-        "observed": 0.8333
+        "count": 4,
+        "mean_pred": 0.3795,
+        "observed": 1.0
       },
       {
         "lo": 0.4,
         "hi": 0.6,
-        "count": 287,
-        "mean_pred": 0.5532,
-        "observed": 0.5436
+        "count": 291,
+        "mean_pred": 0.558,
+        "observed": 0.5533
+      },
+      {
+        "lo": 0.6,
+        "hi": 0.8,
+        "count": 2,
+        "mean_pred": 0.6266,
+        "observed": 0.0
       }
     ],
     "verdict": "HOLD",
     "reasons": [
-      "NO_SKILL: Brier skill 0.001 < 0.05"
+      "NO_SKILL: Brier skill 0.000 < 0.05"
     ]
   }
 }
